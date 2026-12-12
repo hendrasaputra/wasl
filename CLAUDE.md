@@ -305,6 +305,28 @@ Gotchas found building it, each of which looked right until checked:
   the NOUN's signs (p. 4). Verify a grammar claim in the corpus before teaching it, whoever
   makes it.
 
+## Local-model assistance (tools/assist.py)
+
+Bulk text work - translating lesson lines into Indonesian and Malay, pulling formula sentences
+out of thousands of pages - is drafted by a small local model (Gemma on Ollama, temperature 0,
+thinking off) and checked by deterministic verifiers built on nasab.py. A draft that fails is
+retried once with its failures, then escalated as a minimal pack to `.cache/assist/escalate.jsonl`
+for a person or a large model. Rules:
+
+- **Drafts never touch the data.** They go to `drafts/` (gitignored). Rule 6 applies in full:
+  a passing draft is one no script can fault, not one that is right.
+- **Verifiers catch form, not meaning.** Measured on lesson 1: Malay "it would take sa-" came
+  back as "it REQUIRES sa-", and "by God" as "dengan Allah"; both passed every check. So passed
+  drafts get one review: `assist.py review-sheet` puts them all in one compact sheet.
+- **Calibrate a verifier on known-good text before trusting its alarms.** The first version
+  flagged 105 of 824 committed translations, all wrongly (Jahiliah, syura, Ramadan are the
+  standard spellings). `audit-summaries` now passes them all and `test_assist.py` keeps the real
+  failures rejected. A translation must not vouch for its own spelling: the lexicon of known
+  transliterations excludes `summaries_i18n.py`.
+- **A cached answer is re-verified, never trusted**, so a stricter check reaches old drafts.
+- **A filter that decides whether to call the model must be permissive; a check that decides
+  whether to accept its answer must be strict.** One regex doing both jobs was the mistake.
+
 ## Corpus gotchas
 - OpenITI mARkdown: `#` starts a paragraph, `~~` continues it, `### |` is a heading,
   `PageV01P002` is a milestone placed at the **end** of the page it closes, `ms0031` is a

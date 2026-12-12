@@ -17,3 +17,7 @@ __pycache__/
 # Biography pages are generated in CI from the fetched corpus and deployed from the
 # artifact, so no corpus text is ever committed.
 bio/
+
+# tools/assist.py: model answers cache and escalation queue; drafts awaiting approval
+.cache/
+drafts/

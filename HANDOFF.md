@@ -206,7 +206,16 @@ refuses to deploy if any data, parser, generated-page or responsive check fails.
 
 Nothing here is broken. These are the things worth doing next, with the method for each.
 
-**The biggest untapped seam: mothers.** The corpus carries roughly **6,548 `wa-ummuhu X bint
+**Drafts waiting for review** (not committed; regenerate with tools/assist.py, a minute
+each): the learning section in Indonesian (101/117 verified) and Malay (97/117), and 18
+verified mother statements from Ibn Saʿd 3:5-40. Run `assist.py review-sheet --lang ms` and
+read it before any of it is wired into the page.
+
+**The biggest untapped seam: mothers.** `tools/assist.py extract-mothers WORK v:p v:p` now does
+the finding: a permissive pattern skips pages with no formula (31 of 36 in the trial), Gemma
+proposes quotations on the rest, and each is accepted only if it is verbatim on its page and
+opens with the formula. What it does not do is say WHOSE mother - that is the entry's subject,
+and attaching it is the parser's job, under the anchoring rules above. The corpus carries roughly **6,548 `wa-ummuhu X bint
 Y…` formulas** against the 8 `mother_of` claims we hold — 3,645 in Ibn Saʿd alone. The shape is
 the same one `extract_walad.py` already parses (a name followed by a chain), so the parser
 mostly exists. This would put women into a tree that is male almost by construction.

@@ -374,6 +374,9 @@ template.html    the page shell: palette, layout, views, search
 tools/           extraction and maintenance; the replay pipeline is in CLAUDE.md
 index.html       generated, committed, self-contained — one person, their thread, the books
 tree.html        generated, committed — the whole tree as an explorer
+tools/assist.py  drafts bulk text work with a local model (Gemma on Ollama), verifies every
+                 draft with the checks above, escalates only failures; see CLAUDE.md
+test_assist.py   proves those verifiers reject what a small model gets wrong
 learn.html       generated, committed — learning Arabic: lessons, terms, roots, sources
                  (tools/build_learn.py from tools/lessons.py and tools/roots.py)
 ```
