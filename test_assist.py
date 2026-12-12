@@ -47,7 +47,12 @@ check("Arabic copied from the source is allowed",
       not assist.arabic_from("seperti ٱلْحَمْدُ", "like ٱلْحَمْدُ here"))
 check("English left untranslated", assist.language("A noun is known by the signs of the noun", "id"))
 check("a line in the wrong language", assist.language("Le nom est connu par ses signes et le reste", "id"))
-check("a runaway answer", assist.length_ok("A short line.", "x" * 200))
+check("a runaway answer", assist.length_ok("A short line of the lesson.", "x" * 200))
+check("a blank answer to a label", assist.length_ok("particle", " "))
+check("a blank answer, language", assist.language("  ", "ms"))
+# measured on qwen3.5 Malay: correct one-word labels were escalated as "empty answer"
+check("a one-word label passes", not assist.check_translation("The particle", "Huruf", "ms"))
+check("a short gloss passes", not assist.check_translation("the article al-", "al-", "ms"))
 check("a translated placeholder", assist.markup_kept("Al-Fātiḥa has {written} words.", "Al-Fātiḥa memiliki {tertulis} kata."))
 check("a marker's display text may be translated", not assist.markup_kept("an [[lafz|utterance]]", "sebuah [[lafz|ujaran]]"))
 check("a marker's key may not", assist.markup_kept("an [[lafz|utterance]]", "sebuah [[lafaz|ujaran]]"))

@@ -308,7 +308,7 @@ Gotchas found building it, each of which looked right until checked:
 ## Local-model assistance (tools/assist.py)
 
 Bulk text work - translating lesson lines into Indonesian and Malay, pulling formula sentences
-out of thousands of pages - is drafted by a small local model (Gemma on Ollama, temperature 0,
+out of thousands of pages - is drafted by a small local model (qwen3.5:9b on Ollama, temperature 0,
 thinking off) and checked by deterministic verifiers built on nasab.py. A draft that fails is
 retried once with its failures, then escalated as a minimal pack to `.cache/assist/escalate.jsonl`
 for a person or a large model. Rules:
@@ -323,6 +323,9 @@ for a person or a large model. Rules:
   standard spellings). `audit-summaries` now passes them all and `test_assist.py` keeps the real
   failures rejected. A translation must not vouch for its own spelling: the lexicon of known
   transliterations excludes `summaries_i18n.py`.
+- **A better model passes more checks, not more meaning.** qwen3.5 lifted Malay from 97 to 106
+  verified lines, and the review still rewrote 72 of them (*nasib* for speech, *maf'ul bihi* for
+  the accusative). Delimit the source in the prompt: Gemma translated the retry note itself.
 - **A cached answer is re-verified, never trusted**, so a stricter check reaches old drafts.
 - **A filter that decides whether to call the model must be permissive; a check that decides
   whether to accept its answer must be strict.** One regex doing both jobs was the mistake.

@@ -206,10 +206,16 @@ refuses to deploy if any data, parser, generated-page or responsive check fails.
 
 Nothing here is broken. These are the things worth doing next, with the method for each.
 
-**Drafts waiting for review** (not committed; regenerate with tools/assist.py, a minute
-each): the learning section in Indonesian (101/117 verified) and Malay (97/117), and 18
-verified mother statements from Ibn Saʿd 3:5-40. Run `assist.py review-sheet --lang ms` and
-read it before any of it is wired into the page.
+**Drafts** (not committed; regenerate with tools/assist.py, a few minutes each). The default
+local model is now `qwen3.5:9b`. Malay, lesson 1: qwen verified 106/117 lines against Gemma's
+97, and the meaning review then changed 72 of them - "speech" as *nasib* (fate), "the
+accusative" as *maf'ul bihi*, "the jussive" as *isim fiil*, "grammarians" as *ahli tafsir*,
+"guide" as *pemandu* (a driver), an oath as *dengan Allah* for *demi Allah*, the Arabic
+words *ismi* and *-him* turned into Malay. Every one passed the checks. The reviewed file
+marks each line `reviewed`, keeps the model's text under `model` and the reason under
+`fixed`; `translate-learn` keeps reviewed lines while their English is unchanged. Still to
+review: Indonesian (101/117, Gemma), and 18 mother statements from Ibn Saʿd 3:5-40. Nothing
+is wired into the page yet.
 
 **The biggest untapped seam: mothers.** `tools/assist.py extract-mothers WORK v:p v:p` now does
 the finding: a permissive pattern skips pages with no formula (31 of 36 in the trial), Gemma

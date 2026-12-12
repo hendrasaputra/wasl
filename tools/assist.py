@@ -6,7 +6,7 @@
 Most of this project's text work is bulk and mechanical: translating hundreds of short
 English lines into Indonesian and Malay, pulling formula sentences ("wa-ummuhu X bint Y")
 out of thousands of pages, sorting candidates into yes and no. A large hosted model does it
-well and expensively. A small local model (Gemma on Ollama) does it for nothing, fast, and
+well and expensively. A small local model (Qwen or Gemma on Ollama) does it for nothing, fast, and
 less reliably. This module lets the small one do the bulk and makes its unreliability
 harmless:
 
@@ -37,7 +37,7 @@ it does not mean it is right. A translation can keep every marker and still be b
     python3 tools/assist.py stats                       what ran where, and what it saved
 
 Stdlib only. Settings: WASL_OLLAMA (default http://localhost:11434), WASL_LOCAL_MODEL
-(default gemma4:e4b-mlx).
+(default qwen3.5:9b).
 """
 import collections, hashlib, json, os, re, sys, time, urllib.error, urllib.request
 
@@ -47,7 +47,7 @@ sys.path[:0] = [HERE, ROOT]
 import nasab
 
 OLLAMA = os.environ.get("WASL_OLLAMA", "http://localhost:11434")
-MODEL = os.environ.get("WASL_LOCAL_MODEL", "gemma4:e4b-mlx")
+MODEL = os.environ.get("WASL_LOCAL_MODEL", "qwen3.5:9b")
 CACHE = os.path.join(ROOT, ".cache", "assist")
 DRAFTS = os.path.join(ROOT, "drafts")
 
@@ -63,7 +63,9 @@ def generate(prompt, model=MODEL, fmt="json", timeout=300):
     Temperature 0 so a draft is reproducible, and thinking off: with it on, Gemma 4 spent
     ~575 tokens reasoning before a one-sentence answer; with it off, 26 tokens in 0.9s."""
     body = {"model": model, "prompt": prompt, "stream": False, "think": False,
-            "options": {"temperature": 0}}
+            # capped: in JSON mode qwen3.5 can run on until the timeout; a cut-off answer
+            # fails to parse and is retried, which beats a five-minute stall
+            "options": {"temperature": 0, "num_predict": 1024}}
     if fmt:
         body["format"] = fmt
     t = time.time()
@@ -301,7 +303,8 @@ def language(out, lang):
     plain = TRANSLIT.sub(" ", MARKUP.sub(" ", out))
     words = [w.lower() for w in re.findall(r"\b[A-Za-z']+\b", plain) if not w[0].isupper()]
     if not words:
-        return ["empty answer"]
+        # a label like "Huruf" or "Fiil" has nothing to judge; only a blank is empty
+        return [] if out.strip() else ["empty answer"]
     eng = sum(w in ENGLISH for w in words) / len(words)
     # Indonesian and Malay hang pronouns on the word (atasnya, ayahku): look the stem up too
     tgt = sum(w in TARGET[lang] or re.sub(r"(nya|ku|mu|lah)$", "", w) in TARGET[lang]
@@ -315,6 +318,8 @@ def language(out, lang):
 
 
 def length_ok(src, out, lo=0.6, hi=2.2):
+    if len(src) < 20:   # "the article al-" -> "al-": a ratio of a few letters means nothing
+        return [] if out.strip() else ["empty answer"]
     r = len(out) / max(len(src), 1)
     return [] if lo <= r <= hi else [f"length is {r:.1f}x the source"]
 
@@ -357,7 +362,10 @@ def translate(src, lang, model_call=None):
               "- Keep any Arabic script exactly as written.\n"
               "- Say noun as isim, verb as fiil, particle as huruf.\n"
               "- Translate meaning, not word for word. Do not add or drop anything.\n"
-              'Reply with JSON only: {"text": "..."}\n\n' + src)
+              'Reply with JSON only: {"text": "..."}\n'
+              # delimited, so a retry note appended below is not mistaken for more text to
+              # translate: Gemma translated "Your previous answer was rejected" into Malay
+              "Translate only the text between the markers.\n<<<\n" + src + "\n>>>")
     return run(f"translate-{lang}", prompt,
                verify=lambda d: check_translation(src, d["text"], lang),
                parse=lambda t: json.loads(t), model_call=model_call,
@@ -496,14 +504,21 @@ def cmd_translate_learn(lang):
     English string with its draft, whether it passed, and why not."""
     strings = learn_strings()
     os.makedirs(DRAFTS, exist_ok=True)
+    path = os.path.join(DRAFTS, f"learn_{lang}.json")
+    # a line a person has reviewed is kept while its English is unchanged: re-drafting must
+    # never throw away a review
+    old = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
     out, tally = {}, collections.Counter()
     t0 = time.time()
     for src, where in strings.items():
+        if old.get(src, {}).get("reviewed"):
+            out[src] = {**old[src], "where": where}
+            tally["reviewed"] += 1
+            continue
         res = translate(src, lang)
         tally[res.via] += 1
         out[src] = {"where": where, "draft": (res.value or {}).get("text") if isinstance(res.value, dict) else res.value,
                     "ok": res.ok, **({"errors": res.errors} if res.errors else {})}
-    path = os.path.join(DRAFTS, f"learn_{lang}.json")
     json.dump(out, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     passed = sum(v["ok"] for v in out.values())
     print(f"{passed}/{len(out)} strings drafted and verified in {time.time() - t0:.0f}s "
