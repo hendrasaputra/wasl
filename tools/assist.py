@@ -530,9 +530,10 @@ def learn_strings():
                     out.setdefault(st[k], f"lesson {L['n']} step {i} {k}")
             for ex in st["examples"]:
                 out.setdefault(ex[2], f"lesson {L['n']} step {i} example {ex[0]}")
-    for t, d in lessons.COMING:
-        out.setdefault(t, "coming title")
-        out.setdefault(d, "coming description")
+    for i, t in enumerate(lessons.CURRICULUM, 1):
+        out.setdefault(t.en, f"topic {i} title")
+        for _, kind in t.examples:
+            out.setdefault(lessons.SHOWS[kind], f"topic {i} example claim")
     for k, t in lessons.TERMS.items():
         out.setdefault(t.en, f"term {k} english")
         out.setdefault(t.definition, f"term {k} definition")

@@ -283,6 +283,10 @@ like the summaries, and `tools/build_learn.py check()` (run by validate.py) hold
   Quranic Arabic Corpus's analysis. Add a new kind of claim to `SHOWS` and to `shows()` together.
 - **A dictionary quotation is never typed.** Pin the entry by its heading in `ROOTS`; the
   builder cuts the opening sentence. A gloss renders only the quotation it rests on.
+- **The curriculum is checked like a lesson.** `lessons.CURRICULUM` follows IQL's fifty topics;
+  each topic's matn is located and each example's claim tested, so a topic page shows nothing a
+  script has not confirmed. IQL supplied the ORDER only - its page names topics, and its
+  textbook is not in the corpus - so no example or explanation is taken from it.
 - **A count in prose is a placeholder** (`{kalimat}`), filled from the corpus, so it cannot
   drift. Al-Fātiḥa has no tanwīn; the lesson says so because the count says so.
 - **The corpus file is committed verbatim** and must never be edited (LICENSING.md §3a).

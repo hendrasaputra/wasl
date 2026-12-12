@@ -495,7 +495,7 @@ def raw_state(tag, feat):
     if tag == "V" and "IMPF" in f:
         return "jazm" if "MOOD:JUS" in f else "nasb" if "MOOD:SUBJ" in f else "raf"
     return None
-for sura, ayas in L["suras"].items():
+for sura, ayas in list(L["suras"].items()) + list(L["extra"].items()):
     for a_, ws in ayas:
         for w_, segs in enumerate(ws, 1):
             for g_, seg in enumerate(segs, 1):
@@ -524,6 +524,11 @@ bad_sign = [f"{r} {_seg(r).get('sg')}!={k}" for r, k in KEY.items() if _seg(r).g
 check(f"the sign of iʿrāb is right on all {len(KEY)} words of the answer key", not bad_sign, "; ".join(bad_sign))
 check("every kalima with a state has a sign",
       all(g.get("sg") for ayas in L["suras"].values() for _, ws in ayas for w in ws for g in w if g.get("st")))
+# the curriculum follows IQL's fifty topics in order, and every written lesson sits in one
+check("the curriculum has 50 topics, each with its book's words or a written lesson",
+      len(L["curriculum"]) == 50 and all(t["matn"] or t["lessons"] for t in L["curriculum"]))
+check("every written lesson is placed in a topic",
+      sorted(n for t in L["curriculum"] for n in t["lessons"]) == [x["n"] for x in L["lessons"]])
 check("lam yalid is in jazm, naʿbudu in rafʿ, and huwa has no state",
       (_st("112:3:2".split(":")), _st("1:5:2".split(":")), _st("112:1:2".split(":"))) == ("jazm", "raf", None))
 # every quotation the page shows - lesson matn, example anchors, terms - in the raw page it cites
@@ -534,6 +539,7 @@ for les in L["lessons"]:
             quoted.append((f"lesson {les['n']} step {i}", st["matn"]))
         quoted += [(f"lesson {les['n']} example {ex[0]}", ex[3]) for ex in st["examples"] if len(ex) > 3]
 quoted += [(f"term {k}", t["book"]) for k, t in L["terms"].items() if "book" in t]
+quoted += [(f"topic {t['n']}", t["matn"]) for t in L["curriculum"] if t["matn"]]
 miss = [w for w, q in quoted
         if nasab.normalise(q["q"]) not in nasab.normalise(raw_page(q["work"], q["vol"], q["page"])
                                                           + " " + raw_page(q["work"], q["vol"], q["page"] + 1))]

@@ -5,7 +5,7 @@
 
 Drafted by tools/assist.py (qwen3.5:9b), passed its checks, then reviewed for meaning. Lesson 1:
 72 of 117 Malay lines and 77 Indonesian rewritten; lessons 2 and 3: most of
-24 and 47 in each. Every
+24 and 47 in each; the curriculum's 96 titles and claims, nearly all. Every
 rewritten line had passed the checks. build_learn.check() re-runs the
 checks on each line and fails on a line whose English no longer exists, so a changed lesson
 cannot keep a stale translation. A string missing here is shown in English. English stays
@@ -206,14 +206,208 @@ TR = {
         "Dīni, “agamaku”, dalam āya yang sama: keadaan yang sama, namun berakhir dengan -i. “-ku” yang tidak tertulis di sini menempati akhirnya, dan ḍamma itu ada secara taqdir.",
     "Sa-yaṣlā, “he will burn”: a present verb in rafʿ, but it ends in an alif, which cannot carry a ḍamma. Its sa- is a sign of the verb from lesson 1.":
         "Sa-yaṣlā, “dia akan terbakar”: fiil sekarang dalam keadaan rafʿ, tetapi berakhir dengan alif, yang tidak bisa menerima ḍamma. Sa-nya adalah tanda fiil dari pelajaran 1.",
-    "The verb":
-        "Fiil",
-    "Past, present and command, and which endings each can take.":
-        "Masa lampau, sekarang dan perintah, serta akhiran mana yang dapat diambil masing-masing.",
-    "Roots and patterns":
-        "Akar dan pola",
-    "The root, the pattern, and how to find a word in the dictionary.":
-        "Akar, pola, dan cara menemukan kata dalam kamus.",
+    "Word":
+        "Kalimah",
+    "Declension":
+        "Iʿrāb",
+    "Gender":
+        "Mudzakkar dan muannats",
+    "is feminine":
+        "adalah muannats",
+    "is masculine":
+        "adalah mudzakkar",
+    "Number":
+        "Mufrad, mutsanna, dan jamak",
+    "is singular":
+        "adalah mufrad",
+    "is dual":
+        "adalah mutsanna",
+    "is plural":
+        "adalah jamak",
+    "Kind":
+        "Ma'rifah dan nakirah",
+    "is indefinite":
+        "adalah nakirah",
+    "is definite":
+        "adalah ma'rifah",
+    "Introduction to Compounds":
+        "Pengantar murakkab",
+    "is a nominal sentence: it opens with a noun in rafʿ, and has no verb":
+        "adalah jumlah ismiyyah: diawali isim dalam keadaan rafʿ, dan tidak ada fiil",
+    "Conjunctival Compound":
+        "Murakkab athfi",
+    "is joined by wa- to the word before, in the same state":
+        "disambung dengan wa- ke kata sebelumnya, dalam keadaan yang sama",
+    "Adjectival Compound":
+        "Murakkab taushifi",
+    "is an adjective, following its noun's state":
+        "adalah sifat, mengikuti keadaan isim yang disifatinya",
+    "Nominal Sentence":
+        "Jumlah ismiyyah",
+    "is in rafʿ (the nominative)":
+        "berada dalam keadaan rafʿ",
+    "Detached Nominal Pronouns":
+        "Dhamir munfashil marfu'",
+    "is a pronoun standing on its own":
+        "adalah kata ganti yang berdiri sendiri",
+    "Additive Compound":
+        "Murakkab idhafi",
+    "is the second term of an annexation, in khafḍ":
+        "adalah mudhaf ilaih, dalam keadaan khafḍ",
+    "Attached Genitive Pronouns":
+        "Dhamir muttashil majrur",
+    "carries a pronoun joined to it":
+        "membawa kata ganti yang bersambung dengannya",
+    "Interjections":
+        "Huruf nida",
+    "is called with yā":
+        "dipanggil dengan yā",
+    "Genitive Compound":
+        "Jar dan majrur",
+    "follows a particle of khafḍ":
+        "datang setelah huruf khafḍ",
+    "Demonstrative Compound":
+        "Murakkab isyari",
+    "is a demonstrative":
+        "adalah isim isyarah",
+    "Interrogative Pronouns":
+        "Isim istifham, kata tanya",
+    "is a word of asking":
+        "adalah kata tanya",
+    "Relative Pronouns":
+        "Isim maushul",
+    "is a relative noun":
+        "adalah isim maushul",
+    "Root Words and Patterns":
+        "Akar kata dan wazan",
+    "is on the pattern fāʿil":
+        "mengikuti wazan fāʿil",
+    "is on the pattern faʿala":
+        "mengikuti wazan faʿala",
+    "Past Tense, Active Voice":
+        "Fiil madhi ma'lum",
+    "is a past verb":
+        "adalah fiil lampau",
+    "The Subject with the Past Tense, and Negation":
+        "Fa'il bersama fiil madhi, dan cara menafikan",
+    "is a particle of negation":
+        "adalah huruf nafi",
+    "Verbal Sentence":
+        "Jumlah fi'liyyah",
+    "is a verbal sentence: it opens with its verb":
+        "adalah jumlah fi'liyyah: diawali fiilnya",
+    "is the doer, in rafʿ after its verb":
+        "adalah pelaku, dalam keadaan rafʿ setelah fiilnya",
+    "Intransitive and Transitive Verbs":
+        "Fiil lazim dan muta'addi",
+    "is in naṣb (the accusative)":
+        "berada dalam keadaan naṣb",
+    "Phrases in the Verbal Sentence":
+        "Murakkab dalam jumlah fi'liyyah",
+    "Past Tense, Passive Voice":
+        "Fiil madhi majhul",
+    "is a passive verb":
+        "adalah fiil majhul",
+    "Ditransitive Verbs":
+        "Fiil yang memiliki dua maf'ul",
+    "Imperfect Tense, Active Voice":
+        "Fiil mudhari' ma'lum",
+    "is a present verb":
+        "adalah fiil sekarang",
+    "Future, Negative and Passive of the Imperfect":
+        "Masa depan, penafian, dan majhul fiil sekarang",
+    "is made future by sa-":
+        "dijadikan masa depan dengan sa-",
+    "Groups of Triliteral Verbs":
+        "Bab-bab fiil tsulatsi mujarrad",
+    "Types of Past Tense":
+        "Jenis-jenis fiil madhi",
+    "Moods of the Imperfect":
+        "Iʿrāb fiil sekarang",
+    "is a present verb in naṣb":
+        "adalah fiil sekarang dalam keadaan naṣb",
+    "is a verb in jazm":
+        "adalah fiil dalam keadaan jazm",
+    "Imperative and Negative Imperative":
+        "Amar dan nahi: perintah dan larangan",
+    "is a command":
+        "adalah perintah",
+    "is a prohibition: a verb put in jazm by lā":
+        "adalah larangan: fiil yang di-jazm oleh lā",
+    "Triliteral Derived Verb Forms":
+        "Bab-bab fiil tsulatsi mazid",
+    "is a Form IV verb":
+        "adalah fiil Bentuk IV",
+    "is a Form X verb":
+        "adalah fiil Bentuk X",
+    "Derived Nouns":
+        "Isim musytaq",
+    "is a verbal noun":
+        "adalah mashdar, isim bagi perbuatan",
+    "Active Participle":
+        "Isim fāʿil",
+    "is an active participle":
+        "adalah isim fāʿil",
+    "Passive Participle":
+        "Isim mafʿūl",
+    "is a passive participle":
+        "adalah isim mafʿūl",
+    "is on the pattern mafʿūl":
+        "mengikuti wazan mafʿūl",
+    "Adjectival Nouns":
+        "Sifat musyabbahah, sejenis isim sifat",
+    "is on the pattern faʿīl":
+        "mengikuti wazan faʿīl",
+    "Nouns of Colours and Defects":
+        "Isim warna dan cacat",
+    "is on the pattern afʿal":
+        "mengikuti wazan afʿal",
+    "Hyperbolic Participle":
+        "Shighah mubalaghah",
+    "is on the pattern faʿʿāl":
+        "mengikuti wazan faʿʿāl",
+    "Nouns of Time and Place":
+        "Isim zaman dan makan",
+    "is on the pattern mafʿil":
+        "mengikuti wazan mafʿil",
+    "Nouns of Instrument":
+        "Isim alat",
+    "is on the pattern mifʿāl":
+        "mengikuti wazan mifʿāl",
+    "Comparative and Superlative":
+        "Isim tafdhil: perbandingan",
+    "Unsound Verbs":
+        "Fiil yang tidak shahih",
+    "has a root whose middle letter is weak":
+        "akarnya berhuruf illat di tengah",
+    "has a root whose last letter is weak":
+        "akarnya berhuruf illat di akhir",
+    "Hamzated Verbs":
+        "Fiil mahmuz",
+    "has a hamza in its root":
+        "akarnya mengandung hamzah",
+    "Doubled Verbs":
+        "Fiil mudha'af",
+    "has a doubled root":
+        "akarnya rangkap",
+    "Rules of Assimilation":
+        "Hukum idgham dan fakkul idgham",
+    "Assimilated Verbs":
+        "Fiil mitsal",
+    "has a root whose first letter is weak":
+        "akarnya berhuruf illat di awal",
+    "Hollow Verbs":
+        "Fiil ajwaf",
+    "Defective Verbs":
+        "Fiil naqish",
+    "Doubly Weak Verbs":
+        "Fiil lafif",
+    "has a root with two weak letters":
+        "akarnya memiliki dua huruf illat",
+    "Noun Case":
+        "Iʿrāb isim",
+    "is in khafḍ (the genitive)":
+        "berada dalam keadaan khafḍ",
     "syntax":
         "sintaksis",
     "The study of how words combine into sentences and why their endings change.":
@@ -578,14 +772,208 @@ TR = {
         "Dīni, “agamaku”, dalam āya yang sama: keadaan yang sama, namun berakhir dengan -i. “-ku” yang tidak ditulis di sini mengambil tempat hujungnya, dan ḍamma itu ada secara taqdir.",
     "Sa-yaṣlā, “he will burn”: a present verb in rafʿ, but it ends in an alif, which cannot carry a ḍamma. Its sa- is a sign of the verb from lesson 1.":
         "Sa-yaṣlā, “dia akan terbakar”: fiil kini dalam rafʿ, tetapi berakhir dengan alif, yang tidak dapat menerima ḍamma. Sa-nya ialah tanda fiil daripada pelajaran 1.",
-    "The verb":
-        "Fiil",
-    "Past, present and command, and which endings each can take.":
-        "Masa lampau, masa kini dan perintah, serta akhiran mana yang boleh diambil oleh masing-masing.",
-    "Roots and patterns":
-        "Akar dan pola",
-    "The root, the pattern, and how to find a word in the dictionary.":
-        "Akar, pola, dan cara mencari perkataan dalam kamus.",
+    "Word":
+        "Kalimah",
+    "Declension":
+        "Iʿrāb",
+    "Gender":
+        "Muzakkar dan muannas",
+    "is feminine":
+        "ialah muannas",
+    "is masculine":
+        "ialah muzakkar",
+    "Number":
+        "Mufrad, muthanna dan jamak",
+    "is singular":
+        "ialah mufrad",
+    "is dual":
+        "ialah muthanna",
+    "is plural":
+        "ialah jamak",
+    "Kind":
+        "Makrifah dan nakirah",
+    "is indefinite":
+        "ialah nakirah",
+    "is definite":
+        "ialah makrifah",
+    "Introduction to Compounds":
+        "Pengenalan murakkab",
+    "is a nominal sentence: it opens with a noun in rafʿ, and has no verb":
+        "ialah jumlah ismiyyah: ia bermula dengan isim dalam rafʿ, dan tiada fiil",
+    "Conjunctival Compound":
+        "Murakkab atfi",
+    "is joined by wa- to the word before, in the same state":
+        "disambung dengan wa- kepada perkataan sebelumnya, dalam keadaan yang sama",
+    "Adjectival Compound":
+        "Murakkab tausifi",
+    "is an adjective, following its noun's state":
+        "ialah sifat, mengikut keadaan isim yang disifatinya",
+    "Nominal Sentence":
+        "Jumlah ismiyyah",
+    "is in rafʿ (the nominative)":
+        "berada dalam rafʿ",
+    "Detached Nominal Pronouns":
+        "Damir munfasil marfuk",
+    "is a pronoun standing on its own":
+        "ialah kata ganti yang berdiri sendiri",
+    "Additive Compound":
+        "Murakkab idafi",
+    "is the second term of an annexation, in khafḍ":
+        "ialah mudaf ilaih, dalam khafḍ",
+    "Attached Genitive Pronouns":
+        "Damir muttasil majrur",
+    "carries a pronoun joined to it":
+        "membawa kata ganti yang bersambung dengannya",
+    "Interjections":
+        "Huruf nida",
+    "is called with yā":
+        "diseru dengan yā",
+    "Genitive Compound":
+        "Jar dan majrur",
+    "follows a particle of khafḍ":
+        "datang selepas huruf khafḍ",
+    "Demonstrative Compound":
+        "Murakkab isyari",
+    "is a demonstrative":
+        "ialah isim isyarah",
+    "Interrogative Pronouns":
+        "Isim istifham, kata tanya",
+    "is a word of asking":
+        "ialah kata tanya",
+    "Relative Pronouns":
+        "Isim mausul",
+    "is a relative noun":
+        "ialah isim mausul",
+    "Root Words and Patterns":
+        "Akar kata dan wazan",
+    "is on the pattern fāʿil":
+        "mengikut wazan fāʿil",
+    "is on the pattern faʿala":
+        "mengikut wazan faʿala",
+    "Past Tense, Active Voice":
+        "Fiil madi maklum",
+    "is a past verb":
+        "ialah fiil lampau",
+    "The Subject with the Past Tense, and Negation":
+        "Pelaku bersama fiil madi, dan cara menafikan",
+    "is a particle of negation":
+        "ialah huruf nafi",
+    "Verbal Sentence":
+        "Jumlah fi'liyyah",
+    "is a verbal sentence: it opens with its verb":
+        "ialah jumlah fi'liyyah: ia bermula dengan fiilnya",
+    "is the doer, in rafʿ after its verb":
+        "ialah pelaku, dalam rafʿ selepas fiilnya",
+    "Intransitive and Transitive Verbs":
+        "Fiil lazim dan muta'addi",
+    "is in naṣb (the accusative)":
+        "berada dalam naṣb",
+    "Phrases in the Verbal Sentence":
+        "Murakkab dalam jumlah fi'liyyah",
+    "Past Tense, Passive Voice":
+        "Fiil madi majhul",
+    "is a passive verb":
+        "ialah fiil majhul",
+    "Ditransitive Verbs":
+        "Fiil yang menerima dua objek",
+    "Imperfect Tense, Active Voice":
+        "Fiil mudarik maklum",
+    "is a present verb":
+        "ialah fiil kini",
+    "Future, Negative and Passive of the Imperfect":
+        "Masa hadapan, penafian dan majhul fiil kini",
+    "is made future by sa-":
+        "dijadikan masa hadapan dengan sa-",
+    "Groups of Triliteral Verbs":
+        "Bab-bab fiil thulathi mujarrad",
+    "Types of Past Tense":
+        "Jenis-jenis fiil madi",
+    "Moods of the Imperfect":
+        "Iʿrāb fiil kini",
+    "is a present verb in naṣb":
+        "ialah fiil kini dalam naṣb",
+    "is a verb in jazm":
+        "ialah fiil dalam jazm",
+    "Imperative and Negative Imperative":
+        "Amar dan nahi: perintah dan larangan",
+    "is a command":
+        "ialah perintah",
+    "is a prohibition: a verb put in jazm by lā":
+        "ialah larangan: fiil yang dijazmkan oleh lā",
+    "Triliteral Derived Verb Forms":
+        "Bab-bab fiil thulathi mazid",
+    "is a Form IV verb":
+        "ialah fiil Bentuk IV",
+    "is a Form X verb":
+        "ialah fiil Bentuk X",
+    "Derived Nouns":
+        "Isim musytaq",
+    "is a verbal noun":
+        "ialah masdar, isim bagi perbuatan",
+    "Active Participle":
+        "Isim fāʿil",
+    "is an active participle":
+        "ialah isim fāʿil",
+    "Passive Participle":
+        "Isim mafʿūl",
+    "is a passive participle":
+        "ialah isim mafʿūl",
+    "is on the pattern mafʿūl":
+        "mengikut wazan mafʿūl",
+    "Adjectival Nouns":
+        "Sifat musyabbahah, sejenis isim sifat",
+    "is on the pattern faʿīl":
+        "mengikut wazan faʿīl",
+    "Nouns of Colours and Defects":
+        "Isim warna dan cacat",
+    "is on the pattern afʿal":
+        "mengikut wazan afʿal",
+    "Hyperbolic Participle":
+        "Sighah mubalaghah",
+    "is on the pattern faʿʿāl":
+        "mengikut wazan faʿʿāl",
+    "Nouns of Time and Place":
+        "Isim zaman dan makan",
+    "is on the pattern mafʿil":
+        "mengikut wazan mafʿil",
+    "Nouns of Instrument":
+        "Isim alat",
+    "is on the pattern mifʿāl":
+        "mengikut wazan mifʿāl",
+    "Comparative and Superlative":
+        "Isim tafdil: perbandingan",
+    "Unsound Verbs":
+        "Fiil yang tidak sahih",
+    "has a root whose middle letter is weak":
+        "akarnya berhuruf illat di tengah",
+    "has a root whose last letter is weak":
+        "akarnya berhuruf illat di hujung",
+    "Hamzated Verbs":
+        "Fiil mahmuz",
+    "has a hamza in its root":
+        "akarnya mengandungi hamzah",
+    "Doubled Verbs":
+        "Fiil mudaaf",
+    "has a doubled root":
+        "akarnya berganda",
+    "Rules of Assimilation":
+        "Hukum idgham dan fakk al-idgham",
+    "Assimilated Verbs":
+        "Fiil mithal",
+    "has a root whose first letter is weak":
+        "akarnya berhuruf illat di awal",
+    "Hollow Verbs":
+        "Fiil ajwaf",
+    "Defective Verbs":
+        "Fiil naqis",
+    "Doubly Weak Verbs":
+        "Fiil lafif",
+    "has a root with two weak letters":
+        "akarnya mempunyai dua huruf illat",
+    "Noun Case":
+        "Iʿrāb isim",
+    "is in khafḍ (the genitive)":
+        "berada dalam khafḍ",
     "syntax":
         "sintaksis",
     "The study of how words combine into sentences and why their endings change.":

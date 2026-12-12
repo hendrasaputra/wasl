@@ -59,6 +59,33 @@ SHOWS = {
     "sign_nun":   "shows its state by a nūn",
     "sign_hadhf": "shows its state by a dropped letter",
     "sign_assumed": "has a state whose sign cannot be heard",
+    # the curriculum's claims (build_learn.shows)
+    "nominal": "is a nominal sentence: it opens with a noun in rafʿ, and has no verb",
+    "verbal": "is a verbal sentence: it opens with its verb",
+    "fem": "is feminine", "masc": "is masculine", "single": "is singular", "dual": "is dual",
+    "plural": "is plural", "def": "is definite", "indef": "is indefinite",
+    "pron_free": "is a pronoun standing on its own", "pron_suffix": "carries a pronoun joined to it",
+    "dem": "is a demonstrative", "rel": "is a relative noun", "intg": "is a word of asking",
+    "voc": "is called with yā", "neg": "is a particle of negation",
+    "fut": "is made future by sa-", "perf": "is a past verb", "impf": "is a present verb",
+    "passive": "is a passive verb", "subj": "is a present verb in naṣb",
+    "prohib": "is a prohibition: a verb put in jazm by lā",
+    "act_pcpl": "is an active participle", "pass_pcpl": "is a passive participle",
+    "vn": "is a verbal noun",
+    "naat": "is an adjective, following its noun's state",
+    "atf": "is joined by wa- to the word before, in the same state",
+    "idafa": "is the second term of an annexation, in khafḍ",
+    "doer": "is the doer, in rafʿ after its verb",
+    "form_IV": "is a Form IV verb", "form_X": "is a Form X verb",
+    "wazn:faʿala": "is on the pattern faʿala", "wazn:fāʿil": "is on the pattern fāʿil",
+    "wazn:mafʿūl": "is on the pattern mafʿūl", "wazn:faʿīl": "is on the pattern faʿīl",
+    "wazn:afʿal": "is on the pattern afʿal", "wazn:faʿʿāl": "is on the pattern faʿʿāl",
+    "wazn:mafʿil": "is on the pattern mafʿil", "wazn:mifʿāl": "is on the pattern mifʿāl",
+    "root_mahmuz": "has a hamza in its root", "root_mudaaf": "has a doubled root",
+    "root_mithal": "has a root whose first letter is weak",
+    "root_ajwaf": "has a root whose middle letter is weak",
+    "root_naqis": "has a root whose last letter is weak",
+    "root_lafif": "has a root with two weak letters",
 }
 
 # -------------------------------------------------------------------------------- lessons
@@ -398,9 +425,68 @@ LESSONS = [
     },
 ]
 
-COMING = [
-    ("The verb", "Past, present and command, and which endings each can take."),
-    ("Roots and patterns", "The root, the pattern, and how to find a word in the dictionary."),
+# ----------------------------------------------------------------------------- curriculum
+# The order of topics follows the IQL Foundation's "Fundamentals of Arabic Grammar and
+# Morphology" (iqlfoundation.com), itself drawn from ʿArabī kā Muʿallim by Mawlawī ʿAbd al-Sattār
+# Khān. That page names the topics only, in English and Urdu; the details and examples here
+# are not theirs. Each topic rests on the classical matn that teaches it - al-Ājurrūmiyya,
+# Qaṭr al-Nadā, or al-Jurjānī's al-Miftāḥ for the ṣarf - and each example is a word of the
+# Qurʾān whose claim the corpus bears out, checked by build_learn.check() like a lesson's.
+# `lessons` names the written lessons that teach the topic; the rest are being written.
+Topic = collections.namedtuple("Topic", "en ar matn examples lessons")
+
+CURRICULUM = [
+    Topic("Word", "الكلمة", None, [], (1,)),
+    Topic("Declension", "الإعراب", None, [], (2, 3)),
+    Topic("Gender", "المذكر والمؤنث", ("QatrNada", "من التذكير والتأنيث، وواحد من الإفراد وفرعيه"), [("111:4:1", "fem"), ("111:5:3", "masc")], ()),
+    Topic("Number", "المفرد والمثنى والجمع", ("Ajrumiyya", "والذي يعرب بالحروف أربعة أنواع: التثنية، وجمع المذكر السالم"), [("103:2:2", "single"), ("111:1:2", "dual"), ("109:1:3", "plural")], ()),
+    Topic("Kind", "النكرة والمعرفة", ("Ajrumiyya", "والنكرة: كل اسم شائع في جنسه لا يختص به واحد دون آخر"), [("112:1:4", "indef"), ("112:2:2", "def")], ()),
+    Topic("Introduction to Compounds", "المركبات", ("QatrNada", "والكلام: لفظ مفيد. وأقل ائتلافه من اسمين"), [("112:2", "nominal")], ()),
+    Topic("Conjunctival Compound", "المركب العطفي", ("Ajrumiyya", "فإن عطفت بها على مرفوع رفعت"), [("55:5:2", "atf")], ()),
+    Topic("Adjectival Compound", "المركب التوصيفي", ("Ajrumiyya", "النعت: تابع للمنعوت في رفعه، ونصبه، وخفضه، وتعريفه، وتنكيره"), [("1:6:3", "naat")], ()),
+    Topic("Nominal Sentence", "الجملة الاسمية", ("Ajrumiyya", "المبتدأ: هو الاسم المرفوع العاري عن العوامل اللفظية"), [("112:2", "nominal"), ("1:2:1", "nom")], ()),
+    Topic("Detached Nominal Pronouns", "الضمائر المنفصلة المرفوعة", ("Ajrumiyya", "أنا، ونحن، وأنت، وأنت، وأنتما، وأنتم، وأنتن، وهو، وهي، وهما، وهم، وهن"), [("109:4:2", "pron_free"), ("109:3:2", "pron_free")], ()),
+    Topic("Additive Compound", "المركب الإضافي", ("Ajrumiyya", "وأما ما يخفض بالإضافة , فنحو قولك: \"غلام زيد\""), [("1:4:2", "idafa")], ()),
+    Topic("Attached Genitive Pronouns", "الضمائر المتصلة المجرورة", ("QatrNada", "أو بارز وهو إما متصل ك\"تاء\" \"قمت\" وكاف \"أكرمك\" وهاء \"غلامه\""), [("109:6:2", "pron_suffix")], ()),
+    Topic("Interjections", "حروف النداء", ("Ajrumiyya", "المنادى خمسة أنواع: المفرد العلم، والنكرة المقصودة"), [("109:1:2", "voc")], ()),
+    Topic("Genitive Compound", "شبه الجملة: الجار والمجرور", ("Ajrumiyya", "فأما المخفوض بالحرف فهو: ما يخفض بمن، وإلى، وعن، وعلى"), [("103:2:4", "after_p")], ()),
+    Topic("Demonstrative Compound", "المركب الإشاري", ("QatrNada", "ثم الإشارة وهي ذا للمذكر، وذي وذه وتي وته وتا للمؤنث"), [("2:2:1", "dem")], ()),
+    Topic("Interrogative Pronouns", "أسماء الاستفهام", ("QatrNada", "وذا بعد ما أو من الاستفهاميتين"), [("105:1:3", "intg")], ()),
+    Topic("Relative Pronouns", "الأسماء الموصولة", ("QatrNada", "ثم الموصول، وهو الذي والتي، واللذان واللتان"), [("1:7:2", "rel")], ()),
+    Topic("Root Words and Patterns", "المادة والوزن", ("Miftah", "فالثلاثي ثلاثة أبنية: فعل، وفعل، وفعل"), [("1:4:1", "wazn:fāʿil"), ("105:1:4", "wazn:faʿala")], ()),
+    Topic("Past Tense, Active Voice", "الفعل الماضي المعروف", ("Miftah", "فالماضي:ما دل على زمان قبل زمان إخبارك"), [("105:1:4", "perf")], ()),
+    Topic("The Subject with the Past Tense, and Negation", "الفاعل مع الماضي والنفي", ("Ajrumiyya", "الفاعل هو: الاسم المرفوع المذكور قبله فعله"), [("111:2:1", "neg"), ("111:2:4", "nom")], ()),
+    Topic("Verbal Sentence", "الجملة الفعلية", ("Ajrumiyya", "وهو على قسمين: ظاهر , ومضمر. فالظاهر نحو قولك: قام زيد"), [("111:1", "verbal"), ("105:1:5", "doer")], ()),
+    Topic("Intransitive and Transitive Verbs", "الفعل اللازم والمتعدي", ("Miftah", "ما جاوز الفاعل، كنصرته، وضربته، ويسمى واقعا ومجاوزا"), [("1:6:2", "acc")], ()),
+    Topic("Phrases in the Verbal Sentence", "المركبات في الجملة الفعلية", ("Ajrumiyya", "وهو الاسم المنصوب الذي يقع به الفعل, نحو: ضربت زيدا"), [("105:2:5", "after_p")], ()),
+    Topic("Past Tense, Passive Voice", "الفعل الماضي المجهول", ("Ajrumiyya", "فإن كان الفعل ماضيا: ضم أوله وكسر ما قبل آخره"), [("2:183:4", "passive")], ()),
+    Topic("Ditransitive Verbs", "الأفعال المتعدية إلى مفعولين", ("Ajrumiyya", "وأما ظننت وأخواتها فإنها تنصب المبتدأ والخبر على أنهما مفعولان لها"), [("2:31:2", "acc"), ("2:31:3", "acc")], ()),
+    Topic("Imperfect Tense, Active Voice", "الفعل المضارع", ("Miftah", "والمضارع: ما دل على زماني الحال والاستقبال"), [("1:5:2", "impf")], ()),
+    Topic("Future, Negative and Passive of the Imperfect", "المستقبل والنفي والمجهول في المضارع", ("Ajrumiyya", "وان كان مضارعا: ضم أوله وفتح ما قبل آخره"), [("111:3:1", "fut"), ("112:3:4", "passive")], ()),
+    Topic("Groups of Triliteral Verbs", "أبواب الثلاثي المجرد", ("Miftah", "متعديا ولازما، كضرب يضرب، وجلس يجلس"), [("105:1:4", "wazn:faʿala")], ()),
+    Topic("Types of Past Tense", "أقسام الماضي", ("Ajrumiyya", "فأما كان وأخواتها , فإنها ترفع الاسم, وتنصب الخبر"), [("23:1:2", "perf")], ()),
+    Topic("Moods of the Imperfect", "إعراب المضارع", ("Ajrumiyya", "وهو مرفوع أبدا، حتى يدخل عليه ناصب أو جازم"), [("7:143:14", "subj"), ("112:3:2", "jus")], ()),
+    Topic("Imperative and Negative Imperative", "الأمر والنهي", ("Miftah", "والأمر: ما دل على الزمان الآني"), [("112:1:1", "imperative"), ("31:13:9", "prohib")], ()),
+    Topic("Triliteral Derived Verb Forms", "أبواب الثلاثي المزيد فيه", ("Miftah", "والمنشعبة: هي ما زادت على ثلاثة أحرف أصول"), [("103:3:3", "form_IV"), ("1:5:4", "form_X")], ()),
+    Topic("Derived Nouns", "الأسماء المشتقة", ("Miftah", "الاشتقاق: نزع لفظ من آخر بشرط تناسبهما معنى وتركيبا"), [("105:2:5", "vn")], ()),
+    Topic("Active Participle", "اسم الفاعل", ("QatrNada", "واسم الفاعل كضارب ومكرم. فإن كان بأل عمل"), [("109:4:3", "act_pcpl"), ("1:4:1", "wazn:fāʿil")], ()),
+    Topic("Passive Participle", "اسم المفعول", ("Miftah", "واسم المفعول: ما دل على من وقع عليه الفعل"), [("1:7:6", "pass_pcpl"), ("1:7:6", "wazn:mafʿūl")], ()),
+    Topic("Adjectival Nouns", "الصفة المشبهة", ("QatrNada", "والصفة المشبهة: باسم الفاعل المتعدي لواحد"), [("1:1:4", "wazn:faʿīl")], ()),
+    Topic("Nouns of Colours and Defects", "أسماء الألوان والعيوب", ("Miftah", "وافعل وافعال للألوان والعيوب"), [("2:187:40", "wazn:afʿal")], ()),
+    Topic("Hyperbolic Participle", "صيغ المبالغة", ("Miftah", "والمبالغة منه: ضروب، وفرار، ومحرب، ومطعان"), [("71:10:6", "wazn:faʿʿāl")], ()),
+    Topic("Nouns of Time and Place", "اسم الزمان والمكان", ("Miftah", "واسم زمان الحدث ومكانه: يبنى على"), [("17:1:7", "wazn:mafʿil")], ()),
+    Topic("Nouns of Instrument", "اسم الآلة", ("Miftah", "اسم الآلة على \"مفعل \" بكسر الميم، كمحلب"), [("24:35:9", "wazn:mifʿāl")], ()),
+    Topic("Comparative and Superlative", "اسم التفضيل", ("QatrNada", "واسم التفضيل: وهو الصفة الدالة على المشاركة والزيادة كأكرم"), [("96:3:3", "wazn:afʿal")], ()),
+    Topic("Unsound Verbs", "الأفعال غير الصحيحة", ("Miftah", "والمضاعف، والمهموز، والمثال، والأجوف، والناقص، واللفيف"), [("1:5:4", "root_ajwaf"), ("1:6:1:1", "root_naqis")], ()),
+    Topic("Hamzated Verbs", "المهموز", ("Miftah", "المهموز: ما حلت بفائه أو عينه أو لامه همزة"), [("96:1:1", "root_mahmuz")], ()),
+    Topic("Doubled Verbs", "المضاعف", ("Miftah", "المضاعف من الثلاثي: ما كان عينه ولامه من جنس واحد مدغم"), [("111:1:1", "root_mudaaf")], ()),
+    Topic("Rules of Assimilation", "الإدغام وفكه", ("Miftah", "الجحد: لم يسر، فيجوز فيه الفتح والضم والكسر، وفك الإدغام"), [("111:1:5", "root_mudaaf")], ()),
+    Topic("Assimilated Verbs", "المثال", ("Miftah", "المثال: هو ما حلت بفائه واو أو ياء"), [("112:3:2", "root_mithal")], ()),
+    Topic("Hollow Verbs", "الأجوف", ("Miftah", "الأجوف: هو ما كان عينه حرف علة، كقال وباع"), [("112:1:1", "root_ajwaf")], ()),
+    Topic("Defective Verbs", "الناقص", ("Miftah", "الناقص: هو ما كان لامه حرف علة، واوا كان أو ياء"), [("1:6:1:1", "root_naqis")], ()),
+    Topic("Doubly Weak Verbs", "اللفيف", ("Miftah", "المقرون منه: ما اعتل عينه ولامه، ك: قوي"), [("103:3:6", "root_lafif")], ()),
+    Topic("Noun Case", "إعراب الأسماء", ("Ajrumiyya", "المرفوعات سبعة، وهي: الفاعل، والمفعول الذي لم يسم فاعله"),
+  [("1:2:1", "nom"), ("1:6:2", "acc"), ("1:2:3", "gen")], ()),
 ]
 
 # ---------------------------------------------------------------------------------- terms

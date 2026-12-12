@@ -49,19 +49,32 @@ UI = {
  "home_h":     {"en": "Read the Qurʾān and the books of fiqh in their own Arabic",
                 "id": "Membaca Al-Qur'an dan kitab-kitab fikih dalam bahasa Arabnya sendiri",
                 "ms": "Membaca al-Quran dan kitab-kitab fiqh dalam bahasa Arabnya sendiri"},
- "home_p":     {"en": "Grammar from al-Ājurrūmiyya, then morphology, then Qaṭr al-Nadā. Every "
-                      "rule is quoted from the book, and every example is a real verse.",
-                "id": "Nahwu dari al-Ājurrūmiyya, lalu sharaf, lalu Qaṭr al-Nadā. Setiap kaidah "
-                      "dikutip dari kitabnya, dan setiap contoh adalah ayat yang sebenarnya.",
-                "ms": "Nahu daripada al-Ājurrūmiyya, kemudian saraf, kemudian Qaṭr al-Nadā. "
-                      "Setiap kaedah dipetik daripada kitabnya, dan setiap contoh ialah ayat "
-                      "yang sebenar."},
+ "home_p":     {"en": "Fifty topics, from the word to the weak verbs, nahw and ṣarf together. Every "
+                      "rule is quoted from al-Ājurrūmiyya, Qaṭr al-Nadā or al-Miftāḥ, and every "
+                      "example is a real verse.",
+                "id": "Lima puluh topik, dari kata hingga fiil yang mu'tal, nahwu dan sharaf "
+                      "bersama. Setiap kaidah dikutip dari al-Ājurrūmiyya, Qaṭr al-Nadā atau "
+                      "al-Miftāḥ, dan setiap contoh adalah ayat yang sebenarnya.",
+                "ms": "Lima puluh topik, daripada perkataan hingga fiil yang muktal, nahu dan saraf "
+                      "bersama. Setiap kaedah dipetik daripada al-Ājurrūmiyya, Qaṭr al-Nadā atau "
+                      "al-Miftāḥ, dan setiap contoh ialah ayat yang sebenar."},
  "start":      {"en": "Start lesson 1", "id": "Mulai pelajaran 1", "ms": "Mula pelajaran 1"},
  "continue":   {"en": "Continue with lesson {n}", "id": "Lanjutkan pelajaran {n}",
                 "ms": "Teruskan pelajaran {n}"},
  "review":     {"en": "Review lesson {n}", "id": "Ulangi pelajaran {n}",
                 "ms": "Ulang kaji pelajaran {n}"},
  "path":       {"en": "The path", "id": "Urutan belajar", "ms": "Urutan belajar"},
+ "topic_of":   {"en": "Topic {n} of {m}", "id": "Topik {n} dari {m}", "ms": "Topik {n} daripada {m}"},
+ "topic_book": {"en": "The book's words", "id": "Kata-kata kitab", "ms": "Kata-kata kitab"},
+ "topic_ex":   {"en": "In the Qurʾān", "id": "Dalam Al-Qurʾān", "ms": "Dalam al-Qurʾān"},
+ "topic_wip":  {"en": "The lesson on this topic is being written. Its source and its examples are "
+                      "ready, each checked: tap a word to look inside it.",
+                "id": "Pelajaran untuk topik ini sedang ditulis. Sumber dan contohnya sudah siap, "
+                      "masing-masing telah diperiksa: ketuk sebuah kata untuk melihat isinya.",
+                "ms": "Pelajaran bagi topik ini sedang ditulis. Sumber dan contohnya sudah sedia, "
+                      "setiap satu telah disemak: ketik sesuatu perkataan untuk melihat isinya."},
+ "order_from": {"en": "The order of topics follows", "id": "Urutan topik mengikuti",
+                "ms": "Urutan topik mengikut"},
  "lesson_of":  {"en": "Lesson {n} of {m}", "id": "Pelajaran {n} dari {m}",
                 "ms": "Pelajaran {n} daripada {m}"},
  "coming":     {"en": "Being written", "id": "Sedang ditulis", "ms": "Sedang ditulis"},
@@ -180,8 +193,9 @@ UI = {
 
 # The name each sūra is shown by. The corpus carries numbers only; a lesson that draws on a
 # new sūra must name it here, and check() fails until it does.
-SURA_NAMES = {1: "al-Fātiḥa", 103: "al-ʿAṣr", 109: "al-Kāfirūn", 111: "al-Masad",
-              112: "al-Ikhlāṣ"}
+SURA_NAMES = {1: "al-Fātiḥa", 2: "al-Baqara", 7: "al-Aʿrāf", 17: "al-Isrāʾ", 23: "al-Muʾminūn",
+              24: "al-Nūr", 31: "Luqmān", 55: "al-Raḥmān", 71: "Nūḥ", 96: "al-ʿAlaq",
+              103: "al-ʿAṣr", 105: "al-Fīl", 109: "al-Kāfirūn", 111: "al-Masad", 112: "al-Ikhlāṣ"}
 
 
 # ------------------------------------------------------------------------------------ data
@@ -192,6 +206,17 @@ def suras_used():
         for st in L["steps"]:
             used |= {int(ex[0].split(":")[0]) for ex in st["examples"]}
     return sorted(used)
+
+
+def extra_ayas():
+    """{sura: {aya}} for the curriculum's examples outside the lessons' sūras."""
+    used, out = set(suras_used()), collections.defaultdict(set)
+    for t in lessons.CURRICULUM:
+        for ref, _ in t.examples:
+            r = parse_ref(ref)
+            if r.sura not in used:
+                out[r.sura].add(r.aya)
+    return dict(out)
 
 
 def seg_data(seg, word):
@@ -271,7 +296,15 @@ def build_data():
                   for n in suras_used()},
         "counts": {n: counts(n) for n in suras_used()},
         "lessons": les,
-        "coming": lessons.COMING,
+        "curriculum": [{"n": i, "en": t.en, "ar": t.ar, "lessons": list(t.lessons),
+                        "matn": at(*t.matn) if t.matn else None,
+                        "ex": [[ref, kind, lessons.SHOWS[kind]] for ref, kind in t.examples]}
+                       for i, t in enumerate(lessons.CURRICULUM, 1)],
+        # the āyāt the curriculum's examples come from, outside the lessons' sūras: shown and
+        # lensed, never read in the reader or practised
+        "extra": {n: [[a, [[seg_data(s, w) for s in w] for w in ws]]
+                      for a, ws in quran.sura(n) if a in ayas]
+                  for n, ayas in extra_ayas().items()},
         "terms": {k: {"g": t.group, "ar": t.ar, "lat": t.lat, "en": t.en, "def": t.definition,
                       **({"book": at(*t.book)} if t.book else {})}
                   for k, t in lessons.TERMS.items()},
@@ -282,7 +315,7 @@ def build_data():
                       # volume 0 is OpenITI's front matter, not a volume of the book
                       "vols": 0 if k == "QuranicCorpus" else len({m[1] for m in entries.marks(k) if m[1]})}
                   for k, v in works.items()},
-        "sura_names": {n: SURA_NAMES[n] for n in suras_used()},
+        "sura_names": {n: SURA_NAMES[n] for n in suras_used() + sorted(extra_ayas())},
         "notice": notice(),
         "ui": {lang: {k: v[lang] for k, v in UI.items()} for lang in ("en", "id", "ms")},
         "tr": learn_i18n.TR,
@@ -320,16 +353,79 @@ def unit(ref):
     return word, [word[r.seg - 1]], (word[r.seg - 2] if r.seg > 1 else before)
 
 
+# A pattern (wazn) as a template on the corpus's own spelling: 1, 2, 3 are the root letters.
+WAZN = {"faʿala": "1a2a3", "fāʿil": "1aA2i3", "mafʿūl": "ma1o2uw3", "faʿīl": "1a2iy3",
+        "afʿal": ">a1o2a3", "faʿʿāl": "1a2~aA3", "mafʿil": "ma1o2i3", "mifʿāl": "mi1o2aA3"}
+FORMS = ("II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X")
+
+
+def wazn(seg, name):
+    """Is the kalima on this pattern? Its root letters go into the template; the case ending,
+    a sun letter's shadda after al-, and the Uthmani marks are not part of the pattern."""
+    r = seg.get("root") or ""
+    if len(r) != 3:
+        return False
+    bw = END_MARKS.sub("", seg["bw"]).replace("`", "A")
+    if bw[1:2] == "~":
+        bw = bw[0] + bw[2:]
+    t = "".join(re.escape(r[int(c) - 1]) if c.isdigit() else re.escape(c) for c in WAZN[name])
+    return bool(re.fullmatch(t + r"(FA|[uaiNKF])?", bw))
+
+
+def weak_class(root):
+    """The class of a triliteral root by its letters (al-Miftah pp. 35-42): hamzated, doubled,
+    mithal (weak first), ajwaf (weak middle), naqis (weak last), lafif (two weak), or sound."""
+    if len(root or "") != 3:
+        return None
+    weak = [c in "wy" for c in root]
+    if sum(weak) == 2:
+        return "lafif"
+    if weak[0]:
+        return "mithal"
+    if weak[1]:
+        return "ajwaf"
+    if weak[2]:
+        return "naqis"
+    if "A" in root:
+        return "mahmuz"
+    return "mudaaf" if root[1] == root[2] else "sahih"
+
+
+def word_before(ref):
+    """The whole word before a sura:aya:word ref, or None."""
+    r = parse_ref(ref)
+    ws = dict(quran.sura(r.sura)).get(r.aya, [])
+    return ws[r.word - 2] if r.word and r.word > 1 else None
+
+
+def stem_of(word):
+    return next((s for s in word if s["part"] == "stem"), word[0])
+
+
 def shows(kind, word, segs, prev, ref):
     """Does the corpus's analysis bear out what the example claims? A whole āya can only
     claim to be speech; every other claim is about one word or kalima."""
     whole = parse_ref(ref).word is None
     if whole:
         # speech, as far as the analysis can tell: more than one kalima, and a verb or a
-        # noun in rafʿ for the sentence to stand on
-        return kind == "sentence" and len(segs) > 1 and any(
-            s["kind"] == "fil" or s.get("case") == "NOM" for s in segs)
+        # noun in rafʿ for the sentence to stand on. A nominal sentence opens with a noun in
+        # rafʿ (or a pronoun) and has no verb; a verbal one opens with its verb.
+        first = next((s for s in segs if s["part"] == "stem"), segs[0])
+        return {"sentence": len(segs) > 1 and any(s["kind"] == "fil" or s.get("case") == "NOM"
+                                                  for s in segs),
+                "nominal": (first.get("case") == "NOM" or first["tag"] == "PRON")
+                           and not any(s["kind"] == "fil" for s in segs),
+                "verbal": first["kind"] == "fil"}.get(kind, False)
     stem = next((s for s in segs if s["part"] == "stem"), segs[0])
+    f = set(stem["feat"])
+    before = word_before(ref) if parse_ref(ref).seg is None else None
+    bstem = stem_of(before) if before else None
+    if kind.startswith("wazn:"):
+        return kind[5:] in WAZN and wazn(stem, kind[5:])
+    if kind.startswith("form_"):
+        return stem["kind"] == "fil" and f"({kind[5:]})" in f if kind[5:] in FORMS else False
+    if kind.startswith("root_"):
+        return weak_class(stem.get("root")) == kind[5:]
     return {
         "al": any(s["tag"] == "DET" for s in word),
         "gen": stem.get("case") == "GEN",
@@ -345,6 +441,41 @@ def shows(kind, word, segs, prev, ref):
         "ind": stem["kind"] == "fil" and "IMPF" in stem["feat"] and state(stem) == "raf",
         "jus": stem["kind"] == "fil" and state(stem) == "jazm",
         "mabni": stem["tag"] in MABNI,
+        # gender and number, from the corpus's own tag (lessons from the IQL sequence on)
+        "fem": bool(f & {"F", "FS", "FD", "FP"}),
+        "masc": bool(f & {"M", "MS", "MD", "MP"}),
+        "single": bool(f & {"M", "F", "MS", "FS"}) and not f & {"MD", "FD", "MP", "FP"},
+        "dual": bool(f & {"MD", "FD", "D"}),
+        "plural": bool(f & {"MP", "FP"}),
+        "def": any(s["tag"] == "DET" for s in word) or stem["tag"] == "PN",
+        "indef": "INDEF" in f,
+        "pron_free": stem["tag"] == "PRON" and stem["part"] == "stem",
+        "pron_suffix": any(s["tag"] == "PRON" and s["part"] == "suffix" for s in word)
+                       and stem["kind"] == "ism",
+        "dem": stem["tag"] == "DEM", "rel": stem["tag"] == "REL", "intg": stem["tag"] == "INTG",
+        "voc": any(s["tag"] == "VOC" for s in word),
+        "neg": stem["tag"] == "NEG", "fut": any(s["tag"] == "FUT" for s in word),
+        "perf": stem["kind"] == "fil" and "PERF" in f,
+        "impf": stem["kind"] == "fil" and "IMPF" in f,
+        "passive": stem["kind"] == "fil" and "PASS" in f,
+        "subj": stem["kind"] == "fil" and stem.get("mood") == "MOOD:SUBJ",
+        # al-Miftāḥ: the prohibition is "what is made jussive by lā" - the corpus tags that lā
+        # NEG or PRO, so the test is the book's: a jussive straight after lā
+        "prohib": stem["kind"] == "fil" and stem.get("mood") == "MOOD:JUS" and prev is not None
+                  and END_MARKS.sub("", prev["bw"]) == "laA",
+        "act_pcpl": {"ACT", "PCPL"} <= f, "pass_pcpl": {"PASS", "PCPL"} <= f, "vn": "VN" in f,
+        # two words that belong together: an adjective agreeing with its noun, a noun joined
+        # by wa- in the same state, the second term of an annexation, the doer after its verb
+        "naat": stem["tag"] == "ADJ" and bstem is not None and bstem["kind"] == "ism"
+                and stem.get("case") == bstem.get("case") is not None,
+        "atf": word[0]["tag"] == "CONJ" and bstem is not None and stem["kind"] == "ism"
+               and stem.get("case") == bstem.get("case") is not None,
+        # a proper name cannot be annexed - it is definite already - so after Allāhi, rabbi
+        # describes, it is not annexed (1:2); the first term must be a common noun
+        "idafa": stem.get("case") == "GEN" and bstem is not None and bstem["tag"] == "N"
+                 and before[-1] is bstem and "INDEF" not in bstem["feat"]
+                 and not any(s["tag"] == "DET" for s in before),
+        "doer": stem.get("case") == "NOM" and bstem is not None and bstem["kind"] == "fil",
         **{"sign_" + k: sign(word, word.index(stem)) == k
            for k in ("damma", "fatha", "kasra", "sukun", "waw", "alif", "ya", "nun", "hadhf",
                      "assumed")},
@@ -526,6 +657,32 @@ def check_roots():
     return err
 
 
+def check_curriculum():
+    """Every topic of the curriculum: its matn on a page of its book, every example's claim
+    borne out by the corpus, every written lesson it names real, and every lesson placed."""
+    err, written = [], {L["n"] for L in lessons.LESSONS}
+    for i, t in enumerate(lessons.CURRICULUM, 1):
+        where = f"topic {i} ({t.en})"
+        if t.matn:
+            err += anchor_errors(where, *t.matn)
+        elif not t.lessons:
+            err.append(f"{where}: neither a matn nor a written lesson")
+        err += [f"{where}: names lesson {n}, which is not written" for n in t.lessons if n not in written]
+        for ref, kind in t.examples:
+            word, segs, prev = unit(ref)
+            if word is None:
+                err.append(f"{where}: example {ref} names no word")
+            elif kind not in lessons.SHOWS:
+                err.append(f"{where}: example {ref} claims unknown '{kind}'")
+            elif not shows(kind, word, segs, prev, ref):
+                err.append(f"{where}: the corpus does not bear out that {ref} {lessons.SHOWS[kind]}")
+        err += [f"{where}: sūra of {ref} has no name in SURA_NAMES"
+                for ref, _ in t.examples if parse_ref(ref).sura not in SURA_NAMES]
+    placed = [n for t in lessons.CURRICULUM for n in t.lessons]
+    err += [f"lesson {n} is in no topic of the curriculum" for n in written - set(placed)]
+    return err
+
+
 def check_i18n():
     """Every committed translation is of a line the section still has, and passes the same
     checks a draft must pass. A missing line falls back to English; a stale one fails."""
@@ -542,7 +699,8 @@ def check_i18n():
 
 def check():
     """Every failure, as a list of strings. Empty means the section may be published."""
-    return check_conversion() + check_lessons() + check_terms() + check_roots() + check_i18n()
+    return (check_conversion() + check_lessons() + check_terms() + check_roots()
+            + check_curriculum() + check_i18n())
 
 
 # ----------------------------------------------------------------------------------- write
