@@ -67,11 +67,39 @@ print("\nquotations are checked against the page, not trusted")
 check("a real formula is verbatim on its page", assist.in_page("وأمه هاجر، وهي قبطية", "IbnSad", 1, 31) == [])
 check("the same formula on the wrong page is rejected", assist.in_page("وأمه هاجر، وهي قبطية", "IbnSad", 1, 90))
 check("an invented formula is rejected", assist.in_page("وأمه فاطمة بنت عمرو الخيالية", "IbnSad", 1, 31))
-check("the page filter sees the formula before punctuation", bool(assist.MAYBE_MOTHER.search("قال: وأمه، فلانة")))
-check("a quotation must open with the formula", not assist.STARTS_MOTHER.match("وهي أمه، وهو ابنها"))
-check("and one that does is accepted", bool(assist.STARTS_MOTHER.match("وأمه آمنة بنت وهب")))
-check("trimming stops at the end of the lineage",
-      assist.trim_formula("وأمه قنطورا بنت مقطور، من العرب العاربة، فأما يقشان") == "وأمه قنطورا بنت مقطور")
+# every shape below is from Ibn Sa'd; the pattern finds, the model only trims a run-on
+found = lambda t: [q for q, _ in assist.mothers_in(t)]
+check("a formula is found and cut at the end of its lineage",
+      found("ابن عبد المطلب. وأمه آمنة بنت وهب بن عبد مناف. وكان") == ["وأمه آمنة بنت وهب بن عبد مناف"])
+check("a comma or colon after the word is still the formula",
+      found("وأمه، سمية جارية الحارث، وكان") == ["وأمه، سمية جارية الحارث"]
+      and found("وأمهم: أم عمرو بنت فلان، و") == ["وأمهم: أم عمرو بنت فلان"])
+check("a mother whose name begins with wa- is found", found("ومريم، وأمهما وهبة بنت سليمان. و") == ["وأمهما وهبة بنت سليمان"])
+check("a second name for the same woman is kept",
+      found("وأمهما الصهباء, وهي أم حبيب بنت ربيعة, وكانت سبية") == ["وأمهما الصهباء, وهي أم حبيب بنت ربيعة"])
+check("'full brother' is not the formula", not found("وهو أخو أنس بن مالك لأبيه وأمه، وشهد البراء أحدا"))
+check("narrative is not the formula", not found("أتينا على أبي عمار، وعمار, وأمه وهم يعذبون، فقال"))
+check("nor an isnad without wa-", not found("عن أبيه، عن أمه عمرة بنت عبد الرحمن قالت"))
+check("nor 'his mother, he being her son'", not found("وهي أمه، وهو ابنها"))
+check("a statement with no punctuation to stop it is doubtful",
+      assist.mothers_in("وأمها قلابة بنت عمرو بن جعونة تزوجها أبو عمرة فولدت له")[0][1])
+check("so is a verb the clause list never named", assist.doubtful("وأمها زينب بنت رسول الله صلى الله عليه وسلم وهي صبية"))
+check("so is a story with no lineage in it", assist.doubtful("وأمه تبكي وهي تقول"))
+check("a nisba and tribe after the lineage are not",
+      not assist.doubtful("وأمهم أبية بنت محصن بن فراس بن حارثة بن الأخثم من بني سليم"))
+check("nor a second name after an ASCII comma",
+      not assist.doubtful("وأمهما الصهباء, وهي أم حبيب بنت ربيعة بن بجير"))
+check("nor umm walad, a tribe, or a bare name",
+      not any(map(assist.doubtful, ["وأمه أم ولد", "وأمه من بني خطمة", "وأمها عميرة الخولانية"])))
+check("the model may answer 'not a mother statement'", assist.trim_ok("وأمه تبكي وهي تقول", "") == [])
+check("the mother is the statement without its formula",
+      assist.mother_name("وأمهم كلهم خديجة بنت خويلد") == "خديجة بنت خويلد")
+check("a trim that is not a prefix is rejected", assist.trim_ok("وأمها قلابة بنت عمرو تزوجها أبو عمرة", "وأمها قلابه بنت عمرو"))
+check("a trim that still runs on is rejected", assist.trim_ok("وأمها قلابة بنت عمرو تزوجها أبو عمرة فولدت", "وأمها قلابة بنت عمرو تزوجها أبو عمرة"))
+check("a clean trim passes", not assist.trim_ok("وأمها قلابة بنت عمرو تزوجها أبو عمرة", "وأمها قلابة بنت عمرو"))
+check("on Ibn Sa'd 3:17 the pattern finds the two the model missed",
+      [q for q in found(assist.page_raw("IbnSad", 3, 17)) if "فاطمة" in q] ==
+      ["وأمه فاطمة بنت أسد بن هاشم بن عبد مناف بن قصي", "وأمهم فاطمة بنت رسول الله صلى الله عليه وسلم"])
 
 print("\nthe loop: draft, verify, retry with the reasons, else escalate; cache the rest")
 tmp = tempfile.mkdtemp()

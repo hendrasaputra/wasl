@@ -219,14 +219,22 @@ opens in English (its own `wasl-learn-lang` key, so the front door's choice does
 over). `build_learn.check()` re-checks each line and fails on one whose English is gone.
 Indonesian went the same way: qwen verified 114/117, the review rewrote 77 ("the genitive"
 as *marfūʿ*, which is the nominative; "the article" as *kata sandung* glossed *siang*,
-midday; "speech" as *kata*, word). Both languages are in `tools/learn_i18n.py`. Still to
-review: 18 mother statements from Ibn Saʿd 3:5-40.
+midday; "speech" as *kata*, word). Both languages are in `tools/learn_i18n.py`.
 
-**The biggest untapped seam: mothers.** `tools/assist.py extract-mothers WORK v:p v:p` now does
-the finding: a permissive pattern skips pages with no formula (31 of 36 in the trial), Gemma
-proposes quotations on the rest, and each is accepted only if it is verbatim on its page and
-opens with the formula. What it does not do is say WHOSE mother - that is the entry's subject,
-and attaching it is the parser's job, under the anchoring rules above. The corpus carries roughly **6,548 `wa-ummuhu X bint
+**The biggest untapped seam: mothers.** `tools/assist.py extract-mothers WORK v:p v:p` finds
+them with a PATTERN, not a model: on Ibn Saʿd 3:5-40 the model found 18 and missed two - ʿAlī's
+mother and the mother of al-Ḥasan and al-Ḥusayn - which the pattern found. Over all of Ibn Saʿd
+the pattern gives 3,538; the exclusions (full sibling *li-abīhi wa-ummihi*, narrative, isnad)
+and inclusions (comma or colon after the word, a mother named Wahba) are each a shape sampled
+from the corpus and kept in `test_assist.py`. About one in twenty cuts is doubtful - no
+punctuation, so it runs on into the next clause - and only those go to the model, which may
+only shorten the statement or say it is not one; qwen trimmed all three in 10:38-60 right.
+`drafts/mothers_IbnSad.jsonl` holds 48 (3:5-40 and 10:38-60); the 20 from vol. 3 are
+reviewed with an `of` field saying whose mother each names. **That is the hard part, and the
+parser's job:** "wa-ummuhā" after a mother's own statement is HER mother - on 3:18 Umāma's
+mother Zaynab, then Zaynab's mother Khadīja, in a row inside ʿAlī's list of children; and
+one names the mother of a daughter "not named to us". Attaching by nearest name would hang
+both on ʿAlī. `umm walad` names no one and must not be minted. The corpus carries roughly **6,548 `wa-ummuhu X bint
 Y…` formulas** against the 8 `mother_of` claims we hold — 3,645 in Ibn Saʿd alone. The shape is
 the same one `extract_walad.py` already parses (a name followed by a chain), so the parser
 mostly exists. This would put women into a tree that is male almost by construction.

@@ -330,6 +330,9 @@ for a person or a large model. Rules:
 - **A better model passes more checks, not more meaning.** qwen3.5 lifted Malay from 97 to 106
   verified lines, and the review still rewrote 72 of them (*nasib* for speech, *maf'ul bihi* for
   the accusative). Delimit the source in the prompt: Gemma translated the retry note itself.
+- **Ask whether a pattern can do it before asking a model.** The mother formula has a fixed
+  shape: a regex found 20 where the model found 18, missing 'Ali's mother. The model now only
+  trims the doubtful one in twenty, and may only shorten the text, never write it.
 - **A cached answer is re-verified, never trusted**, so a stricter check reaches old drafts.
 - **A filter that decides whether to call the model must be permissive; a check that decides
   whether to accept its answer must be strict.** One regex doing both jobs was the mistake.

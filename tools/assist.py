@@ -399,62 +399,102 @@ def page_raw(work, vol, page):
     return re.sub(r"\s+", " ", nasab.strip_noise(text)).strip()
 
 
-# Two patterns, two jobs. MAYBE_MOTHER decides whether a page is worth a model call; missing a
-# page loses data for good, so it is permissive about the punctuation around the word.
-# STARTS_MOTHER decides whether a returned quotation is the formula at all; accepting a wrong
-# one adds an error, so it is strict: the quotation must OPEN with it. ("wa-hiya ummuhu,"
-# - "she is his mother," - is narrative, not the formula.)
-MAYBE_MOTHER = re.compile(r"(?:^|[\s(«])و?أم(?:ه|ها|هم|هما)(?=[\s،:.؛)»]|$)")
-STARTS_MOTHER = re.compile(r"^و?أم(?:ه|ها|هم|هما)\s")
+# The formula has a fixed shape, so FINDING it is a pattern's job, not a model's: on Ibn Sa'd
+# 3:5-40 the model found 18 statements and the pattern 20 - the two it missed were 'Ali's
+# mother and the mother of al-Hasan and al-Husayn. Each exclusion below is a shape the corpus
+# really has, sampled before it was written:
+#   li-abihi wa-ummihi        - "full brother", not the formula ("لأبيه وأمه، تزوجها")
+#   wa-ummuhu wa-hum ...      - narrative ("and his mother, while they were tortured")
+#   ummuhu without wa-        - narrative or isnad ("عن أمه عمرة"): not the formula
+# and the inclusions: a comma or colon after the word ("وأمه، سمية", "وأمهم: أم عمرو"), and a
+# mother whose own name begins with wa- ("وأمهما وهبة").
+MOTHER = re.compile(r"(?:^|(?<=[\s(«]))(?<!لأبيه )(?<!لأبيها )(?<!لأبيهما )(?<!لأبيهم )"
+                    r"وأم(?:ه|ها|هم|هما)\s*[،:]?\s+"
+                    r"(?!(?:وهم|وهو|وهي|وتزوج|وبايع|وكان|ولدت|تزوج)\S*)")
+STARTS_MOTHER = re.compile(r"^وأم(?:ه|ها|هم|هما)\s*[،:]?\s")
+# where a lineage ends: a stop, an Arabic comma, a semicolon - or an ASCII comma, unless it
+# introduces a second name for the same woman ("الصهباء, وهي أم حبيب بنت ربيعة")
+END = re.compile(r"[.،؛:]|,(?!\s*وهي\s)")
+# Words that open a new clause, which a lineage never contains. Where the text has no
+# punctuation (Ibn Sa'd vol. 10 often has none) the cut runs on into one of them. "wa-hiya" is
+# a clause unless an ASCII comma makes it a second name ("الصهباء, وهي أم حبيب").
+CLAUSE = re.compile(r"(?:\s|^)(?:\S*زوج\S*|ولدت|فولدت|وكانت|وكان|وله|ولها|قتل|\S*هاجر\S*|"
+                    r"بايع\S*|توفي\S*|أسلم\S*|أطعم\S*|ثم|قال|وهو|فيما|لم)(?=\s|$)|(?<!,)\sوهي\s")
+LINK = {"بن", "بنت", "ابن", "ابنة"}
+LEAD = re.compile(r"^(?:كلهم|جميعا|أيضا)\s+")
 
 
-def trim_formula(quote):
-    """Cut a 'wa-ummuhu ...' statement where the mother's lineage ends: at the first full
-    stop, comma or semicolon. The model is asked to stop there and often runs on; trimming
-    is deterministic, so it is done here rather than trusted to the model."""
-    return re.split(r"[.،؛:]", quote, maxsplit=1)[0].strip()
+def doubtful(q):
+    """Is this cut worth a second look? The shapes, measured on all 3,538 in Ibn Sa'd: a
+    lineage runs through bn/bint, then at most a nisba and 'min Bani X' (five words at most);
+    one with no link is 'umm walad', 'min Bani X' or a name of a word or two. Anything else -
+    a clause word, a long tail, a longer unlinked phrase ('tabki wa-hiya taqul', 'his mother
+    weeping') - is doubtful, not wrong: it goes to the model to trim or reject."""
+    w = mother_name(q).split()
+    links = [i for i, x in enumerate(w) if x in LINK]
+    if CLAUSE.search(" " + " ".join(w) + " "):
+        return True
+    if links:
+        return len(w) - links[-1] - 2 > 5
+    return len(w) > 2 and not (w[0] == "من" or w[:2] in (["أم", "ولد"], ["امرأة", "من"]))
+
+
+def mothers_in(text):
+    """Every mother statement in a page of text, cut where its lineage ends: [(quote, doubtful)].
+    The quote is verbatim."""
+    out = []
+    for m in MOTHER.finditer(text):
+        q = (text[m.start():m.end()] + END.split(text[m.end():], maxsplit=1)[0]).strip().rstrip(",")
+        out.append((q, doubtful(q)))
+    return out
+
+
+def mother_name(quote):
+    """The mother as written: the statement without its opening formula."""
+    return LEAD.sub("", STARTS_MOTHER.sub("", quote, count=1).lstrip("،: ")).strip()
+
+
+def trim_ok(full, short):
+    """A trim is acceptable if it is the statement cut short, still opens with the formula and
+    a name, and is no longer doubtful - or is empty, the model's way of saying 'not a mother
+    statement', which only ever loses a row, never adds one."""
+    if short == "":
+        return []
+    errs = []
+    if not full.startswith(short):
+        errs.append("not a prefix of the statement - the model rewrote it")
+    if not STARTS_MOTHER.match(short) or not mother_name(short):
+        errs.append("does not open with the formula and a name")
+    elif doubtful(short):
+        errs.append("still runs on past the lineage")
+    return errs
 
 
 def extract_mothers(work, vol, page, model_call=None):
-    """Mother statements on one page: [{"quote", "mother", "vol", "page"}], each verified.
-
-    Skips the model entirely on a page with no 'wa-ummuhu' formula - most pages - which is
-    the cheapest call of all. Returns (verified, rejected)."""
-    text = page_raw(work, vol, page)
-    if not MAYBE_MOTHER.search(text):
-        return [], []
-    prompt = ("Below is a page of a classical Arabic biographical dictionary. List every "
-              "statement that names someone's mother: it begins with وأمه or وأمها or أمه. "
-              "Copy each statement EXACTLY as written, character for character, from its first "
-              "word to the end of the mother's name and lineage. Also give the mother's name "
-              "as written.\n"
-              'Reply with JSON only: {"items": [{"quote": "...", "mother": "..."}]}\n\n' + text)
+    """Mother statements on one page: (verified, rejected), each row {"quote", "mother", "vol",
+    "page"}. The pattern finds them; the model is called only for a doubtful cut - about one in
+    twenty - and may only shorten it or answer that it is not a mother statement, so it cannot
+    invent a word. What it turns down is kept in `rejected` for a person to see."""
     verified, rejected = [], []
-
-    def verify(d):
-        errs = []
-        for it in d["items"]:
-            q = trim_formula(it["quote"])
-            problems = in_page(q, work, vol, page)
-            if not STARTS_MOTHER.match(q):
-                problems.append("does not begin with the mother formula")
-            if nasab.normalise(it["mother"]) not in nasab.normalise(q):
-                problems.append("the mother's name is not inside the quotation")
-            (rejected if problems else verified).append({"quote": q, "mother": it["mother"],
-                                                         "vol": vol, "page": page,
-                                                         **({"why": problems} if problems else {})})
-            errs += [f"{q[:30]}...: {p}" for p in problems]
-        # a page where some items pass is a success: the failures are recorded, not retried
-        return [] if verified or not d["items"] else errs or ["no items"]
-    res = run(f"mothers-{work}", prompt, verify, model_call=model_call,
-              # the escalation carries only the sentences around each formula, not the page: a
-              # person or a large model needs those to finish the job, and nothing else
-              pack={"task": "mother statements", "work": work, "vol": vol, "page": page,
-                    "text": " … ".join(text[max(0, m.start() - 160): m.end() + 200]
-                                       for m in MAYBE_MOTHER.finditer(text))})
-    if res.via == "cache":                       # replay the verdicts on a cached answer
-        verified, rejected = [], []
-        verify(res.value)
+    for q, doubt in mothers_in(page_raw(work, vol, page)):
+        if doubt:
+            prompt = ("This Arabic text from a biographical dictionary begins with وأمه (his "
+                      "mother) or a variant. If it names someone's mother, return its opening part "
+                      "only, up to the end of the mother's name and lineage (a tribe such as من بني "
+                      "X may stay), copied exactly - cut it, do not change a letter. If it does not "
+                      'name the mother (a story about her), return "".\n'
+                      'Reply with JSON only: {"quote": "..."}\n<<<\n' + q + "\n>>>")
+            res = run(f"mother-trim-{work}", prompt, lambda d: trim_ok(q, d["quote"].strip()),
+                      model_call=model_call, pack={"task": "trim a mother statement",
+                                                   "work": work, "vol": vol, "page": page, "text": q})
+            if not res.ok or not res.value["quote"].strip():
+                rejected.append({"quote": q, "vol": vol, "page": page,
+                                 "why": res.errors or ["the model: not a mother statement"]})
+                continue
+            q = res.value["quote"].strip()
+        problems = in_page(q, work, vol, page)
+        row = {"quote": q, "mother": mother_name(q), "vol": vol, "page": page}
+        (rejected if problems else verified).append({**row, **({"why": problems} if problems else {})})
     return verified, rejected
 
 
@@ -540,12 +580,12 @@ def cmd_extract_mothers(work, a, b):
             if not page_raw(work, v1, p):
                 continue
             pages += 1
-            if not MAYBE_MOTHER.search(page_raw(work, v1, p)):
+            if not MOTHER.search(page_raw(work, v1, p)):
                 skipped += 1
                 continue
             v, r = extract_mothers(work, v1, p)
             good, bad = good + len(v), bad + len(r)
-            for row in v:
+            for row in v + r:          # rejected rows carry "why"; a person reads both
                 f.write(json.dumps({"work": work, **row}, ensure_ascii=False) + "\n")
     print(f"{pages} pages, {skipped} with no mother formula (no model call), "
           f"{good} statements verified verbatim, {bad} rejected, in {time.time() - t0:.0f}s. "
