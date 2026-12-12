@@ -965,6 +965,100 @@ LESSONS = [
         "practice": {"suras": [1], "ayas": ["88:4", "88:5", "88:10", "88:12", "88:13", "88:14", "88:15", "88:16", "105:3", "105:5"],
                      "mode": "state", "only": "naat",
                      "ask": "Which state is each highlighted adjective in? Look at its noun."},
+    },    {
+        "n": 10,
+        "slug": "mubtada",
+        "title_ar": "الجُمْلَةُ الاسْمِيَّةُ",
+        "title_en": "The nominal sentence: mubtadaʾ and khabar",
+        "book": "Ajrumiyya",
+        "pages": (1, 12, 13),
+        "goal": "Find the two parts of a nominal sentence, and say why both are in rafʿ.",
+        "steps": [
+            {
+                "title": "The subject: the mubtadaʾ",
+                "matn": ("Ajrumiyya", "المبتدأ: هو الاسم المرفوع العاري عن العوامل اللفظية"),
+                "en": "A nominal sentence opens with a noun, the [[mubtada]], “what is begun "
+                      "with”. Ibn Ājurrūm defines it as a noun in rafʿ that is “bare of spoken "
+                      "governors”: no word before it puts it in its state. Its rafʿ comes from "
+                      "being where the sentence begins.",
+                "examples": [
+                    ("112:2:1", "nom", "Allāhu: the mubtadaʾ of Allāhu l-ṣamadu."),
+                ],
+            },
+            {
+                "title": "The predicate: the khabar",
+                "matn": ("Ajrumiyya", "والخبر: هو الاسم المرفوع المسند إليه، نحو قولك"),
+                "en": "The [[khabar]] is what is said about the mubtadaʾ, and it is in rafʿ too: "
+                      "zaydun qāʾimun, “Zayd is standing”. Arabic needs no word for “is”: the two "
+                      "nouns side by side are already a sentence, as lesson 7 said.",
+                "examples": [
+                    ("112:2", "nominal", "Allāhu l-ṣamadu, “God is the Eternal”: two nouns, "
+                                         "both in rafʿ."),
+                    ("112:2:2", "nom", "Al-ṣamadu: the khabar."),
+                ],
+            },
+            {
+                "title": "A pronoun can begin",
+                "matn": ("Ajrumiyya", "والمبتدأ قسمان: ظاهر ومضمر"),
+                "en": "The mubtadaʾ may be a pronoun: anā, naḥnu, anta, huwa and the rest, as in "
+                      "anā qāʾimun, “I am standing”.",
+                "examples": [
+                    ("109:4:2", "pron_free", "Wa-lā anā ʿābidun, “nor am I a worshipper”: anā is "
+                                             "the mubtadaʾ.",
+                     ("Ajrumiyya", "أنا، ونحن، وأنت، وأنت، وأنتما، وأنتم، وأنتن، وهو، وهي، وهما، وهم، وهن")),
+                    ("109:4:3", "nom", "ʿĀbidun: the khabar, in rafʿ."),
+                ],
+            },
+            {
+                "title": "A khabar that is a phrase",
+                "matn": ("Ajrumiyya", "وغير المفرد أربعة أشياء: الجار والمجرور، والظرف، والفعل مع فاعله"),
+                "en": "The khabar need not be a single word. Ibn Ājurrūm lists four others: a "
+                      "particle of khafḍ with its noun, an adverb, a verb with its doer, and a "
+                      "second mubtadaʾ with its own khabar. Ibn Hishām's example of the first is "
+                      "al-ḥamdu li-llāhi: “praise” is the mubtadaʾ, and “belongs to God” the "
+                      "khabar.",
+                "examples": [
+                    ("1:2:1", "nom", "Al-ḥamdu: the mubtadaʾ, in rafʿ.",
+                     ("QatrNada", "وجارا ومجرورا ك {الحمد لله رب العالمين}")),
+                    ("1:2:2:2", "after_p", "Li-llāhi: a particle with its noun, the khabar."),
+                    ("55:6:3", "verb", "Wa-l-najmu wa-l-shajaru yasjudāni, “the stars and the "
+                                       "trees bow down”: the khabar is a verb with its doer."),
+                ],
+            },
+            {
+                "title": "Qul huwa llāhu aḥad",
+                "matn": ("QatrNada", "والخبر جملة لها رابط ك \"زيد أبوه قائم\""),
+                "en": "When the khabar is a whole sentence, it usually holds a pronoun that "
+                      "points back to the mubtadaʾ: zaydun abūhu qāʾimun, “Zayd, his father is "
+                      "standing”. Ibn Hishām names one exception from the Qurʾān: qul huwa llāhu "
+                      "aḥad. Huwa is the mubtadaʾ, the sentence Allāhu aḥad is its khabar, and "
+                      "the khabar needs no pronoun, because it is itself what huwa stands for.",
+                "examples": [
+                    ("112:1:2", "pron_free", "Huwa: the mubtadaʾ.",
+                     ("QatrNada", "إلا في نحو: {قل هو الله أحد}")),
+                    ("112:1:4", "nom", "Aḥadun: in rafʿ, in the sentence that is the khabar."),
+                ],
+            },
+            {
+                "title": "When the khabar comes first",
+                "matn": ("QatrNada", "وقد يتقدم، نحو \"في الدار زيد\" و \"أين زيد\""),
+                "en": "The khabar may come before the mubtadaʾ: fī l-dāri zaydun, “in the house "
+                      "is Zayd”. Then the mubtadaʾ may even be indefinite, since Ibn Hishām "
+                      "allows an indefinite mubtadaʾ when it is general or made specific.",
+                "examples": [
+                    ("109:6:2", "nom", "Lakum dīnukum, “to you your religion”: lakum is the "
+                                       "khabar, first; dīnukum the mubtadaʾ.",
+                     ("QatrNada", "ويقع المبتدأ نكرة إن عم أو خص")),
+                    ("55:11:2", "indef", "Fīhā fākihatun, “in it is fruit”: an indefinite "
+                                         "mubtadaʾ after its khabar."),
+                ],
+            },
+        ],
+        "practice": {"suras": [], "ayas": ["112:1", "112:2", "109:4", "109:6", "55:5", "55:6", "55:11", "55:58", "55:68",
+                                              "88:12", "88:13", "88:14"],
+                     "mode": "state",
+                     "ask": "Which state is each highlighted word in? In a nominal sentence both "
+                            "parts are in rafʿ."},
     },
 ]
 
@@ -987,7 +1081,7 @@ CURRICULUM = [
     Topic("Introduction to Compounds", "المركبات", ("QatrNada", "والكلام: لفظ مفيد. وأقل ائتلافه من اسمين"), [("112:2", "nominal")], (7,)),
     Topic("Conjunctival Compound", "المركب العطفي", ("Ajrumiyya", "فإن عطفت بها على مرفوع رفعت"), [("55:5:2", "atf")], (8,)),
     Topic("Adjectival Compound", "المركب التوصيفي", ("Ajrumiyya", "النعت: تابع للمنعوت في رفعه، ونصبه، وخفضه، وتعريفه، وتنكيره"), [("1:6:3", "naat")], (9,)),
-    Topic("Nominal Sentence", "الجملة الاسمية", ("Ajrumiyya", "المبتدأ: هو الاسم المرفوع العاري عن العوامل اللفظية"), [("112:2", "nominal"), ("1:2:1", "nom")], ()),
+    Topic("Nominal Sentence", "الجملة الاسمية", ("Ajrumiyya", "المبتدأ: هو الاسم المرفوع العاري عن العوامل اللفظية"), [("112:2", "nominal"), ("1:2:1", "nom")], (10,)),
     Topic("Detached Nominal Pronouns", "الضمائر المنفصلة المرفوعة", ("Ajrumiyya", "أنا، ونحن، وأنت، وأنت، وأنتما، وأنتم، وأنتن، وهو، وهي، وهما، وهم، وهن"), [("109:4:2", "pron_free"), ("109:3:2", "pron_free")], ()),
     Topic("Additive Compound", "المركب الإضافي", ("Ajrumiyya", "وأما ما يخفض بالإضافة , فنحو قولك: \"غلام زيد\""), [("1:4:2", "idafa")], ()),
     Topic("Attached Genitive Pronouns", "الضمائر المتصلة المجرورة", ("QatrNada", "أو بارز وهو إما متصل ك\"تاء\" \"قمت\" وكاف \"أكرمك\" وهاء \"غلامه\""), [("109:6:2", "pron_suffix")], ()),
@@ -1196,6 +1290,15 @@ TERMS = {
                 "the word joined to",
                 "The word before the particle of ʿaṭf, whose state the joined word takes: "
                 "al-shamsu in al-shamsu wa-l-qamaru.", None),
+    # the nominal sentence (lesson 10)
+    "mubtada": Term("The sentence", "المُبْتَدَأ", "al-mubtadaʾ", "the subject",
+                "The noun a nominal sentence begins with, in rafʿ because nothing before it "
+                "governs it: Allāhu in Allāhu l-ṣamadu.",
+                ("Ajrumiyya", "المبتدأ: هو الاسم المرفوع العاري عن العوامل اللفظية")),
+    "khabar":  Term("The sentence", "الخَبَر", "al-khabar", "the predicate",
+                "What is said about the mubtadaʾ, also in rafʿ when it is a single noun: "
+                "al-ṣamadu in Allāhu l-ṣamadu. It may also be a phrase or a sentence.",
+                ("Ajrumiyya", "والخبر: هو الاسم المرفوع المسند إليه، نحو قولك")),
     # definite and indefinite (lesson 6)
     "nakira":  Term("Definite and indefinite", "النَّكِرَة", "al-nakira", "the indefinite",
                 "A noun that fits any one of its kind and singles out none: rajul, “a man”. It "

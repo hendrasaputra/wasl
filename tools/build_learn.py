@@ -730,7 +730,8 @@ def check_lessons():
     example's claim borne out by the corpus, every example anchor in its book."""
     err, terms = [], set(lessons.TERMS)
     for L in lessons.LESSONS:
-        fills = set(counts(L["practice"]["suras"][0]))
+        P = L["practice"]
+        fills = set(counts(P["suras"][0] if P["suras"] else parse_ref(P["ayas"][0]).sura))
         for i, st in enumerate(L["steps"], 1):
             where = f"lesson {L['n']} step {i}"
             if st["matn"]:

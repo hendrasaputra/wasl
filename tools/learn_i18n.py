@@ -966,6 +966,68 @@ TR = {
         "isim yang disifati",
     "The noun an adjective describes and follows: al-ṣirāṭa in al-ṣirāṭa l-mustaqīma.":
         "Isim yang dijelaskan oleh naʿt dan diikuti olehnya: al-ṣirāṭa dalam al-ṣirāṭa l-mustaqīma.",
+    "The nominal sentence: mubtadaʾ and khabar":
+        "Jumlah ismiyyah: mubtadaʾ dan khabar",
+    "Find the two parts of a nominal sentence, and say why both are in rafʿ.":
+        "Temukan dua bagian dalam jumlah ismiyyah dan jelaskan mengapa keduanya dalam keadaan rafʿ.",
+    "Which state is each highlighted word in? In a nominal sentence both parts are in rafʿ.":
+        "Apa keadaan iʿrāb setiap kata yang disorot? Dalam jumlah ismiyyah, kedua bagiannya berada dalam keadaan rafʿ.",
+    "The subject: the mubtadaʾ":
+        "Subjek: mubtadaʾ",
+    "A nominal sentence opens with a noun, the [[mubtada]], “what is begun with”. Ibn Ājurrūm defines it as a noun in rafʿ that is “bare of spoken governors”: no word before it puts it in its state. Its rafʿ comes from being where the sentence begins.":
+        "Jumlah ismiyyah dimulai dengan isim, yaitu [[mubtada]], “sesuatu yang menjadi awal”. Ibn Ājurrūm mendefinisikannya sebagai isim dalam keadaan rafʿ yang “tanpa pengatur yang diucapkan”: tidak ada kata sebelumnya yang menentukan keadaannya. Rafʿ-nya berasal dari posisinya sebagai awal kalimat.",
+    "Allāhu: the mubtadaʾ of Allāhu l-ṣamadu.":
+        "Allāhu: mubtadaʾ dari Allāhu l-ṣamadu.",
+    "The predicate: the khabar":
+        "Predikat: khabar",
+    "The [[khabar]] is what is said about the mubtadaʾ, and it is in rafʿ too: zaydun qāʾimun, “Zayd is standing”. Arabic needs no word for “is”: the two nouns side by side are already a sentence, as lesson 7 said.":
+        "[[khabar]] adalah sesuatu yang dinyatakan tentang mubtadaʾ, dan ia juga dalam keadaan rafʿ: zaydun qāʾimun, “Zayd sedang berdiri”. Bahasa Arab tidak memerlukan kata untuk “adalah”: dua isim yang berdampingan sudah menjadi sebuah kalimat, seperti yang dijelaskan dalam pelajaran 7.",
+    "Allāhu l-ṣamadu, “God is the Eternal”: two nouns, both in rafʿ.":
+        "Allāhu l-ṣamadu, “Allah Yang Maha Kekal”: dua isim, keduanya dalam keadaan rafʿ.",
+    "Al-ṣamadu: the khabar.":
+        "Al-ṣamadu: khabar.",
+    "A pronoun can begin":
+        "Sebuah kata ganti dapat mengawali",
+    "The mubtadaʾ may be a pronoun: anā, naḥnu, anta, huwa and the rest, as in anā qāʾimun, “I am standing”.":
+        "Mubtadaʾ dapat berupa kata ganti: anā, naḥnu, anta, huwa dan yang lainnya, seperti dalam anā qāʾimun, “Saya sedang berdiri”.",
+    "Wa-lā anā ʿābidun, “nor am I a worshipper”: anā is the mubtadaʾ.":
+        "Wa-lā anā ʿābidun, “dan aku bukan penyembah”: anā adalah mubtadaʾ.",
+    "ʿĀbidun: the khabar, in rafʿ.":
+        "ʿĀbidun: khabar, dalam keadaan rafʿ.",
+    "A khabar that is a phrase":
+        "Khabar yang berupa frasa",
+    "The khabar need not be a single word. Ibn Ājurrūm lists four others: a particle of khafḍ with its noun, an adverb, a verb with its doer, and a second mubtadaʾ with its own khabar. Ibn Hishām's example of the first is al-ḥamdu li-llāhi: “praise” is the mubtadaʾ, and “belongs to God” the khabar.":
+        "Khabar tidak harus berupa satu kata. Ibn Ājurrūm menyebutkan empat bentuk lainnya: huruf khafḍ beserta isim-nya, kata keterangan, fiil beserta pelakunya, dan mubtadaʾ kedua dengan khabar-nya sendiri. Contoh Ibn Hishām untuk bentuk pertama adalah al-ḥamdu li-llāhi: “pujian” adalah mubtadaʾ, dan “milik Allah” adalah khabar.",
+    "Al-ḥamdu: the mubtadaʾ, in rafʿ.":
+        "Al-ḥamdu: mubtadaʾ, dalam keadaan rafʿ.",
+    "Li-llāhi: a particle with its noun, the khabar.":
+        "Li-llāhi: sebuah huruf beserta isimnya, khabar.",
+    "Wa-l-najmu wa-l-shajaru yasjudāni, “the stars and the trees bow down”: the khabar is a verb with its doer.":
+        "Wa-l-najmu wa-l-shajaru yasjudāni, “bintang-bintang dan pepohonan bersujud”: khabar adalah fiil beserta pelakunya.",
+    "Qul huwa llāhu aḥad":
+        "Qul huwa llāhu aḥad",
+    "When the khabar is a whole sentence, it usually holds a pronoun that points back to the mubtadaʾ: zaydun abūhu qāʾimun, “Zayd, his father is standing”. Ibn Hishām names one exception from the Qurʾān: qul huwa llāhu aḥad. Huwa is the mubtadaʾ, the sentence Allāhu aḥad is its khabar, and the khabar needs no pronoun, because it is itself what huwa stands for.":
+        "Ketika khabar berupa kalimat utuh, biasanya kalimat itu memuat pronomina yang merujuk kembali kepada mubtadaʾ: zaydun abūhu qāʾimun, “Zayd, ayahnya sedang berdiri”. Ibn Hishām menyebutkan satu pengecualian dari Al-Qurʾān: qul huwa llāhu aḥad. Huwa adalah mubtadaʾ, kalimat Allāhu aḥad adalah khabar-nya, dan khabar itu tidak memerlukan pronomina karena kalimat itu sendiri adalah yang diwakili oleh huwa.",
+    "Huwa: the mubtadaʾ.":
+        "Huwa: mubtadaʾ.",
+    "Aḥadun: in rafʿ, in the sentence that is the khabar.":
+        "Aḥadun: dalam keadaan rafʿ, di dalam kalimat yang menjadi khabar.",
+    "When the khabar comes first":
+        "Ketika khabar didahulukan",
+    "The khabar may come before the mubtadaʾ: fī l-dāri zaydun, “in the house is Zayd”. Then the mubtadaʾ may even be indefinite, since Ibn Hishām allows an indefinite mubtadaʾ when it is general or made specific.":
+        "Khabar dapat mendahului mubtadaʾ: fī l-dāri zaydun, “di dalam rumah ada Zayd”. Mubtadaʾ kemudian bahkan boleh berupa nakirah, karena Ibn Hishām membolehkan mubtadaʾ nakirah jika maknanya umum atau dibuat spesifik.",
+    "Lakum dīnukum, “to you your religion”: lakum is the khabar, first; dīnukum the mubtadaʾ.":
+        "Lakum dīnukum, “bagi kalian agama kalian”: lakum adalah khabar, didahulukan; dīnukum adalah mubtadaʾ.",
+    "Fīhā fākihatun, “in it is fruit”: an indefinite mubtadaʾ after its khabar.":
+        "Fīhā fākihatun, “di dalamnya terdapat buah”: mubtadaʾ nakirah setelah khabarnya.",
+    "the subject":
+        "subjek",
+    "The noun a nominal sentence begins with, in rafʿ because nothing before it governs it: Allāhu in Allāhu l-ṣamadu.":
+        "Isim yang menjadi awal jumlah ismiyyah, dalam keadaan rafʿ karena tidak ada apa pun sebelumnya yang beramal padanya: Allāhu dalam Allāhu l-ṣamadu.",
+    "the predicate":
+        "khabar",
+    "What is said about the mubtadaʾ, also in rafʿ when it is a single noun: al-ṣamadu in Allāhu l-ṣamadu. It may also be a phrase or a sentence.":
+        "Apa yang dikatakan tentang mubtadaʾ, juga dalam keadaan rafʿ ketika berupa satu isim: al-ṣamadu dalam Allāhu l-ṣamadu. Khabar juga dapat berupa frasa atau kalimat.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -1918,5 +1980,67 @@ TR = {
         "isim yang disifatkan",
     "The noun an adjective describes and follows: al-ṣirāṭa in al-ṣirāṭa l-mustaqīma.":
         "Isim yang diterangkan oleh naʿt dan diikuti olehnya: al-ṣirāṭa dalam al-ṣirāṭa l-mustaqīma.",
+    "The nominal sentence: mubtadaʾ and khabar":
+        "Jumlah ismiyyah: mubtadaʾ dan khabar",
+    "Find the two parts of a nominal sentence, and say why both are in rafʿ.":
+        "Kenal pasti dua bahagian dalam jumlah ismiyyah dan nyatakan sebab kedua-duanya dalam keadaan rafʿ.",
+    "Which state is each highlighted word in? In a nominal sentence both parts are in rafʿ.":
+        "Apakah keadaan setiap perkataan yang diserlahkan? Dalam jumlah ismiyyah, kedua-dua bahagiannya dalam keadaan rafʿ.",
+    "The subject: the mubtadaʾ":
+        "Subjek: mubtadaʾ",
+    "A nominal sentence opens with a noun, the [[mubtada]], “what is begun with”. Ibn Ājurrūm defines it as a noun in rafʿ that is “bare of spoken governors”: no word before it puts it in its state. Its rafʿ comes from being where the sentence begins.":
+        "Jumlah ismiyyah bermula dengan isim, iaitu [[mubtada]], “sesuatu yang dimulakan dengannya”. Ibn Ājurrūm mentakrifkannya sebagai isim dalam keadaan rafʿ yang “tanpa amil yang disebut”: tiada perkataan sebelumnya yang meletakkannya dalam keadaan tersebut. Keadaan rafʿ itu terhasil kerana isim tersebut berada pada permulaan ayat.",
+    "Allāhu: the mubtadaʾ of Allāhu l-ṣamadu.":
+        "Allāhu: mubtadaʾ bagi Allāhu l-ṣamadu.",
+    "The predicate: the khabar":
+        "Predikat: khabar",
+    "The [[khabar]] is what is said about the mubtadaʾ, and it is in rafʿ too: zaydun qāʾimun, “Zayd is standing”. Arabic needs no word for “is”: the two nouns side by side are already a sentence, as lesson 7 said.":
+        "[[khabar]] ialah perkara yang disebut tentang mubtadaʾ, dan ia juga dalam keadaan rafʿ: zaydun qāʾimun, “Zayd sedang berdiri”. Bahasa Arab tidak memerlukan perkataan untuk “ialah”: dua isim yang bersebelahan sudah membentuk ayat, seperti yang dinyatakan dalam pelajaran 7.",
+    "Allāhu l-ṣamadu, “God is the Eternal”: two nouns, both in rafʿ.":
+        "Allāhu l-ṣamadu, “Allah Yang Maha Kekal”: dua isim, kedua-duanya dalam rafʿ.",
+    "Al-ṣamadu: the khabar.":
+        "Al-ṣamadu: khabar.",
+    "A pronoun can begin":
+        "Kata ganti nama boleh menjadi permulaan",
+    "The mubtadaʾ may be a pronoun: anā, naḥnu, anta, huwa and the rest, as in anā qāʾimun, “I am standing”.":
+        "Mubtadaʾ boleh terdiri daripada kata ganti nama: anā, naḥnu, anta, huwa dan yang lain, seperti dalam anā qāʾimun, “Saya sedang berdiri”.",
+    "Wa-lā anā ʿābidun, “nor am I a worshipper”: anā is the mubtadaʾ.":
+        "Wa-lā anā ʿābidun, “dan aku juga bukan seorang penyembah”: anā ialah mubtadaʾ.",
+    "ʿĀbidun: the khabar, in rafʿ.":
+        "ʿĀbidun: khabar, dalam keadaan rafʿ.",
+    "A khabar that is a phrase":
+        "Khabar yang berupa frasa",
+    "The khabar need not be a single word. Ibn Ājurrūm lists four others: a particle of khafḍ with its noun, an adverb, a verb with its doer, and a second mubtadaʾ with its own khabar. Ibn Hishām's example of the first is al-ḥamdu li-llāhi: “praise” is the mubtadaʾ, and “belongs to God” the khabar.":
+        "Khabar tidak semestinya terdiri daripada satu perkataan. Ibn Ājurrūm menyenaraikan empat bentuk lain: huruf khafḍ bersama isimnya, kata keterangan, fiil bersama pelakunya, dan mubtadaʾ kedua bersama khabarnya sendiri. Contoh Ibn Hishām bagi bentuk pertama ialah al-ḥamdu li-llāhi: “pujian” ialah mubtadaʾ, manakala “milik Allah” ialah khabar.",
+    "Al-ḥamdu: the mubtadaʾ, in rafʿ.":
+        "Al-ḥamdu: mubtadaʾ, dalam keadaan rafʿ.",
+    "Li-llāhi: a particle with its noun, the khabar.":
+        "Li-llāhi: huruf bersama isimnya, khabar.",
+    "Wa-l-najmu wa-l-shajaru yasjudāni, “the stars and the trees bow down”: the khabar is a verb with its doer.":
+        "Wa-l-najmu wa-l-shajaru yasjudāni, “bintang-bintang dan pokok-pokok itu sujud”: khabar ialah fiil bersama pelakunya.",
+    "Qul huwa llāhu aḥad":
+        "Qul huwa llāhu aḥad",
+    "When the khabar is a whole sentence, it usually holds a pronoun that points back to the mubtadaʾ: zaydun abūhu qāʾimun, “Zayd, his father is standing”. Ibn Hishām names one exception from the Qurʾān: qul huwa llāhu aḥad. Huwa is the mubtadaʾ, the sentence Allāhu aḥad is its khabar, and the khabar needs no pronoun, because it is itself what huwa stands for.":
+        "Apabila khabar berupa ayat lengkap, biasanya terdapat kata ganti nama yang merujuk kembali kepada mubtadaʾ: zaydun abūhu qāʾimun, “Zayd, bapanya sedang berdiri”. Ibn Hishām menyebut satu pengecualian daripada al-Qurʾān: qul huwa llāhu aḥad. Huwa ialah mubtadaʾ, ayat Allāhu aḥad ialah khabarnya, dan khabar itu tidak memerlukan kata ganti nama kerana ia sendiri ialah apa yang diwakili oleh huwa.",
+    "Huwa: the mubtadaʾ.":
+        "Huwa: mubtadaʾ.",
+    "Aḥadun: in rafʿ, in the sentence that is the khabar.":
+        "Aḥadun: dalam keadaan rafʿ, dalam ayat yang menjadi khabar.",
+    "When the khabar comes first":
+        "Apabila khabar didahulukan",
+    "The khabar may come before the mubtadaʾ: fī l-dāri zaydun, “in the house is Zayd”. Then the mubtadaʾ may even be indefinite, since Ibn Hishām allows an indefinite mubtadaʾ when it is general or made specific.":
+        "Khabar boleh didahulukan daripada mubtadaʾ: fī l-dāri zaydun, “di dalam rumah itu ada Zayd”. Dalam keadaan ini, mubtadaʾ juga boleh berupa nakirah, kerana Ibn Hishām membenarkan mubtadaʾ nakirah apabila maknanya umum atau dikhususkan.",
+    "Lakum dīnukum, “to you your religion”: lakum is the khabar, first; dīnukum the mubtadaʾ.":
+        "Lakum dīnukum, “bagi kamu agama kamu”: lakum ialah khabar, didahulukan; dīnukum ialah mubtadaʾ.",
+    "Fīhā fākihatun, “in it is fruit”: an indefinite mubtadaʾ after its khabar.":
+        "Fīhā fākihatun, “di dalamnya terdapat buah”: mubtadaʾ nakirah selepas khabarnya.",
+    "the subject":
+        "subjek",
+    "The noun a nominal sentence begins with, in rafʿ because nothing before it governs it: Allāhu in Allāhu l-ṣamadu.":
+        "Isim yang memulakan jumlah ismiyyah, dalam keadaan rafʿ kerana tiada apa-apa sebelumnya yang beramal padanya: Allāhu dalam Allāhu l-ṣamadu.",
+    "the predicate":
+        "khabar",
+    "What is said about the mubtadaʾ, also in rafʿ when it is a single noun: al-ṣamadu in Allāhu l-ṣamadu. It may also be a phrase or a sentence.":
+        "Perkara yang dikatakan tentang mubtadaʾ, juga dalam keadaan rafʿ apabila berupa satu isim: al-ṣamadu dalam Allāhu l-ṣamadu. Ia juga boleh berupa frasa atau ayat.",
 },
 }

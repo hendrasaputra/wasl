@@ -222,6 +222,8 @@ LEXICON = [
     # Codex (lesson 8): the joined word made "kata sambung" (a conjunction) or "kata majmuk"
     (r"\bjoined word", {"id": ("dihubungkan", "disambungkan"), "ms": ("disambungkan",)},
      [("kata sambung", r"$^"), ("kata majmuk", r"$^"), ("kata gabung", r"$^")]),
+    # Codex (lesson 10): three Malay names in one lesson - ayat nominal, ayat namaan, ayat isim
+    (r"nominal sentence", {"id": ("jumlah ismiyyah",), "ms": ("jumlah ismiyyah",)}, []),
     (r"Day of (Judgement|Judgment|Recompense)", {"id": ("Hari Pembalasan",), "ms": ("Hari Pembalasan",)}, []),
 ]
 
