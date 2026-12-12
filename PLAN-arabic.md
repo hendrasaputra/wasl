@@ -3,9 +3,9 @@
 
 # PLAN — learning Arabic in Wasl
 
-Status: lessons 1 (al-Kalām) and 2 (al-Iʿrāb) built 2026-12-12, over al-Fātiḥa and al-Ikhlāṣ:
-reader with the word lens, practice by kind and by state, 36 terms, 24 roots, English with
-reviewed Malay and Indonesian. Lessons 3-5 are being written.
+Status: lessons 1-3 built 2026-12-12 (al-Kalām, al-Iʿrāb, the signs of iʿrāb), over al-Fātiḥa,
+al-ʿAṣr, al-Kāfirūn, al-Masad and al-Ikhlāṣ: reader with the word lens, practice by kind and by
+state, 43 terms, 49 roots, English with reviewed Malay and Indonesian. Next: the verb.
 
 A fifth decision, taken while building: **a Terms part** for the vocabulary of a nahw and
 ṣarf class (kalām, iʿrāb, marfūʿ, ism al-fāʿil...), each with its Arabic, English, a plain

@@ -433,16 +433,25 @@ function describe(s){
 const STATE = {raf: 'rafʿ', nasb: 'naṣb', khafd: 'khafḍ', jazm: 'jazm'};
 /* Why a kalima is in its state: the reason given after a lesson 2 answer. It names the sign
    the learner can see, and what came before where that is the cause. */
+// the sign of iʿrāb, as the builder decided it (build_learn.sign)
+const SIGN = {damma: 'ḍamma', fatha: 'fatḥa', kasra: 'kasra', sukun: 'sukūn', waw: 'the wāw',
+  alif: 'the alif', ya: 'the yāʾ', nun: 'the nūn', hadhf: 'a dropped letter', assumed: 'assumed, not heard'};
 function reasonState(u){
-  const s = u.seg, name = STATE[s.st];
-  if (s.k === 'fil') return s.st === 'jazm'
-    ? (u.prev && u.prev.t === 'NEG' ? `After lam, a particle of jazm: the verb is in jazm, its end silenced.` : `The verb is in jazm.`)
-    : `A present verb with no particle of naṣb or jazm before it: ${name}, ending in -u.`;
-  const i = endingAt(s);
-  if (i < 0) return `In ${name}. A dual or plural shows its state by a letter, not a vowel: the next lesson.`;
-  const v = [...s.ar].slice(i).find(c => VOWEL[c]);
-  const why = u.prev && u.prev.t === 'P' ? ' It comes after a particle of khafḍ.' : '';
-  return `Its ending is ${VOWEL[v]}: ${name}.${why}`;
+  const s = u.seg, name = STATE[s.st], sg = s.sg;
+  const after = u.prev && u.prev.t === 'P' ? ' It comes after a particle of khafḍ.'
+    : s.k === 'fil' && u.prev && u.prev.t === 'NEG' && s.st === 'jazm' ? ' Lam, before it, is a particle of jazm.' : '';
+  const line = {
+    assumed: `In ${name}, but its sign cannot be heard: it is there by assumption.`,
+    waw: `In ${name}: its sign is the wāw, a letter, not a vowel.`,
+    alif: `In ${name}: a dual, whose sign is the alif.`,
+    ya: `In ${name}: its sign is the yāʾ, a letter, not a vowel.`,
+    nun: `In ${name}: its sign is the nūn after its subject pronoun.`,
+    hadhf: `In ${name}: its sign is a letter dropped from its end.`,
+    sukun: `In ${name}: its sign is sukūn, no vowel at all.`,
+  }[sg] || (sg === 'kasra' && s.st === 'nasb' ? `Its ending is kasra, yet it is in naṣb: a sound feminine plural shows naṣb by kasra.`
+    : sg === 'fatha' && s.st === 'khafd' ? `Its ending is fatḥa, yet it is in khafḍ: a noun that takes no tanwīn shows khafḍ by fatḥa.`
+    : `Its ending is ${SIGN[sg]}: ${name}.`);
+  return line + after;
 }
 /* Why a kalima is what it is: the reason given after a practice answer. Built from the same
    analysis, pointed at the signs this lesson teaches. */
@@ -475,7 +484,8 @@ const SAME = c => ({'ا':'ء','أ':'ء','إ':'ء','آ':'ء','ٱ':'ء','ؤ':'ء',
    letter (-ūna, -īna), which is a later lesson's matter, so it is left unmarked here. */
 function endingAt(s){
   const chars = [...s.ar];
-  if (!s.case || MABNI.has(s.t) || s.f.some(x => /^[MF]?[PD]$/.test(x))) return -1;
+  // gold marks a vowel that IS the sign (the builder's `sg`): not dīni's -i, not the -na of -ūna
+  if (!['damma', 'fatha', 'kasra'].includes(s.sg)) return -1;
   let v = -1;
   for (let i = chars.length - 1; i >= 0; i--) if (VOWEL[chars[i]]) { v = i; break; }
   if (v < 0) return -1;
@@ -502,9 +512,10 @@ function stemHTML(s){
 }
 /* The ending named in words, so the gold is never the only carrier of the meaning. */
 function endingLine(s){
-  const i = endingAt(s); if (i < 0) return '';
+  if (!s.st) return '';
+  const i = endingAt(s), name = STATE[s.st], term = s.st;
+  if (i < 0) return `<p class="ending"><span>Its sign: ${esc(SIGN[s.sg])}, of <a class="term" href="#term/${term}">${name}</a>.</span></p>`;
   const end = [...s.ar].slice(i).join(''), v = [...end].find(c => VOWEL[c]);
-  const [name, , term] = CASE[s.case];
   return `<p class="ending"><span class="ar" lang="ar">\u0640${esc(end)}</span>
     <span>Its ending: ${esc(VOWEL[v])}, the sign of <a class="term" href="#term/${term}">${name}</a>.</span></p>`;
 }

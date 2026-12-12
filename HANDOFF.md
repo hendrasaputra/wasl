@@ -27,7 +27,7 @@ check any line against the book is not. If you change nothing else, keep that.
 | Languages | English, Indonesian, Malay — complete |
 | Data checks | 79 independent + 22 parser regressions |
 | Responsive checks | CI: tree phone/tablet/desktop + biography phone |
-| Learning section | learn.html: lessons 1-2 of 5 (al-Kalām p. 5; al-Iʿrāb p. 6, al-Ājurrūmiyya), 36 terms, 24 roots of al-Fātiḥa and al-Ikhlāṣ, practice by kind (48 kalimāt) and by state (30), English with reviewed Malay and Indonesian (Dec 2026) |
+| Learning section | learn.html: lessons 1-3 (al-Kalām p. 5; al-Iʿrāb p. 6; the signs of iʿrāb pp. 6-8, al-Ājurrūmiyya), 43 terms, 49 roots over sūras 1, 103, 109, 111 and 112, practice by kind and by state, English with reviewed Malay and Indonesian (Dec 2026) |
 | Interface | index.html is person-first: search, then one person with their thread of descent (sources on every link), brief, family and the books. tree.html keeps the whole-tree explorer (Sept 2026) |
 | Sources | 8 OpenITI texts, pinned by version URI |
 
@@ -265,8 +265,11 @@ copy in hand and marked unverifiable by script.
 and badged in the page. Adding readings to `tools/translit.py` and re-running
 `tools/retranslit.py --write` reduces the count.
 
-**The learning section is two lessons deep.** Lessons 3-5 are listed in `tools/lessons.py
-COMING`. Lesson 2 added a practice MODE (`state`: rafʿ, naṣb, khafḍ, jazm) and a second sūra;
+**The learning section is three lessons deep.** What comes next is listed in `tools/lessons.py
+COMING`. Lesson 3 added the SIGN of iʿrāb, `build_learn.sign()`, put in the page as `sg`: the
+lens and the practice say it rather than read the last vowel, because dīni ('my religion')
+is rafʿ ending in -i and sa-yaṣlā is rafʿ ending in an alif. test_wasl.py holds it to a
+hand-written answer key. Lesson 2 added a practice MODE (`state`: rafʿ, naṣb, khafḍ, jazm) and a second sūra;
 each word's state is decided once, by `build_learn.state()`, put in the page as `st`, and
 re-derived independently in test_wasl.py. Where the two books disagree - Ibn Ājurrūm calls
 the command "always in jazm", Ibn Hishām mabnī on the sukūn - the lesson shows both, each

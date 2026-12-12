@@ -500,7 +500,9 @@ for sura, ayas in L["suras"].items():
         for w_, segs in enumerate(ws, 1):
             for g_, seg in enumerate(segs, 1):
                 form, tag, feat = raw_q[int(sura)][a_][w_][g_]
-                if raw_state(tag, feat) != seg.get("st"):
+                # after yā of calling there is no state to ask (the vocative is not yet taught)
+                voc = any(t == "VOC" for _, t, _ in raw_q[int(sura)][a_][w_].values())
+                if (None if voc else raw_state(tag, feat)) != seg.get("st"):
                     bad_state.append(f"{sura}:{a_}:{w_}:{g_}")
                 back = "".join(BW_BACK.get(ord(c), "?") for c in seg["ar"])
                 if back != form:
@@ -512,6 +514,16 @@ check("every published Qurʾān word converts back to the corpus's own spelling"
 check("every practice answer agrees with the corpus's tag", not bad_kind, "; ".join(bad_kind[:4]))
 check("every lesson 2 answer agrees with the corpus's case and mood", not bad_state, "; ".join(bad_state[:4]))
 _st = lambda ref: L["suras"][ref[0]][int(ref[1]) - 1][1][int(ref[2]) - 1][-1].get("st")
+# lesson 3's signs against an answer key written from the grammar, not from the builder: each
+# is a word the lesson or its practice turns on, chosen because a last-vowel guess gets it wrong
+_seg = lambda ref: [g for g in L["suras"][ref.split(":")[0]][int(ref.split(":")[1]) - 1][1][int(ref.split(":")[2]) - 1] if g.get("st")][0]
+KEY = {"109:1:3": "waw", "109:3:3": "waw", "109:2:4": "nun", "111:1:2": "alif", "111:1:3": "ya",
+       "1:2:4": "ya", "103:3:5": "kasra", "109:6:4": "assumed", "111:3:1": "assumed",
+       "112:3:2": "sukun", "1:2:1": "damma", "103:2:2": "fatha", "111:3:2": "fatha"}
+bad_sign = [f"{r} {_seg(r).get('sg')}!={k}" for r, k in KEY.items() if _seg(r).get("sg") != k]
+check(f"the sign of iʿrāb is right on all {len(KEY)} words of the answer key", not bad_sign, "; ".join(bad_sign))
+check("every kalima with a state has a sign",
+      all(g.get("sg") for ayas in L["suras"].values() for _, ws in ayas for w in ws for g in w if g.get("st")))
 check("lam yalid is in jazm, naʿbudu in rafʿ, and huwa has no state",
       (_st("112:3:2".split(":")), _st("1:5:2".split(":")), _st("112:1:2".split(":"))) == ("jazm", "raf", None))
 # every quotation the page shows - lesson matn, example anchors, terms - in the raw page it cites

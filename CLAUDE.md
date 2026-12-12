@@ -304,6 +304,14 @@ Gotchas found building it, each of which looked right until checked:
   does not write (the "my" of yā-qawmi). And al-Ṣāffāt 37:130 writes one word in two pieces.
   `tools/quran.py` now refuses any line it cannot read instead of skipping it; skipping had
   silently dropped all 209.
+- **The sign of iʿrāb is not the last vowel.** Dīni, 'my religion' (109:6), is rafʿ and ends in
+  -i; al-ṣāliḥāti is naṣb by kasra; the -na of -ūna is not the sign. `build_learn.sign()` decides
+  it once. It first took tarmī-him's OBJECT -him for the subject of a five-verb: a person tag is
+  not enough, the pronoun's own letters (-ūna, -āni, -īna) must be there.
+- **Lisān's digital text has lost some headings**: uns, ab and w-ṣ-y run on unheaded inside the
+  entry before, and a heading search lands on the wrong entry (its 'أنس' is about al-abb).
+  Such entries are None. Ibn Fāris's ḥaqq is split mid-word by a stray heading - also None:
+  quoting half a word, or rejoining it, would both be editing the text.
 - **A reviewer's grammar claim was checked against the text and was wrong.** It said Qaṭr
   al-Nadā counts the vowelled tāʾ of anʿamta as a verb sign; Ibn Hishām in fact lists it among
   the NOUN's signs (p. 4). Verify a grammar claim in the corpus before teaching it, whoever

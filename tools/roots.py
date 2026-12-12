@@ -105,6 +105,73 @@ ROOTS = {
     "kfA": Root("كفء", "كفؤ", "كفأ",
                 "Two roots: one is two things being equal, the other is leaning and bending.",
                 "Maqayis"),
+    # al-Kafirun (109), al-'Asr (103) and al-Masad (111), for lesson 3. Lisan's digital text
+    # has lost the heading of some entries, whose text then runs on unheaded inside the entry
+    # before (its uns is inside man, its ab inside aba); w-s-y has no heading at all. Those are
+    # None: an entry that cannot be pinned by its heading is not pinned by guessing.
+    "kfr": Root("كفر", "كفر", "كفر",
+                "A sound root with one meaning: covering and concealing.", "Maqayis"),
+    "Amn": Root("أمن", "أمن", "أمن",
+                "Two related roots: trustworthiness, the opposite of betrayal, whose sense is "
+                "the heart at rest; and believing.", "Maqayis"),
+    "Ans": Root("أنس", "إنس#2", None,
+                "One root: a thing coming into view, and all that is unlike the way of the "
+                "wild.", "Maqayis"),
+    "ESr": Root("عصر", "عصر", "عصر",
+                "Three sound roots: a span of time; pressing a thing until its juice runs; and "
+                "holding fast to a thing.", "Maqayis"),
+    "Eml": Root("عمل", "عمل", "عمل",
+                "One sound root, general to every deed that is done.", "Maqayis"),
+    # Ibn Faris's haqq entry is split mid-word by a stray heading line (### | حك, from إحكام):
+    # quoting it would show half a word, and rejoining it would be editing the text
+    "Hqq": Root(None, "حق#2", "حقق",
+                "The root of ḥaqq is matching and fitting, as the pin of a door turns true in "
+                "its socket.", "Mufradat"),
+    "Sbr": Root("صبر", "صبر", "صبر",
+                "Three roots: holding back; the top of a thing; and a kind of stone.",
+                "Maqayis"),
+    "SlH": Root("صلح", "صلح", "صلح",
+                "One root, meaning the opposite of corruption.", "Maqayis"),
+    "wSy": Root("وصى", "وصى", None,
+                "A root meaning the joining of one thing to another.", "Maqayis"),
+    "xsr": Root("خسر", "خسر", "خسر",
+                "One root, meaning loss and falling short.", "Maqayis"),
+    # al-Raghib's ab entry sets its opening sentence BEFORE its heading, so the cut would begin
+    # mid-sentence ('the one who begot him...'); about_root() rejects it, rightly
+    "Abw": Root("أبو", None, None,
+                "Bringing up and feeding.", "Maqayis"),
+    "HTb": Root("حطب", "حطب", "حطب",
+                "One root: firewood; then what is likened to it.", "Maqayis"),
+    "Hbl": Root("حبل", "حبل", "حبل",
+                "One root, meaning a thing stretched out at length.", "Maqayis"),
+    "Hml": Root("حمل", "حمل#2", "حمل",
+                "One root, meaning lifting a thing up.", "Maqayis"),
+    # Lisan files both senses, burning and prayer, under one heading, and opens with prayer
+    "Sly": Root("صلى", "صلا", "صلا",
+                "Two roots: one is fire and heat like it, the other a kind of worship.",
+                "Maqayis"),
+    "gny": Root("غني", "غنى", "غنا",
+                "Two sound roots: one is sufficiency, the other a sound.", "Maqayis"),
+    "jyd": Root("جيد", None, "جيد",
+                "One root: the neck.", "Maqayis"),
+    "ksb": Root("كسب", "كسب", "كسب",
+                "A sound root: seeking, pursuing and gaining.", "Maqayis"),
+    "lhb": Root("لهب", "لهب", "لهب",
+                "A sound root: the tongue of a fire rising, and what is likened to it.",
+                "Maqayis"),
+    "mrA": Root("مرأ", "مرأ", "مرأ",
+                "One says marʾ, marʾa, imruʾ and imraʾa: a man and a woman.", "Mufradat"),
+    "msd": Root("مسد", "مسد", "مسد",
+                "A sound root: twisting a thing and winding it.", "Maqayis"),
+    "mwl": Root("مول", None, "مول",
+                "One word: a man coming to own wealth.", "Maqayis"),
+    "nwr": Root("نور", "نور", "نور",
+                "A sound root: light, flickering, and want of steadiness.", "Maqayis"),
+    "tbb": Root("تب", "تب", "تبب",
+                "One word: tabāb, which is loss.", "Maqayis"),
+    "ydy": Root("يد", "يد", "يدي",
+                "The root of the word for the hand, of a person and others; borrowed for a "
+                "favour done.", "Maqayis"),
 }
 BOOKS = ("Maqayis", "Mufradat", "Lisan")      # the order of Root's first three fields
 
@@ -114,7 +181,8 @@ OPENERS = {
     # al-Raghib's digital text sometimes sets a heading a few lines BEFORE its entry, in the
     # tail of the previous one; the entry itself then opens on a bare line holding the root
     # ('# ضل'). Both shapes are openers, and an ambiguous root is pinned to one with '#n'.
-    "Mufradat": lambda h: re.compile(r"^(?:###\s*\||#)\s*" + re.escape(h) + r"\s*$"),
+    # A heading can carry a stray Shamela milestone ('### | نور ms629'), which is noise.
+    "Mufradat": lambda h: re.compile(r"^(?:###\s*\||#)\s*" + re.escape(h) + r"\s*(?:ms\d+)?\s*$"),
     # Lisan mostly uses '### $', but some entries open as an ordinary paragraph ('# . غضب:')
     # because the digital text lost the heading mark, so the line's SHAPE is matched.
     "Lisan":    lambda h: re.compile(r"^(?:###\s*\$|#\s*\.)\s*" + re.escape(h) + r"\s*:"),

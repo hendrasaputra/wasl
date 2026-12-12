@@ -4,7 +4,8 @@
 """Malay and Indonesian for the learning section, reviewed line by line.
 
 Drafted by tools/assist.py (qwen3.5:9b), passed its checks, then reviewed for meaning. Lesson 1:
-72 of 117 Malay lines and 77 Indonesian rewritten; lesson 2: most of 24 in each. Every
+72 of 117 Malay lines and 77 Indonesian rewritten; lessons 2 and 3: most of
+24 and 47 in each. Every
 rewritten line had passed the checks. build_learn.check() re-runs the
 checks on each line and fails on a line whose English no longer exists, so a changed lesson
 cannot keep a stale translation. A string missing here is shown in English. English stays
@@ -139,8 +140,72 @@ TR = {
         "Qul, “katakanlah”: Ibn Hishām menyebut perintah itu mabnī, dibangun di atas sukun di akhirnya, bukan dalam keadaan jazm. Keduanya sepakat tentang apa yang terlihat, akhir yang tidak bergerak, dan berbeda tentang namanya.",
     "The signs of iʿrāb":
         "Tanda-tanda iʿrāb",
-    "Ḍamma, wāw, alif and nūn for rafʿ, and the rest.":
-        "Ḍamma, wāw, alif dan nūn untuk rafʿ, dan sisanya.",
+    "Read a word's state from its sign, including the signs that are letters, and the signs that cannot be heard.":
+        "Membaca keadaan sebuah kata dari tandanya, termasuk tanda yang berupa huruf dan tanda yang tidak terdengar.",
+    "Which state is each highlighted word in? Read the sign, not only the last vowel.":
+        "Dalam keadaan apa setiap kata yang disorot? Baca tandanya, bukan hanya harakat terakhir.",
+    "Rafʿ: ḍamma, and three letters":
+        "Rafʿ: ḍamma, dan tiga huruf",
+    "Rafʿ has four signs: ḍamma, wāw, alif and nūn. Ḍamma is the usual one: on a single noun, a [[jam_taksir|broken plural]], a [[jam_muannath|sound feminine plural]], and a present verb with nothing joined to its end. The three letters take its place in words built another way.":
+        "Rafʿ memiliki empat tanda: ḍamma, wāw, alif, dan nūn. Ḍamma adalah tanda yang biasa: pada isim tunggal, [[jam_taksir|jamak taksir]], [[jam_muannath|jamak muannats salim]], dan fiil sekarang yang tidak bersambung apa pun di akhirnya. Ketiga huruf itu menggantikannya pada kata yang dibentuk dengan cara lain.",
+    "Aʿbudu, “I worship”: a present verb with nothing joined to its end, so ḍamma.":
+        "Aʿbudu, “aku menyembah”: fiil sekarang yang tidak bersambung apa pun di akhirnya, jadi ḍamma.",
+    "Ḥablun, “a rope”: a single noun, with tanwīn on its ḍamma.":
+        "Ḥablun, “seutas tali”: isim tunggal, dengan tanwīn pada ḍammanya.",
+    "The wāw":
+        "Wāw",
+    "The wāw shows rafʿ in two places: the [[jam_mudhakkar|sound masculine plural]], which ends in -ūna, and the [[asma_khamsa|five nouns]], which Ibn Ājurrūm lists as abūka, akhūka, ḥamūka, fūka and dhū māl.":
+        "Wāw menunjukkan rafʿ di dua tempat: [[jam_mudhakkar|jamak mudzakkar salim]], yang berakhir dengan -ūna, dan [[asma_khamsa|isim yang lima]], yang disebutkan Ibn Ājurrūm: abūka, akhūka, ḥamūka, fūka, dan dhū māl.",
+    "Al-kāfirūna, “the disbelievers”: the wāw of -ūna is the sign. The -na after it is not.":
+        "Al-kāfirūna, “orang-orang kafir”: wāw pada -ūna adalah tandanya. -na setelahnya bukan tanda.",
+    "ʿĀbidun, “a worshipper”: one, so ḍamma.":
+        "ʿĀbidun, “seorang penyembah”: satu orang, jadi ḍamma.",
+    "ʿĀbidūna, “worshippers”: many, so the wāw. The same word, the same state, a different sign.":
+        "ʿĀbidūna, “para penyembah”: banyak, jadi wāw. Kata yang sama, keadaan yang sama, tanda yang berbeda.",
+    "The alif":
+        "Alif",
+    "The alif shows rafʿ in the [[muthanna|dual]], and only there.":
+        "Alif menunjukkan rafʿ pada [[muthanna|mutsanna]], dan hanya di situ.",
+    "Yadā, “the two hands”: a dual, its rafʿ shown by the alif.":
+        "Yadā, “kedua tangan”: mutsanna, rafʿnya ditunjukkan oleh alif.",
+    "The nūn":
+        "Nūn",
+    "The nūn shows rafʿ on a present verb with a subject pronoun joined to it: of two, of many, or of a woman spoken to. These are the [[afal_khamsa|five verbs]].":
+        "Nūn menunjukkan rafʿ pada fiil sekarang yang bersambung dengan kata ganti pelaku: untuk dua orang, banyak orang, atau seorang perempuan yang diajak bicara. Inilah [[afal_khamsa|fiil yang lima]].",
+    "Taʿbudūna, “you worship”, said to many: the -ū- is the subject, and the nūn after it is the sign of rafʿ. Aʿbudu, “I worship”, in the same āya, shows the same state by ḍamma.":
+        "Taʿbudūna, “kalian menyembah”, kepada banyak orang: -ū- adalah pelakunya, dan nūn setelahnya adalah tanda rafʿ. Aʿbudu, “aku menyembah”, dalam āya yang sama, menunjukkan keadaan yang sama dengan ḍamma.",
+    "Naṣb, and a kasra in the place of fatḥa":
+        "Naṣb, dan kasra menggantikan fatḥa",
+    "Naṣb has five signs: fatḥa; alif, for the five nouns, as in Ibn Ājurrūm's raʾaytu abāka, “I saw your father”; kasra; yāʾ, for the dual and the plural; and dropping the nūn of the five verbs. The kasra is the trap: it shows naṣb on a sound feminine plural, which never takes fatḥa.":
+        "Naṣb memiliki lima tanda: fatḥa; alif, untuk isim yang lima, seperti contoh Ibn Ājurrūm raʾaytu abāka, “aku melihat ayahmu”; kasra; yāʾ, untuk mutsanna dan jamak; dan membuang nūn fiil yang lima. Kasra adalah jebakannya: ia menunjukkan naṣb pada jamak muannats salim, yang tidak pernah menerima fatḥa.",
+    "Al-insāna, “man”: fatḥa, the usual sign.":
+        "Al-insāna, “manusia”: fatḥa, tanda yang biasa.",
+    "Al-ṣāliḥāti, “righteous deeds”: in naṣb, yet ending in -i. A sound feminine plural shows naṣb by kasra.":
+        "Al-ṣāliḥāti, “amal saleh”: dalam keadaan naṣb, namun berakhir dengan -i. Jamak muannats salim menunjukkan naṣb dengan kasra.",
+    "Khafḍ: kasra, yāʾ and fatḥa":
+        "Khafḍ: kasra, yāʾ, dan fatḥa",
+    "Khafḍ has three signs: kasra; yāʾ, for the five nouns, the dual and the plural; and fatḥa, on a [[mamnu|noun that takes no tanwīn]].":
+        "Khafḍ memiliki tiga tanda: kasra; yāʾ, untuk isim yang lima, mutsanna, dan jamak; dan fatḥa, pada [[mamnu|isim yang tidak menerima tanwīn]].",
+    "Al-ʿālamīna, “the worlds”: khafḍ by the yāʾ of -īna. In rafʿ the same plural would end in -ūna, as al-kāfirūna does.":
+        "Al-ʿālamīna, “seluruh alam”: khafḍ dengan yāʾ pada -īna. Dalam rafʿ, jamak yang sama akan berakhir dengan -ūna, seperti al-kāfirūna.",
+    "Abī, “father of”: one of the five nouns, in khafḍ by its yāʾ.":
+        "Abī, “ayah dari”: salah satu isim yang lima, dalam keadaan khafḍ dengan yāʾnya.",
+    "Jazm: sukūn, or a letter dropped":
+        "Jazm: sukūn, atau huruf yang dibuang",
+    "Jazm has two signs: sukūn, on a present verb whose last letter is sound; and dropping a letter, on one whose last letter is weak, and on the five verbs, which lose their nūn.":
+        "Jazm memiliki dua tanda: sukūn, pada fiil sekarang yang huruf akhirnya huruf sahih; dan membuang huruf, pada fiil yang huruf akhirnya huruf illat, serta pada fiil yang lima, yang kehilangan nūnnya.",
+    "Yalid: sukūn, as in lesson 2.":
+        "Yalid: sukūn, seperti di pelajaran 2.",
+    "When the sign cannot be heard":
+        "Ketika tanda tidak terdengar",
+    "Lesson 2 said the change comes “audibly or by assumption”. These sūras have both kinds side by side.":
+        "Pelajaran 2 menyebut perubahan itu terjadi “secara lafaz atau secara taqdir”. Keduanya terdapat berdampingan dalam sūra ini.",
+    "Dīnukum, “your religion”: rafʿ, heard as ḍamma.":
+        "Dīnukum, “agama kalian”: rafʿ, terdengar sebagai ḍamma.",
+    "Dīni, “my religion”, in the same āya: the same state, yet it ends in -i. The “my”, not written here, takes the ending's place, and the ḍamma is there by assumption.":
+        "Dīni, “agamaku”, dalam āya yang sama: keadaan yang sama, namun berakhir dengan -i. “-ku” yang tidak tertulis di sini menempati akhirnya, dan ḍamma itu ada secara taqdir.",
+    "Sa-yaṣlā, “he will burn”: a present verb in rafʿ, but it ends in an alif, which cannot carry a ḍamma. Its sa- is a sign of the verb from lesson 1.":
+        "Sa-yaṣlā, “dia akan terbakar”: fiil sekarang dalam keadaan rafʿ, tetapi berakhir dengan alif, yang tidak bisa menerima ḍamma. Sa-nya adalah tanda fiil dari pelajaran 1.",
     "The verb":
         "Fiil",
     "Past, present and command, and which endings each can take.":
@@ -257,6 +322,34 @@ TR = {
         "jusif",
     "A state of the present verb only, usually marked by no vowel. A verb in it is majzūm.":
         "Keadaan yang khusus bagi fiil sekarang, biasanya ditandai tanpa harakat. Fiil dalam keadaan ini disebut majzūm.",
+    "the broken plural":
+        "jamak taksir",
+    "A plural made by changing the inside of the word, as kitāb, kutub. It shows its state as a single noun does.":
+        "Jamak yang dibentuk dengan mengubah bagian dalam kata, seperti kitāb, kutub. Ia menunjukkan keadaannya seperti isim tunggal.",
+    "the sound masculine plural":
+        "jamak mudzakkar salim",
+    "A plural that keeps the singular whole and adds -ūna in rafʿ and -īna in naṣb and khafḍ: kāfir, kāfirūna.":
+        "Jamak yang mempertahankan bentuk tunggalnya utuh dan menambahkan -ūna dalam rafʿ dan -īna dalam naṣb dan khafḍ: kāfir, kāfirūna.",
+    "the sound feminine plural":
+        "jamak muannats salim",
+    "A plural in -āt: ṣāliḥa, ṣāliḥāt. It shows naṣb by kasra, never by fatḥa.":
+        "Jamak dengan -āt: ṣāliḥa, ṣāliḥāt. Ia menunjukkan naṣb dengan kasra, tidak pernah dengan fatḥa.",
+    "the dual":
+        "mutsanna",
+    "Two of a thing: -āni in rafʿ, -ayni in naṣb and khafḍ. Its nūn drops when the word is joined to the next.":
+        "Dua dari sesuatu: -āni dalam rafʿ, -ayni dalam naṣb dan khafḍ. Nūnnya gugur ketika kata itu disandarkan kepada kata setelahnya.",
+    "the five nouns":
+        "isim yang lima",
+    "abū, akhū, ḥamū, fū and dhū: they show their state by a long vowel, wāw in rafʿ, alif in naṣb, yāʾ in khafḍ.":
+        "abū, akhū, ḥamū, fū, dan dhū: keadaannya ditunjukkan oleh vokal panjang, wāw dalam rafʿ, alif dalam naṣb, yāʾ dalam khafḍ.",
+    "the five verbs":
+        "fiil yang lima",
+    "A present verb with a subject pronoun of two, of many, or of a woman spoken to joined to it. Rafʿ shows by its nūn; naṣb and jazm by dropping the nūn.":
+        "Fiil sekarang yang bersambung dengan kata ganti pelaku untuk dua orang, banyak orang, atau seorang perempuan yang diajak bicara. Rafʿnya ditunjukkan oleh nūn; naṣb dan jazmnya dengan membuang nūn.",
+    "the diptote":
+        "isim ghairu munsharif",
+    "A noun that takes no tanwīn and shows khafḍ by fatḥa. Many proper names are of this kind.":
+        "Isim yang tidak menerima tanwīn dan menunjukkan khafḍ dengan fatḥa. Banyak nama diri termasuk jenis ini.",
     "root":
         "akar",
     "A word's root: the letters that carry its core meaning, usually three. Ibn Fāris calls a root with its core sense an aṣl; modern books often say jidhr.":
@@ -419,8 +512,72 @@ TR = {
         "Qul, “katakanlah”: Ibn Hishām menamakan perintah itu mabnī, dibina atas sukun di hujungnya, bukan dalam jazm. Mereka sepakat tentang apa yang anda lihat, iaitu hujung yang tidak bergerak, dan berbeza tentang namanya.",
     "The signs of iʿrāb":
         "Tanda-tanda iʿrāb",
-    "Ḍamma, wāw, alif and nūn for rafʿ, and the rest.":
-        "Ḍamma, wāw, alif dan nūn untuk rafʿ, dan yang lain.",
+    "Read a word's state from its sign, including the signs that are letters, and the signs that cannot be heard.":
+        "Membaca keadaan sesuatu perkataan daripada tandanya, termasuk tanda yang berupa huruf dan tanda yang tidak dapat didengar.",
+    "Which state is each highlighted word in? Read the sign, not only the last vowel.":
+        "Dalam keadaan manakah setiap perkataan yang diserlahkan? Baca tandanya, bukan hanya baris terakhir.",
+    "Rafʿ: ḍamma, and three letters":
+        "Rafʿ: ḍamma, dan tiga huruf",
+    "Rafʿ has four signs: ḍamma, wāw, alif and nūn. Ḍamma is the usual one: on a single noun, a [[jam_taksir|broken plural]], a [[jam_muannath|sound feminine plural]], and a present verb with nothing joined to its end. The three letters take its place in words built another way.":
+        "Rafʿ mempunyai empat tanda: ḍamma, wāw, alif dan nūn. Ḍamma ialah tanda yang biasa: pada isim tunggal, [[jam_taksir|jamak taksir]], [[jam_muannath|jamak muannas salim]], dan fiil kini yang tiada apa-apa bersambung di hujungnya. Tiga huruf itu menggantikannya pada perkataan yang dibina dengan cara lain.",
+    "Aʿbudu, “I worship”: a present verb with nothing joined to its end, so ḍamma.":
+        "Aʿbudu, “aku menyembah”: fiil kini yang tiada apa-apa bersambung di hujungnya, jadi ḍamma.",
+    "Ḥablun, “a rope”: a single noun, with tanwīn on its ḍamma.":
+        "Ḥablun, “seutas tali”: isim tunggal, dengan tanwīn pada ḍammanya.",
+    "The wāw":
+        "Wāw",
+    "The wāw shows rafʿ in two places: the [[jam_mudhakkar|sound masculine plural]], which ends in -ūna, and the [[asma_khamsa|five nouns]], which Ibn Ājurrūm lists as abūka, akhūka, ḥamūka, fūka and dhū māl.":
+        "Wāw menunjukkan rafʿ di dua tempat: [[jam_mudhakkar|jamak muzakkar salim]], yang berakhir dengan -ūna, dan [[asma_khamsa|isim yang lima]], yang disenaraikan oleh Ibn Ājurrūm sebagai abūka, akhūka, ḥamūka, fūka dan dhū māl.",
+    "Al-kāfirūna, “the disbelievers”: the wāw of -ūna is the sign. The -na after it is not.":
+        "Al-kāfirūna, “orang-orang kafir”: wāw pada -ūna ialah tandanya. -na selepasnya bukan tanda.",
+    "ʿĀbidun, “a worshipper”: one, so ḍamma.":
+        "ʿĀbidun, “seorang penyembah”: seorang, jadi ḍamma.",
+    "ʿĀbidūna, “worshippers”: many, so the wāw. The same word, the same state, a different sign.":
+        "ʿĀbidūna, “para penyembah”: ramai, jadi wāw. Perkataan yang sama, keadaan yang sama, tanda yang berbeza.",
+    "The alif":
+        "Alif",
+    "The alif shows rafʿ in the [[muthanna|dual]], and only there.":
+        "Alif menunjukkan rafʿ pada [[muthanna|muthanna]], dan hanya di situ.",
+    "Yadā, “the two hands”: a dual, its rafʿ shown by the alif.":
+        "Yadā, “dua tangan”: muthanna, rafʿnya ditunjukkan oleh alif.",
+    "The nūn":
+        "Nūn",
+    "The nūn shows rafʿ on a present verb with a subject pronoun joined to it: of two, of many, or of a woman spoken to. These are the [[afal_khamsa|five verbs]].":
+        "Nūn menunjukkan rafʿ pada fiil kini yang bersambung dengan kata ganti pelaku: bagi dua orang, ramai orang, atau seorang perempuan yang diajak bercakap. Inilah [[afal_khamsa|fiil yang lima]].",
+    "Taʿbudūna, “you worship”, said to many: the -ū- is the subject, and the nūn after it is the sign of rafʿ. Aʿbudu, “I worship”, in the same āya, shows the same state by ḍamma.":
+        "Taʿbudūna, “kamu menyembah”, kepada ramai orang: -ū- ialah pelakunya, dan nūn selepasnya ialah tanda rafʿ. Aʿbudu, “aku menyembah”, dalam āya yang sama, menunjukkan keadaan yang sama dengan ḍamma.",
+    "Naṣb, and a kasra in the place of fatḥa":
+        "Naṣb, dan kasra menggantikan fatḥa",
+    "Naṣb has five signs: fatḥa; alif, for the five nouns, as in Ibn Ājurrūm's raʾaytu abāka, “I saw your father”; kasra; yāʾ, for the dual and the plural; and dropping the nūn of the five verbs. The kasra is the trap: it shows naṣb on a sound feminine plural, which never takes fatḥa.":
+        "Naṣb mempunyai lima tanda: fatḥa; alif, bagi isim yang lima, seperti contoh Ibn Ājurrūm raʾaytu abāka, “aku melihat bapamu”; kasra; yāʾ, bagi muthanna dan jamak; dan membuang nūn fiil yang lima. Kasra ialah perangkapnya: ia menunjukkan naṣb pada jamak muannas salim, yang tidak sekali-kali menerima fatḥa.",
+    "Al-insāna, “man”: fatḥa, the usual sign.":
+        "Al-insāna, “manusia”: fatḥa, tanda yang biasa.",
+    "Al-ṣāliḥāti, “righteous deeds”: in naṣb, yet ending in -i. A sound feminine plural shows naṣb by kasra.":
+        "Al-ṣāliḥāti, “amal soleh”: dalam naṣb, namun berakhir dengan -i. Jamak muannas salim menunjukkan naṣb dengan kasra.",
+    "Khafḍ: kasra, yāʾ and fatḥa":
+        "Khafḍ: kasra, yāʾ dan fatḥa",
+    "Khafḍ has three signs: kasra; yāʾ, for the five nouns, the dual and the plural; and fatḥa, on a [[mamnu|noun that takes no tanwīn]].":
+        "Khafḍ mempunyai tiga tanda: kasra; yāʾ, bagi isim yang lima, muthanna dan jamak; dan fatḥa, pada [[mamnu|isim yang tidak menerima tanwīn]].",
+    "Al-ʿālamīna, “the worlds”: khafḍ by the yāʾ of -īna. In rafʿ the same plural would end in -ūna, as al-kāfirūna does.":
+        "Al-ʿālamīna, “sekalian alam”: khafḍ dengan yāʾ pada -īna. Dalam rafʿ, jamak yang sama akan berakhir dengan -ūna, seperti al-kāfirūna.",
+    "Abī, “father of”: one of the five nouns, in khafḍ by its yāʾ.":
+        "Abī, “bapa kepada”: salah satu isim yang lima, dalam khafḍ dengan yāʾnya.",
+    "Jazm: sukūn, or a letter dropped":
+        "Jazm: sukūn, atau huruf yang dibuang",
+    "Jazm has two signs: sukūn, on a present verb whose last letter is sound; and dropping a letter, on one whose last letter is weak, and on the five verbs, which lose their nūn.":
+        "Jazm mempunyai dua tanda: sukūn, pada fiil kini yang huruf akhirnya huruf sahih; dan membuang huruf, pada fiil yang huruf akhirnya huruf illat, serta pada fiil yang lima, yang kehilangan nūnnya.",
+    "Yalid: sukūn, as in lesson 2.":
+        "Yalid: sukūn, seperti dalam pelajaran 2.",
+    "When the sign cannot be heard":
+        "Apabila tanda tidak dapat didengar",
+    "Lesson 2 said the change comes “audibly or by assumption”. These sūras have both kinds side by side.":
+        "Pelajaran 2 menyebut perubahan itu berlaku “secara lafaz atau secara taqdir”. Kedua-duanya terdapat bersebelahan dalam sūra ini.",
+    "Dīnukum, “your religion”: rafʿ, heard as ḍamma.":
+        "Dīnukum, “agama kamu”: rafʿ, terdengar sebagai ḍamma.",
+    "Dīni, “my religion”, in the same āya: the same state, yet it ends in -i. The “my”, not written here, takes the ending's place, and the ḍamma is there by assumption.":
+        "Dīni, “agamaku”, dalam āya yang sama: keadaan yang sama, namun berakhir dengan -i. “-ku” yang tidak ditulis di sini mengambil tempat hujungnya, dan ḍamma itu ada secara taqdir.",
+    "Sa-yaṣlā, “he will burn”: a present verb in rafʿ, but it ends in an alif, which cannot carry a ḍamma. Its sa- is a sign of the verb from lesson 1.":
+        "Sa-yaṣlā, “dia akan terbakar”: fiil kini dalam rafʿ, tetapi berakhir dengan alif, yang tidak dapat menerima ḍamma. Sa-nya ialah tanda fiil daripada pelajaran 1.",
     "The verb":
         "Fiil",
     "Past, present and command, and which endings each can take.":
@@ -537,6 +694,34 @@ TR = {
         "jusif",
     "A state of the present verb only, usually marked by no vowel. A verb in it is majzūm.":
         "Keadaan yang khusus bagi fiil kini, biasanya ditandakan dengan tiada baris. Fiil dalam keadaan ini ialah majzūm.",
+    "the broken plural":
+        "jamak taksir",
+    "A plural made by changing the inside of the word, as kitāb, kutub. It shows its state as a single noun does.":
+        "Jamak yang dibentuk dengan mengubah bahagian dalam perkataan, seperti kitāb, kutub. Ia menunjukkan keadaannya seperti isim tunggal.",
+    "the sound masculine plural":
+        "jamak muzakkar salim",
+    "A plural that keeps the singular whole and adds -ūna in rafʿ and -īna in naṣb and khafḍ: kāfir, kāfirūna.":
+        "Jamak yang mengekalkan bentuk tunggalnya utuh dan menambah -ūna dalam rafʿ dan -īna dalam naṣb dan khafḍ: kāfir, kāfirūna.",
+    "the sound feminine plural":
+        "jamak muannas salim",
+    "A plural in -āt: ṣāliḥa, ṣāliḥāt. It shows naṣb by kasra, never by fatḥa.":
+        "Jamak dengan -āt: ṣāliḥa, ṣāliḥāt. Ia menunjukkan naṣb dengan kasra, tidak sekali-kali dengan fatḥa.",
+    "the dual":
+        "muthanna",
+    "Two of a thing: -āni in rafʿ, -ayni in naṣb and khafḍ. Its nūn drops when the word is joined to the next.":
+        "Dua daripada sesuatu: -āni dalam rafʿ, -ayni dalam naṣb dan khafḍ. Nūnnya gugur apabila perkataan itu disandarkan kepada perkataan selepasnya.",
+    "the five nouns":
+        "isim yang lima",
+    "abū, akhū, ḥamū, fū and dhū: they show their state by a long vowel, wāw in rafʿ, alif in naṣb, yāʾ in khafḍ.":
+        "abū, akhū, ḥamū, fū dan dhū: keadaannya ditunjukkan oleh vokal panjang, wāw dalam rafʿ, alif dalam naṣb, yāʾ dalam khafḍ.",
+    "the five verbs":
+        "fiil yang lima",
+    "A present verb with a subject pronoun of two, of many, or of a woman spoken to joined to it. Rafʿ shows by its nūn; naṣb and jazm by dropping the nūn.":
+        "Fiil kini yang bersambung dengan kata ganti pelaku bagi dua orang, ramai orang, atau seorang perempuan yang diajak bercakap. Rafʿnya ditunjukkan oleh nūn; naṣb dan jazmnya dengan membuang nūn.",
+    "the diptote":
+        "isim ghairu munsarif",
+    "A noun that takes no tanwīn and shows khafḍ by fatḥa. Many proper names are of this kind.":
+        "Isim yang tidak menerima tanwīn dan menunjukkan khafḍ dengan fatḥa. Banyak nama khas tergolong dalam jenis ini.",
     "root":
         "akar",
     "A word's root: the letters that carry its core meaning, usually three. Ibn Fāris calls a root with its core sense an aṣl; modern books often say jidhr.":

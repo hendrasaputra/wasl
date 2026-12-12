@@ -180,7 +180,8 @@ UI = {
 
 # The name each sūra is shown by. The corpus carries numbers only; a lesson that draws on a
 # new sūra must name it here, and check() fails until it does.
-SURA_NAMES = {1: "al-Fātiḥa", 112: "al-Ikhlāṣ"}
+SURA_NAMES = {1: "al-Fātiḥa", 103: "al-ʿAṣr", 109: "al-Kāfirūn", 111: "al-Masad",
+              112: "al-Ikhlāṣ"}
 
 
 # ------------------------------------------------------------------------------------ data
@@ -193,15 +194,16 @@ def suras_used():
     return sorted(used)
 
 
-def seg_data(seg):
+def seg_data(seg, word):
     """One kalima as the page needs it: no more of the corpus's fields than it shows."""
     keep = [f for f in seg["feat"][1:] if not f.startswith(("POS:", "LEM:", "ROOT:"))]
     d = {"ar": seg["ar"], "t": seg["tag"], "k": seg["kind"], "p": seg["part"], "f": keep}
     for k in ("root", "lemma", "case", "unwritten"):
         if seg.get(k):
             d[k] = seg[k]
-    if state(seg):
-        d["st"] = state(seg)    # the practice's answer, decided here once, not again in JS
+    if state(seg, word):
+        d["st"] = state(seg, word)    # the practice's answer, decided here once, not in JS
+        d["sg"] = sign(word, word.index(seg))
     return d
 
 
@@ -265,7 +267,7 @@ def build_data():
         L["passage"] = passage(L["book"], vol, p1, p2)
         les.append(L)
     return {
-        "suras": {n: [[a, [[seg_data(s) for s in w] for w in ws]] for a, ws in quran.sura(n)]
+        "suras": {n: [[a, [[seg_data(s, w) for s in w] for w in ws]] for a, ws in quran.sura(n)]
                   for n in suras_used()},
         "counts": {n: counts(n) for n in suras_used()},
         "lessons": les,
@@ -343,24 +345,71 @@ def shows(kind, word, segs, prev, ref):
         "ind": stem["kind"] == "fil" and "IMPF" in stem["feat"] and state(stem) == "raf",
         "jus": stem["kind"] == "fil" and state(stem) == "jazm",
         "mabni": stem["tag"] in MABNI,
+        **{"sign_" + k: sign(word, word.index(stem)) == k
+           for k in ("damma", "fatha", "kasra", "sukun", "waw", "alif", "ya", "nun", "hadhf",
+                     "assumed")},
     }[kind]
 
 
 MABNI = {"PRON", "REL", "DEM"}      # their endings never change
 
 
-def state(seg):
+def state(seg, word=()):
     """Which of the four states a kalima is in, or None if its ending cannot change: a noun by
     its case, a present verb by its mood (none marked is rafʿ: it 'stays in rafʿ until a
     particle of naṣb or jazm comes before it'). Particles, mabnī nouns, the past verb and the
-    command have no iʿrāb. The practice of lesson 2 is scored against this."""
-    if seg["tag"] in MABNI:
+    command have no iʿrāb. A word after yā of calling is left out too: the corpus calls
+    ayyuhā rafʿ, the grammarians mabnī, and the vocative is not yet taught. The practice of
+    lessons 2 and 3 is scored against this."""
+    if seg["tag"] in MABNI or any(x["tag"] == "VOC" for x in word):
         return None
     if seg["kind"] == "ism":
         return {"NOM": "raf", "ACC": "nasb", "GEN": "khafd"}.get(seg.get("case"))
     if seg["kind"] == "fil" and "IMPF" in seg["feat"]:
         return {"MOOD:SUBJ": "nasb", "MOOD:JUS": "jazm"}.get(seg.get("mood"), "raf")
     return None
+
+
+# ------------------------------------------------------------------------------- the sign
+# The sign that SHOWS the state (al-Ajurrumiyya pp. 6-8): a vowel, a letter, a dropped letter,
+# or nothing to be heard. Decided here once, from the corpus's form and analysis, and put in
+# the page as `sg`; the lens and the practice say it, never guess it from the last vowel -
+# dini, 'my religion', is rafʿ and visibly ends in -i.
+END_MARKS = re.compile(r"[\^#:@\"\[\];,.!\-+%\]`]+$")       # Uthmani marks after the last letter
+FIVE_NOUNS = {">ab", ">ax", "Ham", "fuw", "*uw"}
+FIVE_VERB_SUBJECTS = {"PRON:2MP", "PRON:3MP", "PRON:2D", "PRON:3MD", "PRON:3FD", "PRON:2FS"}
+VOWEL_SIGN = {"u": "damma", "N": "damma", "a": "fatha", "F": "fatha", "i": "kasra", "K": "kasra"}
+
+
+def sign(word, i):
+    """The sign of iʿrāb of kalima i of a word, or None if it has no state."""
+    s = word[i]
+    st = state(s, word)
+    if not st:
+        return None
+    bw, f, lem = END_MARKS.sub("", s["bw"]), s["feat"], s.get("lemma_id", "").rstrip("N")
+    nxt = word[i + 1] if i + 1 < len(word) else None
+    if s["kind"] == "fil":
+        # the subject's own letters (-ūna, -āni, -īna, or -ū, -ā, -ī when the nūn has gone): a
+        # person alone is not enough, since tarmī-him, "pelting them", carries an OBJECT -him
+        if (nxt and nxt["tag"] == "PRON" and FIVE_VERB_SUBJECTS & set(nxt["feat"])
+                and re.fullmatch(r"(w|uw|A|y|iy)(na|ni)?[A`]?", END_MARKS.sub("", nxt["bw"]))):
+            return "nun" if st == "raf" else "hadhf"           # the five verbs: nūn, or no nūn
+        if st == "jazm":
+            return "hadhf" if bw[-1] in "aiuAwyY" else "sukun"  # lam tara: its alif has gone
+        return VOWEL_SIGN.get(bw[-1]) if bw[-1] == {"raf": "u", "nasb": "a"}[st] else "assumed"
+    if {"MD", "FD", "D"} & set(f):                                       # the dual
+        return "alif" if st == "raf" else "ya"
+    if "MP" in f and (re.search(r"(uw|iy)na$", bw) or lem.endswith(("uwn", "iyn"))):
+        return "waw" if st == "raf" else "ya"                            # the sound masc. plural
+    if lem in FIVE_NOUNS and re.search(r"(uw|aA|iY|iy)$", bw):
+        return {"raf": "waw", "nasb": "alif", "khafd": "ya"}[st]         # abū, abā, abī
+    if "FP" in f and re.search(r"[A`]t[uiaNKF]$", bw):
+        return "damma" if st == "raf" else "kasra"                       # -ātu, -āti, -āti
+    last = "F" if bw.endswith("FA") else bw[-1]                          # naran: tanwin, then alif
+    if last in {"raf": "uN", "nasb": "aF", "khafd": "iK"}[st]:
+        return VOWEL_SIGN[last]
+    return "fatha" if st == "khafd" and last == "a" else "assumed"      # a diptote; or unheard
 
 
 WEAK = set("اويىءأإآؤئ")

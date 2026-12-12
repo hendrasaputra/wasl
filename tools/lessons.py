@@ -48,6 +48,17 @@ SHOWS = {
     "ind":    "is a present verb in rafʿ",
     "jus":    "is a verb in jazm",
     "mabni":  "is mabnī: a pronoun, relative or demonstrative, whose ending never changes",
+    # the sign that shows the state (lesson 3), as build_learn.sign() reads it from the corpus
+    "sign_damma": "shows its state by ḍamma",
+    "sign_fatha": "shows its state by fatḥa",
+    "sign_kasra": "shows its state by kasra",
+    "sign_sukun": "shows its state by sukūn",
+    "sign_waw":   "shows its state by a wāw",
+    "sign_alif":  "shows its state by an alif",
+    "sign_ya":    "shows its state by a yāʾ",
+    "sign_nun":   "shows its state by a nūn",
+    "sign_hadhf": "shows its state by a dropped letter",
+    "sign_assumed": "has a state whose sign cannot be heard",
 }
 
 # -------------------------------------------------------------------------------- lessons
@@ -264,10 +275,130 @@ LESSONS = [
                      "ask": "Which state is each highlighted word in? Words whose ending cannot "
                             "change are left out."},
     },
+    {
+        "n": 3,
+        "slug": "alamat",
+        "title_ar": "عَلَامَاتُ الإِعْرَابِ",
+        "title_en": "The signs of iʿrāb",
+        "book": "Ajrumiyya",
+        "pages": (1, 6, 8),
+        "goal": "Read a word's state from its sign, including the signs that are letters, and "
+                "the signs that cannot be heard.",
+        "steps": [
+            {
+                "title": "Rafʿ: ḍamma, and three letters",
+                "matn": ("Ajrumiyya", "للرفع أربع علامات: الضمة، والواو، والألف، والنون"),
+                "en": "Rafʿ has four signs: ḍamma, wāw, alif and nūn. Ḍamma is the usual one: on "
+                      "a single noun, a [[jam_taksir|broken plural]], a [[jam_muannath|sound "
+                      "feminine plural]], and a present verb with nothing joined to its end. The "
+                      "three letters take its place in words built another way.",
+                "examples": [
+                    ("109:2:2", "sign_damma",
+                     "Aʿbudu, “I worship”: a present verb with nothing joined to its end, so "
+                     "ḍamma.",
+                     ("Ajrumiyya", "فأما الضمة فتكون علامة للرفع في أربعة مواضع في الاسم المفرد، وجمع التكسير")),
+                    ("111:5:3", "sign_damma", "Ḥablun, “a rope”: a single noun, with tanwīn on "
+                                              "its ḍamma."),
+                ],
+            },
+            {
+                "title": "The wāw",
+                "matn": ("Ajrumiyya", "وأما الواو فتكون علامة للرفع في موضعين: في جمع المذكر السالم"),
+                "en": "The wāw shows rafʿ in two places: the [[jam_mudhakkar|sound masculine "
+                      "plural]], which ends in -ūna, and the [[asma_khamsa|five nouns]], which Ibn "
+                      "Ājurrūm lists as abūka, akhūka, ḥamūka, fūka and dhū māl.",
+                "examples": [
+                    ("109:1:3", "sign_waw", "Al-kāfirūna, “the disbelievers”: the wāw of -ūna is "
+                                            "the sign. The -na after it is not."),
+                    ("109:4:3", "sign_damma", "ʿĀbidun, “a worshipper”: one, so ḍamma."),
+                    ("109:3:3", "sign_waw", "ʿĀbidūna, “worshippers”: many, so the wāw. The same "
+                                            "word, the same state, a different sign."),
+                ],
+            },
+            {
+                "title": "The alif",
+                "matn": ("Ajrumiyya", "وأما الألف فتكون علامة للرفع في تثنية الأسماء خاصة"),
+                "en": "The alif shows rafʿ in the [[muthanna|dual]], and only there.",
+                "examples": [
+                    ("111:1:2", "sign_alif", "Yadā, “the two hands”: a dual, its rafʿ shown by "
+                                             "the alif."),
+                ],
+            },
+            {
+                "title": "The nūn",
+                "matn": ("Ajrumiyya", "وأما النون فتكون علامة للرفع في الفعل المضارع, إذا اتصل به ضمير تثنية، أو ضمير جمع، أو ضمير المؤنثة المخاطبة"),
+                "en": "The nūn shows rafʿ on a present verb with a subject pronoun joined to it: "
+                      "of two, of many, or of a woman spoken to. These are the [[afal_khamsa|five "
+                      "verbs]].",
+                "examples": [
+                    ("109:2:4", "sign_nun", "Taʿbudūna, “you worship”, said to many: the -ū- is "
+                                            "the subject, and the nūn after it is the sign of "
+                                            "rafʿ. Aʿbudu, “I worship”, in the same āya, shows "
+                                            "the same state by ḍamma."),
+                ],
+            },
+            {
+                "title": "Naṣb, and a kasra in the place of fatḥa",
+                "matn": ("Ajrumiyya", "وللنصب خمس علامات: الفتحة, والألف، والكسرة، والياء، وحذف النون"),
+                "en": "Naṣb has five signs: fatḥa; alif, for the five nouns, as in Ibn Ājurrūm's "
+                      "raʾaytu abāka, “I saw your father”; kasra; yāʾ, for the dual and the "
+                      "plural; and dropping the nūn of the five verbs. The kasra is the trap: it "
+                      "shows naṣb on a sound feminine plural, which never takes fatḥa.",
+                "examples": [
+                    ("103:2:2", "sign_fatha", "Al-insāna, “man”: fatḥa, the usual sign."),
+                    ("103:3:5", "sign_kasra",
+                     "Al-ṣāliḥāti, “righteous deeds”: in naṣb, yet ending in -i. A sound "
+                     "feminine plural shows naṣb by kasra.",
+                     ("Ajrumiyya", "وأما الكسرة: فتكون علامة للنصب في جمع المؤنث السالم")),
+                ],
+            },
+            {
+                "title": "Khafḍ: kasra, yāʾ and fatḥa",
+                "matn": ("Ajrumiyya", "وأما الياء: فتكون علامة للخفض في ثلاثة مواضع: في الأسماء الخمسة، وفي التثنية, والجمع"),
+                "en": "Khafḍ has three signs: kasra; yāʾ, for the five nouns, the dual and the "
+                      "plural; and fatḥa, on a [[mamnu|noun that takes no tanwīn]].",
+                "examples": [
+                    ("1:2:4", "sign_ya", "Al-ʿālamīna, “the worlds”: khafḍ by the yāʾ of -īna. "
+                                         "In rafʿ the same plural would end in -ūna, as "
+                                         "al-kāfirūna does."),
+                    ("111:1:3", "sign_ya", "Abī, “father of”: one of the five nouns, in khafḍ by "
+                                           "its yāʾ."),
+                ],
+            },
+            {
+                "title": "Jazm: sukūn, or a letter dropped",
+                "matn": ("Ajrumiyya", "وللجزم علامتان: السكون, والحذف"),
+                "en": "Jazm has two signs: sukūn, on a present verb whose last letter is sound; "
+                      "and dropping a letter, on one whose last letter is weak, and on the five "
+                      "verbs, which lose their nūn.",
+                "examples": [
+                    ("112:3:2", "sign_sukun", "Yalid: sukūn, as in lesson 2."),
+                ],
+            },
+            {
+                "title": "When the sign cannot be heard",
+                "matn": ("Ajrumiyya", "الإعراب هو تغيير أواخر الكلم، لاختلاف العوامل الداخلة عليها لفظا أو تقديرا"),
+                "en": "Lesson 2 said the change comes “audibly or by assumption”. These sūras "
+                      "have both kinds side by side.",
+                "examples": [
+                    ("109:6:2", "sign_damma", "Dīnukum, “your religion”: rafʿ, heard as ḍamma."),
+                    ("109:6:4", "sign_assumed",
+                     "Dīni, “my religion”, in the same āya: the same state, yet it ends in -i. "
+                     "The “my”, not written here, takes the ending's place, and the ḍamma is "
+                     "there by assumption."),
+                    ("111:3:1", "sign_assumed",
+                     "Sa-yaṣlā, “he will burn”: a present verb in rafʿ, but it ends in an alif, "
+                     "which cannot carry a ḍamma. Its sa- is a sign of the verb from lesson 1."),
+                ],
+            },
+        ],
+        "practice": {"suras": [109, 103, 111], "mode": "state",
+                     "ask": "Which state is each highlighted word in? Read the sign, not only the "
+                            "last vowel."},
+    },
 ]
 
 COMING = [
-    ("The signs of iʿrāb", "Ḍamma, wāw, alif and nūn for rafʿ, and the rest."),
     ("The verb", "Past, present and command, and which endings each can take."),
     ("Roots and patterns", "The root, the pattern, and how to find a word in the dictionary."),
 ]
@@ -371,6 +502,41 @@ TERMS = {
                 "A state of the present verb only, usually marked by no vowel. A verb in it is "
                 "majzūm.",
                 ("Ajrumiyya", "وأقسامه أربعة: رفع، ونصب، وخفض، وجزم")),
+    # kinds of word, by how they show their state (lesson 3)
+    "jam_taksir": Term("How words show their state", "جَمْع التَّكْسِير", "jamʿ al-taksīr",
+                   "the broken plural",
+                   "A plural made by changing the inside of the word, as kitāb, kutub. It shows "
+                   "its state as a single noun does.",
+                   ("Ajrumiyya", "فأما الضمة فتكون علامة للرفع في أربعة مواضع في الاسم المفرد، وجمع التكسير")),
+    "jam_mudhakkar": Term("How words show their state", "جَمْع المُذَكَّر السَّالِم",
+                      "jamʿ al-mudhakkar al-sālim", "the sound masculine plural",
+                      "A plural that keeps the singular whole and adds -ūna in rafʿ and -īna in "
+                      "naṣb and khafḍ: kāfir, kāfirūna.",
+                      ("Ajrumiyya", "وأما الواو فتكون علامة للرفع في موضعين: في جمع المذكر السالم")),
+    "jam_muannath": Term("How words show their state", "جَمْع المُؤَنَّث السَّالِم",
+                     "jamʿ al-muʾannath al-sālim", "the sound feminine plural",
+                     "A plural in -āt: ṣāliḥa, ṣāliḥāt. It shows naṣb by kasra, never by "
+                     "fatḥa.",
+                     ("Ajrumiyya", "وأما الكسرة: فتكون علامة للنصب في جمع المؤنث السالم")),
+    "muthanna": Term("How words show their state", "المُثَنَّى", "al-muthannā", "the dual",
+                 "Two of a thing: -āni in rafʿ, -ayni in naṣb and khafḍ. Its nūn drops when "
+                 "the word is joined to the next.",
+                 ("Ajrumiyya", "وأما الألف فتكون علامة للرفع في تثنية الأسماء خاصة")),
+    "asma_khamsa": Term("How words show their state", "الأَسْمَاء الخَمْسَة", "al-asmāʾ al-khamsa",
+                    "the five nouns",
+                    "abū, akhū, ḥamū, fū and dhū: they show their state by a long vowel, wāw in "
+                    "rafʿ, alif in naṣb, yāʾ in khafḍ.",
+                    ("Ajrumiyya", "وفي الأسماء الخمسة، وهي: أبوك وأخوك وحموك وفوك وذو مال")),
+    "afal_khamsa": Term("How words show their state", "الأَفْعَال الخَمْسَة", "al-afʿāl al-khamsa",
+                    "the five verbs",
+                    "A present verb with a subject pronoun of two, of many, or of a woman spoken "
+                    "to joined to it. Rafʿ shows by its nūn; naṣb and jazm by dropping the nūn.",
+                    ("Ajrumiyya", "وأما حذف النون فيكون علامة للنصب في الأفعال الخمسة التي رفعها بثبات النون")),
+    "mamnu":   Term("How words show their state", "الاسْم الَّذِي لَا يَنْصَرِف",
+                "al-ism alladhī lā yanṣarif", "the diptote",
+                "A noun that takes no tanwīn and shows khafḍ by fatḥa. Many proper names are "
+                "of this kind.",
+                ("Ajrumiyya", "وأما الفتحة: فتكون علامة للخفض في الاسم الذي لا ينصرف")),
     # parts of a word
     "asl":     Term("Roots and patterns", "الأَصْل", "aṣl", "root",
                 "A word's root: the letters that carry its core meaning, usually three. Ibn "
