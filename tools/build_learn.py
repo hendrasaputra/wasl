@@ -207,7 +207,8 @@ UI = {
 # The name each sūra is shown by. The corpus carries numbers only; a lesson that draws on a
 # new sūra must name it here, and check() fails until it does.
 SURA_NAMES = {1: "al-Fātiḥa", 2: "al-Baqara", 7: "al-Aʿrāf", 10: "Yūnus", 17: "al-Isrāʾ",
-              23: "al-Muʾminūn", 49: "al-Ḥujurāt", 88: "al-Ghāshiya",
+              23: "al-Muʾminūn", 49: "al-Ḥujurāt", 88: "al-Ghāshiya", 3: "Āl ʿImrān",
+              12: "Yūsuf", 80: "ʿAbasa",
               24: "al-Nūr", 31: "Luqmān", 55: "al-Raḥmān", 71: "Nūḥ", 96: "al-ʿAlaq",
               103: "al-ʿAṣr", 105: "al-Fīl", 109: "al-Kāfirūn", 111: "al-Masad", 112: "al-Ikhlāṣ"}
 

@@ -807,6 +807,82 @@ LESSONS = [
                                                  "55:58", "55:68", "88:4", "88:10"],
                      "mode": "compound",
                      "ask": "How is each highlighted word joined to the word before it?"},
+    },    {
+        "n": 8,
+        "slug": "atf",
+        "title_ar": "العَطْفُ",
+        "title_en": "Joining words: ʿaṭf",
+        "book": "Ajrumiyya",
+        "pages": (1, 15, 15),
+        "goal": "Find the word a joined word follows, and give it the same state.",
+        "steps": [
+            {
+                "title": "Ten particles that join",
+                "matn": ("Ajrumiyya", "وحروف العطف عشرة، وهي: الواو، والفاء، وثم، وأو، وأم"),
+                "en": "[[atf|ʿAṭf]] joins a word to the one before it with a particle. Ibn "
+                      "Ājurrūm counts ten: wa-, fa-, thumma, aw, am, immā, bal, lā, lākin, and "
+                      "ḥattā in some places. The word before the particle is the [[matuf_alayh|one "
+                      "joined to]]; the word after it is the [[matuf|joined]] word.",
+                "examples": [
+                    ("55:5:2", "atf", "Al-shamsu wa-l-qamaru, “the sun and the moon”: al-qamaru "
+                                      "is joined to al-shamsu by wa-."),
+                ],
+            },
+            {
+                "title": "The joined word takes the same state",
+                "matn": ("Ajrumiyya", "فإن عطفت بها على مرفوع رفعت، أو على منصوب نصبت، أو على مخفوض خفضت"),
+                "en": "Ibn Ājurrūm's rule is short: join to a word in rafʿ and you put rafʿ; to a "
+                      "word in naṣb, naṣb; to a word in khafḍ, khafḍ. So once you know the state "
+                      "of the first word, you know the state of everything joined to it.",
+                "examples": [
+                    ("55:68:3", "nom", "Fākihatun wa-nakhlun wa-rummānun, “fruit, and palms, and "
+                                       "pomegranates”: rafʿ, all three."),
+                    ("3:48:3", "acc", "Al-kitāba wa-l-ḥikmata, “the Book and the wisdom”: naṣb, "
+                                      "after the naṣb of al-kitāba."),
+                    ("55:27:6", "gen", "Dhū l-jalāli wa-l-ikrāmi, “of majesty and honour”: "
+                                       "khafḍ, after the khafḍ of al-jalāli."),
+                ],
+            },
+            {
+                "title": "Verbs join too",
+                "matn": ("Ajrumiyya", "أو على مجزوم جزمت، تقول: \"قام زيد وعمرو، ورأيت زيدا وعمرا"),
+                "en": "The rule ends with jazm, which only a verb has: join to a verb in jazm and "
+                      "you put jazm. Ibn Ājurrūm's example is zaydun lam yaqum wa-lam yaqʿud, "
+                      "“Zayd did not stand and did not sit”.",
+                "examples": [
+                    ("12:12:4", "jus", "Yartaʿ, “that he may enjoy himself”: in jazm, as the "
+                                       "answer to a command."),
+                    ("12:12:5", "jus", "Wa-yalʿab, “and play”: joined to yartaʿ, so in jazm "
+                                       "too."),
+                ],
+            },
+            {
+                "title": "Wa-, fa- and thumma",
+                "matn": ("QatrNada", "وعطف النسق بالواو، وهي لمطلق الجمع، والفاء للترتيب والتعقيب، وثم"),
+                "en": "Ibn Hishām gives each particle its meaning. Wa- simply puts things together, "
+                      "in no particular order. Fa- puts them in order, one straight after the "
+                      "other. Thumma puts them in order with time between.",
+                "examples": [
+                    ("80:21:1", "harf", "Thumma amātahu, “then He made him die”: after a life, "
+                                        "so thumma."),
+                    ("80:21:3:1", "harf", "Fa-aqbarahu, “and at once put him in a grave”: "
+                                          "straight after, so fa-."),
+                ],
+            },
+            {
+                "title": "Aw: one of the two",
+                "matn": ("QatrNada", "وأو لأحد الشيئين أو الأشياء"),
+                "en": "Aw, “or”, is for one of two things or more. After a request it offers a "
+                      "choice; after a statement it shows doubt. The word after it still takes "
+                      "the state of the word before.",
+                "examples": [],
+            },
+        ],
+        "practice": {"suras": [112], "ayas": ["55:5", "55:6", "55:11", "55:22", "55:27", "55:33", "55:41",
+                                              "55:58", "55:68", "55:78", "3:48"],
+                     "mode": "state", "only": "atf",
+                     "ask": "Which state is each highlighted joined word in? Look at the word it "
+                            "is joined to."},
     },
 ]
 
@@ -827,7 +903,7 @@ CURRICULUM = [
     Topic("Number", "المفرد والمثنى والجمع", ("Ajrumiyya", "والذي يعرب بالحروف أربعة أنواع: التثنية، وجمع المذكر السالم"), [("103:2:2", "single"), ("111:1:2", "dual"), ("109:1:3", "plural")], (5,)),
     Topic("Kind", "النكرة والمعرفة", ("Ajrumiyya", "والنكرة: كل اسم شائع في جنسه لا يختص به واحد دون آخر"), [("112:1:4", "indef"), ("112:2:2", "def")], (6,)),
     Topic("Introduction to Compounds", "المركبات", ("QatrNada", "والكلام: لفظ مفيد. وأقل ائتلافه من اسمين"), [("112:2", "nominal")], (7,)),
-    Topic("Conjunctival Compound", "المركب العطفي", ("Ajrumiyya", "فإن عطفت بها على مرفوع رفعت"), [("55:5:2", "atf")], ()),
+    Topic("Conjunctival Compound", "المركب العطفي", ("Ajrumiyya", "فإن عطفت بها على مرفوع رفعت"), [("55:5:2", "atf")], (8,)),
     Topic("Adjectival Compound", "المركب التوصيفي", ("Ajrumiyya", "النعت: تابع للمنعوت في رفعه، ونصبه، وخفضه، وتعريفه، وتنكيره"), [("1:6:3", "naat")], ()),
     Topic("Nominal Sentence", "الجملة الاسمية", ("Ajrumiyya", "المبتدأ: هو الاسم المرفوع العاري عن العوامل اللفظية"), [("112:2", "nominal"), ("1:2:1", "nom")], ()),
     Topic("Detached Nominal Pronouns", "الضمائر المنفصلة المرفوعة", ("Ajrumiyya", "أنا، ونحن، وأنت، وأنت، وأنتما، وأنتم، وأنتن، وهو، وهي، وهما، وهم، وهن"), [("109:4:2", "pron_free"), ("109:3:2", "pron_free")], ()),
@@ -1026,6 +1102,14 @@ TERMS = {
                 "A word joined to the one before it by a particle such as wa-, taking the same "
                 "state: al-shamsu wa-l-qamaru.",
                 ("Ajrumiyya", "وحروف العطف عشرة، وهي: الواو، والفاء، وثم، وأو، وأم")),
+    "matuf":   Term("Compounds", "المَعْطُوف", "al-maʿṭūf", "the joined word",
+                "The word after the particle of ʿaṭf: al-qamaru in al-shamsu wa-l-qamaru. It "
+                "takes the state of the word it is joined to.",
+                ("Ajrumiyya", "فإن عطفت بها على مرفوع رفعت، أو على منصوب نصبت، أو على مخفوض خفضت")),
+    "matuf_alayh": Term("Compounds", "المَعْطُوف عَلَيْه", "al-maʿṭūf ʿalayhi",
+                "the word joined to",
+                "The word before the particle of ʿaṭf, whose state the joined word takes: "
+                "al-shamsu in al-shamsu wa-l-qamaru.", None),
     # definite and indefinite (lesson 6)
     "nakira":  Term("Definite and indefinite", "النَّكِرَة", "al-nakira", "the indefinite",
                 "A noun that fits any one of its kind and singles out none: rajul, “a man”. It "

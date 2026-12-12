@@ -219,6 +219,9 @@ LEXICON = [
     (r"\bbare\b", {"id": ("tanpa",), "ms": ("tanpa",)}, [("berbaris", r"vowel")]),
     (r"\badjectiv", {"id": ("naʿt", "sifat", "taushifi"), "ms": ("naʿt", "sifat", "tausifi")},
      [("adjektival", r"$^"), ("adjectival", r"$^")]),
+    # Codex (lesson 8): the joined word made "kata sambung" (a conjunction) or "kata majmuk"
+    (r"\bjoined word", {"id": ("dihubungkan", "disambungkan"), "ms": ("disambungkan",)},
+     [("kata sambung", r"$^"), ("kata majmuk", r"$^"), ("kata gabung", r"$^")]),
     (r"Day of (Judgement|Judgment|Recompense)", {"id": ("Hari Pembalasan",), "ms": ("Hari Pembalasan",)}, []),
 ]
 

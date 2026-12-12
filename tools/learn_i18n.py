@@ -860,6 +860,56 @@ TR = {
         "penggabungan",
     "A word joined to the one before it by a particle such as wa-, taking the same state: al-shamsu wa-l-qamaru.":
         "Kata yang dihubungkan dengan kata sebelumnya oleh huruf seperti wa-, dengan keadaan yang sama: al-shamsu wa-l-qamaru.",
+    "Joining words: ʿaṭf":
+        "Penggabungan kata: ʿaṭf",
+    "Find the word a joined word follows, and give it the same state.":
+        "Temukan kata yang diikuti oleh kata yang dihubungkan, lalu berikan keadaan yang sama kepadanya.",
+    "Which state is each highlighted joined word in? Look at the word it is joined to.":
+        "Apa keadaan setiap kata yang dihubungkan yang disorot? Perhatikan kata tempat ia dihubungkan.",
+    "Ten particles that join":
+        "Sepuluh huruf yang menghubungkan",
+    "[[atf|ʿAṭf]] joins a word to the one before it with a particle. Ibn Ājurrūm counts ten: wa-, fa-, thumma, aw, am, immā, bal, lā, lākin, and ḥattā in some places. The word before the particle is the [[matuf_alayh|one joined to]]; the word after it is the [[matuf|joined]] word.":
+        "[[atf|ʿAṭf]] menghubungkan sebuah kata dengan kata sebelumnya melalui huruf. Ibn Ājurrūm menghitung sepuluh: wa-, fa-, thumma, aw, am, immā, bal, lā, lākin, dan ḥattā di beberapa tempat. Kata sebelum huruf itu adalah [[matuf_alayh|kata tempat ia dihubungkan]]; kata sesudahnya adalah kata [[matuf|yang dihubungkan]].",
+    "Al-shamsu wa-l-qamaru, “the sun and the moon”: al-qamaru is joined to al-shamsu by wa-.":
+        "Al-shamsu wa-l-qamaru, “matahari dan bulan”: al-qamaru dihubungkan dengan al-shamsu oleh wa-.",
+    "The joined word takes the same state":
+        "Kata yang dihubungkan mengambil keadaan yang sama",
+    "Ibn Ājurrūm's rule is short: join to a word in rafʿ and you put rafʿ; to a word in naṣb, naṣb; to a word in khafḍ, khafḍ. So once you know the state of the first word, you know the state of everything joined to it.":
+        "Kaidah Ibn Ājurrūm singkat: jika disambungkan dengan kata dalam keadaan rafʿ, maka kata itu berstatus rafʿ; dengan kata dalam keadaan naṣb, berstatus naṣb; dengan kata dalam keadaan khafḍ, berstatus khafḍ. Jadi, setelah mengetahui keadaan kata pertama, kamu mengetahui keadaan semua yang disambungkan kepadanya.",
+    "Fākihatun wa-nakhlun wa-rummānun, “fruit, and palms, and pomegranates”: rafʿ, all three.":
+        "Fākihatun wa-nakhlun wa-rummānun, “buah, pohon kurma, dan buah delima”: rafʿ, ketiganya.",
+    "Al-kitāba wa-l-ḥikmata, “the Book and the wisdom”: naṣb, after the naṣb of al-kitāba.":
+        "Al-kitāba wa-l-ḥikmata, “Kitab dan hikmah”: naṣb, setelah naṣb al-kitāba.",
+    "Dhū l-jalāli wa-l-ikrāmi, “of majesty and honour”: khafḍ, after the khafḍ of al-jalāli.":
+        "Dhū l-jalāli wa-l-ikrāmi, “yang memiliki keagungan dan kemuliaan”: dalam keadaan khafḍ, mengikuti khafḍ pada al-jalāli.",
+    "Verbs join too":
+        "Fiil juga bergabung",
+    "The rule ends with jazm, which only a verb has: join to a verb in jazm and you put jazm. Ibn Ājurrūm's example is zaydun lam yaqum wa-lam yaqʿud, “Zayd did not stand and did not sit”.":
+        "Kaidahnya berakhir dengan jazm, yang hanya dimiliki fiil: hubungkan dengan fiil dalam keadaan jazm, maka fiil itu menjadi jazm. Contoh dari Ibn Ājurrūm adalah zaydun lam yaqum wa-lam yaqʿud, “Zayd tidak berdiri dan tidak duduk”.",
+    "Yartaʿ, “that he may enjoy himself”: in jazm, as the answer to a command.":
+        "Yartaʿ, “agar ia dapat bersenang-senang”: dalam jazm, sebagai jawaban atas perintah.",
+    "Wa-yalʿab, “and play”: joined to yartaʿ, so in jazm too.":
+        "Wa-yalʿab, “dan bermain”: dihubungkan dengan yartaʿ, sehingga juga dalam keadaan jazm.",
+    "Wa-, fa- and thumma":
+        "Wa-, fa- dan thumma",
+    "Ibn Hishām gives each particle its meaning. Wa- simply puts things together, in no particular order. Fa- puts them in order, one straight after the other. Thumma puts them in order with time between.":
+        "Ibn Hishām memberikan makna pada setiap huruf. Wa- hanya menggabungkan hal-hal, tanpa urutan tertentu. Fa- mengurutkannya, satu langsung setelah yang lain. Thumma mengurutkannya dengan jeda waktu di antaranya.",
+    "Thumma amātahu, “then He made him die”: after a life, so thumma.":
+        "Thumma amātahu, “kemudian Dia mematikannya”: setelah kehidupan, maka thumma.",
+    "Fa-aqbarahu, “and at once put him in a grave”: straight after, so fa-.":
+        "Fa-aqbarahu, “dan segera menguburkannya”: langsung setelahnya, jadi fa-.",
+    "Aw: one of the two":
+        "Aw: salah satu dari dua",
+    "Aw, “or”, is for one of two things or more. After a request it offers a choice; after a statement it shows doubt. The word after it still takes the state of the word before.":
+        "Aw, “atau”, digunakan untuk salah satu dari dua hal atau lebih. Setelah permintaan, kata ini menawarkan pilihan; setelah pernyataan, kata ini menunjukkan keraguan. Kata setelahnya tetap mengikuti keadaan kata sebelumnya.",
+    "the joined word":
+        "kata yang dihubungkan",
+    "The word after the particle of ʿaṭf: al-qamaru in al-shamsu wa-l-qamaru. It takes the state of the word it is joined to.":
+        "Kata setelah huruf ʿaṭf: al-qamaru dalam al-shamsu wa-l-qamaru. Kata tersebut mengikuti keadaan kata yang disambungkannya.",
+    "the word joined to":
+        "kata tempat ia dihubungkan",
+    "The word before the particle of ʿaṭf, whose state the joined word takes: al-shamsu in al-shamsu wa-l-qamaru.":
+        "Kata sebelum huruf ʿaṭf, yang keadaannya diikuti oleh kata yang disambungkan: al-shamsu dalam al-shamsu wa-l-qamaru.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -1706,5 +1756,55 @@ TR = {
         "penggabungan",
     "A word joined to the one before it by a particle such as wa-, taking the same state: al-shamsu wa-l-qamaru.":
         "Satu perkataan yang disambungkan kepada perkataan sebelumnya oleh huruf seperti wa-, dengan keadaan yang sama: al-shamsu wa-l-qamaru.",
+    "Joining words: ʿaṭf":
+        "Menggabungkan perkataan: ʿaṭf",
+    "Find the word a joined word follows, and give it the same state.":
+        "Cari perkataan yang diikuti oleh perkataan yang disambungkan, dan berikan keadaan yang sama kepadanya.",
+    "Which state is each highlighted joined word in? Look at the word it is joined to.":
+        "Apakah keadaan setiap perkataan bersambung yang diserlahkan? Lihat perkataan yang disambungkan dengannya.",
+    "Ten particles that join":
+        "Sepuluh huruf penghubung",
+    "[[atf|ʿAṭf]] joins a word to the one before it with a particle. Ibn Ājurrūm counts ten: wa-, fa-, thumma, aw, am, immā, bal, lā, lākin, and ḥattā in some places. The word before the particle is the [[matuf_alayh|one joined to]]; the word after it is the [[matuf|joined]] word.":
+        "[[atf|ʿAṭf]] menghubungkan sesuatu perkataan dengan perkataan sebelumnya melalui huruf. Ibn Ājurrūm menyenaraikan sepuluh: wa-, fa-, thumma, aw, am, immā, bal, lā, lākin, dan ḥattā di sesetengah tempat. Perkataan sebelum huruf itu ialah [[matuf_alayh|perkataan yang disambungkan kepadanya]]; perkataan selepasnya ialah perkataan [[matuf|yang disambungkan]].",
+    "Al-shamsu wa-l-qamaru, “the sun and the moon”: al-qamaru is joined to al-shamsu by wa-.":
+        "Al-shamsu wa-l-qamaru, “matahari dan bulan”: al-qamaru disambungkan kepada al-shamsu dengan wa-.",
+    "The joined word takes the same state":
+        "Perkataan yang disambungkan mengambil keadaan yang sama",
+    "Ibn Ājurrūm's rule is short: join to a word in rafʿ and you put rafʿ; to a word in naṣb, naṣb; to a word in khafḍ, khafḍ. So once you know the state of the first word, you know the state of everything joined to it.":
+        "Kaedah Ibn Ājurrūm ringkas: jika disambungkan kepada perkataan dalam keadaan rafʿ, letakkan rafʿ; kepada perkataan dalam keadaan naṣb, letakkan naṣb; kepada perkataan dalam keadaan khafḍ, letakkan khafḍ. Jadi, apabila anda mengetahui keadaan perkataan pertama, anda mengetahui keadaan segala yang disambungkan kepadanya.",
+    "Fākihatun wa-nakhlun wa-rummānun, “fruit, and palms, and pomegranates”: rafʿ, all three.":
+        "Fākihatun wa-nakhlun wa-rummānun, “buah-buahan, pokok kurma dan buah delima”: rafʿ, ketiga-tiganya.",
+    "Al-kitāba wa-l-ḥikmata, “the Book and the wisdom”: naṣb, after the naṣb of al-kitāba.":
+        "Al-kitāba wa-l-ḥikmata, “Kitab dan hikmah”: naṣb, selepas naṣb al-kitāba.",
+    "Dhū l-jalāli wa-l-ikrāmi, “of majesty and honour”: khafḍ, after the khafḍ of al-jalāli.":
+        "Dhū l-jalāli wa-l-ikrāmi, “Yang memiliki keagungan dan kemuliaan”: khafḍ, selepas khafḍ bagi al-jalāli.",
+    "Verbs join too":
+        "Fiil juga bergabung",
+    "The rule ends with jazm, which only a verb has: join to a verb in jazm and you put jazm. Ibn Ājurrūm's example is zaydun lam yaqum wa-lam yaqʿud, “Zayd did not stand and did not sit”.":
+        "Kaedah ini berakhir dengan jazm, yang hanya ada pada fiil: sambungkan kepada fiil dalam keadaan jazm, maka letakkan jazm. Contoh Ibn Ājurrūm ialah zaydun lam yaqum wa-lam yaqʿud, “Zayd tidak berdiri dan tidak duduk”.",
+    "Yartaʿ, “that he may enjoy himself”: in jazm, as the answer to a command.":
+        "Yartaʿ, “supaya dia dapat bersenang-senang”: dalam keadaan jazm, sebagai jawapan kepada perintah.",
+    "Wa-yalʿab, “and play”: joined to yartaʿ, so in jazm too.":
+        "Wa-yalʿab, “dan bermain”: disambungkan kepada yartaʿ, maka dalam jazm juga.",
+    "Wa-, fa- and thumma":
+        "Wa-, fa- dan thumma",
+    "Ibn Hishām gives each particle its meaning. Wa- simply puts things together, in no particular order. Fa- puts them in order, one straight after the other. Thumma puts them in order with time between.":
+        "Ibn Hishām memberikan makna bagi setiap huruf. Wa- hanya menggabungkan perkara tanpa susunan tertentu. Fa- menyusunnya berturutan, satu terus selepas yang lain. Thumma menyusunnya dengan jarak masa di antaranya.",
+    "Thumma amātahu, “then He made him die”: after a life, so thumma.":
+        "Thumma amātahu, “kemudian Dia mematikannya”: selepas kehidupan, sebab itu thumma.",
+    "Fa-aqbarahu, “and at once put him in a grave”: straight after, so fa-.":
+        "Fa-aqbarahu, “dan terus mengebumikannya”: sejurus selepas itu, jadi fa-.",
+    "Aw: one of the two":
+        "Aw: salah satu daripada dua",
+    "Aw, “or”, is for one of two things or more. After a request it offers a choice; after a statement it shows doubt. The word after it still takes the state of the word before.":
+        "Aw, “atau”, digunakan untuk salah satu daripada dua perkara atau lebih. Selepas permintaan, ia menawarkan pilihan; selepas pernyataan, ia menunjukkan keraguan. Perkataan selepasnya masih mengikut keadaan perkataan sebelumnya.",
+    "the joined word":
+        "perkataan yang disambungkan",
+    "The word after the particle of ʿaṭf: al-qamaru in al-shamsu wa-l-qamaru. It takes the state of the word it is joined to.":
+        "Perkataan selepas huruf ʿaṭf: al-qamaru dalam al-shamsu wa-l-qamaru. Ia mengikut keadaan perkataan yang disambungkan kepadanya.",
+    "the word joined to":
+        "perkataan yang disambungkan kepadanya",
+    "The word before the particle of ʿaṭf, whose state the joined word takes: al-shamsu in al-shamsu wa-l-qamaru.":
+        "Perkataan sebelum huruf ʿaṭf, yang keadaan nahunya diikuti oleh perkataan yang disambungkan: al-shamsu dalam al-shamsu wa-l-qamaru.",
 },
 }

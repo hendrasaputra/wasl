@@ -564,6 +564,19 @@ CKEY = {"1:4:3": "idafa", "1:2:4": "idafa", "105:1:7": "idafa", "1:6:3": "naat",
 _cp = lambda ref: [g.get("cp") for g in _any(ref) if g.get("cp")] or [None]
 bad_cp = [f"{r} {_cp(r)}!={k}" for r, k in CKEY.items() if _cp(r) != [k]]
 check(f"the compound is right on all {len(CKEY)} words of the key", not bad_cp, "; ".join(bad_cp))
+# lessons 8 and 9: a joined word and an adjective take the state of the word before - checked
+# on every one the page carries, from the page's own data
+follow_bad = []
+for sura, ayas in list(L["suras"].items()) + list(L["extra"].items()):
+    for a_, ws in ayas:
+        for w_, segs in enumerate(ws):
+            for g in segs:
+                if g.get("cp") in ("atf", "naat"):
+                    prev = [x.get("st") for x in ws[w_ - 1] if x.get("st")]
+                    if prev[-1:] != [g.get("st")]:
+                        follow_bad.append(f"{sura}:{a_}:{w_ + 1}")
+check("every joined word and adjective is in the state of the word before it", not follow_bad,
+      "; ".join(follow_bad[:4]))
 check("every kalima with a state has a sign",
       all(g.get("sg") for ayas in L["suras"].values() for _, ws in ayas for w in ws for g in w if g.get("st")))
 # the curriculum follows IQL's fifty topics in order, and every written lesson sits in one
