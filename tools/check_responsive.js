@@ -47,6 +47,15 @@ function waslResponsiveCheck() {
       innerWidth >= 1180 ? !!side && !inline : !!inline,
       `inline ${!!inline}, column ${!!side}`);
     closeLens();
+    // a term opens in place as a bubble that stays on screen, and does not leave the lesson
+    const term = document.querySelector('#main a.term');
+    term.click();
+    const tip = document.getElementById('tip'), tr = tip && tip.getBoundingClientRect();
+    t('learn: a term opens in place, inside the screen',
+      !!tip && location.hash === '#lesson/1' && tr.left >= 0 && tr.right <= innerWidth,
+      tip ? `${Math.round(tr.left)}-${Math.round(tr.right)} of ${innerWidth}` : 'no bubble');
+    term.click();
+    t('learn: a second tap closes it', !document.getElementById('tip'));
     document.querySelector('[data-begin]').click();
     const ch = [...document.querySelectorAll('.choices button')];
     t('learn: three answers, each at least 44px', ch.length === 3 &&

@@ -64,6 +64,7 @@ UI = {
  "review":     {"en": "Review lesson {n}", "id": "Ulangi pelajaran {n}",
                 "ms": "Ulang kaji pelajaran {n}"},
  "path":       {"en": "The path", "id": "Urutan belajar", "ms": "Urutan belajar"},
+ "all_terms":  {"en": "All terms", "id": "Semua istilah", "ms": "Semua istilah"},
  "topic_of":   {"en": "Topic {n} of {m}", "id": "Topik {n} dari {m}", "ms": "Topik {n} daripada {m}"},
  "topic_book": {"en": "The book's words", "id": "Kata-kata kitab", "ms": "Kata-kata kitab"},
  "topic_ex":   {"en": "In the Qurʾān", "id": "Dalam Al-Qurʾān", "ms": "Dalam al-Qurʾān"},

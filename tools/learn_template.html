@@ -164,6 +164,24 @@ p{margin:0 0 12px;max-width:64ch}
 a.term{color:inherit;text-decoration:underline;text-decoration-color:var(--gold);
   text-decoration-thickness:2px;text-underline-offset:3px}
 a.term:hover{color:var(--act)}
+/* a term opens in place, as a footnote does (after bigfoot.js): a bubble under the word, closed
+   by a second tap, a tap elsewhere, or Esc. Inverted colours, so it reads as lifted off the page. */
+#tip{position:absolute;z-index:60;width:min(340px,calc(100vw - 16px));background:var(--ink);color:var(--paper);
+  border-radius:12px;padding:12px 14px 10px;box-shadow:0 10px 30px rgba(0,0,0,.28);font:15px/1.5 var(--sans)}
+#tip::before{content:"";position:absolute;top:-6px;left:calc(var(--ax) - 6px);width:12px;height:12px;
+  background:var(--ink);transform:rotate(45deg)}
+#tip.above::before{top:auto;bottom:-6px}
+#tip:focus{outline:none}
+#tip .tip-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+#tip .tip-h b{font:600 16px var(--sans)}
+#tip .tip-h .ar{font-size:22px;line-height:1.3}
+#tip .tip-en{opacity:.8;font-size:14px}
+#tip p{margin:6px 0 0}
+#tip .tip-q{margin-top:8px;padding-top:8px;border-top:1px solid color-mix(in srgb,var(--paper) 25%,transparent)}
+#tip .tip-q .ar{display:block;font-size:19px;line-height:1.7;text-align:right}
+#tip .tip-q .small{display:block;opacity:.75;font-size:12.5px;text-align:right}
+#tip a{color:inherit}
+#tip .tip-all{display:inline-block;margin-top:8px;font-size:13.5px;opacity:.85}
 .ex{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:center;margin:10px 0;
   padding:12px 14px;border-radius:12px;background:var(--card);border:1px solid var(--rule)}
 .ex .words{grid-row:span 2;text-align:right}
@@ -385,7 +403,7 @@ function unitsOf(n){
 function md(text, sura){
   return esc(text)
     .replace(/\[\[([a-z_]+)(?:\|([^\]]+))?\]\]/g, (_, k, w) =>
-      `<a class="term" href="#term/${k}">${w || esc(own(D.terms, k)?.lat || k)}</a>`)
+      `<a class="term" href="#term/${k}" aria-haspopup="dialog" aria-expanded="false">${w || esc(own(D.terms, k)?.lat || k)}</a>`)
     .replace(/\{([a-z]+)\}/g, (_, k) => D.counts[sura]?.[k] ?? k);
 }
 const work = k => own(D.works, k) || {};
@@ -779,10 +797,41 @@ function topicPage(n){
       <p class="small">${esc(tr('topic_of', {n: nxt.n, m: D.curriculum.length}))}</p></div>` : ''}`;
 }
 
+/* ---------- a term opens in place, as a footnote does ---------- */
+let tipFor = null;
+function closeTip(){
+  $('#tip')?.remove();
+  if (tipFor) { tipFor.setAttribute('aria-expanded', 'false'); tipFor = null; }
+}
+function openTip(a){
+  const k = a.getAttribute('href').split('/')[1], t = own(D.terms, k);
+  if (!t) return false;
+  closeTip(); tipFor = a; a.setAttribute('aria-expanded', 'true');
+  const box = document.createElement('div');
+  box.id = 'tip'; box.tabIndex = -1; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', t.lat);
+  box.innerHTML = `<div class="tip-h"><b>${esc(t.lat)}</b><span class="ar" lang="ar">${esc(t.ar)}</span></div>
+    <div class="tip-en">${esc(t.en)}</div><p>${esc(t.def)}</p>
+    ${t.book ? `<div class="tip-q"><span class="ar" lang="ar">${esc(t.book.q)}</span><span class="small">${cite(t.book.work, t.book.vol, t.book.page)}</span></div>` : ''}
+    <a class="tip-all" href="#term/${k}">${esc(tr('all_terms'))}</a>`;
+  document.body.appendChild(box);
+  // under the word if it fits, else above it; never off either edge of the screen
+  const r = a.getClientRects()[0] || a.getBoundingClientRect(), w = box.offsetWidth, h = box.offsetHeight;
+  const x = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), innerWidth - w - 8);
+  const below = r.bottom + 12 + h < innerHeight || r.top < h + 12;
+  box.style.left = (x + scrollX) + 'px';
+  box.style.top = (below ? r.bottom + 10 : r.top - 10 - h) + scrollY + 'px';
+  box.classList.toggle('above', !below);
+  box.style.setProperty('--ax', Math.min(Math.max(14, r.left + r.width / 2 - x), w - 14) + 'px');
+  box.focus({preventScroll: true});
+  return true;
+}
+addEventListener('resize', closeTip);
+
 /* ---------- routing ---------- */
 /* Draw the part the hash names. `keep` holds on to a half-done practice when only the
    language changed, so switching language mid-practice does not throw the answers away. */
 function route(keep = false){
+  closeTip();
   const h = location.hash.replace(/^#\/?/, ''), [part, arg] = h.split('/');
   const L = part === 'lesson' ? lessonN(+arg) : null;
   const tab = {terms: 'terms', term: 'terms', roots: 'roots', root: 'roots', sources: 'sources', source: 'sources', read: 'sources'}[part] || 'lessons';
@@ -813,6 +862,14 @@ function route(keep = false){
 
 /* ---------- events ---------- */
 document.addEventListener('click', e => {
+  // a term opens in place - except on the Terms page, where the term is already in view
+  const ta = e.target.closest('a.term');
+  if (ta && !/^#terms?\b/.test(location.hash)) {
+    e.preventDefault();
+    if (tipFor === ta) { closeTip(); ta.focus(); } else openTip(ta);
+    return;
+  }
+  if (tipFor && !e.target.closest('#tip')) closeTip();
   const w = e.target.closest('.w');
   if (w) { if (lensBtn === w) closeLens(); else openLens(w.dataset.ref, w); return; }
   if (e.target.closest('[data-close]')) { closeLens(); return; }
@@ -824,11 +881,14 @@ document.addEventListener('click', e => {
   if (k && !P.answered) { P.answered = k.dataset.k; if (P.answered === P.M.answer(P.list[P.i].seg)) P.right++; drawPractice(); }
 });
 addEventListener('keydown', e => {
+  if (e.key === 'Escape' && tipFor) { const a = tipFor; closeTip(); a.focus(); return; }
   if (e.key === 'Escape' && lensRef) closeLens();
   if (P && P.started && !P.answered && P.i < P.list.length && /^[1-4]$/.test(e.key) && e.key <= P.M.keys.length && !e.target.closest('input'))
     document.querySelectorAll('#practice .choices button')[+e.key - 1]?.click();
 });
-addEventListener('hashchange', () => { route(); scrollTo(0, 0); $('#main').focus({preventScroll: true}); });
+// a #term/ or #source/ link scrolls to its target inside route(); scrolling to the top after it
+// undid that, and the Terms page opened at the top, far from the term the link named
+addEventListener('hashchange', () => { const aimed = /^#(term|source)\//.test(location.hash); if (!aimed) scrollTo(0, 0); route(); $('#main').focus({preventScroll: true}); });
 $('#langs').innerHTML = [['en','English'],['id','Bahasa Indonesia'],['ms','Bahasa Melayu']]
   .map(([k, n]) => `<button type="button" data-l="${k}" title="${n}" class="${k === LANG ? 'on' : ''}">${k.toUpperCase()}</button>`).join('');
 $('#langs').addEventListener('click', e => { const b = e.target.closest('[data-l]'); if (!b) return;
