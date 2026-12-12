@@ -557,6 +557,13 @@ DKEY = {"1:2:3": "d:annexed", "109:6:2": "d:annexed", "111:3:3": "n:annexed", "1
 _df = lambda ref: [g.get("df") for g in _any(ref) if g.get("df")] or [None]
 bad_df = [f"{r} {_df(r)}!={k}" for r, k in DKEY.items() if _df(r) != [k]]
 check(f"definite or indefinite is right on all {len(DKEY)} words of the key", not bad_df, "; ".join(bad_df))
+# lesson 7: the compound a word closes with the word before, by a key from the grammar - and
+# rabbi after Allāhi (1:2), which looks annexed but is not: a proper name is never annexed
+CKEY = {"1:4:3": "idafa", "1:2:4": "idafa", "105:1:7": "idafa", "1:6:3": "naat", "88:4:3": "naat",
+        "55:5:2": "atf", "55:68:4": "atf", "1:2:3": None, "1:4:1": None}
+_cp = lambda ref: [g.get("cp") for g in _any(ref) if g.get("cp")] or [None]
+bad_cp = [f"{r} {_cp(r)}!={k}" for r, k in CKEY.items() if _cp(r) != [k]]
+check(f"the compound is right on all {len(CKEY)} words of the key", not bad_cp, "; ".join(bad_cp))
 check("every kalima with a state has a sign",
       all(g.get("sg") for ayas in L["suras"].values() for _, ws in ayas for w in ws for g in w if g.get("st")))
 # the curriculum follows IQL's fifty topics in order, and every written lesson sits in one

@@ -215,6 +215,11 @@ LEXICON = [
     # a verse of the Qurʾān is an ayat, never a bait - bait is a line of poetry
     (r"\b(verse|āya)\b", {"id": ("ayat", "āya"), "ms": ("ayat", "āya")}, [("bait", r"poe")]),
     (r"\bby God\b", {"id": ("demi Allah",), "ms": ("demi Allah",)}, [("dengan Allah", r"$^")]),
+    # Codex (lesson 7): "rabbi is bare" - of al- and tanwīn - came back as "unvowelled"
+    (r"\bbare\b", {"id": ("tanpa",), "ms": ("tanpa",)}, [("berbaris", r"vowel")]),
+    (r"\badjectiv", {"id": ("naʿt", "sifat", "taushifi"), "ms": ("naʿt", "sifat", "tausifi")},
+     [("adjektival", r"$^"), ("adjectival", r"$^")]),
+    (r"Day of (Judgement|Judgment|Recompense)", {"id": ("Hari Pembalasan",), "ms": ("Hari Pembalasan",)}, []),
 ]
 
 

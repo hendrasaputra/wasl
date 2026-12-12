@@ -715,6 +715,98 @@ LESSONS = [
         ],
         "practice": {"suras": [112, 109, 111], "mode": "definite",
                      "ask": "Is each highlighted noun definite or indefinite?"},
+    },    {
+        "n": 7,
+        "slug": "murakkab",
+        "title_ar": "المُرَكَّبَاتُ",
+        "title_en": "Compounds: words that belong together",
+        "book": "QatrNada",
+        "pages": (1, 5, 19),
+        "goal": "Tell a complete sentence from a phrase, and name the three phrases two nouns "
+                "can make.",
+        "steps": [
+            {
+                "title": "Complete and incomplete",
+                "matn": ("QatrNada", "والكلام: لفظ مفيد. وأقل ائتلافه من اسمين ك\"زيد قائم\"، أو فعل واسم"),
+                "en": "Words joined together make a [[murakkab|compound]]. When the compound "
+                      "gives a complete sense it is [[kalam|speech]], a sentence. Ibn Hishām "
+                      "says the least it can be made of is two nouns, zaydun qāʾimun, “Zayd is "
+                      "standing”, or a verb and a noun, qāma zaydun, “Zayd stood”. A compound "
+                      "that leaves the sense open, such as “the house of Zayd”, is incomplete: "
+                      "a phrase. This lesson is about the phrases.",
+                "examples": [
+                    ("112:2", "nominal", "Allāhu l-ṣamadu: two nouns, and a complete sense."),
+                    ("111:1", "verbal", "Tabbat yadā abī lahabin: a verb and its doer."),
+                ],
+            },
+            {
+                "title": "Annexation: “the … of …”",
+                "matn": ("QatrNada", "أو بإضافة إلى اسم على معنى اللام ك \"غلام زيد\" أو من ك\"خاتم حديد\""),
+                "en": "In [[idafa|annexation]] a noun is followed by a noun in khafḍ that "
+                      "completes it: ghulāmu zaydin, “Zayd's boy”. Ibn Hishām gives the meanings "
+                      "it carries: li-, “belonging to”, as in Zayd's boy; min, “made of”, as in "
+                      "khātamu ḥadīdin, “a ring of iron”; and fī, “in”, as in makru l-layli, "
+                      "“scheming by night”.",
+                "examples": [
+                    ("1:4:3", "idafa", "Yawmi l-dīni, “the Day of Judgement”: al-dīni completes "
+                                       "yawmi, and is in khafḍ."),
+                    ("105:1:7", "idafa", "Aṣḥābi l-fīli, “the people of the elephant”."),
+                ],
+            },
+            {
+                "title": "The first noun loses al- and tanwīn",
+                "matn": ("QatrNada", "ولا تجامع الإضافة تنوينا ولا نونا تالية للإعراب مطلقا، ولا أل"),
+                "en": "Ibn Hishām says that annexation never comes together with tanwīn, with a "
+                      "nūn after the sign of iʿrāb, or with al-, except in a few phrases. So the "
+                      "first noun of an annexation has neither: rabbi, not al-rabbi and not "
+                      "rabbun. That bare first noun is how you know what follows is annexed.",
+                "examples": [
+                    ("1:2:4", "idafa", "Rabbi l-ʿālamīna: rabbi is bare, and al-ʿālamīna "
+                                       "after it is in khafḍ."),
+                    ("111:1:4", "idafa", "Abī lahabin: abī has no tanwīn, lahabin does. Only "
+                                         "the last noun of an annexation can take it."),
+                ],
+            },
+            {
+                "title": "The adjective: a noun and its description",
+                "matn": ("Ajrumiyya", "النعت: تابع للمنعوت في رفعه، ونصبه، وخفضه، وتعريفه، وتنكيره"),
+                "en": "In the [[naat|adjectival]] compound the second word describes the first, "
+                      "and follows it in its state and in being definite or indefinite. Lesson 9 "
+                      "is about it.",
+                "examples": [
+                    ("1:6:3", "naat", "Al-ṣirāṭa l-mustaqīma, “the straight path”: both "
+                                      "definite, both in naṣb."),
+                    ("88:4:3", "naat", "Nāran ḥāmiyatan, “a blazing fire”: both indefinite."),
+                ],
+            },
+            {
+                "title": "The joined: two words and a particle",
+                "matn": ("Ajrumiyya", "فإن عطفت بها على مرفوع رفعت، أو على منصوب نصبت، أو على مخفوض خفضت"),
+                "en": "In the [[atf|joined]] compound a particle, most often wa-, “and”, joins a "
+                      "word to the one before, and it takes the same state. Lesson 8 is about it.",
+                "examples": [
+                    ("55:5:2", "atf", "Al-shamsu wa-l-qamaru, “the sun and the moon”: both "
+                                      "in rafʿ."),
+                ],
+            },
+            {
+                "title": "Telling the three apart",
+                "matn": None,
+                "en": "Look at the two words together. A particle between them, wa- or fa-, "
+                      "makes ʿaṭf. A second noun in khafḍ after a bare first noun makes iḍāfa. "
+                      "A describing word that matches its noun in state and in al- makes naʿt. "
+                      "So al-raḥmāni l-raḥīmi is naʿt, because both have al-; and yawmi l-dīni "
+                      "is iḍāfa, because yawmi has none. Sort them in the practice.",
+                "examples": [
+                    ("1:1:4", "naat", "Al-raḥīmi after al-raḥmāni: both have al-, so naʿt."),
+                    ("1:4:3", "idafa", "Al-dīni after the bare yawmi: iḍāfa."),
+                ],
+            },
+        ],
+        "practice": {"suras": [1, 111], "ayas": ["105:1", "105:5", "55:5", "55:6", "55:11", "55:22", "55:27",
+                                                 "55:58", "55:68", "88:4", "88:10"],
+                     "mode": "compound",
+                     "ask": "How is each highlighted word joined to the word before it?"},
     },
 ]
 
@@ -734,7 +826,7 @@ CURRICULUM = [
     Topic("Gender", "المذكر والمؤنث", ("QatrNada", "من التذكير والتأنيث، وواحد من الإفراد وفرعيه"), [("111:4:1", "fem"), ("111:5:3", "masc")], (4,)),
     Topic("Number", "المفرد والمثنى والجمع", ("Ajrumiyya", "والذي يعرب بالحروف أربعة أنواع: التثنية، وجمع المذكر السالم"), [("103:2:2", "single"), ("111:1:2", "dual"), ("109:1:3", "plural")], (5,)),
     Topic("Kind", "النكرة والمعرفة", ("Ajrumiyya", "والنكرة: كل اسم شائع في جنسه لا يختص به واحد دون آخر"), [("112:1:4", "indef"), ("112:2:2", "def")], (6,)),
-    Topic("Introduction to Compounds", "المركبات", ("QatrNada", "والكلام: لفظ مفيد. وأقل ائتلافه من اسمين"), [("112:2", "nominal")], ()),
+    Topic("Introduction to Compounds", "المركبات", ("QatrNada", "والكلام: لفظ مفيد. وأقل ائتلافه من اسمين"), [("112:2", "nominal")], (7,)),
     Topic("Conjunctival Compound", "المركب العطفي", ("Ajrumiyya", "فإن عطفت بها على مرفوع رفعت"), [("55:5:2", "atf")], ()),
     Topic("Adjectival Compound", "المركب التوصيفي", ("Ajrumiyya", "النعت: تابع للمنعوت في رفعه، ونصبه، وخفضه، وتعريفه، وتنكيره"), [("1:6:3", "naat")], ()),
     Topic("Nominal Sentence", "الجملة الاسمية", ("Ajrumiyya", "المبتدأ: هو الاسم المرفوع العاري عن العوامل اللفظية"), [("112:2", "nominal"), ("1:2:1", "nom")], ()),
@@ -921,6 +1013,19 @@ TERMS = {
     "mufrad": Term("How words show their state", "المُفْرَد", "al-mufrad", "the singular",
                "One of a thing. It shows its state by vowels, as the broken plural does.",
                ("Ajrumiyya", "فأما الضمة فتكون علامة للرفع في أربعة مواضع في الاسم المفرد، وجمع التكسير")),
+    # compounds (lesson 7)
+    "idafa":   Term("Compounds", "الإِضَافَة", "al-iḍāfa", "annexation",
+                "A noun completed by the noun in khafḍ after it, “the … of …”: ghulāmu zaydin, "
+                "“Zayd's boy”. The first noun takes neither al- nor tanwīn.",
+                ("QatrNada", "أو بإضافة إلى اسم على معنى اللام ك \"غلام زيد\" أو من ك\"خاتم حديد\"")),
+    "naat":    Term("Compounds", "النَّعْت", "al-naʿt", "the adjective",
+                "A word describing the noun before it, following it in state and in being "
+                "definite or indefinite: al-ṣirāṭa l-mustaqīma.",
+                ("Ajrumiyya", "النعت: تابع للمنعوت في رفعه، ونصبه، وخفضه، وتعريفه، وتنكيره")),
+    "atf":     Term("Compounds", "العَطْف", "al-ʿaṭf", "joining",
+                "A word joined to the one before it by a particle such as wa-, taking the same "
+                "state: al-shamsu wa-l-qamaru.",
+                ("Ajrumiyya", "وحروف العطف عشرة، وهي: الواو، والفاء، وثم، وأو، وأم")),
     # definite and indefinite (lesson 6)
     "nakira":  Term("Definite and indefinite", "النَّكِرَة", "al-nakira", "the indefinite",
                 "A noun that fits any one of its kind and singles out none: rajul, “a man”. It "

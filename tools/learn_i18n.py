@@ -796,6 +796,70 @@ TR = {
         "isim maushul",
     "Alladhī, allatī, mā, man: “who, which”. Ibn Hishām counts it among the definite.":
         "Alladhī, allatī, mā, man: “siapa, yang”. Ibn Hishām menggolongkannya sebagai makrifat.",
+    "Compounds: words that belong together":
+        "Gabungan kata: kata-kata yang saling berkaitan",
+    "Tell a complete sentence from a phrase, and name the three phrases two nouns can make.":
+        "Bedakan kalimat lengkap dari frasa, dan sebutkan tiga frasa yang dapat dibentuk oleh dua isim.",
+    "How is each highlighted word joined to the word before it?":
+        "Bagaimana setiap kata yang disorot dihubungkan dengan kata sebelumnya?",
+    "Complete and incomplete":
+        "Sempurna dan tidak sempurna",
+    "Words joined together make a [[murakkab|compound]]. When the compound gives a complete sense it is [[kalam|speech]], a sentence. Ibn Hishām says the least it can be made of is two nouns, zaydun qāʾimun, “Zayd is standing”, or a verb and a noun, qāma zaydun, “Zayd stood”. A compound that leaves the sense open, such as “the house of Zayd”, is incomplete: a phrase. This lesson is about the phrases.":
+        "Kata-kata yang dirangkai menjadi [[murakkab|susunan kata]]. Jika susunan kata itu menyampaikan makna yang utuh, itulah [[kalam|tuturan]], yaitu kalimat. Ibn Hishām menjelaskan bahwa bentuk paling sederhana terdiri dari dua isim, zaydun qāʾimun, “Zayd berdiri”, atau dari sebuah fiil dan sebuah isim, qāma zaydun, “Zayd telah berdiri”. Susunan kata yang maknanya belum lengkap, seperti “rumah Zayd”, disebut frasa. Pelajaran ini membahas frasa.",
+    "Allāhu l-ṣamadu: two nouns, and a complete sense.":
+        "Allāhu l-ṣamadu: dua isim, dan makna yang sempurna.",
+    "Tabbat yadā abī lahabin: a verb and its doer.":
+        "Tabbat yadā abī lahabin: sebuah fiil dan pelakunya.",
+    "Annexation: “the … of …”":
+        "Idhafah: “... dari ...”",
+    "In [[idafa|annexation]] a noun is followed by a noun in khafḍ that completes it: ghulāmu zaydin, “Zayd's boy”. Ibn Hishām gives the meanings it carries: li-, “belonging to”, as in Zayd's boy; min, “made of”, as in khātamu ḥadīdin, “a ring of iron”; and fī, “in”, as in makru l-layli, “scheming by night”.":
+        "Dalam [[idafa|idhafah]], sebuah isim diikuti isim dalam keadaan khafḍ yang melengkapinya: ghulāmu zaydin, “anak laki-laki Zayd”. Ibn Hishām menjelaskan makna yang dikandungnya: li-, “milik”, seperti pada anak laki-laki Zayd; min, “terbuat dari”, seperti pada khātamu ḥadīdin, “cincin dari besi”; dan fī, “di”, seperti pada makru l-layli, “bersekongkol pada malam hari”.",
+    "Yawmi l-dīni, “the Day of Judgement”: al-dīni completes yawmi, and is in khafḍ.":
+        "Yawmi l-dīni, “Hari Pembalasan”: al-dīni melengkapi yawmi, dan dalam keadaan khafḍ.",
+    "Aṣḥābi l-fīli, “the people of the elephant”.":
+        "Aṣḥābi l-fīli, “pasukan bergajah”.",
+    "The first noun loses al- and tanwīn":
+        "Isim pertama kehilangan al- dan tanwīn",
+    "Ibn Hishām says that annexation never comes together with tanwīn, with a nūn after the sign of iʿrāb, or with al-, except in a few phrases. So the first noun of an annexation has neither: rabbi, not al-rabbi and not rabbun. That bare first noun is how you know what follows is annexed.":
+        "Ibn Hishām mengatakan bahwa idhafah tidak pernah bersamaan dengan tanwīn, dengan nūn setelah tanda iʿrāb, atau dengan al-, kecuali dalam beberapa ungkapan. Jadi, isim pertama dalam idhafah tidak memiliki semua itu: rabbi, bukan al-rabbi dan bukan rabbun. Isim pertama tanpa tambahan itulah yang menunjukkan bahwa kata sesudahnya disandarkan.",
+    "Rabbi l-ʿālamīna: rabbi is bare, and al-ʿālamīna after it is in khafḍ.":
+        "Rabbi l-ʿālamīna: rabbi tanpa al- dan tanwīn, dan al-ʿālamīna sesudahnya dalam keadaan khafḍ.",
+    "Abī lahabin: abī has no tanwīn, lahabin does. Only the last noun of an annexation can take it.":
+        "Abī lahabin: abī tidak memakai tanwīn, sedangkan lahabin memakainya. Hanya isim terakhir dalam idhafah yang dapat memakai tanwīn.",
+    "The adjective: a noun and its description":
+        "Sifat: isim dan deskripsinya",
+    "In the [[naat|adjectival]] compound the second word describes the first, and follows it in its state and in being definite or indefinite. Lesson 9 is about it.":
+        "Dalam susunan [[naat|naʿt]], kata kedua menerangkan kata pertama dan mengikutinya dalam keadaannya serta dalam makrifat atau nakirahnya. Pelajaran 9 membahasnya.",
+    "Al-ṣirāṭa l-mustaqīma, “the straight path”: both definite, both in naṣb.":
+        "Al-ṣirāṭa l-mustaqīma, “jalan yang lurus”: keduanya makrifat, keduanya dalam naṣb.",
+    "Nāran ḥāmiyatan, “a blazing fire”: both indefinite.":
+        "Nāran ḥāmiyatan, “api yang berkobar”: keduanya nakirah.",
+    "The joined: two words and a particle":
+        "Yang digabungkan: dua kata dan satu huruf",
+    "In the [[atf|joined]] compound a particle, most often wa-, “and”, joins a word to the one before, and it takes the same state. Lesson 8 is about it.":
+        "Dalam susunan [[atf|ʿaṭf]], sebuah huruf, paling sering wa-, “dan”, menghubungkan sebuah kata dengan kata sebelumnya, dan kata itu mengambil keadaan yang sama. Pelajaran 8 membahasnya.",
+    "Al-shamsu wa-l-qamaru, “the sun and the moon”: both in rafʿ.":
+        "Al-shamsu wa-l-qamaru, “matahari dan bulan”: keduanya dalam keadaan rafʿ.",
+    "Telling the three apart":
+        "Membedakan ketiganya",
+    "Look at the two words together. A particle between them, wa- or fa-, makes ʿaṭf. A second noun in khafḍ after a bare first noun makes iḍāfa. A describing word that matches its noun in state and in al- makes naʿt. So al-raḥmāni l-raḥīmi is naʿt, because both have al-; and yawmi l-dīni is iḍāfa, because yawmi has none. Sort them in the practice.":
+        "Perhatikan kedua kata itu bersama-sama. Huruf di antara keduanya, wa- atau fa-, menjadikannya ʿaṭf. Isim kedua dalam keadaan khafḍ sesudah isim pertama yang tanpa al- dan tanwīn menjadikannya iḍāfa. Kata yang menyifati dan sama dengan isimnya dalam keadaan dan dalam al- menjadikannya naʿt. Jadi al-raḥmāni l-raḥīmi adalah naʿt, karena keduanya ber-al-; dan yawmi l-dīni adalah iḍāfa, karena yawmi tidak. Pilahlah semuanya dalam latihan.",
+    "Al-raḥīmi after al-raḥmāni: both have al-, so naʿt.":
+        "Al-raḥīmi setelah al-raḥmāni: keduanya memakai al-, jadi naʿt.",
+    "Al-dīni after the bare yawmi: iḍāfa.":
+        "Al-dīni sesudah yawmi yang tanpa al- dan tanwīn: iḍāfa.",
+    "annexation":
+        "idhafah",
+    "A noun completed by the noun in khafḍ after it, “the … of …”: ghulāmu zaydin, “Zayd's boy”. The first noun takes neither al- nor tanwīn.":
+        "Isim yang disempurnakan oleh isim dalam keadaan khafḍ setelahnya, “... milik ...”: ghulāmu zaydin, “anak laki-laki Zayd”. Isim pertama tidak menerima al- maupun tanwīn.",
+    "the adjective":
+        "sifat",
+    "A word describing the noun before it, following it in state and in being definite or indefinite: al-ṣirāṭa l-mustaqīma.":
+        "Kata yang menerangkan isim sebelumnya, mengikutinya dalam keadaan serta dalam hal makrifat atau nakirah: al-ṣirāṭa l-mustaqīma.",
+    "joining":
+        "penggabungan",
+    "A word joined to the one before it by a particle such as wa-, taking the same state: al-shamsu wa-l-qamaru.":
+        "Kata yang dihubungkan dengan kata sebelumnya oleh huruf seperti wa-, dengan keadaan yang sama: al-shamsu wa-l-qamaru.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -1578,5 +1642,69 @@ TR = {
         "isim mawsul",
     "Alladhī, allatī, mā, man: “who, which”. Ibn Hishām counts it among the definite.":
         "Alladhī, allatī, mā, man: “siapa, yang”. Ibn Hishām menggolongkannya sebagai makrifah.",
+    "Compounds: words that belong together":
+        "Gabungan: perkataan yang saling berkaitan",
+    "Tell a complete sentence from a phrase, and name the three phrases two nouns can make.":
+        "Bezakan ayat lengkap daripada frasa, dan namakan tiga frasa yang boleh dibentuk oleh dua isim.",
+    "How is each highlighted word joined to the word before it?":
+        "Bagaimanakah setiap perkataan yang diserlahkan disambungkan kepada perkataan sebelumnya?",
+    "Complete and incomplete":
+        "Lengkap dan tidak lengkap",
+    "Words joined together make a [[murakkab|compound]]. When the compound gives a complete sense it is [[kalam|speech]], a sentence. Ibn Hishām says the least it can be made of is two nouns, zaydun qāʾimun, “Zayd is standing”, or a verb and a noun, qāma zaydun, “Zayd stood”. A compound that leaves the sense open, such as “the house of Zayd”, is incomplete: a phrase. This lesson is about the phrases.":
+        "Perkataan yang digabungkan membentuk [[murakkab|gabungan]]. Apabila gabungan itu menyampaikan makna yang lengkap, ia ialah [[kalam|pertuturan]], iaitu ayat. Ibn Hishām mengatakan bahawa gabungan paling ringkas terdiri daripada dua isim, zaydun qāʾimun, “Zayd sedang berdiri”, atau satu fiil dan satu isim, qāma zaydun, “Zayd telah berdiri”. Gabungan yang maknanya belum lengkap, seperti “rumah Zayd”, ialah frasa. Pelajaran ini membincangkan frasa.",
+    "Allāhu l-ṣamadu: two nouns, and a complete sense.":
+        "Allāhu l-ṣamadu: dua isim, dan satu makna yang lengkap.",
+    "Tabbat yadā abī lahabin: a verb and its doer.":
+        "Tabbat yadā abī lahabin: fiil dan pelakunya.",
+    "Annexation: “the … of …”":
+        "Idafah: “... bagi ...”",
+    "In [[idafa|annexation]] a noun is followed by a noun in khafḍ that completes it: ghulāmu zaydin, “Zayd's boy”. Ibn Hishām gives the meanings it carries: li-, “belonging to”, as in Zayd's boy; min, “made of”, as in khātamu ḥadīdin, “a ring of iron”; and fī, “in”, as in makru l-layli, “scheming by night”.":
+        "Dalam [[idafa|penyandaran]], isim diikuti oleh isim dalam keadaan khafḍ yang melengkapkannya: ghulāmu zaydin, “anak lelaki Zayd”. Ibn Hishām menerangkan makna yang dibawa oleh idafah ini: li-, “milik”, seperti dalam anak lelaki Zayd; min, “diperbuat daripada”, seperti dalam khātamu ḥadīdin, “cincin besi”; dan fī, “pada”, seperti dalam makru l-layli, “bermuslihat pada waktu malam”.",
+    "Yawmi l-dīni, “the Day of Judgement”: al-dīni completes yawmi, and is in khafḍ.":
+        "Yawmi l-dīni, “Hari Pembalasan”: al-dīni melengkapkan yawmi, dan dalam keadaan khafḍ.",
+    "Aṣḥābi l-fīli, “the people of the elephant”.":
+        "Aṣḥābi l-fīli, “tentera bergajah”.",
+    "The first noun loses al- and tanwīn":
+        "Isim pertama kehilangan al- dan tanwīn",
+    "Ibn Hishām says that annexation never comes together with tanwīn, with a nūn after the sign of iʿrāb, or with al-, except in a few phrases. So the first noun of an annexation has neither: rabbi, not al-rabbi and not rabbun. That bare first noun is how you know what follows is annexed.":
+        "Ibn Hishām berkata bahawa idafah tidak boleh hadir bersama tanwīn, dengan nūn selepas tanda iʿrāb, atau dengan al-, kecuali dalam beberapa frasa. Oleh itu, isim pertama dalam idafah tidak mempunyai mana-mana ciri tersebut: rabbi, bukan al-rabbi dan bukan rabbun. Isim pertama tanpa ciri-ciri itu menunjukkan bahawa isim selepasnya disandarkan kepadanya.",
+    "Rabbi l-ʿālamīna: rabbi is bare, and al-ʿālamīna after it is in khafḍ.":
+        "Rabbi l-ʿālamīna: rabbi tanpa al- dan tanwīn, dan al-ʿālamīna selepasnya dalam keadaan khafḍ.",
+    "Abī lahabin: abī has no tanwīn, lahabin does. Only the last noun of an annexation can take it.":
+        "Abī lahabin: abī tidak mempunyai tanwīn, lahabin mempunyai tanwīn. Hanya isim terakhir dalam idafah boleh menerimanya.",
+    "The adjective: a noun and its description":
+        "Kata sifat: isim dan penerangannya",
+    "In the [[naat|adjectival]] compound the second word describes the first, and follows it in its state and in being definite or indefinite. Lesson 9 is about it.":
+        "Dalam gabungan [[naat|naʿt]], perkataan kedua menerangkan perkataan pertama dan mengikutnya dalam keadaannya serta dalam makrifah atau nakirahnya. Pelajaran 9 membincangkannya.",
+    "Al-ṣirāṭa l-mustaqīma, “the straight path”: both definite, both in naṣb.":
+        "Al-ṣirāṭa l-mustaqīma, “jalan yang lurus”: kedua-duanya makrifah, kedua-duanya dalam keadaan naṣb.",
+    "Nāran ḥāmiyatan, “a blazing fire”: both indefinite.":
+        "Nāran ḥāmiyatan, “api yang marak”: kedua-duanya nakirah.",
+    "The joined: two words and a particle":
+        "Yang bersambung: dua perkataan dan satu huruf",
+    "In the [[atf|joined]] compound a particle, most often wa-, “and”, joins a word to the one before, and it takes the same state. Lesson 8 is about it.":
+        "Dalam gabungan [[atf|ʿaṭf]], satu huruf, biasanya wa-, “dan”, menyambungkan satu perkataan dengan perkataan sebelumnya, dan perkataan itu mengambil keadaan yang sama. Pelajaran 8 membincangkannya.",
+    "Al-shamsu wa-l-qamaru, “the sun and the moon”: both in rafʿ.":
+        "Al-shamsu wa-l-qamaru, “matahari dan bulan”: kedua-duanya dalam rafʿ.",
+    "Telling the three apart":
+        "Membezakan ketiga-tiganya",
+    "Look at the two words together. A particle between them, wa- or fa-, makes ʿaṭf. A second noun in khafḍ after a bare first noun makes iḍāfa. A describing word that matches its noun in state and in al- makes naʿt. So al-raḥmāni l-raḥīmi is naʿt, because both have al-; and yawmi l-dīni is iḍāfa, because yawmi has none. Sort them in the practice.":
+        "Lihat kedua-dua perkataan itu bersama-sama. Huruf di antara kedua-duanya, wa- atau fa-, menjadikan ʿaṭf. Isim kedua dalam khafḍ selepas isim pertama yang tanpa al- dan tanwīn menjadikan iḍāfa. Perkataan yang menerangkan isim dan sepadan dengannya dari segi keadaan serta penggunaan al- menjadikan naʿt. Maka al-raḥmāni l-raḥīmi ialah naʿt kerana kedua-duanya mempunyai al-; dan yawmi l-dīni ialah iḍāfa kerana yawmi tidak mempunyai al-. Kelaskan semuanya dalam latihan.",
+    "Al-raḥīmi after al-raḥmāni: both have al-, so naʿt.":
+        "Al-raḥīmi selepas al-raḥmāni: kedua-duanya mempunyai al-, jadi naʿt.",
+    "Al-dīni after the bare yawmi: iḍāfa.":
+        "Al-dīni selepas yawmi yang tanpa al- dan tanwīn: iḍāfa.",
+    "annexation":
+        "idafah",
+    "A noun completed by the noun in khafḍ after it, “the … of …”: ghulāmu zaydin, “Zayd's boy”. The first noun takes neither al- nor tanwīn.":
+        "Isim yang dilengkapkan oleh isim dalam keadaan khafḍ selepasnya, “… milik …”: ghulāmu zaydin, “budak lelaki Zayd”. Isim pertama tidak menerima al- mahupun tanwīn.",
+    "the adjective":
+        "sifat",
+    "A word describing the noun before it, following it in state and in being definite or indefinite: al-ṣirāṭa l-mustaqīma.":
+        "Kata yang menerangkan isim sebelumnya, mengikutnya dari segi keadaan serta makrifah atau nakirah: al-ṣirāṭa l-mustaqīma.",
+    "joining":
+        "penggabungan",
+    "A word joined to the one before it by a particle such as wa-, taking the same state: al-shamsu wa-l-qamaru.":
+        "Satu perkataan yang disambungkan kepada perkataan sebelumnya oleh huruf seperti wa-, dengan keadaan yang sama: al-shamsu wa-l-qamaru.",
 },
 }
