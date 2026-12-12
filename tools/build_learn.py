@@ -430,6 +430,12 @@ def word_before(ref):
     return ws[r.word - 2] if r.word and r.word > 1 else None
 
 
+def aya_of(ref):
+    """(the āya's words, the index of the ref's word) - for answers that look at neighbours."""
+    r = parse_ref(ref)
+    return dict(quran.sura(r.sura))[r.aya], (r.word or 1) - 1
+
+
 def stem_of(word):
     return next((s for s in word if s["part"] == "stem"), word[0])
 
@@ -512,6 +518,8 @@ def shows(kind, word, segs, prev, ref):
         "fem_nosign": gender(stem) == "f" and gender_sign(stem) == "none",
         "fem_taa": gender(stem) == "f" and gender_sign(stem) == "taa",
         "broken": plural_kind(stem) == "b",
+        **{k: (definite(*aya_of(ref)) or "") == v
+           for k, v in (("def_annexed", "d:annexed"), ("indef_annexed", "n:annexed"), ("indef_nun", "n:nun"))},
         **{"sign_" + k: sign(word, word.index(stem)) == k
            for k in ("damma", "fatha", "kasra", "sukun", "waw", "alif", "ya", "nun", "hadhf",
                      "assumed")},

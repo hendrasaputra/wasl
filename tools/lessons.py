@@ -90,6 +90,9 @@ SHOWS = {
     "fem_verb": "is a verb whose doer is feminine: it carries the feminine -t",
     "fem_taa": "is feminine, with the tāʾ",
     "broken": "is a broken plural: its inside changed, no ending added",
+    "def_annexed": "is definite through the definite word it is annexed to",
+    "indef_annexed": "is annexed to an indefinite word, and stays indefinite",
+    "indef_nun": "is indefinite: no al-, and its nūn shows it is not annexed",
     "fem_nosign": "is feminine, with no sign at all",
 }
 
@@ -619,6 +622,99 @@ LESSONS = [
                      "ayas": ["105:3", "55:33", "55:46", "55:48", "55:50", "88:14", "88:15", "88:16"],
                      "mode": "number",
                      "ask": "Is each highlighted noun singular, dual or plural?"},
+    },    {
+        "n": 6,
+        "slug": "marifa",
+        "title_ar": "النَّكِرَةُ وَالمَعْرِفَةُ",
+        "title_en": "Indefinite and definite",
+        "book": "Ajrumiyya",
+        "pages": (1, 14, 14),
+        "goal": "Say whether a noun is definite or indefinite, and which of the kinds of definite "
+                "it is.",
+        "steps": [
+            {
+                "title": "The indefinite",
+                "matn": ("Ajrumiyya", "والنكرة: كل اسم شائع في جنسه لا يختص به واحد دون آخر"),
+                "en": "An [[nakira|indefinite]] noun is “common in its kind”: it fits any one of "
+                      "its kind and singles out none, as rajul, “a man”, does. Ibn Ājurrūm gives "
+                      "a test: an indefinite noun is one that could take al-, as rajul becomes "
+                      "al-rajul.",
+                "examples": [
+                    ("111:5:3", "indef", "Ḥablun, “a rope”: some rope, no rope in particular."),
+                    ("112:1:4", "indef", "Aḥadun, “one”.",
+                     ("Ajrumiyya", "وتقريبه كل ما صلح دخول الألف واللام عليه، نحو: الرجل والفرس")),
+                ],
+            },
+            {
+                "title": "Tanwīn and al-",
+                "matn": None,
+                "en": "Most indefinite nouns you meet carry [[tanwin]], and a noun with al- never "
+                      "does. Ḥablun has tanwīn; al-ḥaṭabi, in the āya before it, has al- and "
+                      "none. So tanwīn is usually the first thing to look for. It is not the only "
+                      "sign: a plural in -ūna takes no tanwīn, and is indefinite all the same.",
+                "examples": [
+                    ("111:4:3", "def", "Al-ḥaṭabi, “the firewood”: al-, and no tanwīn."),
+                    ("109:3:3", "indef_nun", "ʿĀbidūna, “worshippers”: no tanwīn, no al-."),
+                ],
+            },
+            {
+                "title": "The definite: five kinds",
+                "matn": ("Ajrumiyya", "والمعرفة خمسة أشياء: الاسم المضمر، نحو: أنا، وأنت، والاسم العلم"),
+                "en": "A [[marifa|definite]] noun points to one thing in particular. Ibn Ājurrūm "
+                      "counts five kinds: the pronoun, as anā, “I”; the [[alam|proper name]], as "
+                      "Zayd and Makka; the [[mubham|demonstrative]], as hādhā, “this”; the noun "
+                      "with al-; and a noun annexed to any of these four.",
+                "examples": [
+                    ("109:4:2", "pron_free", "Anā, “I”: a pronoun."),
+                    ("112:1:3", "def", "Allāhu: a proper name."),
+                    ("2:2:1", "dem", "Dhālika, “that”: a demonstrative.",
+                     ("Ajrumiyya", "والاسم المبهم، نحو: هذا وهذه وهؤلاء، والاسم الذي فيه الألف واللام")),
+                    ("112:2:2", "def", "Al-ṣamadu: definite by al-."),
+                ],
+            },
+            {
+                "title": "Definite through the word it is annexed to",
+                "matn": ("QatrNada", "والمضاف إلى واحد مما ذكر وهو بحسب ما يضاف إليه"),
+                "en": "The fifth kind has no sign of its own. Ibn Hishām says the annexed noun "
+                      "is “according to what it is annexed to”: definite if that word is "
+                      "definite, indefinite if it is not. Lesson 7 shows what annexation is.",
+                "examples": [
+                    ("1:2:3", "def_annexed", "Rabbi l-ʿālamīna, “Lord of the worlds”: rabbi has no "
+                                             "al-, and is definite through al-ʿālamīna."),
+                    ("109:6:2", "def_annexed", "Dīnu-kum, “your religion”: definite through the "
+                                               "pronoun -kum."),
+                    ("111:3:3", "indef_annexed", "Dhāta lahabin, “of flame”: annexed to an "
+                                                 "indefinite noun, so it stays indefinite."),
+                ],
+            },
+            {
+                "title": "Ibn Hishām's sixth: the relative",
+                "matn": ("QatrNada", "ثم الموصول، وهو الذي والتي، واللذان واللتان"),
+                "en": "Ibn Hishām counts six kinds of definite, not five. The sixth is the "
+                      "[[mawsul|relative noun]]: alladhī, allatī, “who, which”, and their duals "
+                      "and plurals.",
+                "examples": [
+                    ("1:7:2", "rel", "Alladhīna, “those who”: definite."),
+                    ("109:2:3", "rel", "Mā, “what”, in mā taʿbudūna, “what you worship”."),
+                ],
+            },
+            {
+                "title": "An annexation that does not make definite",
+                "matn": ("QatrNada", "وتسمى معنوية لأنها للتعريف أو التخصيص"),
+                "en": "Ibn Hishām separates two kinds of annexation. The ordinary kind gives "
+                      "definiteness or narrows the meaning. But when a describing word, such as a "
+                      "participle, is annexed to the word it governs, the annexation is only "
+                      "verbal: it lightens the phrase and makes nothing definite. The practice "
+                      "leaves such words out.",
+                "examples": [
+                    ("111:4:2", "act_pcpl", "Ḥammālata l-ḥaṭabi, “carrier of firewood”: "
+                                            "ḥammāla describes, and governs al-ḥaṭab.",
+                     ("QatrNada", "وتسمى لفظية لأنها لمجرد التخفيف")),
+                ],
+            },
+        ],
+        "practice": {"suras": [112, 109, 111], "mode": "definite",
+                     "ask": "Is each highlighted noun definite or indefinite?"},
     },
 ]
 
@@ -637,7 +733,7 @@ CURRICULUM = [
     Topic("Declension", "الإعراب", None, [], (2, 3)),
     Topic("Gender", "المذكر والمؤنث", ("QatrNada", "من التذكير والتأنيث، وواحد من الإفراد وفرعيه"), [("111:4:1", "fem"), ("111:5:3", "masc")], (4,)),
     Topic("Number", "المفرد والمثنى والجمع", ("Ajrumiyya", "والذي يعرب بالحروف أربعة أنواع: التثنية، وجمع المذكر السالم"), [("103:2:2", "single"), ("111:1:2", "dual"), ("109:1:3", "plural")], (5,)),
-    Topic("Kind", "النكرة والمعرفة", ("Ajrumiyya", "والنكرة: كل اسم شائع في جنسه لا يختص به واحد دون آخر"), [("112:1:4", "indef"), ("112:2:2", "def")], ()),
+    Topic("Kind", "النكرة والمعرفة", ("Ajrumiyya", "والنكرة: كل اسم شائع في جنسه لا يختص به واحد دون آخر"), [("112:1:4", "indef"), ("112:2:2", "def")], (6,)),
     Topic("Introduction to Compounds", "المركبات", ("QatrNada", "والكلام: لفظ مفيد. وأقل ائتلافه من اسمين"), [("112:2", "nominal")], ()),
     Topic("Conjunctival Compound", "المركب العطفي", ("Ajrumiyya", "فإن عطفت بها على مرفوع رفعت"), [("55:5:2", "atf")], ()),
     Topic("Adjectival Compound", "المركب التوصيفي", ("Ajrumiyya", "النعت: تابع للمنعوت في رفعه، ونصبه، وخفضه، وتعريفه، وتنكيره"), [("1:6:3", "naat")], ()),
@@ -825,6 +921,28 @@ TERMS = {
     "mufrad": Term("How words show their state", "المُفْرَد", "al-mufrad", "the singular",
                "One of a thing. It shows its state by vowels, as the broken plural does.",
                ("Ajrumiyya", "فأما الضمة فتكون علامة للرفع في أربعة مواضع في الاسم المفرد، وجمع التكسير")),
+    # definite and indefinite (lesson 6)
+    "nakira":  Term("Definite and indefinite", "النَّكِرَة", "al-nakira", "the indefinite",
+                "A noun that fits any one of its kind and singles out none: rajul, “a man”. It "
+                "could take al-.",
+                ("Ajrumiyya", "والنكرة: كل اسم شائع في جنسه لا يختص به واحد دون آخر")),
+    "marifa":  Term("Definite and indefinite", "المَعْرِفَة", "al-maʿrifa", "the definite",
+                "A noun that points to one thing in particular: a pronoun, a proper name, a "
+                "demonstrative, a noun with al-, or a noun annexed to one of these.",
+                ("Ajrumiyya", "والمعرفة خمسة أشياء: الاسم المضمر، نحو: أنا، وأنت، والاسم العلم")),
+    "alam":    Term("Definite and indefinite", "العَلَم", "al-ʿalam", "the proper name",
+                "The name of one person, place or thing: Zayd, Makka. A kunya such as Abū Lahab "
+                "is one too.",
+                ("QatrNada", "ثم العلم وهو: إما شخصي ك \"زيد\" أو جنسي ك \"أسامة\"")),
+    "mubham":  Term("Definite and indefinite", "الاسْم المُبْهَم", "al-ism al-mubham",
+                "the demonstrative",
+                "Ibn Ājurrūm's name for the words that point: hādhā, hādhihi, hāʾulāʾi, “this, "
+                "these”.",
+                ("Ajrumiyya", "والاسم المبهم، نحو: هذا وهذه وهؤلاء، والاسم الذي فيه الألف واللام")),
+    "mawsul":  Term("Definite and indefinite", "الاسْم المَوْصُول", "al-ism al-mawṣūl",
+                "the relative noun",
+                "Alladhī, allatī, mā, man: “who, which”. Ibn Hishām counts it among the definite.",
+                ("QatrNada", "ثم الموصول، وهو الذي والتي، واللذان واللتان")),
     "muthanna": Term("How words show their state", "المُثَنَّى", "al-muthannā", "the dual",
                  "Two of a thing: -āni in rafʿ, -ayni in naṣb and khafḍ. Its nūn drops when "
                  "the word is joined to the next.",

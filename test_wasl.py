@@ -548,6 +548,15 @@ PKEY = {"109:3:3": "m", "1:2:4": "m", "103:3:5": "f", "55:33:10": "f", "105:3:3"
 bad_pk = [f"{r} {[g.get('pk') for g in _any(r) if g.get('n')]}!={k}" for r, k in PKEY.items()
           if [g.get("pk") for g in _any(r) if g.get("n")] != [k]]
 check(f"the kind of plural is right on all {len(PKEY)} words of the key", not bad_pk, "; ".join(bad_pk))
+# lesson 6: definiteness, and why, by a key written from the books - including the words the
+# practice must NOT ask: Abū Lahab's yadā (a kunya), ḥammālata (a participle's annexation is
+# "only for lightness", Qaṭr p. 19) and ghayri
+DKEY = {"1:2:3": "d:annexed", "109:6:2": "d:annexed", "111:3:3": "n:annexed", "109:3:3": "n:nun",
+        "112:1:3": "d:name", "109:4:2": "d:pron", "111:5:3": "n:tanwin", "1:7:2": "d:rel",
+        "112:2:2": "d:al", "111:1:2": None, "111:4:2": None, "1:7:5": None}
+_df = lambda ref: [g.get("df") for g in _any(ref) if g.get("df")] or [None]
+bad_df = [f"{r} {_df(r)}!={k}" for r, k in DKEY.items() if _df(r) != [k]]
+check(f"definite or indefinite is right on all {len(DKEY)} words of the key", not bad_df, "; ".join(bad_df))
 check("every kalima with a state has a sign",
       all(g.get("sg") for ayas in L["suras"].values() for _, ws in ayas for w in ws for g in w if g.get("st")))
 # the curriculum follows IQL's fifty topics in order, and every written lesson sits in one

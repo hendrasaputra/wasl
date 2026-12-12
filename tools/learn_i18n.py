@@ -718,6 +718,84 @@ TR = {
         "mufrad",
     "One of a thing. It shows its state by vowels, as the broken plural does.":
         "Satu dari sesuatu. Ia menunjukkan keadaannya dengan harakat, seperti jamak taksir.",
+    "Indefinite and definite":
+        "Nakirah dan makrifat",
+    "Say whether a noun is definite or indefinite, and which of the kinds of definite it is.":
+        "Sebutkan apakah isim itu makrifat atau nakirah, dan termasuk jenis isim makrifat yang mana.",
+    "Is each highlighted noun definite or indefinite?":
+        "Apakah setiap isim yang disorot makrifat atau nakirah?",
+    "The indefinite":
+        "Nakirah",
+    "An [[nakira|indefinite]] noun is “common in its kind”: it fits any one of its kind and singles out none, as rajul, “a man”, does. Ibn Ājurrūm gives a test: an indefinite noun is one that could take al-, as rajul becomes al-rajul.":
+        "Isim [[nakira|nakirah]] itu “umum dalam jenisnya”: ia cocok untuk siapa saja dari jenisnya dan tidak mengkhususkan satu pun, seperti rajul, “seorang laki-laki”. Ibn Ājurrūm memberi sebuah ujian: isim nakirah adalah isim yang bisa menerima al-, seperti rajul menjadi al-rajul.",
+    "Ḥablun, “a rope”: some rope, no rope in particular.":
+        "Ḥablun, “seutas tali”: tali apa saja, bukan tali yang tertentu.",
+    "Aḥadun, “one”.":
+        "Aḥadun, “satu”.",
+    "Tanwīn and al-":
+        "Tanwīn dan al-",
+    "Most indefinite nouns you meet carry [[tanwin]], and a noun with al- never does. Ḥablun has tanwīn; al-ḥaṭabi, in the āya before it, has al- and none. So tanwīn is usually the first thing to look for. It is not the only sign: a plural in -ūna takes no tanwīn, and is indefinite all the same.":
+        "Kebanyakan isim nakirah yang Anda temui memakai [[tanwin]], sedangkan isim yang memakai al- tidak pernah. Ḥablun memakai tanwīn; al-ḥaṭabi, dalam āya sebelumnya, memakai al- dan tidak memakai tanwīn. Jadi, tanwīn biasanya menjadi hal pertama yang perlu dicari. Itu bukan satu-satunya tanda: bentuk jamak berakhiran -ūna tidak memakai tanwīn, tetapi tetap nakirah.",
+    "Al-ḥaṭabi, “the firewood”: al-, and no tanwīn.":
+        "Al-ḥaṭabi, “kayu bakar”: al-, dan tanpa tanwīn.",
+    "ʿĀbidūna, “worshippers”: no tanwīn, no al-.":
+        "ʿĀbidūna, “para penyembah”: tanpa tanwīn, tanpa al-.",
+    "The definite: five kinds":
+        "Makrifat: lima jenis",
+    "A [[marifa|definite]] noun points to one thing in particular. Ibn Ājurrūm counts five kinds: the pronoun, as anā, “I”; the [[alam|proper name]], as Zayd and Makka; the [[mubham|demonstrative]], as hādhā, “this”; the noun with al-; and a noun annexed to any of these four.":
+        "Isim [[marifa|makrifat]] menunjuk pada satu hal tertentu. Ibn Ājurrūm menghitung lima jenis: kata ganti, seperti anā, “saya”; [[alam|nama diri]], seperti Zayd dan Makka; [[mubham|kata tunjuk]], seperti hādhā, “ini”; isim yang memakai al-; dan isim yang disandarkan kepada salah satu dari empat jenis tersebut.",
+    "Anā, “I”: a pronoun.":
+        "Anā, “saya”: kata ganti.",
+    "Allāhu: a proper name.":
+        "Allāhu: nama diri.",
+    "Dhālika, “that”: a demonstrative.":
+        "Dhālika, “itu”: kata tunjuk.",
+    "Al-ṣamadu: definite by al-.":
+        "Al-ṣamadu: makrifat karena al-.",
+    "Definite through the word it is annexed to":
+        "Makrifat melalui kata yang disandarkan kepadanya",
+    "The fifth kind has no sign of its own. Ibn Hishām says the annexed noun is “according to what it is annexed to”: definite if that word is definite, indefinite if it is not. Lesson 7 shows what annexation is.":
+        "Jenis kelima tidak memiliki tanda tersendiri. Ibn Hishām mengatakan bahwa isim yang disandarkan mengikuti kata yang menjadi sandarannya: makrifat jika kata itu makrifat, dan nakirah jika tidak. Pelajaran 7 menjelaskan apa itu idhafah.",
+    "Rabbi l-ʿālamīna, “Lord of the worlds”: rabbi has no al-, and is definite through al-ʿālamīna.":
+        "Rabbi l-ʿālamīna, “Tuhan seluruh alam”: rabbi tidak memiliki al-, dan berstatus makrifat melalui al-ʿālamīna.",
+    "Dīnu-kum, “your religion”: definite through the pronoun -kum.":
+        "Dīnu-kum, “agamamu”: makrifat melalui kata ganti -kum.",
+    "Dhāta lahabin, “of flame”: annexed to an indefinite noun, so it stays indefinite.":
+        "Dhāta lahabin, “yang bergejolak”: disandarkan kepada isim nakirah, sehingga tetap nakirah.",
+    "Ibn Hishām's sixth: the relative":
+        "Yang keenam menurut Ibn Hishām: isim maushul",
+    "Ibn Hishām counts six kinds of definite, not five. The sixth is the [[mawsul|relative noun]]: alladhī, allatī, “who, which”, and their duals and plurals.":
+        "Ibn Hishām menghitung enam jenis isim makrifat, bukan lima. Jenis keenam adalah [[mawsul|isim maushul]]: alladhī, allatī, “yang”, serta bentuk mutsanna dan jamaknya.",
+    "Alladhīna, “those who”: definite.":
+        "Alladhīna, “orang-orang yang”: makrifat.",
+    "Mā, “what”, in mā taʿbudūna, “what you worship”.":
+        "Mā, “apa”, dalam mā taʿbudūna, “apa yang kalian sembah”.",
+    "An annexation that does not make definite":
+        "Idhafah yang tidak menjadikannya makrifat",
+    "Ibn Hishām separates two kinds of annexation. The ordinary kind gives definiteness or narrows the meaning. But when a describing word, such as a participle, is annexed to the word it governs, the annexation is only verbal: it lightens the phrase and makes nothing definite. The practice leaves such words out.":
+        "Ibn Hishām membedakan dua jenis idhafah. Jenis yang biasa memberi makrifat atau mempersempit makna. Tetapi ketika kata sifat, seperti isim fāʿil, disandarkan kepada kata yang diamalkannya, idhafah itu hanya pada lafaz: ia meringankan ungkapan dan tidak menjadikan apa pun makrifat. Latihan ini tidak memasukkan kata-kata seperti itu.",
+    "Ḥammālata l-ḥaṭabi, “carrier of firewood”: ḥammāla describes, and governs al-ḥaṭab.":
+        "Ḥammālata l-ḥaṭabi, “pembawa kayu bakar”: ḥammāla menyifati, dan beramal pada al-ḥaṭab.",
+    "the indefinite":
+        "nakirah",
+    "A noun that fits any one of its kind and singles out none: rajul, “a man”. It could take al-.":
+        "Isim yang cocok untuk siapa pun dari jenisnya dan tidak mengkhususkan siapa pun: rajul, “seorang laki-laki”. Isim ini dapat menerima al-.",
+    "the definite":
+        "makrifat",
+    "A noun that points to one thing in particular: a pronoun, a proper name, a demonstrative, a noun with al-, or a noun annexed to one of these.":
+        "Isim yang menunjuk pada satu hal tertentu: kata ganti, nama diri, kata tunjuk, isim yang memakai al-, atau isim yang disandarkan pada salah satu dari jenis tersebut.",
+    "the proper name":
+        "nama diri",
+    "The name of one person, place or thing: Zayd, Makka. A kunya such as Abū Lahab is one too.":
+        "Nama seseorang, tempat, atau benda: Zayd, Makka. Kunya seperti Abū Lahab juga termasuk.",
+    "the demonstrative":
+        "isim isyarah",
+    "Ibn Ājurrūm's name for the words that point: hādhā, hādhihi, hāʾulāʾi, “this, these”.":
+        "Nama Ibn Ājurrūm untuk kata-kata yang menunjuk: hādhā, hādhihi, hāʾulāʾi, “ini, mereka ini”.",
+    "the relative noun":
+        "isim maushul",
+    "Alladhī, allatī, mā, man: “who, which”. Ibn Hishām counts it among the definite.":
+        "Alladhī, allatī, mā, man: “siapa, yang”. Ibn Hishām menggolongkannya sebagai makrifat.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -1422,5 +1500,83 @@ TR = {
         "mufrad",
     "One of a thing. It shows its state by vowels, as the broken plural does.":
         "Satu daripada sesuatu. Ia menunjukkan keadaannya dengan baris, seperti jamak taksir.",
+    "Indefinite and definite":
+        "Nakirah dan makrifah",
+    "Say whether a noun is definite or indefinite, and which of the kinds of definite it is.":
+        "Nyatakan sama ada isim itu makrifah atau nakirah, dan jenis makrifah yang manakah.",
+    "Is each highlighted noun definite or indefinite?":
+        "Adakah setiap isim yang diserlahkan itu makrifah atau nakirah?",
+    "The indefinite":
+        "Nakirah",
+    "An [[nakira|indefinite]] noun is “common in its kind”: it fits any one of its kind and singles out none, as rajul, “a man”, does. Ibn Ājurrūm gives a test: an indefinite noun is one that could take al-, as rajul becomes al-rajul.":
+        "Isim [[nakira|nakirah]] ialah “umum dalam jenisnya”: ia merujuk kepada mana-mana satu daripada jenisnya tanpa menentukan yang tertentu, seperti rajul, “seorang lelaki”. Ibn Ājurrūm memberikan satu ujian: isim nakirah ialah isim yang boleh menerima al-, seperti rajul menjadi al-rajul.",
+    "Ḥablun, “a rope”: some rope, no rope in particular.":
+        "Ḥablun, “seutas tali”: tali secara umum, bukan tali yang tertentu.",
+    "Aḥadun, “one”.":
+        "Aḥadun, “satu”.",
+    "Tanwīn and al-":
+        "Tanwīn dan al-",
+    "Most indefinite nouns you meet carry [[tanwin]], and a noun with al- never does. Ḥablun has tanwīn; al-ḥaṭabi, in the āya before it, has al- and none. So tanwīn is usually the first thing to look for. It is not the only sign: a plural in -ūna takes no tanwīn, and is indefinite all the same.":
+        "Kebanyakan isim nakirah yang anda temui mempunyai [[tanwin]], manakala isim yang mempunyai al- tidak pernah begitu. Ḥablun mempunyai tanwīn; al-ḥaṭabi dalam āya sebelumnya mempunyai al- dan tidak mempunyai tanwīn. Jadi, tanwīn biasanya perkara pertama yang perlu dicari. Namun, itu bukan satu-satunya tanda: bentuk jamak yang berakhir dengan -ūna tidak menerima tanwīn, tetapi tetap nakirah.",
+    "Al-ḥaṭabi, “the firewood”: al-, and no tanwīn.":
+        "Al-ḥaṭabi, “kayu api”: al-, dan tanpa tanwīn.",
+    "ʿĀbidūna, “worshippers”: no tanwīn, no al-.":
+        "ʿĀbidūna, “para penyembah”: tiada tanwīn, tiada al-.",
+    "The definite: five kinds":
+        "Makrifah: lima jenis",
+    "A [[marifa|definite]] noun points to one thing in particular. Ibn Ājurrūm counts five kinds: the pronoun, as anā, “I”; the [[alam|proper name]], as Zayd and Makka; the [[mubham|demonstrative]], as hādhā, “this”; the noun with al-; and a noun annexed to any of these four.":
+        "Isim [[marifa|makrifah]] merujuk kepada sesuatu yang tertentu. Ibn Ājurrūm menghitung lima jenis: kata ganti nama, seperti anā, “saya”; [[alam|nama khas]], seperti Zayd dan Makka; [[mubham|kata tunjuk]], seperti hādhā, “ini”; isim yang berawalan al-; dan isim yang disandarkan kepada mana-mana satu daripada empat jenis ini.",
+    "Anā, “I”: a pronoun.":
+        "Anā, “saya”: kata ganti nama.",
+    "Allāhu: a proper name.":
+        "Allāhu: nama khas.",
+    "Dhālika, “that”: a demonstrative.":
+        "Dhālika, “itu”: kata tunjuk.",
+    "Al-ṣamadu: definite by al-.":
+        "Al-ṣamadu: makrifah dengan al-.",
+    "Definite through the word it is annexed to":
+        "Makrifah melalui perkataan yang disandarkan kepadanya",
+    "The fifth kind has no sign of its own. Ibn Hishām says the annexed noun is “according to what it is annexed to”: definite if that word is definite, indefinite if it is not. Lesson 7 shows what annexation is.":
+        "Jenis kelima tidak mempunyai tanda tersendiri. Ibn Hishām berkata, isim yang disandarkan itu “mengikut kepada apa yang disandarkan kepadanya”: makrifah jika perkataan itu makrifah, nakirah jika tidak. Pelajaran 7 menerangkan maksud idafah.",
+    "Rabbi l-ʿālamīna, “Lord of the worlds”: rabbi has no al-, and is definite through al-ʿālamīna.":
+        "Rabbi l-ʿālamīna, “Tuhan sekalian alam”: rabbi tidak mempunyai al-, dan menjadi makrifah melalui al-ʿālamīna.",
+    "Dīnu-kum, “your religion”: definite through the pronoun -kum.":
+        "Dīnu-kum, “agama kamu”: makrifah melalui kata ganti nama -kum.",
+    "Dhāta lahabin, “of flame”: annexed to an indefinite noun, so it stays indefinite.":
+        "Dhāta lahabin, “yang bernyala-nyala”: disandarkan kepada isim nakirah, jadi ia kekal nakirah.",
+    "Ibn Hishām's sixth: the relative":
+        "Yang keenam menurut Ibn Hishām: isim mawsul",
+    "Ibn Hishām counts six kinds of definite, not five. The sixth is the [[mawsul|relative noun]]: alladhī, allatī, “who, which”, and their duals and plurals.":
+        "Ibn Hishām mengira enam jenis isim makrifah, bukan lima. Jenis yang keenam ialah [[mawsul|isim mawsul]]: alladhī, allatī, “yang”, serta bentuk muthanna dan jamaknya.",
+    "Alladhīna, “those who”: definite.":
+        "Alladhīna, “mereka yang”: makrifah.",
+    "Mā, “what”, in mā taʿbudūna, “what you worship”.":
+        "Mā, “apa”, dalam mā taʿbudūna, “apa yang kamu sembah”.",
+    "An annexation that does not make definite":
+        "Idafah yang tidak menjadikannya makrifah",
+    "Ibn Hishām separates two kinds of annexation. The ordinary kind gives definiteness or narrows the meaning. But when a describing word, such as a participle, is annexed to the word it governs, the annexation is only verbal: it lightens the phrase and makes nothing definite. The practice leaves such words out.":
+        "Ibn Hishām membezakan dua jenis idafah. Jenis biasa memberikan makrifah atau menyempitkan makna. Tetapi apabila kata sifat, seperti isim fāʿil, disandarkan kepada perkataan yang diamalkannya, idafah itu hanya pada lafaz: ia meringankan ungkapan dan tidak menjadikan apa-apa makrifah. Latihan ini tidak memasukkan perkataan seperti itu.",
+    "Ḥammālata l-ḥaṭabi, “carrier of firewood”: ḥammāla describes, and governs al-ḥaṭab.":
+        "Ḥammālata l-ḥaṭabi, “pembawa kayu api”: ḥammāla menyifatkan, dan beramal pada al-ḥaṭab.",
+    "the indefinite":
+        "nakirah",
+    "A noun that fits any one of its kind and singles out none: rajul, “a man”. It could take al-.":
+        "Isim yang merujuk kepada mana-mana satu daripada jenisnya dan tidak menentukan yang tertentu: rajul, “seorang lelaki”. Ia boleh menerima al-.",
+    "the definite":
+        "makrifah",
+    "A noun that points to one thing in particular: a pronoun, a proper name, a demonstrative, a noun with al-, or a noun annexed to one of these.":
+        "Isim yang merujuk kepada sesuatu yang tertentu: kata ganti nama, nama khas, kata tunjuk, isim yang mempunyai al-, atau isim yang disandarkan kepada salah satu daripadanya.",
+    "the proper name":
+        "nama khas",
+    "The name of one person, place or thing: Zayd, Makka. A kunya such as Abū Lahab is one too.":
+        "Nama seorang individu, tempat atau benda: Zayd, Makka. Kunya seperti Abū Lahab juga termasuk.",
+    "the demonstrative":
+        "isim isyarat",
+    "Ibn Ājurrūm's name for the words that point: hādhā, hādhihi, hāʾulāʾi, “this, these”.":
+        "Nama Ibn Ājurrūm bagi perkataan yang menunjuk: hādhā, hādhihi, hāʾulāʾi, “ini, mereka ini”.",
+    "the relative noun":
+        "isim mawsul",
+    "Alladhī, allatī, mā, man: “who, which”. Ibn Hishām counts it among the definite.":
+        "Alladhī, allatī, mā, man: “siapa, yang”. Ibn Hishām menggolongkannya sebagai makrifah.",
 },
 }
