@@ -234,7 +234,13 @@ reviewed with an `of` field saying whose mother each names. **That is the hard p
 parser's job:** "wa-ummuhā" after a mother's own statement is HER mother - on 3:18 Umāma's
 mother Zaynab, then Zaynab's mother Khadīja, in a row inside ʿAlī's list of children; and
 one names the mother of a daughter "not named to us". Attaching by nearest name would hang
-both on ʿAlī. `umm walad` names no one and must not be minted. The corpus carries roughly **6,548 `wa-ummuhu X bint
+both on ʿAlī. `umm walad` names no one and must not be minted. All 48 are now reviewed. Vol. 10 is the
+easy case and the rule to start with: *wa-ummuhā* straight after a numbered entry heading
+(`4932- صفية بنت عبد المطلب`) is that entry's woman - 26 of 28. The other two are a repeat
+inside a ḥadīth (corroboration, not a second claim) and a shorter lineage the text itself
+gives. And the first disagreement: Ḥamza's mother is Hāla bt. **Uhayb** at 3:7 and Ṣafiyya's
+Hāla bt. **Wuhayb** at 10:41 - one woman, since Ṣafiyya is 'Ḥamza's sister by his mother'.
+Rule 3: both readings, `variant_of`. The corpus carries roughly **6,548 `wa-ummuhu X bint
 Y…` formulas** against the 8 `mother_of` claims we hold — 3,645 in Ibn Saʿd alone. The shape is
 the same one `extract_walad.py` already parses (a name followed by a chain), so the parser
 mostly exists. This would put women into a tree that is male almost by construction.
