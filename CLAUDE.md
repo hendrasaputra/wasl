@@ -260,6 +260,10 @@ writes an `id` and `ms` gloss onto every claim. Regenerate after any data change
 python3 tools/translate_claims.py --write
 ```
 
+The learning section's prose is a second exception: `tools/learn_i18n.py` holds reviewed
+Malay, drafted by `tools/assist.py` and corrected by hand; `build_learn.check()` fails on a
+line whose English has changed. The page opens in English whatever the front door chose.
+
 The summaries are the exception to the rule below, and deliberately: there the English is the
 original, not a gloss of Arabic, so `id` and `ms` are translated FROM it. Everywhere else:
 

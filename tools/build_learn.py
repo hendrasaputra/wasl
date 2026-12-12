@@ -32,7 +32,7 @@ import collections, html, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path[:0] = [HERE, ROOT]
-import nasab, quran, roots, lessons, entries
+import nasab, quran, roots, lessons, entries, learn_i18n
 from build import PALETTE, script_json, rosette
 
 MIN_ANCHOR = 25            # normalised characters: shorter phrases recur and prove nothing
@@ -169,7 +169,7 @@ UI = {
  "home":       {"en": "Wasl home", "id": "Beranda Wasl", "ms": "Laman utama Wasl"},
  "lang_note":  {"en": "Lessons are in English for now.",
                 "id": "Untuk sementara pelajaran dalam bahasa Inggris.",
-                "ms": "Buat masa ini pelajaran dalam bahasa Inggeris."},
+                "ms": "Pelajaran ini diterjemah daripada bahasa Inggeris, yang menjadi teks asalnya."},
 }
 
 # The name each sūra is shown by. The corpus carries numbers only; a lesson that draws on a
@@ -275,6 +275,7 @@ def build_data():
         "sura_names": {n: SURA_NAMES[n] for n in suras_used()},
         "notice": notice(),
         "ui": {lang: {k: v[lang] for k, v in UI.items()} for lang in ("en", "id", "ms")},
+        "tr": learn_i18n.TR,
     }
 
 
@@ -446,9 +447,23 @@ def check_roots():
     return err
 
 
+def check_i18n():
+    """Every committed translation is of a line the section still has, and passes the same
+    checks a draft must pass. A missing line falls back to English; a stale one fails."""
+    import assist, learn_i18n
+    live, err = assist.learn_strings(), []
+    for lang, tr in learn_i18n.TR.items():
+        for en, out in tr.items():
+            if en not in live:
+                err.append(f"{lang}: no longer in the lessons, re-translate: {en[:60]!r}")
+            for e in assist.check_translation(en, out, lang, draft=False):
+                err.append(f"{lang}: {e}: {en[:60]!r}")
+    return err
+
+
 def check():
     """Every failure, as a list of strings. Empty means the section may be published."""
-    return check_conversion() + check_lessons() + check_terms() + check_roots()
+    return check_conversion() + check_lessons() + check_terms() + check_roots() + check_i18n()
 
 
 # ----------------------------------------------------------------------------------- write

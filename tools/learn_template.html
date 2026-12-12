@@ -328,13 +328,29 @@ const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;
 const own = (o, k) => o != null && Object.hasOwn(o, k) ? o[k] : undefined;
 
 /* ---------- storage: may be blocked (some privacy modes) or hold anything; neither may stop
-   the page. Language is shared with the rest of Wasl; progress stays in this browser. ---------- */
+   the page. Language and progress stay in this browser. ---------- */
 const store = {get: k => { try { return localStorage.getItem(k); } catch { return null; } },
                set: (k, v) => { try { localStorage.setItem(k, v); } catch { /* unsaved, not fatal */ } }};
-let LANG = store.get('wasl-lang') || 'en';
+// English first: the lessons are written in English, so this page opens in it unless a
+// language was chosen HERE - a choice on the front door does not carry over.
+let LANG = store.get('wasl-learn-lang') || 'en';
 if (!['en','id','ms'].includes(LANG)) LANG = 'en';
 const tr = (k, o = {}) => Object.entries(o).reduce((s, [a, b]) => s.replace('{' + a + '}', b),
   D.ui[LANG][k] || D.ui.en[k] || k);
+/* Lesson text in the chosen language: each English line swapped for its reviewed translation
+   (tools/learn_i18n.py), field by field - only prose, never a kind or a ref. A line with no
+   translation stays English. */
+const EN0 = JSON.parse(JSON.stringify({lessons: D.lessons, coming: D.coming, terms: D.terms}));
+function localise(){
+  const t = LANG === 'en' ? null : own(D.tr, LANG), x = s => (s && own(t, s)) || s;
+  D.lessons = EN0.lessons.map(L => ({...L, title_en: x(L.title_en), goal: x(L.goal),
+    practice: {...L.practice, ask: x(L.practice.ask)},
+    steps: L.steps.map(st => ({...st, title: x(st.title), en: x(st.en), note: x(st.note),
+      examples: st.examples.map(e => [e[0], e[1], x(e[2]), ...e.slice(3)])}))}));
+  D.coming = EN0.coming.map(([a, b]) => [x(a), x(b)]);
+  D.terms = Object.fromEntries(Object.entries(EN0.terms).map(([k, v]) => [k, {...v, en: x(v.en), def: x(v.def)}]));
+}
+localise();
 const AR_DIGITS = n => String(n).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
 
 const PKEY = 'wasl-learn';
@@ -748,7 +764,7 @@ addEventListener('hashchange', () => { route(); scrollTo(0, 0); $('#main').focus
 $('#langs').innerHTML = [['en','English'],['id','Bahasa Indonesia'],['ms','Bahasa Melayu']]
   .map(([k, n]) => `<button type="button" data-l="${k}" title="${n}" class="${k === LANG ? 'on' : ''}">${k.toUpperCase()}</button>`).join('');
 $('#langs').addEventListener('click', e => { const b = e.target.closest('[data-l]'); if (!b) return;
-  LANG = b.dataset.l; store.set('wasl-lang', LANG);
+  LANG = b.dataset.l; store.set('wasl-learn-lang', LANG); localise();
   [...$('#langs').children].forEach(x => x.classList.toggle('on', x.dataset.l === LANG));
   document.documentElement.lang = LANG; route(true); });
 document.documentElement.lang = LANG;
