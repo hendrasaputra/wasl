@@ -485,7 +485,7 @@ BW_BACK = {0x621: "'", 0x623: ">", 0x624: "&", 0x625: "<", 0x626: "}", 0x627: "A
            0x6DC: ":", 0x6DF: "@", 0x6E0: '"', 0x6E2: "[", 0x6E3: ";", 0x6E5: ",",
            0x6E6: ".", 0x6E8: "!", 0x6EA: "-", 0x6EB: "+", 0x6EC: "%", 0x6ED: "]", 0x20: " "}
 NOUNS = {"N", "PN", "ADJ", "IMPN", "PRON", "DEM", "REL", "T", "LOC"}
-bad_form, bad_kind, bad_state = [], [], []
+bad_form, bad_kind, bad_state, bad_gender = [], [], [], []
 # lesson 2's answer, re-derived from the raw features by its own rule: a noun's case, a
 # present verb's mood (unmarked = rafʿ), nothing for mabnī nouns, particles, past and command
 def raw_state(tag, feat):
@@ -502,6 +502,12 @@ for sura, ayas in list(L["suras"].items()) + list(L["extra"].items()):
                 form, tag, feat = raw_q[int(sura)][a_][w_][g_]
                 # after yā of calling there is no state to ask (the vocative is not yet taught)
                 voc = any(t == "VOC" for _, t, _ in raw_q[int(sura)][a_][w_].values())
+                # lesson 4: a noun's gender straight from the feature list (no pronouns, no names)
+                fs = set(feat.split("|"))
+                g = (None if tag not in NOUNS - {"PRON", "DEM", "REL", "PN"} else
+                     "f" if fs & {"F", "FS", "FD", "FP"} else "m" if fs & {"M", "MS", "MD", "MP"} else None)
+                if g != seg.get("g"):
+                    bad_gender.append(f"{sura}:{a_}:{w_}:{g_}")
                 if (None if voc else raw_state(tag, feat)) != seg.get("st"):
                     bad_state.append(f"{sura}:{a_}:{w_}:{g_}")
                 back = "".join(BW_BACK.get(ord(c), "?") for c in seg["ar"])
@@ -513,6 +519,7 @@ check("every published Qurʾān word converts back to the corpus's own spelling"
       not bad_form, "; ".join(bad_form[:4]))
 check("every practice answer agrees with the corpus's tag", not bad_kind, "; ".join(bad_kind[:4]))
 check("every lesson 2 answer agrees with the corpus's case and mood", not bad_state, "; ".join(bad_state[:4]))
+check("every lesson 4 answer agrees with the corpus's gender", not bad_gender, "; ".join(bad_gender[:4]))
 _st = lambda ref: L["suras"][ref[0]][int(ref[1]) - 1][1][int(ref[2]) - 1][-1].get("st")
 # lesson 3's signs against an answer key written from the grammar, not from the builder: each
 # is a word the lesson or its practice turns on, chosen because a last-vowel guess gets it wrong
@@ -522,6 +529,11 @@ KEY = {"109:1:3": "waw", "109:3:3": "waw", "109:2:4": "nun", "111:1:2": "alif", 
        "112:3:2": "sukun", "1:2:1": "damma", "103:2:2": "fatha", "111:3:2": "fatha"}
 bad_sign = [f"{r} {_seg(r).get('sg')}!={k}" for r, k in KEY.items() if _seg(r).get("sg") != k]
 check(f"the sign of iʿrāb is right on all {len(KEY)} words of the answer key", not bad_sign, "; ".join(bad_sign))
+GKEY = {"111:3:2": "none", "111:4:1": "taa", "111:4:2": "taa", "111:3:3": "taa", "111:1:2": "fd",
+        "103:3:5": "fp", "111:5:3": "m"}
+_gs = lambda ref: [g for g in L["suras"][ref.split(":")[0]][int(ref.split(":")[1]) - 1][1][int(ref.split(":")[2]) - 1] if g.get("g")][0].get("gs")
+bad_gs = [f"{r} {_gs(r)}!={k}" for r, k in GKEY.items() if _gs(r) != k]
+check(f"how the feminine shows is right on all {len(GKEY)} words of the key (nār has no sign)", not bad_gs, "; ".join(bad_gs))
 check("every kalima with a state has a sign",
       all(g.get("sg") for ayas in L["suras"].values() for _, ws in ayas for w in ws for g in w if g.get("st")))
 # the curriculum follows IQL's fifty topics in order, and every written lesson sits in one

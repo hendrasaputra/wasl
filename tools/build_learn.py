@@ -93,6 +93,10 @@ UI = {
  "nasb":       {"en": "Naṣb", "id": "Naṣb", "ms": "Naṣb"},
  "khafd":      {"en": "Khafḍ", "id": "Khafḍ", "ms": "Khafḍ"},
  "jazm":       {"en": "Jazm", "id": "Jazm", "ms": "Jazm"},
+ "masc_c":     {"en": "Masculine", "id": "Mudzakkar", "ms": "Muzakkar"},
+ "fem_c":      {"en": "Feminine", "id": "Muannats", "ms": "Muannas"},
+ "wrong_g":    {"en": "Not this time. It is {k}.", "id": "Belum tepat. Ini {k}.",
+                "ms": "Belum tepat. Ini {k}."},
  "wrong_state": {"en": "Not this time. It is in {k}.", "id": "Belum tepat. Ia dalam keadaan {k}.",
                  "ms": "Belum tepat. Ia dalam keadaan {k}."},
  "right":      {"en": "Right", "id": "Benar", "ms": "Betul"},
@@ -194,29 +198,30 @@ UI = {
 
 # The name each sūra is shown by. The corpus carries numbers only; a lesson that draws on a
 # new sūra must name it here, and check() fails until it does.
-SURA_NAMES = {1: "al-Fātiḥa", 2: "al-Baqara", 7: "al-Aʿrāf", 17: "al-Isrāʾ", 23: "al-Muʾminūn",
+SURA_NAMES = {1: "al-Fātiḥa", 2: "al-Baqara", 7: "al-Aʿrāf", 10: "Yūnus", 17: "al-Isrāʾ",
+              23: "al-Muʾminūn", 49: "al-Ḥujurāt",
               24: "al-Nūr", 31: "Luqmān", 55: "al-Raḥmān", 71: "Nūḥ", 96: "al-ʿAlaq",
               103: "al-ʿAṣr", 105: "al-Fīl", 109: "al-Kāfirūn", 111: "al-Masad", 112: "al-Ikhlāṣ"}
 
 
 # ------------------------------------------------------------------------------------ data
 def suras_used():
-    """Every sūra a lesson draws on, in order: its examples and its practice."""
-    used = {n for L in lessons.LESSONS for n in L["practice"]["suras"]}
-    for L in lessons.LESSONS:
-        for st in L["steps"]:
-            used |= {int(ex[0].split(":")[0]) for ex in st["examples"]}
-    return sorted(used)
+    """Every sūra the lessons practise on, in order: these are read whole in the reader, and
+    every root in them is in the library. An example from any other sūra - Ibn Hishām quotes
+    10:57 and 49:14 - is carried as an extra āya (extra_ayas), shown and lensed only."""
+    return sorted({n for L in lessons.LESSONS for n in L["practice"]["suras"]})
 
 
 def extra_ayas():
-    """{sura: {aya}} for the curriculum's examples outside the lessons' sūras."""
+    """{sura: {aya}} for the examples - of lessons and of the curriculum - outside the sūras the
+    lessons practise on."""
     used, out = set(suras_used()), collections.defaultdict(set)
-    for t in lessons.CURRICULUM:
-        for ref, _ in t.examples:
-            r = parse_ref(ref)
-            if r.sura not in used:
-                out[r.sura].add(r.aya)
+    refs = [ex[0] for L in lessons.LESSONS for st in L["steps"] for ex in st["examples"]]
+    refs += [ref for t in lessons.CURRICULUM for ref, _ in t.examples]
+    for ref in refs:
+        r = parse_ref(ref)
+        if r.sura not in used:
+            out[r.sura].add(r.aya)
     return dict(out)
 
 
@@ -227,6 +232,8 @@ def seg_data(seg, word):
     for k in ("root", "lemma", "case", "unwritten"):
         if seg.get(k):
             d[k] = seg[k]
+    if gender(seg):
+        d["g"], d["gs"] = gender(seg), gender_sign(seg)
     if state(seg, word):
         d["st"] = state(seg, word)    # the practice's answer, decided here once, not in JS
         d["sg"] = sign(word, word.index(seg))
@@ -477,6 +484,9 @@ def shows(kind, word, segs, prev, ref):
                  and before[-1] is bstem and "INDEF" not in bstem["feat"]
                  and not any(s["tag"] == "DET" for s in before),
         "doer": stem.get("case") == "NOM" and bstem is not None and bstem["kind"] == "fil",
+        "fem_verb": stem["kind"] == "fil" and bool(f & {"3FS", "3FD", "3FP"}),
+        "fem_nosign": gender(stem) == "f" and gender_sign(stem) == "none",
+        "fem_taa": gender(stem) == "f" and gender_sign(stem) == "taa",
         **{"sign_" + k: sign(word, word.index(stem)) == k
            for k in ("damma", "fatha", "kasra", "sukun", "waw", "alif", "ya", "nun", "hadhf",
                      "assumed")},
@@ -542,6 +552,31 @@ def sign(word, i):
     if last in {"raf": "uN", "nasb": "aF", "khafd": "iK"}[st]:
         return VOWEL_SIGN[last]
     return "fatha" if st == "khafd" and last == "a" else "assumed"      # a diptote; or unheard
+
+
+# ----------------------------------------------------------------------------- gender
+def gender(seg):
+    """'m' or 'f' for a noun or adjective the corpus gives a gender, else None. Pronouns,
+    demonstratives and relatives are left out (their gender is in their person), and so are
+    proper names: Allāh is not to be sorted in a drill."""
+    if seg["kind"] != "ism" or seg["tag"] in MABNI or seg["tag"] == "PN":
+        return None
+    f = set(seg["feat"])
+    return "f" if f & {"F", "FS", "FD", "FP"} else "m" if f & {"M", "MS", "MD", "MP"} else None
+
+
+def gender_sign(seg):
+    """How a feminine shows: 'fp' a feminine plural in -āt, 'fd' a feminine dual, 'taa' the tāʾ
+    (round, or open before a pronoun: imraʾatu-hu), 'none' no sign at all (nār, 'fire'); and
+    'm' for a masculine, which has no sign of its own."""
+    if gender(seg) != "f":
+        return "m"
+    f, bw = set(seg["feat"]), END_MARKS.sub("", seg["bw"])
+    if "FP" in f:
+        return "fp"
+    if "FD" in f:
+        return "fd"
+    return "taa" if "p" in bw or re.search(r"[aA]t[uaiNKF]?$", bw) else "none"
 
 
 WEAK = set("اويىءأإآؤئ")
@@ -650,7 +685,7 @@ def check_roots():
                 err.append(f"root {r}: {work} quotation does not mention the root - is the pin "
                            f"on the right entry? {e.q[:50]}")
     err += [f"sūra {n} is used by a lesson but has no name in SURA_NAMES"
-            for n in used if n not in SURA_NAMES]
+            for n in sorted(used | set(extra_ayas())) if n not in SURA_NAMES]
     missing = {s["root"] for n in used for _, ws in quran.sura(n) for w in ws for s in w
                if s.get("root")} - set(roots.ROOTS)
     if missing:

@@ -3,8 +3,8 @@
 
 # PLAN — learning Arabic in Wasl
 
-Status: lessons 1-3 built 2026-12-12 (topics 1-2 of 50). The curriculum follows IQL's fifty
-topics; every one of the 48 still to write has its matn and checked Qurʾān examples on the page.
+Status: lessons 1-4 built 2026-12-12 (topics 1-3 of 50; lesson 4 is Gender). The curriculum follows IQL's fifty
+topics; every one of the 47 still to write has its matn and checked Qurʾān examples on the page.
 
 A fifth decision, taken while building: **a Terms part** for the vocabulary of a nahw and
 ṣarf class (kalām, iʿrāb, marfūʿ, ism al-fāʿil...), each with its Arabic, English, a plain
@@ -110,7 +110,7 @@ treatment of the cases (the seven nouns in rafʿ, the fifteen in naṣb), not th
 |---|---|---|---|---|---|
 | 1 | Word | الكلمة | lesson 1 | — | — |
 | 2 | Declension | الإعراب | lesson 2, lesson 3 | — | — |
-| 3 | Gender | المذكر والمؤنث | being written | QatrNada p. 21: من التذكير والتأنيث، وواحد من الإفراد وفرعيه | 111:4:1 is feminine; 111:5:3 is masculine |
+| 3 | Gender | المذكر والمؤنث | lesson 4 | QatrNada p. 21: من التذكير والتأنيث، وواحد من الإفراد وفرعيه | 111:4:1 is feminine; 111:5:3 is masculine |
 | 4 | Number | المفرد والمثنى والجمع | being written | Ajrumiyya p. 9: والذي يعرب بالحروف أربعة أنواع: التثنية، وجمع المذكر السالم | 103:2:2 is singular; 111:1:2 is dual; 109:1:3 is plural |
 | 5 | Kind | النكرة والمعرفة | being written | Ajrumiyya p. 14: والنكرة: كل اسم شائع في جنسه لا يختص به واحد دون آخر | 112:1:4 is indefinite; 112:2:2 is definite |
 | 6 | Introduction to Compounds | المركبات | being written | QatrNada p. 5: والكلام: لفظ مفيد. وأقل ائتلافه من اسمين | 112:2 is a nominal sentence: it opens with a noun in rafʿ, and has no verb |

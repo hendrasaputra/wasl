@@ -5,7 +5,7 @@
 
 Drafted by tools/assist.py (qwen3.5:9b), passed its checks, then reviewed for meaning. Lesson 1:
 72 of 117 Malay lines and 77 Indonesian rewritten; lessons 2 and 3: most of
-24 and 47 in each; the curriculum's 96 titles and claims, nearly all. Every
+24 and 47 in each; the curriculum's 96 titles and claims, nearly all; lesson 4's 35, most. Every
 rewritten line had passed the checks. build_learn.check() re-runs the
 checks on each line and fails on a line whose English no longer exists, so a changed lesson
 cannot keep a stale translation. A string missing here is shown in English. English stays
@@ -206,6 +206,56 @@ TR = {
         "Dīni, “agamaku”, dalam āya yang sama: keadaan yang sama, namun berakhir dengan -i. “-ku” yang tidak tertulis di sini menempati akhirnya, dan ḍamma itu ada secara taqdir.",
     "Sa-yaṣlā, “he will burn”: a present verb in rafʿ, but it ends in an alif, which cannot carry a ḍamma. Its sa- is a sign of the verb from lesson 1.":
         "Sa-yaṣlā, “dia akan terbakar”: fiil sekarang dalam keadaan rafʿ, tetapi berakhir dengan alif, yang tidak bisa menerima ḍamma. Sa-nya adalah tanda fiil dari pelajaran 1.",
+    "Gender: masculine and feminine":
+        "Mudzakkar dan muannats",
+    "Tell a masculine noun from a feminine one, with or without a sign, and see the verb and the adjective follow it.":
+        "Membedakan isim mudzakkar dari isim muannats, dengan atau tanpa tanda, dan melihat fiil serta sifat mengikutinya.",
+    "Is each highlighted noun masculine or feminine? Some feminines have no sign.":
+        "Apakah setiap isim yang disorot itu mudzakkar atau muannats? Sebagian muannats tidak bertanda.",
+    "Two genders, and the signs of the feminine":
+        "Dua jenis, dan tanda-tanda muannats",
+    "Every noun is [[mudhakkar|masculine]] or [[muannath|feminine]]. The masculine has no sign of its own. The feminine usually has one: most often a tāʾ at the end, and al-Jurjānī lists it among the letters added to a word, in the feminine plural as in ḍāribāt, and in the singular.":
+        "Setiap isim adalah [[mudhakkar|mudzakkar]] atau [[muannath|muannats]]. Mudzakkar tidak punya tanda sendiri. Muannats biasanya bertanda: paling sering tāʾ di akhirnya, dan al-Jurjānī menyebutnya di antara huruf yang ditambahkan pada kata, dalam jamak muannats seperti ḍāribāt, dan dalam mufrad.",
+    "Imraʾatu-hu, “his wife”: feminine, with the tāʾ, written open here because a pronoun follows.":
+        "Imraʾatu-hu, “istrinya”: muannats, dengan tāʾ, ditulis terbuka di sini karena diikuti kata ganti.",
+    "Ḥammālata, “the carrier”: the tāʾ added to a masculine pattern, ḥammāl.":
+        "Ḥammālata, “pembawa”: tāʾ ditambahkan pada bentuk mudzakkar, ḥammāl.",
+    "Al-ṣāliḥāti: a feminine plural in -āt.":
+        "Al-ṣāliḥāti: jamak muannats dengan -āt.",
+    "The sign is not the gender":
+        "Tanda bukan jenisnya",
+    "Ibn Hishām lists names that take no tanwīn. Fāṭima and Ṭalḥa end in tāʾ; Zaynab has no sign; Salmā and Ṣaḥrāʾ end in the [[alif_tanith|alif of the feminine]], short or long. Ṭalḥa is a man's name, and Zaynab a woman's: so the sign marks the word, and some feminines carry none. Those are learned with the word.":
+        "Ibn Hishām menyebutkan nama-nama yang tidak menerima tanwīn. Fāṭima dan Ṭalḥa berakhir dengan tāʾ; Zaynab tidak bertanda; Salmā dan Ṣaḥrāʾ berakhir dengan [[alif_tanith|alif taʾnīth]], pendek atau panjang. Ṭalḥa adalah nama laki-laki, dan Zaynab nama perempuan: jadi tanda itu menandai kata, dan ada muannats yang tidak bertanda. Yang demikian dipelajari bersama katanya.",
+    "Nāran, “a fire”: feminine, with no sign at all.":
+        "Nāran, “api”: muannats, tanpa tanda sama sekali.",
+    "Ḥablun, “a rope”: masculine, and no sign either.":
+        "Ḥablun, “seutas tali”: mudzakkar, dan juga tanpa tanda.",
+    "Al-Jurjānī too gives men's names among the words that take the tāʾ.":
+        "Al-Jurjānī juga menyebut nama laki-laki di antara kata yang menerima tāʾ.",
+    "A feminine doer makes the verb feminine":
+        "Pelaku muannats menjadikan fiilnya muannats",
+    "When the doer is feminine, the verb before it takes a sign of the feminine: qāmat Hind, “Hind stood”, and ṭalaʿat al-shams, “the sun rose”. The sign is the -t with no vowel that lesson 1 called a sign of the verb.":
+        "Jika pelakunya muannats, fiil sebelumnya menerima tanda muannats: qāmat Hind, “Hind berdiri”, dan ṭalaʿat al-shams, “matahari terbit”. Tanda itu adalah -t tanpa harakat yang disebut tanda fiil di pelajaran 1.",
+    "Tabbat yadā, “perish the two hands”: yad, “hand”, is feminine, so its verb takes the -t.":
+        "Tabbat yadā, “binasalah kedua tangan”: yad, “tangan”, adalah muannats, maka fiilnya menerima -t.",
+    "Yadā: the dual, a feminine with no sign.":
+        "Yadā: mutsanna, dari muannats yang tidak bertanda.",
+    "Real and figurative feminine":
+        "Muannats hakiki dan muannats majazi",
+    "A [[muannath_haqiqi|real feminine]] is a female being; a [[muannath_majazi|figurative feminine]] is feminine only in the language, as al-shams, “the sun”, is. With a figurative feminine the verb may take the -t or leave it, and Ibn Hishām's example is a verse. A broken plural may take it too, even a plural of men.":
+        "[[muannath_haqiqi|Muannats hakiki]] adalah makhluk betina; [[muannath_majazi|muannats majazi]] muannats hanya dalam bahasa, seperti al-shams, “matahari”. Pada muannats majazi, fiil boleh menerima -t atau meninggalkannya, dan contoh Ibn Hishām adalah sebuah ayat Al-Qurʾān. Jamak taksir juga boleh menerimanya, meskipun jamak laki-laki.",
+    "Qad jāʾat-kum mawʿiẓatun, “an admonition has come to you”: the -t, for a figurative feminine. Jāʾa, without it, would be right as well.":
+        "Qad jāʾat-kum mawʿiẓatun, “telah datang kepadamu pelajaran”: -t itu untuk muannats majazi. Jāʾa, tanpanya, juga benar.",
+    "Qālati l-aʿrābu, “the Bedouins said”: a broken plural of men, and the verb takes the -t.":
+        "Qālati l-aʿrābu, “orang-orang Arab Badui berkata”: jamak taksir laki-laki, dan fiilnya menerima -t.",
+    "The adjective follows its noun":
+        "Sifat mengikuti isimnya",
+    "An adjective follows its noun in gender, as it follows it in state. A feminine noun takes a feminine adjective, even when the noun itself shows no sign.":
+        "Sifat mengikuti isimnya dalam jenis, sebagaimana mengikutinya dalam keadaan. Isim muannats menerima sifat muannats, meskipun isim itu sendiri tidak bertanda.",
+    "Nāran dhāta lahabin, “a fire of flame”: dhāta is the feminine of dhū, because nār is feminine.":
+        "Nāran dhāta lahabin, “api yang bergejolak”: dhāta adalah bentuk muannats dari dhū, karena nār muannats.",
+    "Al-ṣirāṭa l-mustaqīma, “the straight path”: masculine after a masculine noun.":
+        "Al-ṣirāṭa l-mustaqīma, “jalan yang lurus”: mudzakkar setelah isim mudzakkar.",
     "Word":
         "Kalimah",
     "Declension":
@@ -516,6 +566,26 @@ TR = {
         "jusif",
     "A state of the present verb only, usually marked by no vowel. A verb in it is majzūm.":
         "Keadaan yang khusus bagi fiil sekarang, biasanya ditandai tanpa harakat. Fiil dalam keadaan ini disebut majzūm.",
+    "masculine":
+        "mudzakkar",
+    "A noun of the masculine gender. It has no sign of its own.":
+        "Isim berjenis mudzakkar. Ia tidak punya tanda sendiri.",
+    "feminine":
+        "muannats",
+    "A noun of the feminine gender. It usually ends in a tāʾ or an alif of the feminine, but some have no sign: nār, “fire”, yad, “hand”.":
+        "Isim berjenis muannats. Biasanya berakhir dengan tāʾ atau alif taʾnīth, tetapi ada yang tidak bertanda: nār, “api”, yad, “tangan”.",
+    "the alif of the feminine":
+        "alif taʾnīth, alif muannats",
+    "A feminine sign at the end of a noun: short, as in Salmā, or long with a hamza, as in ṣaḥrāʾ, “desert”.":
+        "Tanda muannats di akhir isim: pendek, seperti Salmā, atau panjang dengan hamzah, seperti ṣaḥrāʾ, “gurun”.",
+    "the real feminine":
+        "muannats hakiki",
+    "A female being: a woman, a she-camel. A verb whose doer it is takes the feminine sign.":
+        "Makhluk betina: seorang perempuan, seekor unta betina. Fiil yang pelakunya demikian menerima tanda muannats.",
+    "the figurative feminine":
+        "muannats majazi",
+    "A word feminine only in the language, such as shams, “sun”. Its verb may take the feminine sign or leave it.":
+        "Kata yang muannats hanya dalam bahasa, seperti shams, “matahari”. Fiilnya boleh menerima tanda muannats atau meninggalkannya.",
     "the broken plural":
         "jamak taksir",
     "A plural made by changing the inside of the word, as kitāb, kutub. It shows its state as a single noun does.":
@@ -772,6 +842,56 @@ TR = {
         "Dīni, “agamaku”, dalam āya yang sama: keadaan yang sama, namun berakhir dengan -i. “-ku” yang tidak ditulis di sini mengambil tempat hujungnya, dan ḍamma itu ada secara taqdir.",
     "Sa-yaṣlā, “he will burn”: a present verb in rafʿ, but it ends in an alif, which cannot carry a ḍamma. Its sa- is a sign of the verb from lesson 1.":
         "Sa-yaṣlā, “dia akan terbakar”: fiil kini dalam rafʿ, tetapi berakhir dengan alif, yang tidak dapat menerima ḍamma. Sa-nya ialah tanda fiil daripada pelajaran 1.",
+    "Gender: masculine and feminine":
+        "Muzakkar dan muannas",
+    "Tell a masculine noun from a feminine one, with or without a sign, and see the verb and the adjective follow it.":
+        "Membezakan isim muzakkar daripada isim muannas, dengan atau tanpa tanda, dan melihat fiil serta sifat mengikutinya.",
+    "Is each highlighted noun masculine or feminine? Some feminines have no sign.":
+        "Adakah setiap isim yang diserlahkan itu muzakkar atau muannas? Sesetengah muannas tiada tanda.",
+    "Two genders, and the signs of the feminine":
+        "Dua jenis, dan tanda-tanda muannas",
+    "Every noun is [[mudhakkar|masculine]] or [[muannath|feminine]]. The masculine has no sign of its own. The feminine usually has one: most often a tāʾ at the end, and al-Jurjānī lists it among the letters added to a word, in the feminine plural as in ḍāribāt, and in the singular.":
+        "Setiap isim ialah [[mudhakkar|muzakkar]] atau [[muannath|muannas]]. Muzakkar tiada tanda tersendiri. Muannas biasanya bertanda: paling kerap tāʾ di hujungnya, dan al-Jurjānī menyenaraikannya antara huruf yang ditambah pada perkataan, dalam jamak muannas seperti ḍāribāt, dan dalam mufrad.",
+    "Imraʾatu-hu, “his wife”: feminine, with the tāʾ, written open here because a pronoun follows.":
+        "Imraʾatu-hu, “isterinya”: muannas, dengan tāʾ, ditulis terbuka di sini kerana diikuti kata ganti.",
+    "Ḥammālata, “the carrier”: the tāʾ added to a masculine pattern, ḥammāl.":
+        "Ḥammālata, “pembawa”: tāʾ ditambah pada bentuk muzakkar, ḥammāl.",
+    "Al-ṣāliḥāti: a feminine plural in -āt.":
+        "Al-ṣāliḥāti: jamak muannas dengan -āt.",
+    "The sign is not the gender":
+        "Tanda bukan jenisnya",
+    "Ibn Hishām lists names that take no tanwīn. Fāṭima and Ṭalḥa end in tāʾ; Zaynab has no sign; Salmā and Ṣaḥrāʾ end in the [[alif_tanith|alif of the feminine]], short or long. Ṭalḥa is a man's name, and Zaynab a woman's: so the sign marks the word, and some feminines carry none. Those are learned with the word.":
+        "Ibn Hishām menyenaraikan nama yang tidak menerima tanwīn. Fāṭima dan Ṭalḥa berakhir dengan tāʾ; Zaynab tiada tanda; Salmā dan Ṣaḥrāʾ berakhir dengan [[alif_tanith|alif taʾnīth]], pendek atau panjang. Ṭalḥa ialah nama lelaki, dan Zaynab nama perempuan: jadi tanda itu menandai perkataan, dan ada muannas yang tidak bertanda. Yang begitu dipelajari bersama perkataannya.",
+    "Nāran, “a fire”: feminine, with no sign at all.":
+        "Nāran, “api”: muannas, tanpa sebarang tanda.",
+    "Ḥablun, “a rope”: masculine, and no sign either.":
+        "Ḥablun, “seutas tali”: muzakkar, dan juga tiada tanda.",
+    "Al-Jurjānī too gives men's names among the words that take the tāʾ.":
+        "Al-Jurjānī juga menyebut nama lelaki antara perkataan yang menerima tāʾ.",
+    "A feminine doer makes the verb feminine":
+        "Pelaku muannas menjadikan fiilnya muannas",
+    "When the doer is feminine, the verb before it takes a sign of the feminine: qāmat Hind, “Hind stood”, and ṭalaʿat al-shams, “the sun rose”. The sign is the -t with no vowel that lesson 1 called a sign of the verb.":
+        "Apabila pelakunya muannas, fiil sebelumnya menerima tanda muannas: qāmat Hind, “Hind berdiri”, dan ṭalaʿat al-shams, “matahari terbit”. Tanda itu ialah -t tanpa baris yang disebut tanda fiil dalam pelajaran 1.",
+    "Tabbat yadā, “perish the two hands”: yad, “hand”, is feminine, so its verb takes the -t.":
+        "Tabbat yadā, “binasalah kedua tangan”: yad, “tangan”, ialah muannas, maka fiilnya menerima -t.",
+    "Yadā: the dual, a feminine with no sign.":
+        "Yadā: muthanna, daripada muannas yang tiada tanda.",
+    "Real and figurative feminine":
+        "Muannas hakiki dan muannas majazi",
+    "A [[muannath_haqiqi|real feminine]] is a female being; a [[muannath_majazi|figurative feminine]] is feminine only in the language, as al-shams, “the sun”, is. With a figurative feminine the verb may take the -t or leave it, and Ibn Hishām's example is a verse. A broken plural may take it too, even a plural of men.":
+        "[[muannath_haqiqi|Muannas hakiki]] ialah makhluk betina; [[muannath_majazi|muannas majazi]] muannas hanya dalam bahasa, seperti al-shams, “matahari”. Bagi muannas majazi, fiil boleh menerima -t atau meninggalkannya, dan contoh Ibn Hishām ialah sebuah ayat al-Qurʾān. Jamak taksir juga boleh menerimanya, walaupun jamak bagi lelaki.",
+    "Qad jāʾat-kum mawʿiẓatun, “an admonition has come to you”: the -t, for a figurative feminine. Jāʾa, without it, would be right as well.":
+        "Qad jāʾat-kum mawʿiẓatun, “telah datang kepadamu pengajaran”: -t itu bagi muannas majazi. Jāʾa, tanpanya, juga betul.",
+    "Qālati l-aʿrābu, “the Bedouins said”: a broken plural of men, and the verb takes the -t.":
+        "Qālati l-aʿrābu, “orang Arab Badwi berkata”: jamak taksir bagi lelaki, dan fiilnya menerima -t.",
+    "The adjective follows its noun":
+        "Sifat mengikut isimnya",
+    "An adjective follows its noun in gender, as it follows it in state. A feminine noun takes a feminine adjective, even when the noun itself shows no sign.":
+        "Sifat mengikut isimnya dalam jenis, sebagaimana ia mengikutnya dalam keadaan. Isim muannas menerima sifat muannas, walaupun isim itu sendiri tiada tanda.",
+    "Nāran dhāta lahabin, “a fire of flame”: dhāta is the feminine of dhū, because nār is feminine.":
+        "Nāran dhāta lahabin, “api yang bernyala-nyala”: dhāta ialah bentuk muannas bagi dhū, kerana nār muannas.",
+    "Al-ṣirāṭa l-mustaqīma, “the straight path”: masculine after a masculine noun.":
+        "Al-ṣirāṭa l-mustaqīma, “jalan yang lurus”: muzakkar selepas isim muzakkar.",
     "Word":
         "Kalimah",
     "Declension":
@@ -1082,6 +1202,26 @@ TR = {
         "jusif",
     "A state of the present verb only, usually marked by no vowel. A verb in it is majzūm.":
         "Keadaan yang khusus bagi fiil kini, biasanya ditandakan dengan tiada baris. Fiil dalam keadaan ini ialah majzūm.",
+    "masculine":
+        "muzakkar",
+    "A noun of the masculine gender. It has no sign of its own.":
+        "Isim berjenis muzakkar. Ia tiada tanda tersendiri.",
+    "feminine":
+        "muannas",
+    "A noun of the feminine gender. It usually ends in a tāʾ or an alif of the feminine, but some have no sign: nār, “fire”, yad, “hand”.":
+        "Isim berjenis muannas. Biasanya berakhir dengan tāʾ atau alif taʾnīth, tetapi ada yang tiada tanda: nār, “api”, yad, “tangan”.",
+    "the alif of the feminine":
+        "alif taʾnīth, alif muannas",
+    "A feminine sign at the end of a noun: short, as in Salmā, or long with a hamza, as in ṣaḥrāʾ, “desert”.":
+        "Tanda muannas di hujung isim: pendek, seperti Salmā, atau panjang dengan hamzah, seperti ṣaḥrāʾ, “padang pasir”.",
+    "the real feminine":
+        "muannas hakiki",
+    "A female being: a woman, a she-camel. A verb whose doer it is takes the feminine sign.":
+        "Makhluk betina: seorang perempuan, seekor unta betina. Fiil yang pelakunya demikian menerima tanda muannas.",
+    "the figurative feminine":
+        "muannas majazi",
+    "A word feminine only in the language, such as shams, “sun”. Its verb may take the feminine sign or leave it.":
+        "Perkataan yang muannas hanya dalam bahasa, seperti shams, “matahari”. Fiilnya boleh menerima tanda muannas atau meninggalkannya.",
     "the broken plural":
         "jamak taksir",
     "A plural made by changing the inside of the word, as kitāb, kutub. It shows its state as a single noun does.":

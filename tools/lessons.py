@@ -86,6 +86,10 @@ SHOWS = {
     "root_ajwaf": "has a root whose middle letter is weak",
     "root_naqis": "has a root whose last letter is weak",
     "root_lafif": "has a root with two weak letters",
+    # gender (lesson 4)
+    "fem_verb": "is a verb whose doer is feminine: it carries the feminine -t",
+    "fem_taa": "is feminine, with the tāʾ",
+    "fem_nosign": "is feminine, with no sign at all",
 }
 
 # -------------------------------------------------------------------------------- lessons
@@ -423,6 +427,94 @@ LESSONS = [
                      "ask": "Which state is each highlighted word in? Read the sign, not only the "
                             "last vowel."},
     },
+    {
+        "n": 4,
+        "slug": "jins",
+        "title_ar": "المُذَكَّرُ وَالمُؤَنَّثُ",
+        "title_en": "Gender: masculine and feminine",
+        "book": "QatrNada",
+        "pages": (1, 13, 24),
+        "goal": "Tell a masculine noun from a feminine one, with or without a sign, and see the "
+                "verb and the adjective follow it.",
+        "steps": [
+            {
+                "title": "Two genders, and the signs of the feminine",
+                "matn": ("Miftah", "التاء: تزاد في جمع التأنيث، في نحو: ضاربات وجوزات"),
+                "en": "Every noun is [[mudhakkar|masculine]] or [[muannath|feminine]]. The "
+                      "masculine has no sign of its own. The feminine usually has one: most often "
+                      "a tāʾ at the end, and al-Jurjānī lists it among the letters added to a "
+                      "word, in the feminine plural as in ḍāribāt, and in the singular.",
+                "examples": [
+                    ("111:4:1", "fem_taa", "Imraʾatu-hu, “his wife”: feminine, with the tāʾ, "
+                                           "written open here because a pronoun follows."),
+                    ("111:4:2", "fem_taa", "Ḥammālata, “the carrier”: the tāʾ added to a "
+                                           "masculine pattern, ḥammāl."),
+                    ("103:3:5", "fem", "Al-ṣāliḥāti: a feminine plural in -āt."),
+                ],
+            },
+            {
+                "title": "The sign is not the gender",
+                "matn": ("QatrNada", "وفاطمة وطلحة وزينب وسلمى وصحراء فألف التأنيث"),
+                "en": "Ibn Hishām lists names that take no tanwīn. Fāṭima and Ṭalḥa end in tāʾ; "
+                      "Zaynab has no sign; Salmā and Ṣaḥrāʾ end in the [[alif_tanith|alif of the "
+                      "feminine]], short or long. Ṭalḥa is a man's name, and Zaynab a woman's: so "
+                      "the sign marks the word, and some feminines carry none. Those are learned "
+                      "with the word.",
+                "examples": [
+                    ("111:3:2", "fem_nosign", "Nāran, “a fire”: feminine, with no sign at all."),
+                    ("111:5:3", "masc", "Ḥablun, “a rope”: masculine, and no sign either."),
+                    ("111:4:2", "fem_taa",
+                     "Al-Jurjānī too gives men's names among the words that take the tāʾ.",
+                     ("Miftah", "وفي المفرد في نحو: حمزة وطلحة")),
+                ],
+            },
+            {
+                "title": "A feminine doer makes the verb feminine",
+                "matn": ("QatrNada", "وتلحقه علامة تأنيث إن كان مؤثا ك \"قامت هند\" و \"طلعت الشمس\""),
+                "en": "When the doer is feminine, the verb before it takes a sign of the "
+                      "feminine: qāmat Hind, “Hind stood”, and ṭalaʿat al-shams, “the sun rose”. "
+                      "The sign is the -t with no vowel that lesson 1 called a sign of the verb.",
+                "examples": [
+                    ("111:1:1", "fem_verb", "Tabbat yadā, “perish the two hands”: yad, “hand”, "
+                                            "is feminine, so its verb takes the -t."),
+                    ("111:1:2", "dual", "Yadā: the dual, a feminine with no sign."),
+                ],
+            },
+            {
+                "title": "Real and figurative feminine",
+                "matn": ("QatrNada", "ويجوز الوجهان في مجازي التأنيث الظاهر نحو"),
+                "en": "A [[muannath_haqiqi|real feminine]] is a female being; a "
+                      "[[muannath_majazi|figurative feminine]] is feminine only in the language, "
+                      "as al-shams, “the sun”, is. With a figurative feminine the verb may take "
+                      "the -t or leave it, and Ibn Hishām's example is a verse. A broken plural "
+                      "may take it too, even a plural of men.",
+                "examples": [
+                    ("10:57:4", "fem_verb", "Qad jāʾat-kum mawʿiẓatun, “an admonition has come "
+                                            "to you”: the -t, for a figurative feminine. Jāʾa, "
+                                            "without it, would be right as well."),
+                    ("49:14:1", "fem_verb", "Qālati l-aʿrābu, “the Bedouins said”: a broken "
+                                            "plural of men, and the verb takes the -t.",
+                     ("QatrNada", "وفي الجمع نحو {قالت الأعراب} إلا جمعي")),
+                ],
+            },
+            {
+                "title": "The adjective follows its noun",
+                "matn": ("QatrNada", "من التذكير والتأنيث، وواحد من الإفراد وفرعيه"),
+                "en": "An adjective follows its noun in gender, as it follows it in state. A "
+                      "feminine noun takes a feminine adjective, even when the noun itself shows "
+                      "no sign.",
+                "examples": [
+                    ("111:3:3", "fem_taa", "Nāran dhāta lahabin, “a fire of flame”: dhāta is "
+                                           "the feminine of dhū, because nār is feminine."),
+                    ("1:6:3", "masc", "Al-ṣirāṭa l-mustaqīma, “the straight path”: masculine "
+                                      "after a masculine noun."),
+                ],
+            },
+        ],
+        "practice": {"suras": [111, 103], "mode": "gender",
+                     "ask": "Is each highlighted noun masculine or feminine? Some feminines have "
+                            "no sign."},
+    },
 ]
 
 # ----------------------------------------------------------------------------- curriculum
@@ -438,7 +530,7 @@ Topic = collections.namedtuple("Topic", "en ar matn examples lessons")
 CURRICULUM = [
     Topic("Word", "الكلمة", None, [], (1,)),
     Topic("Declension", "الإعراب", None, [], (2, 3)),
-    Topic("Gender", "المذكر والمؤنث", ("QatrNada", "من التذكير والتأنيث، وواحد من الإفراد وفرعيه"), [("111:4:1", "fem"), ("111:5:3", "masc")], ()),
+    Topic("Gender", "المذكر والمؤنث", ("QatrNada", "من التذكير والتأنيث، وواحد من الإفراد وفرعيه"), [("111:4:1", "fem"), ("111:5:3", "masc")], (4,)),
     Topic("Number", "المفرد والمثنى والجمع", ("Ajrumiyya", "والذي يعرب بالحروف أربعة أنواع: التثنية، وجمع المذكر السالم"), [("103:2:2", "single"), ("111:1:2", "dual"), ("109:1:3", "plural")], ()),
     Topic("Kind", "النكرة والمعرفة", ("Ajrumiyya", "والنكرة: كل اسم شائع في جنسه لا يختص به واحد دون آخر"), [("112:1:4", "indef"), ("112:2:2", "def")], ()),
     Topic("Introduction to Compounds", "المركبات", ("QatrNada", "والكلام: لفظ مفيد. وأقل ائتلافه من اسمين"), [("112:2", "nominal")], ()),
@@ -588,6 +680,27 @@ TERMS = {
                 "A state of the present verb only, usually marked by no vowel. A verb in it is "
                 "majzūm.",
                 ("Ajrumiyya", "وأقسامه أربعة: رفع، ونصب، وخفض، وجزم")),
+    # gender (lesson 4)
+    "mudhakkar": Term("Gender", "المُذَكَّر", "al-mudhakkar", "masculine",
+                  "A noun of the masculine gender. It has no sign of its own.",
+                  ("Miftah", "وجوه المستقبل: ينصر ينصران ينصرون، استوى لفظ المذكر والمؤنث")),
+    "muannath": Term("Gender", "المُؤَنَّث", "al-muʾannath", "feminine",
+                 "A noun of the feminine gender. It usually ends in a tāʾ or an alif of the "
+                 "feminine, but some have no sign: nār, “fire”, yad, “hand”.",
+                 ("Miftah", "التاء: تزاد في جمع التأنيث، في نحو: ضاربات وجوزات")),
+    "alif_tanith": Term("Gender", "أَلِف التَّأْنِيث", "alif al-taʾnīth", "the alif of the feminine",
+                    "A feminine sign at the end of a noun: short, as in Salmā, or long with a "
+                    "hamza, as in ṣaḥrāʾ, “desert”.",
+                    ("Miftah", "أبدلت الهمزة من ألف التأنيث في نحو: حمراء وصحراء")),
+    "muannath_haqiqi": Term("Gender", "المُؤَنَّث الحَقِيقِي", "al-muʾannath al-ḥaqīqī",
+                        "the real feminine",
+                        "A female being: a woman, a she-camel. A verb whose doer it is takes the "
+                        "feminine sign.", None),
+    "muannath_majazi": Term("Gender", "المُؤَنَّث المَجَازِي", "al-muʾannath al-majāzī",
+                        "the figurative feminine",
+                        "A word feminine only in the language, such as shams, “sun”. Its verb "
+                        "may take the feminine sign or leave it.",
+                        ("QatrNada", "ويجوز الوجهان في مجازي التأنيث الظاهر نحو")),
     # kinds of word, by how they show their state (lesson 3)
     "jam_taksir": Term("How words show their state", "جَمْع التَّكْسِير", "jamʿ al-taksīr",
                    "the broken plural",

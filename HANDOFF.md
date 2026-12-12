@@ -27,7 +27,7 @@ check any line against the book is not. If you change nothing else, keep that.
 | Languages | English, Indonesian, Malay — complete |
 | Data checks | 79 independent + 22 parser regressions |
 | Responsive checks | CI: tree phone/tablet/desktop + biography phone |
-| Learning section | learn.html: a 50-topic curriculum in IQL's order (Fundamentals of Arabic Grammar and Morphology), every topic with its matn and checked Qurʾān examples; lessons 1-3 written (topics 1-2); 43 terms, 49 roots; sources al-Ājurrūmiyya, Qaṭr al-Nadā, al-Miftāḥ fī l-Ṣarf; English with reviewed Malay and Indonesian (Dec 2026) |
+| Learning section | learn.html: a 50-topic curriculum in IQL's order (Fundamentals of Arabic Grammar and Morphology), every topic with its matn and checked Qurʾān examples; lessons 1-4 written (topics 1-3); 43 terms, 49 roots; sources al-Ājurrūmiyya, Qaṭr al-Nadā, al-Miftāḥ fī l-Ṣarf; English with reviewed Malay and Indonesian (Dec 2026) |
 | Interface | index.html is person-first: search, then one person with their thread of descent (sources on every link), brief, family and the books. tree.html keeps the whole-tree explorer (Sept 2026) |
 | Sources | 8 OpenITI texts, pinned by version URI |
 
@@ -265,12 +265,16 @@ copy in hand and marked unverifiable by script.
 and badged in the page. Adding readings to `tools/translit.py` and re-running
 `tools/retranslit.py --write` reduces the count.
 
-**The learning section is three lessons deep, in a fifty-topic curriculum.** The order is the
+**The learning section is four lessons deep, in a fifty-topic curriculum.** The order is the
 IQL Foundation's course (`lessons.CURRICULUM`, table in PLAN-arabic.md); that page names topics
 only, so each topic rests on a matn phrase (al-Ājurrūmiyya, Qaṭr al-Nadā, or al-Miftāḥ for
 ṣarf) and Qurʾān examples whose claims the corpus bears out. Writing a lesson for a topic means
 adding it to LESSONS and naming it in that topic's `lessons`; check() fails on a lesson in no
-topic. Lesson 3 added the SIGN of iʿrāb, `build_learn.sign()`, put in the page as `sg`: the
+topic. Lesson 4 (Gender) added the `gender` practice: `build_learn.gender()` and
+`gender_sign()` give each noun `g` and how its feminine shows (`gs`: tāʾ, -āt, dual, or no sign,
+as nār). An example outside the practice sūras - Ibn Hishām's own 10:57 and 49:14 - is an extra
+āya, so the reader and the roots library stay the practice sūras'. Practice explanations are
+still English in every language. Lesson 3 added the SIGN of iʿrāb, `build_learn.sign()`, put in the page as `sg`: the
 lens and the practice say it rather than read the last vowel, because dīni ('my religion')
 is rafʿ ending in -i and sa-yaṣlā is rafʿ ending in an alif. test_wasl.py holds it to a
 hand-written answer key. Lesson 2 added a practice MODE (`state`: rafʿ, naṣb, khafḍ, jazm) and a second sūra;

@@ -441,6 +441,7 @@ function describe(s){
     terms.push(asp[1]); if (form && form !== 'I') terms.push('mazid');
     if (s.st) { out.push(`in ${STATE[s.st]}`); terms.push(s.st); }   // only the present verb has a state
   } else { out.push('a particle'); terms.push('harf'); }
+  if (s.g) { out.push(s.g === 'f' ? 'feminine' : 'masculine'); terms.push(s.g === 'f' ? 'muannath' : 'mudhakkar'); }
   if (s.case) {
     const [name, en, term] = CASE[s.case];
     // a mabnī word has no changing ending: it stands where a word in that case would
@@ -471,6 +472,15 @@ function reasonState(u){
     : sg === 'fatha' && s.st === 'khafd' ? `Its ending is fatḥa, yet it is in khafḍ: a noun that takes no tanwīn shows khafḍ by fatḥa.`
     : `Its ending is ${SIGN[sg]}: ${name}.`);
   return line + after;
+}
+/* Why a noun is masculine or feminine: the reason after a lesson 4 answer, from the builder's
+   `gs` - how the feminine shows, or that it does not. */
+function reasonGender(u){
+  return {m: 'Masculine: no sign of the feminine, and the masculine needs none.',
+    taa: 'Feminine, with the tāʾ at its end.',
+    fp: 'Feminine: a plural in -āt.',
+    fd: 'Feminine: a dual of a feminine word.',
+    none: 'Feminine, with no sign at all: a feminine learned with the word.'}[u.seg.gs];
 }
 /* Why a kalima is what it is: the reason given after a practice answer. Built from the same
    analysis, pointed at the signs this lesson teaches. */
@@ -677,7 +687,10 @@ let P = null;
 const MODES = {
   kind:  {keys: ['ism', 'fil', 'harf'], ar: {ism: 'اسم', fil: 'فعل', harf: 'حرف'}, answer: s => s.k, wrong: 'wrong'},
   state: {keys: ['raf', 'nasb', 'khafd', 'jazm'], ar: {raf: 'رفع', nasb: 'نصب', khafd: 'خفض', jazm: 'جزم'},
-          answer: s => s.st, wrong: 'wrong_state'}};
+          answer: s => s.st, wrong: 'wrong_state'},
+  gender: {keys: ['m', 'f'], ar: {m: 'مذكر', f: 'مؤنث'}, label: {m: 'masc_c', f: 'fem_c'},
+           answer: s => s.g, wrong: 'wrong_g'}};
+const label = (M, k) => tr(M.label?.[k] || k);
 const modeOf = L => MODES[L.practice.mode] || MODES.kind;
 function practiceStart(L){
   const M = modeOf(L);
@@ -712,14 +725,14 @@ function drawPractice(){
   const ans = P.answered;
   const btn = k => `<button type="button" data-k="${k}" ${ans ? 'disabled' : ''}
       class="${ans && k === key ? 'is-right' : ans && k === ans && k !== key ? 'is-wrong' : ''}">
-      ${esc(tr(k))}<span class="ar" lang="ar">${M.ar[k]}</span></button>`;
+      ${esc(label(M, k))}<span class="ar" lang="ar">${M.ar[k]}</span></button>`;
   box.innerHTML = `<h2>${esc(tr('practice'))}</h2><p class="q">${esc(L.practice.ask)}</p>
     <div class="count">${esc(tr('progress', {n: P.i + 1, m: total}))}</div>
     <div class="bar"><i style="width:${100 * P.i / total}%"></i></div>
     <div class="pv pv-host" lang="ar">${line} <span class="aya-n">﴿${AR_DIGITS(u.a)}﴾</span></div>
     ${L.practice.suras.length > 1 ? `<div class="small">${esc(suraName(u.s))} ${u.a}</div>` : ''}
     <div class="choices${M.keys.length > 3 ? ' four' : ''}" role="group" aria-label="${esc(L.practice.ask)}">${M.keys.map(btn).join('')}</div>
-    ${ans ? `<div class="fb ${ans === key ? 'ok' : 'no'}" role="status"><b>${esc(ans === key ? tr('right') : tr(M.wrong, {k: tr(key).toLowerCase()}))}</b>${esc(M === MODES.kind ? reason(u) : reasonState(u))}</div>
+    ${ans ? `<div class="fb ${ans === key ? 'ok' : 'no'}" role="status"><b>${esc(ans === key ? tr('right') : tr(M.wrong, {k: label(M, key).toLowerCase()}))}</b>${esc(M === MODES.kind ? reason(u) : M === MODES.gender ? reasonGender(u) : reasonState(u))}</div>
              <button class="btn" type="button" data-next="1">${esc(tr('next'))}</button>` : ''}`;
   if (ans) box.querySelector('[data-next]').focus();
 }
