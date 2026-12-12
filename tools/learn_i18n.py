@@ -3,7 +3,7 @@
 # Wasl - a verifiable nasab. Copyright (C) 2026 Hendra Saputra.
 """Malay and Indonesian for the learning section, reviewed line by line.
 
-Drafted by tools/assist.py (qwen3.5:9b), passed its checks, then reviewed for meaning. Lesson 1:
+Drafted by tools/assist.py (qwen3.5:9b through lesson 5, the Codex CLI after), passed its checks, then reviewed for meaning. Lesson 1:
 72 of 117 Malay lines and 77 Indonesian rewritten; lessons 2 and 3: most of
 24 and 47 in each; the curriculum's 96 titles and claims, nearly all; lesson 4's 35, most. Every
 rewritten line had passed the checks. build_learn.check() re-runs the
@@ -650,6 +650,74 @@ TR = {
         "bentuk yang ditambah",
     "A verb with letters added to its root to change the meaning: nastaʿīnu, Form X.":
         "Fiil yang memiliki huruf tambahan pada akar katanya untuk mengubah makna: nastaʿīnu, Bentuk X.",
+    "Number: one, two, many":
+        "Bilangan: satu, dua, banyak",
+    "Tell a singular noun from a dual and a plural, and the three kinds of plural from each other.":
+        "Membedakan isim mufrad dari mutsanna dan jamak, serta membedakan tiga jenis jamak satu sama lain.",
+    "Is each highlighted noun singular, dual or plural?":
+        "Apakah setiap isim yang disorot mufrad, mutsanna, atau jamak?",
+    "One, two, many":
+        "Satu, dua, banyak",
+    "A noun is [[mufrad|singular]], [[muthanna|dual]] or plural. Arabic counts two apart from many, so “two hands” is its own form. Ibn Ājurrūm sorts the words that change their endings into two groups: those that show their state by vowels, and those that show it by letters. The number of a noun mostly decides which group it is in.":
+        "Isim itu [[mufrad|mufrad]] (tunggal), [[muthanna|mutsanna]] (dua), atau jamak. Bahasa Arab menghitung dua terpisah dari banyak, sehingga “dua tangan” punya bentuknya sendiri. Ibn Ājurrūm membagi kata yang akhirnya berubah menjadi dua kelompok: yang menunjukkan keadaannya dengan harakat, dan yang menunjukkannya dengan huruf. Bilangan isim itulah yang umumnya menentukan kelompoknya.",
+    "Al-insāna, “man”: one.":
+        "Al-insāna, “manusia”: satu.",
+    "Yadā, “the two hands”: two.":
+        "Yadā, “kedua tangan”: dua.",
+    "Al-kāfirūna, “the disbelievers”: many.":
+        "Al-kāfirūna, “orang-orang kafir”: banyak.",
+    "The dual":
+        "Mutsanna",
+    "The dual adds an ending to the singular: -āni in rafʿ, -ayni in naṣb and khafḍ. Its sign is a letter, the alif or the yāʾ, as lesson 3 showed.":
+        "Mutsanna menambahkan akhiran pada bentuk mufrad: -āni dalam rafʿ, -ayni dalam naṣb dan khafḍ. Tandanya berupa huruf, alif atau yāʾ, seperti yang ditunjukkan pelajaran 3.",
+    "Jannatāni, “two gardens”: janna, “garden”, with -āni.":
+        "Jannatāni, “dua kebun”: janna, “kebun”, dengan -āni.",
+    "ʿAynāni, “two springs”: rafʿ, shown by the alif.":
+        "ʿAynāni, “dua mata air”: rafʿ, ditunjukkan oleh alif.",
+    "The dual before an annexed noun":
+        "Mutsanna yang disandarkan pada isim berikutnya",
+    "Ibn Hishām says that annexation never comes together with tanwīn, or with a nūn that follows the sign of iʿrāb. So when a dual is annexed to the noun after it, its nūn goes: yadāni, “two hands”, becomes yadā abī lahab, “the two hands of Abū Lahab”.":
+        "Ibn Hishām berkata bahwa idhafah tidak pernah berkumpul dengan tanwīn, atau dengan nūn yang datang sesudah tanda iʿrāb. Jadi ketika mutsanna disandarkan pada isim sesudahnya, nūnnya gugur: yadāni, “dua tangan”, menjadi yadā abī lahab, “kedua tangan Abū Lahab”.",
+    "Yadā: still a dual in rafʿ by the alif, with its nūn gone.":
+        "Yadā: tetap mutsanna dalam rafʿ dengan alif, hanya nūnnya yang gugur.",
+    "The sound masculine plural":
+        "Jamak mudzakkar salim",
+    "The [[jam_mudhakkar|sound masculine plural]] keeps the singular whole and adds -ūna in rafʿ, -īna in naṣb and khafḍ. It is “sound” because the singular inside it is not broken.":
+        "[[jam_mudhakkar|Jamak mudzakkar salim]] membiarkan bentuk mufradnya utuh lalu menambahkan -ūna dalam rafʿ, -īna dalam naṣb dan khafḍ. Ia disebut “salim” (selamat) karena bentuk mufrad di dalamnya tidak dipecah.",
+    "ʿĀbidun, “a worshipper”: one.":
+        "ʿĀbidun, “seorang penyembah”: satu.",
+    "ʿĀbidūna, “worshippers”: ʿābid kept whole, with -ūna.":
+        "ʿĀbidūna, “para penyembah”: ʿābid tetap utuh, ditambah -ūna.",
+    "Al-ḍāllīna, “those who go astray”: -īna, in khafḍ.":
+        "Al-ḍāllīna, “orang-orang yang sesat”: -īna, dalam khafḍ.",
+    "Words treated as that plural":
+        "Kata yang diperlakukan seperti jamak itu",
+    "Some words take the endings of the sound masculine plural without being a regular one. Ibn Hishām lists them, and al-ʿālamūna, “the worlds”, is among them: it is declined “like the plural”.":
+        "Sebagian kata memakai akhiran jamak mudzakkar salim padahal bukan jamak yang biasa. Ibn Hishām menyebutkan daftarnya, dan al-ʿālamūna, “alam semesta”, termasuk di dalamnya: ia diiʿrābkan “seperti jamak”.",
+    "Al-ʿālamīna: khafḍ by the yāʾ, as a plural would show it.":
+        "Al-ʿālamīna: khafḍ dengan yāʾ, sebagaimana jamak menunjukkannya.",
+    "The sound feminine plural":
+        "Jamak muannats salim",
+    "The [[jam_muannath|sound feminine plural]] adds -āt. Ibn Hishām defines it as what is pluralised “with an added alif and tāʾ”, and repeats that it shows naṣb by kasra. His example is a phrase of the Qurʾān, khalaqa l-samāwāti, “He created the heavens”.":
+        "[[jam_muannath|Jamak muannats salim]] menambahkan -āt. Ibn Hishām mendefinisikannya sebagai yang dijamakkan “dengan tambahan alif dan tāʾ”, dan mengulang bahwa ia menunjukkan naṣb dengan kasra. Contohnya adalah penggalan Al-Qurʾān, khalaqa l-samāwāti, “Dia menciptakan langit”.",
+    "Al-ṣāliḥāti, “righteous deeds”: ṣāliḥa with -āt.":
+        "Al-ṣāliḥāti, “amal-amal saleh”: ṣāliḥa dengan -āt.",
+    "Al-samāwāti, “the heavens”, in another āya.":
+        "Al-samāwāti, “langit”, dalam āya yang lain.",
+    "The broken plural":
+        "Jamak taksir",
+    "The [[jam_taksir|broken plural]] changes the inside of the word instead of adding an ending: ṭāʾir, “a bird”, ṭayr, “birds”. Ibn Ājurrūm puts it with the singular: both show rafʿ by ḍamma, naṣb by fatḥa and khafḍ by kasra. There is no single pattern to learn, so each broken plural is learned with its word.":
+        "[[jam_taksir|Jamak taksir]] mengubah bagian dalam kata, bukan menambahkan akhiran: ṭāʾir, “seekor burung”, ṭayr, “burung-burung”. Ibn Ājurrūm mengelompokkannya bersama mufrad: keduanya menunjukkan rafʿ dengan ḍamma, naṣb dengan fatḥa, dan khafḍ dengan kasra. Tidak ada satu pola yang bisa dihafal, jadi setiap jamak taksir dipelajari bersama katanya.",
+    "Ṭayran, “birds”, with tanwīn like any singular.":
+        "Ṭayran, “burung-burung”, dengan tanwīn seperti mufrad mana pun.",
+    "Aqṭāri, “the regions”, in khafḍ by kasra.":
+        "Aqṭāri, “penjuru-penjuru”, dalam khafḍ dengan kasra.",
+    "Namāriqu, “cushions”.":
+        "Namāriqu, “bantal-bantal sandaran”.",
+    "the singular":
+        "mufrad",
+    "One of a thing. It shows its state by vowels, as the broken plural does.":
+        "Satu dari sesuatu. Ia menunjukkan keadaannya dengan harakat, seperti jamak taksir.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -1286,5 +1354,73 @@ TR = {
         "bentuk yang ditambah",
     "A verb with letters added to its root to change the meaning: nastaʿīnu, Form X.":
         "Fiil yang ditambah huruf pada akarnya untuk mengubah makna: nastaʿīnu, Bentuk X.",
+    "Number: one, two, many":
+        "Bilangan: satu, dua, banyak",
+    "Tell a singular noun from a dual and a plural, and the three kinds of plural from each other.":
+        "Membezakan isim mufrad daripada muthanna dan jamak, serta membezakan tiga jenis jamak antara satu sama lain.",
+    "Is each highlighted noun singular, dual or plural?":
+        "Adakah setiap isim yang ditanda mufrad, muthanna atau jamak?",
+    "One, two, many":
+        "Satu, dua, banyak",
+    "A noun is [[mufrad|singular]], [[muthanna|dual]] or plural. Arabic counts two apart from many, so “two hands” is its own form. Ibn Ājurrūm sorts the words that change their endings into two groups: those that show their state by vowels, and those that show it by letters. The number of a noun mostly decides which group it is in.":
+        "Isim itu [[mufrad|mufrad]] (tunggal), [[muthanna|muthanna]] (dua), atau jamak. Bahasa Arab mengira dua berasingan daripada banyak, maka “dua tangan” mempunyai bentuknya sendiri. Ibn Ājurrūm membahagikan perkataan yang berubah hujungnya kepada dua kumpulan: yang menunjukkan keadaannya dengan baris, dan yang menunjukkannya dengan huruf. Bilangan isim itulah yang biasanya menentukan kumpulannya.",
+    "Al-insāna, “man”: one.":
+        "Al-insāna, “manusia”: satu.",
+    "Yadā, “the two hands”: two.":
+        "Yadā, “kedua-dua tangan”: dua.",
+    "Al-kāfirūna, “the disbelievers”: many.":
+        "Al-kāfirūna, “orang-orang kafir”: banyak.",
+    "The dual":
+        "Muthanna",
+    "The dual adds an ending to the singular: -āni in rafʿ, -ayni in naṣb and khafḍ. Its sign is a letter, the alif or the yāʾ, as lesson 3 showed.":
+        "Muthanna menambah akhiran pada bentuk mufrad: -āni dalam rafʿ, -ayni dalam naṣb dan khafḍ. Tandanya ialah huruf, alif atau yāʾ, seperti yang ditunjukkan dalam pelajaran 3.",
+    "Jannatāni, “two gardens”: janna, “garden”, with -āni.":
+        "Jannatāni, “dua taman”: janna, “taman”, dengan -āni.",
+    "ʿAynāni, “two springs”: rafʿ, shown by the alif.":
+        "ʿAynāni, “dua mata air”: rafʿ, ditunjukkan oleh alif.",
+    "The dual before an annexed noun":
+        "Muthanna yang disandarkan kepada isim selepasnya",
+    "Ibn Hishām says that annexation never comes together with tanwīn, or with a nūn that follows the sign of iʿrāb. So when a dual is annexed to the noun after it, its nūn goes: yadāni, “two hands”, becomes yadā abī lahab, “the two hands of Abū Lahab”.":
+        "Ibn Hishām berkata bahawa idafah tidak pernah berhimpun dengan tanwīn, atau dengan nūn yang datang selepas tanda iʿrāb. Maka apabila muthanna disandarkan kepada isim selepasnya, nūnnya gugur: yadāni, “dua tangan”, menjadi yadā abī lahab, “kedua-dua tangan Abū Lahab”.",
+    "Yadā: still a dual in rafʿ by the alif, with its nūn gone.":
+        "Yadā: masih muthanna dalam rafʿ dengan alif, cuma nūnnya telah gugur.",
+    "The sound masculine plural":
+        "Jamak muzakkar salim",
+    "The [[jam_mudhakkar|sound masculine plural]] keeps the singular whole and adds -ūna in rafʿ, -īna in naṣb and khafḍ. It is “sound” because the singular inside it is not broken.":
+        "[[jam_mudhakkar|Jamak muzakkar salim]] mengekalkan bentuk mufradnya utuh lalu menambah -ūna dalam rafʿ, -īna dalam naṣb dan khafḍ. Ia dinamakan “salim” (sejahtera) kerana bentuk mufrad di dalamnya tidak dipecahkan.",
+    "ʿĀbidun, “a worshipper”: one.":
+        "ʿĀbidun, “seorang penyembah”: satu.",
+    "ʿĀbidūna, “worshippers”: ʿābid kept whole, with -ūna.":
+        "ʿĀbidūna, “para penyembah”: ʿābid kekal utuh, ditambah -ūna.",
+    "Al-ḍāllīna, “those who go astray”: -īna, in khafḍ.":
+        "Al-ḍāllīna, “orang-orang yang sesat”: -īna, dalam khafḍ.",
+    "Words treated as that plural":
+        "Perkataan yang dilayan seperti jamak itu",
+    "Some words take the endings of the sound masculine plural without being a regular one. Ibn Hishām lists them, and al-ʿālamūna, “the worlds”, is among them: it is declined “like the plural”.":
+        "Sebahagian perkataan memakai akhiran jamak muzakkar salim walaupun bukan jamak yang biasa. Ibn Hishām menyenaraikannya, dan al-ʿālamūna, “sekalian alam”, termasuk di dalamnya: ia diiʿrābkan “seperti jamak”.",
+    "Al-ʿālamīna: khafḍ by the yāʾ, as a plural would show it.":
+        "Al-ʿālamīna: khafḍ dengan yāʾ, sebagaimana jamak menunjukkannya.",
+    "The sound feminine plural":
+        "Jamak muannas salim",
+    "The [[jam_muannath|sound feminine plural]] adds -āt. Ibn Hishām defines it as what is pluralised “with an added alif and tāʾ”, and repeats that it shows naṣb by kasra. His example is a phrase of the Qurʾān, khalaqa l-samāwāti, “He created the heavens”.":
+        "[[jam_muannath|Jamak muannas salim]] menambah -āt. Ibn Hishām mentakrifkannya sebagai yang dijamakkan “dengan tambahan alif dan tāʾ”, dan mengulangi bahawa ia menunjukkan naṣb dengan kasra. Contohnya ialah sepotong ayat al-Qurʾān, khalaqa l-samāwāti, “Dia menciptakan langit”.",
+    "Al-ṣāliḥāti, “righteous deeds”: ṣāliḥa with -āt.":
+        "Al-ṣāliḥāti, “amal-amal soleh”: ṣāliḥa dengan -āt.",
+    "Al-samāwāti, “the heavens”, in another āya.":
+        "Al-samāwāti, “langit”, dalam āya yang lain.",
+    "The broken plural":
+        "Jamak taksir",
+    "The [[jam_taksir|broken plural]] changes the inside of the word instead of adding an ending: ṭāʾir, “a bird”, ṭayr, “birds”. Ibn Ājurrūm puts it with the singular: both show rafʿ by ḍamma, naṣb by fatḥa and khafḍ by kasra. There is no single pattern to learn, so each broken plural is learned with its word.":
+        "[[jam_taksir|Jamak taksir]] mengubah bahagian dalam perkataan, bukan menambah akhiran: ṭāʾir, “seekor burung”, ṭayr, “burung-burung”. Ibn Ājurrūm meletakkannya bersama mufrad: kedua-duanya menunjukkan rafʿ dengan ḍamma, naṣb dengan fatḥa dan khafḍ dengan kasra. Tiada satu pola yang boleh dihafal, jadi setiap jamak taksir dipelajari bersama perkataannya.",
+    "Ṭayran, “birds”, with tanwīn like any singular.":
+        "Ṭayran, “burung-burung”, dengan tanwīn seperti mana-mana mufrad.",
+    "Aqṭāri, “the regions”, in khafḍ by kasra.":
+        "Aqṭāri, “penjuru-penjuru”, dalam khafḍ dengan kasra.",
+    "Namāriqu, “cushions”.":
+        "Namāriqu, “bantal-bantal sandaran”.",
+    "the singular":
+        "mufrad",
+    "One of a thing. It shows its state by vowels, as the broken plural does.":
+        "Satu daripada sesuatu. Ia menunjukkan keadaannya dengan baris, seperti jamak taksir.",
 },
 }

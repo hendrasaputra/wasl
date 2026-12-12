@@ -89,6 +89,7 @@ SHOWS = {
     # gender (lesson 4)
     "fem_verb": "is a verb whose doer is feminine: it carries the feminine -t",
     "fem_taa": "is feminine, with the tāʾ",
+    "broken": "is a broken plural: its inside changed, no ending added",
     "fem_nosign": "is feminine, with no sign at all",
 }
 
@@ -515,6 +516,110 @@ LESSONS = [
                      "ask": "Is each highlighted noun masculine or feminine? Some feminines have "
                             "no sign."},
     },
+    {
+        "n": 5,
+        "slug": "adad",
+        "title_ar": "المُفْرَدُ وَالمُثَنَّى وَالجَمْعُ",
+        "title_en": "Number: one, two, many",
+        "book": "Ajrumiyya",
+        "pages": (1, 8, 9),
+        "goal": "Tell a singular noun from a dual and a plural, and the three kinds of plural "
+                "from each other.",
+        "steps": [
+            {
+                "title": "One, two, many",
+                "matn": ("Ajrumiyya", "المعربات قسمان: قسم يعرب بالحركات، وقسم يعرب بالحروف"),
+                "en": "A noun is [[mufrad|singular]], [[muthanna|dual]] or plural. Arabic "
+                      "counts two apart from many, so “two hands” is its own form. Ibn Ājurrūm "
+                      "sorts the words that change their endings into two groups: those that "
+                      "show their state by vowels, and those that show it by letters. The "
+                      "number of a noun mostly decides which group it is in.",
+                "examples": [
+                    ("103:2:2", "single", "Al-insāna, “man”: one."),
+                    ("111:1:2", "dual", "Yadā, “the two hands”: two."),
+                    ("109:1:3", "plural", "Al-kāfirūna, “the disbelievers”: many."),
+                ],
+            },
+            {
+                "title": "The dual",
+                "matn": ("Ajrumiyya", "فأما التثنية: فترفع بالألف، وتنصب وتخفض بالياء"),
+                "en": "The dual adds an ending to the singular: -āni in rafʿ, -ayni in naṣb "
+                      "and khafḍ. Its sign is a letter, the alif or the yāʾ, as lesson 3 showed.",
+                "examples": [
+                    ("55:46:5", "dual", "Jannatāni, “two gardens”: janna, “garden”, with "
+                                        "-āni."),
+                    ("55:50:2", "sign_alif", "ʿAynāni, “two springs”: rafʿ, shown by the "
+                                             "alif."),
+                ],
+            },
+            {
+                "title": "The dual before an annexed noun",
+                "matn": ("QatrNada", "ولا تجامع الإضافة تنوينا ولا نونا تالية للإعراب مطلقا"),
+                "en": "Ibn Hishām says that annexation never comes together with tanwīn, or "
+                      "with a nūn that follows the sign of iʿrāb. So when a dual is annexed to "
+                      "the noun after it, its nūn goes: yadāni, “two hands”, becomes yadā "
+                      "abī lahab, “the two hands of Abū Lahab”.",
+                "examples": [
+                    ("111:1:2", "sign_alif", "Yadā: still a dual in rafʿ by the alif, with "
+                                             "its nūn gone."),
+                ],
+            },
+            {
+                "title": "The sound masculine plural",
+                "matn": ("Ajrumiyya", "وأما جمع المذكر السالم: فيرفع بالواو، وينصب ويخفض بالياء"),
+                "en": "The [[jam_mudhakkar|sound masculine plural]] keeps the singular whole "
+                      "and adds -ūna in rafʿ, -īna in naṣb and khafḍ. It is “sound” because "
+                      "the singular inside it is not broken.",
+                "examples": [
+                    ("109:4:3", "single", "ʿĀbidun, “a worshipper”: one."),
+                    ("109:3:3", "sign_waw", "ʿĀbidūna, “worshippers”: ʿābid kept whole, "
+                                            "with -ūna."),
+                    ("1:7:9", "sign_ya", "Al-ḍāllīna, “those who go astray”: -īna, in khafḍ."),
+                ],
+            },
+            {
+                "title": "Words treated as that plural",
+                "matn": ("QatrNada", "وأولو وعشرون وأخواته وعالمون وأهلون ووابلون"),
+                "en": "Some words take the endings of the sound masculine plural without being "
+                      "a regular one. Ibn Hishām lists them, and al-ʿālamūna, “the worlds”, is "
+                      "among them: it is declined “like the plural”.",
+                "examples": [
+                    ("1:2:4", "sign_ya", "Al-ʿālamīna: khafḍ by the yāʾ, as a plural would "
+                                         "show it."),
+                ],
+            },
+            {
+                "title": "The sound feminine plural",
+                "matn": ("QatrNada", "وأولات وما جمع بألف وتاء مزيدتين وما سمي به منهما فينصب بالكسرة، نحو خلق السموات"),
+                "en": "The [[jam_muannath|sound feminine plural]] adds -āt. Ibn Hishām defines "
+                      "it as what is pluralised “with an added alif and tāʾ”, and repeats that "
+                      "it shows naṣb by kasra. His example is a phrase of the Qurʾān, khalaqa "
+                      "l-samāwāti, “He created the heavens”.",
+                "examples": [
+                    ("103:3:5", "plural", "Al-ṣāliḥāti, “righteous deeds”: ṣāliḥa with -āt."),
+                    ("55:33:10", "plural", "Al-samāwāti, “the heavens”, in another āya."),
+                ],
+            },
+            {
+                "title": "The broken plural",
+                "matn": ("Ajrumiyya", "وكلها ترفع بالضمة، وتنصب بالفتحة، وتخفض بالكسرة، وتجزم بالسكون"),
+                "en": "The [[jam_taksir|broken plural]] changes the inside of the word instead "
+                      "of adding an ending: ṭāʾir, “a bird”, ṭayr, “birds”. Ibn Ājurrūm puts it "
+                      "with the singular: both show rafʿ by ḍamma, naṣb by fatḥa and khafḍ by "
+                      "kasra. There is no single pattern to learn, so each broken plural is "
+                      "learned with its word.",
+                "examples": [
+                    ("105:3:3", "broken", "Ṭayran, “birds”, with tanwīn like any singular."),
+                    ("55:33:9", "broken", "Aqṭāri, “the regions”, in khafḍ by kasra."),
+                    ("88:15:1", "broken", "Namāriqu, “cushions”."),
+                ],
+            },
+        ],
+        "practice": {"suras": [109, 111],
+                     "ayas": ["105:3", "55:33", "55:46", "55:48", "55:50", "88:14", "88:15", "88:16"],
+                     "mode": "number",
+                     "ask": "Is each highlighted noun singular, dual or plural?"},
+    },
 ]
 
 # ----------------------------------------------------------------------------- curriculum
@@ -531,7 +636,7 @@ CURRICULUM = [
     Topic("Word", "الكلمة", None, [], (1,)),
     Topic("Declension", "الإعراب", None, [], (2, 3)),
     Topic("Gender", "المذكر والمؤنث", ("QatrNada", "من التذكير والتأنيث، وواحد من الإفراد وفرعيه"), [("111:4:1", "fem"), ("111:5:3", "masc")], (4,)),
-    Topic("Number", "المفرد والمثنى والجمع", ("Ajrumiyya", "والذي يعرب بالحروف أربعة أنواع: التثنية، وجمع المذكر السالم"), [("103:2:2", "single"), ("111:1:2", "dual"), ("109:1:3", "plural")], ()),
+    Topic("Number", "المفرد والمثنى والجمع", ("Ajrumiyya", "والذي يعرب بالحروف أربعة أنواع: التثنية، وجمع المذكر السالم"), [("103:2:2", "single"), ("111:1:2", "dual"), ("109:1:3", "plural")], (5,)),
     Topic("Kind", "النكرة والمعرفة", ("Ajrumiyya", "والنكرة: كل اسم شائع في جنسه لا يختص به واحد دون آخر"), [("112:1:4", "indef"), ("112:2:2", "def")], ()),
     Topic("Introduction to Compounds", "المركبات", ("QatrNada", "والكلام: لفظ مفيد. وأقل ائتلافه من اسمين"), [("112:2", "nominal")], ()),
     Topic("Conjunctival Compound", "المركب العطفي", ("Ajrumiyya", "فإن عطفت بها على مرفوع رفعت"), [("55:5:2", "atf")], ()),
@@ -717,6 +822,9 @@ TERMS = {
                      "A plural in -āt: ṣāliḥa, ṣāliḥāt. It shows naṣb by kasra, never by "
                      "fatḥa.",
                      ("Ajrumiyya", "وأما الكسرة: فتكون علامة للنصب في جمع المؤنث السالم")),
+    "mufrad": Term("How words show their state", "المُفْرَد", "al-mufrad", "the singular",
+               "One of a thing. It shows its state by vowels, as the broken plural does.",
+               ("Ajrumiyya", "فأما الضمة فتكون علامة للرفع في أربعة مواضع في الاسم المفرد، وجمع التكسير")),
     "muthanna": Term("How words show their state", "المُثَنَّى", "al-muthannā", "the dual",
                  "Two of a thing: -āni in rafʿ, -ayni in naṣb and khafḍ. Its nūn drops when "
                  "the word is joined to the next.",

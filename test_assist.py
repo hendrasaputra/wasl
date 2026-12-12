@@ -115,7 +115,7 @@ def fake(reply_list):
 
 
 r = assist.translate(SRC, "id", model_call=fake([json.dumps({"text": GOOD})]))
-check("a good first draft passes locally", r.ok and r.via == "local")
+check("a good first draft passes", r.ok and r.via == "model")
 r = assist.translate(SRC, "id", model_call=fake([]))
 check("the same request again comes from the cache, with no model call", r.ok and r.via == "cache")
 
@@ -123,7 +123,7 @@ prompts.clear()
 r = assist.translate(SRC + " Again.", "id", model_call=fake([
     json.dumps({"text": GOOD.replace("[[khafd]]", "khafḍ") + " Lagi."}),
     json.dumps({"text": GOOD + " Lagi."})]))
-check("a bad first draft is retried and the retry passes", r.ok and r.via == "local-retry")
+check("a bad first draft is retried and the retry passes", r.ok and r.via == "model-retry")
 check("the retry is told exactly what failed", "markup changed" in prompts[-1])
 
 r = assist.translate(SRC + " Twice.", "id", model_call=fake([
@@ -143,5 +143,26 @@ check("a cached draft that fails today's checks is not trusted", r.via != "cache
 r = assist.translate(SRC + " Bad JSON.", "id", model_call=fake(["not json", "still not json"]))
 check("an unreadable answer is escalated, never crashes the run", r.via == "escalated")
 shutil.rmtree(tmp)
+
+print("\nthe term lexicon: qwen's repeated mistakes, told in the prompt and caught after")
+# each is a draft from lesson 5's review that passed every other check
+check("a dual made 'jamak' is rejected",
+      assist.terms_ok("The dual adds an ending", "Jamak ganda menambah akhiran", "ms"))
+check("a broken plural made 'mudaf' is rejected",
+      assist.terms_ok("The broken plural", "Jamak mudaf", "id"))
+check("a sound masculine plural made 'muannats' is rejected",
+      assist.terms_ok("The sound masculine plural", "Jamak muannats", "id"))
+check("a verse of the Qurʾān made a 'bait' is rejected",
+      assist.terms_ok("Ibn Hishām's example is a verse", "Contoh Ibn Hishām ialah bait", "ms"))
+check("the right renderings pass",
+      not assist.terms_ok("The dual and the broken plural", "Mutsanna dan jamak taksir", "id"))
+check("the prompt names the term before the model answers",
+      "mutsanna (never jamak)" in assist.lexicon_hint("The dual", "id"))
+check("a line with no listed term adds nothing to the prompt", assist.lexicon_hint("Next word", "id") == "")
+# calibrated on the reviewed translations: the lexicon must not fault a line a person passed
+import learn_i18n
+faulted = [en[:50] for lang, tr in learn_i18n.TR.items() for en, out in tr.items()
+           if assist.terms_ok(en, out, lang)]
+check("no reviewed translation is faulted by the lexicon " + "; ".join(faulted[:3]), not faulted)
 
 print(f"\n{ok} checks passed.")

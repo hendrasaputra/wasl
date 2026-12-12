@@ -99,6 +99,14 @@ UI = {
                 "ms": "Belum tepat. Ini {k}."},
  "wrong_state": {"en": "Not this time. It is in {k}.", "id": "Belum tepat. Ia dalam keadaan {k}.",
                  "ms": "Belum tepat. Ia dalam keadaan {k}."},
+ "sing_c":     {"en": "Singular", "id": "Mufrad", "ms": "Mufrad"},
+ "dual_c":     {"en": "Dual", "id": "Mutsanna", "ms": "Muthanna"},
+ "plur_c":     {"en": "Plural", "id": "Jamak", "ms": "Jamak"},
+ "def_c":      {"en": "Definite", "id": "Makrifat", "ms": "Makrifah"},
+ "indef_c":    {"en": "Indefinite", "id": "Nakirah", "ms": "Nakirah"},
+ "idafa_c":    {"en": "Iḍāfa", "id": "Iḍāfa", "ms": "Iḍāfa"},
+ "naat_c":     {"en": "Naʿt", "id": "Naʿt", "ms": "Naʿt"},
+ "atf_c":      {"en": "ʿAṭf", "id": "ʿAṭf", "ms": "ʿAṭf"},
  "right":      {"en": "Right", "id": "Benar", "ms": "Betul"},
  "wrong":      {"en": "Not this time. It is a {k}.", "id": "Belum tepat. Ini {k}.",
                 "ms": "Belum tepat. Ini {k}."},
@@ -199,7 +207,7 @@ UI = {
 # The name each sūra is shown by. The corpus carries numbers only; a lesson that draws on a
 # new sūra must name it here, and check() fails until it does.
 SURA_NAMES = {1: "al-Fātiḥa", 2: "al-Baqara", 7: "al-Aʿrāf", 10: "Yūnus", 17: "al-Isrāʾ",
-              23: "al-Muʾminūn", 49: "al-Ḥujurāt",
+              23: "al-Muʾminūn", 49: "al-Ḥujurāt", 88: "al-Ghāshiya",
               24: "al-Nūr", 31: "Luqmān", 55: "al-Raḥmān", 71: "Nūḥ", 96: "al-ʿAlaq",
               103: "al-ʿAṣr", 105: "al-Fīl", 109: "al-Kāfirūn", 111: "al-Masad", 112: "al-Ikhlāṣ"}
 
@@ -213,11 +221,12 @@ def suras_used():
 
 
 def extra_ayas():
-    """{sura: {aya}} for the examples - of lessons and of the curriculum - outside the sūras the
-    lessons practise on."""
+    """{sura: {aya}} for the examples - of lessons and of the curriculum - and the practice's
+    chosen āyāt, outside the sūras the lessons practise on whole."""
     used, out = set(suras_used()), collections.defaultdict(set)
     refs = [ex[0] for L in lessons.LESSONS for st in L["steps"] for ex in st["examples"]]
     refs += [ref for t in lessons.CURRICULUM for ref, _ in t.examples]
+    refs += [ref for L in lessons.LESSONS for ref in L["practice"].get("ayas", ())]
     for ref in refs:
         r = parse_ref(ref)
         if r.sura not in used:
@@ -225,7 +234,18 @@ def extra_ayas():
     return dict(out)
 
 
-def seg_data(seg, word):
+def aya_data(n, a, ws):
+    """One āya's words as the page needs them, with the answers that depend on the words
+    around a kalima - definiteness and the compound - decided here with the rest."""
+    out = []
+    for wi, w in enumerate(ws):
+        stem, ref = stem_of(w), f"{n}:{a}:{wi + 1}"
+        df, cp = definite(ws, wi), compound(w, ref)
+        out.append([seg_data(s, w, **({"df": df, "cp": cp} if s is stem else {})) for s in w])
+    return [a, out]
+
+
+def seg_data(seg, word, df=None, cp=None):
     """One kalima as the page needs it: no more of the corpus's fields than it shows."""
     keep = [f for f in seg["feat"][1:] if not f.startswith(("POS:", "LEM:", "ROOT:"))]
     d = {"ar": seg["ar"], "t": seg["tag"], "k": seg["kind"], "p": seg["part"], "f": keep}
@@ -233,7 +253,13 @@ def seg_data(seg, word):
         if seg.get(k):
             d[k] = seg[k]
     if gender(seg):
-        d["g"], d["gs"] = gender(seg), gender_sign(seg)
+        d["g"], d["gs"], d["n"] = gender(seg), gender_sign(seg), number(seg)
+        if plural_kind(seg):
+            d["pk"] = plural_kind(seg)
+    if df:
+        d["df"] = df          # definite or indefinite (lesson 6), and why: see definite()
+    if cp:
+        d["cp"] = cp          # the second word of a compound, and which (lesson 7)
     if state(seg, word):
         d["st"] = state(seg, word)    # the practice's answer, decided here once, not in JS
         d["sg"] = sign(word, word.index(seg))
@@ -300,8 +326,7 @@ def build_data():
         L["passage"] = passage(L["book"], vol, p1, p2)
         les.append(L)
     return {
-        "suras": {n: [[a, [[seg_data(s, w) for s in w] for w in ws]] for a, ws in quran.sura(n)]
-                  for n in suras_used()},
+        "suras": {n: [aya_data(n, a, ws) for a, ws in quran.sura(n)] for n in suras_used()},
         "counts": {n: counts(n) for n in suras_used()},
         "lessons": les,
         "curriculum": [{"n": i, "en": t.en, "ar": t.ar, "lessons": list(t.lessons),
@@ -310,8 +335,7 @@ def build_data():
                        for i, t in enumerate(lessons.CURRICULUM, 1)],
         # the āyāt the curriculum's examples come from, outside the lessons' sūras: shown and
         # lensed, never read in the reader or practised
-        "extra": {n: [[a, [[seg_data(s, w) for s in w] for w in ws]]
-                      for a, ws in quran.sura(n) if a in ayas]
+        "extra": {n: [aya_data(n, a, ws) for a, ws in quran.sura(n) if a in ayas]
                   for n, ayas in extra_ayas().items()},
         "terms": {k: {"g": t.group, "ar": t.ar, "lat": t.lat, "en": t.en, "def": t.definition,
                       **({"book": at(*t.book)} if t.book else {})}
@@ -487,6 +511,7 @@ def shows(kind, word, segs, prev, ref):
         "fem_verb": stem["kind"] == "fil" and bool(f & {"3FS", "3FD", "3FP"}),
         "fem_nosign": gender(stem) == "f" and gender_sign(stem) == "none",
         "fem_taa": gender(stem) == "f" and gender_sign(stem) == "taa",
+        "broken": plural_kind(stem) == "b",
         **{"sign_" + k: sign(word, word.index(stem)) == k
            for k in ("damma", "fatha", "kasra", "sukun", "waw", "alif", "ya", "nun", "hadhf",
                      "assumed")},
@@ -579,6 +604,73 @@ def gender_sign(seg):
     return "taa" if "p" in bw or re.search(r"[aA]t[uaiNKF]?$", bw) else "none"
 
 
+def plural_kind(seg):
+    """For a plural: 'm' sound masculine (-ūna, -īna, or -ū, -ī annexed), 'f' sound feminine
+    (-āt), 'b' broken. The same reading of the ending sign() makes."""
+    if number(seg) != "p":
+        return None
+    bw, f = END_MARKS.sub("", seg["bw"]), set(seg["feat"])
+    if "MP" in f and re.search(r"(uw|iy)(na)?$", bw):
+        return "m"
+    return "f" if "FP" in f and re.search(r"[A`]t[uiaNKF]?$", bw) else "b"
+
+
+def number(seg):
+    """'s', 'd' or 'p' for a noun gender() sorts: the corpus gives number with gender (MS, FD,
+    MP); a gender alone (M, F) is a single noun. A broken plural is MP or FP like a sound one."""
+    if not gender(seg):
+        return None
+    f = set(seg["feat"])
+    return "p" if f & {"MP", "FP"} else "d" if f & {"MD", "FD"} else "s"
+
+
+# --------------------------------------------------------------------------- definiteness
+# Al-Ājurrūmiyya p. 14: the definite are five - the pronoun, the proper name, the mubham
+# (this, these), the noun with al-, and what is annexed to one of these four; Qaṭr p. 8 adds
+# the relative noun, and says the annexed noun is "according to what it is annexed to". The
+# answer is the KIND of definite, so the reason can name it.
+DEF_KIND = {"PRON": "pron", "DEM": "dem", "REL": "rel", "PN": "name"}
+
+
+def definite(ws, i):
+    """'d:why' or 'n:why' for the noun that is word i of an āya, or None where the books give
+    no clean answer. why: pron, dem, rel, name, al, tanwin, nun, annexed. Left out, each because
+    the answer turns on what these lessons do not teach: a word after yā, as the state is; a
+    pronoun after a particle (la-kum), asked as the particle's noun rather than on its own; a
+    kunya, which is a proper name the corpus tags as two common nouns (Abū Lahab, 111:1); ghayr,
+    which annexation does not make definite; and a participle or adjective annexed to what it
+    governs (ḥammālata l-ḥaṭab), which the grammarians do not count as made definite either."""
+    w, stem = ws[i], stem_of(ws[i])
+    if stem["kind"] != "ism" or any(s["tag"] == "VOC" for s in w):
+        return None
+    if i and stem_of(ws[i - 1]).get("lemma") == "أَبٌ" or stem.get("lemma") == "أَبٌ":
+        return None
+    if stem["tag"] in DEF_KIND:
+        return None if stem["tag"] == "PRON" and any(s["tag"] == "P" for s in w) \
+            else "d:" + DEF_KIND[stem["tag"]]
+    if any(s["tag"] == "DET" for s in w):
+        return "d:al"
+    if "INDEF" in stem["feat"]:
+        return "n:tanwin"
+    if not gender(stem):
+        return None
+    if re.search(r"(uw|iy|aA|ayo)n[ai]$", END_MARKS.sub("", stem["bw"])) and number(stem) != "s":
+        return "n:nun"        # a dual or plural that keeps its nūn is not annexed, and has no al-
+    if stem.get("lemma") == "غَيْر" or stem["tag"] == "ADJ" or "PCPL" in stem["feat"]:
+        return None
+    if any(s["tag"] == "PRON" and s["part"] == "suffix" for s in w):
+        return "d:annexed"
+    nxt = definite(ws, i + 1) if i + 1 < len(ws) and stem_of(ws[i + 1]).get("case") == "GEN" else None
+    return nxt[0] + ":annexed" if nxt else None
+
+
+def compound(word, ref):
+    """Which incomplete compound a word closes with the word before it, as shows() reads it:
+    'idafa', 'naat' or 'atf', or None."""
+    segs = word
+    return next((k for k in ("idafa", "naat", "atf") if shows(k, word, segs, None, ref)), None)
+
+
 WEAK = set("اويىءأإآؤئ")
 
 
@@ -652,6 +744,51 @@ def check_lessons():
                                f"{lessons.SHOWS[kind]}")
                 if len(ex) > 3:
                     err += anchor_errors(f"{where} example {ref}", *ex[3])
+    return err
+
+
+# what each practice mode asks of a kalima, as aya_data() put it in the page
+PRACTICE = {"kind": lambda d: d["k"], "state": lambda d: d.get("st"), "gender": lambda d: d.get("g"),
+            "number": lambda d: d.get("n"), "definite": lambda d: (d.get("df") or "")[:1] or None,
+            "compound": lambda d: d.get("cp")}
+
+
+def practice_items(L):
+    """[(ref, answer)] for a lesson's practice, as the page will ask it: the whole sūras, then
+    the chosen āyāt; only written kalimāt with an answer, and only `only` compounds if set."""
+    P, out = L["practice"], []
+    units = [(n, a, ws) for n in P["suras"] for a, ws in quran.sura(n)]
+    for ref in P.get("ayas", ()):
+        r = parse_ref(ref)
+        units += [(r.sura, r.aya, dict(quran.sura(r.sura))[r.aya])]
+    for n, a, ws in units:
+        for wi, w in enumerate(aya_data(n, a, ws)[1], 1):
+            for gi, d in enumerate(w, 1):
+                ans = PRACTICE[P["mode"]](d)
+                if ans and not d.get("unwritten") and (not P.get("only") or d.get("cp") == P["only"]):
+                    out.append((f"{n}:{a}:{wi}:{gi}", ans))
+    return out
+
+
+def check_practice():
+    """Every practice: a mode the page knows, chosen āyāt that exist outside its whole sūras
+    and are named, and enough kalimāt to be worth the name."""
+    err = []
+    for L in lessons.LESSONS:
+        P, where = L["practice"], f"lesson {L['n']} practice"
+        if P["mode"] not in PRACTICE:
+            err.append(f"{where}: unknown mode {P['mode']}")
+            continue
+        for ref in P.get("ayas", ()):
+            r = parse_ref(ref)
+            if r.word is not None or r.aya not in dict(quran.sura(r.sura)):
+                err.append(f"{where}: {ref} is not an āya")
+            elif r.sura in P["suras"]:
+                err.append(f"{where}: {ref} is in a sūra it already practises whole")
+        if P.get("only") not in (None, "idafa", "naat", "atf"):
+            err.append(f"{where}: unknown filter {P['only']}")
+        if len(practice_items(L)) < 8:
+            err.append(f"{where}: only {len(practice_items(L))} kalimāt to ask")
     return err
 
 
@@ -735,7 +872,7 @@ def check_i18n():
 
 def check():
     """Every failure, as a list of strings. Empty means the section may be published."""
-    return (check_conversion() + check_lessons() + check_terms() + check_roots()
+    return (check_conversion() + check_lessons() + check_practice() + check_terms() + check_roots()
             + check_curriculum() + check_i18n())
 
 

@@ -321,11 +321,12 @@ Gotchas found building it, each of which looked right until checked:
   the NOUN's signs (p. 4). Verify a grammar claim in the corpus before teaching it, whoever
   makes it.
 
-## Local-model assistance (tools/assist.py)
+## Model assistance (tools/assist.py)
 
 Bulk text work - translating lesson lines into Indonesian and Malay, pulling formula sentences
-out of thousands of pages - is drafted by a small local model (qwen3.5:9b on Ollama, temperature 0,
-thinking off) and checked by deterministic verifiers built on nasab.py. A draft that fails is
+out of thousands of pages - is drafted by the Codex CLI (`codex exec` with its fast utility model, gpt-6-luna,
+at low reasoning; read-only sandbox, no saved session, six lines in parallel) and checked by deterministic verifiers built on nasab.py. It
+replaced qwen3.5 and Gemma on Ollama (Dec 2026), which kept making the same grammar-term mistakes. A draft that fails is
 retried once with its failures, then escalated as a minimal pack to `.cache/assist/escalate.jsonl`
 for a person or a large model. Rules:
 
@@ -345,6 +346,11 @@ for a person or a large model. Rules:
 - **Ask whether a pattern can do it before asking a model.** The mother formula has a fixed
   shape: a regex found 20 where the model found 18, missing 'Ali's mother. The model now only
   trims the doubtful one in twenty, and may only shorten the text, never write it.
+- **A mistake made twice becomes a LEXICON row.** `assist.LEXICON` maps an English term to the
+  renderings the reviewed translations use, and to renderings already caught as wrong (the dual
+  as *jamak*, the broken plural as *mudaf*, an āya as a *bait*). The rows for a line's terms go
+  into the prompt, and `terms_ok()` fails a draft that ignores them. Calibrate a new row on
+  `learn_i18n.py` first: test_assist.py fails if it faults a reviewed line.
 - **A cached answer is re-verified, never trusted**, so a stricter check reaches old drafts.
 - **A filter that decides whether to call the model must be permissive; a check that decides
   whether to accept its answer must be strict.** One regex doing both jobs was the mistake.

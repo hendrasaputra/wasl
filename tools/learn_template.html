@@ -391,7 +391,7 @@ const UNITS_BY_SURA = {};
 function unitsOf(n){
   if (UNITS_BY_SURA[n]) return UNITS_BY_SURA[n];
   const out = [], at = {};
-  (D.suras[n] || []).forEach(([a, ws]) => ws.forEach((w, wi) => w.forEach((g, gi) => {
+  (D.suras[n] || D.extra[n] || []).forEach(([a, ws]) => ws.forEach((w, wi) => w.forEach((g, gi) => {
     if (g.unwritten) return;
     const u = {a, w: wi + 1, g: gi + 1, seg: g, prev: gi ? w[gi - 1] : (wi ? ws[wi - 1].at(-1) : null), i: out.length};
     at[`${a}:${wi + 1}:${gi + 1}`] = u.i; out.push(u);
@@ -442,6 +442,9 @@ function describe(s){
     if (s.st) { out.push(`in ${STATE[s.st]}`); terms.push(s.st); }   // only the present verb has a state
   } else { out.push('a particle'); terms.push('harf'); }
   if (s.g) { out.push(s.g === 'f' ? 'feminine' : 'masculine'); terms.push(s.g === 'f' ? 'muannath' : 'mudhakkar'); }
+  if (s.n === 'd') { out.push('dual'); terms.push('muthanna'); }
+  if (s.n === 'p') { out.push({m: 'a sound masculine plural', f: 'a sound feminine plural', b: 'a broken plural'}[s.pk]);
+                     terms.push({m: 'jam_mudhakkar', f: 'jam_muannath', b: 'jam_taksir'}[s.pk]); }
   if (s.case) {
     const [name, en, term] = CASE[s.case];
     // a mabnī word has no changing ending: it stands where a word in that case would
@@ -481,6 +484,34 @@ function reasonGender(u){
     fp: 'Feminine: a plural in -āt.',
     fd: 'Feminine: a dual of a feminine word.',
     none: 'Feminine, with no sign at all: a feminine learned with the word.'}[u.seg.gs];
+}
+/* Why a noun is single, dual or plural (lesson 5), from the builder's `n` and `pk`. */
+function reasonNumber(u){
+  const s = u.seg;
+  return s.n === 's' ? 'Singular: one.' : s.n === 'd' ? 'Dual: two. Its sign is the alif in rafʿ and the yāʾ in naṣb and khafḍ.'
+    : {m: 'Plural: a sound masculine plural, -ūna in rafʿ and -īna in naṣb and khafḍ.',
+       f: 'Plural: a sound feminine plural in -āt.',
+       b: 'Plural: a broken plural, its inside changed rather than an ending added.'}[s.pk];
+}
+/* Why a noun is definite or indefinite (lesson 6): the builder's `df` names which kind. */
+function reasonDefinite(u){
+  const [dn, why] = u.seg.df.split(':');
+  return {pron: 'Definite: a pronoun, the first of the five kinds of definite.',
+    name: 'Definite: a proper name.', dem: 'Definite: a demonstrative.',
+    rel: 'Definite: a relative noun, which Ibn Hishām counts among the definite.',
+    al: 'Definite: it has al-.',
+    annexed: dn === 'd' ? 'Definite: it is annexed to a definite word, and takes its definiteness.'
+                        : 'Indefinite: it is annexed to an indefinite word, and stays indefinite.',
+    tanwin: 'Indefinite: it has tanwīn, and no al-.',
+    nun: 'Indefinite: it has no al-, and its nūn shows it is not annexed.'}[why];
+}
+/* What joins a word to the one before it (lesson 7). */
+const FOLLOWS = {naat: 'An adjective takes the state of the noun it describes.',
+  atf: 'Joined by a particle of ʿaṭf, it takes the state of the word it is joined to.'};
+function reasonCompound(u){
+  return {idafa: 'Iḍāfa: a noun in khafḍ after a noun with neither al- nor tanwīn, “the … of …”.',
+    naat: 'Naʿt: an adjective after its noun, in the same state.',
+    atf: 'ʿAṭf: joined to the word before by a particle, in the same state.'}[u.seg.cp];
 }
 /* Why a kalima is what it is: the reason given after a practice answer. Built from the same
    analysis, pointed at the signs this lesson teaches. */
@@ -689,13 +720,27 @@ const MODES = {
   state: {keys: ['raf', 'nasb', 'khafd', 'jazm'], ar: {raf: 'رفع', nasb: 'نصب', khafd: 'خفض', jazm: 'جزم'},
           answer: s => s.st, wrong: 'wrong_state'},
   gender: {keys: ['m', 'f'], ar: {m: 'مذكر', f: 'مؤنث'}, label: {m: 'masc_c', f: 'fem_c'},
-           answer: s => s.g, wrong: 'wrong_g'}};
+           answer: s => s.g, wrong: 'wrong_g', why: u => reasonGender(u)},
+  number: {keys: ['s', 'd', 'p'], ar: {s: 'مفرد', d: 'مثنى', p: 'جمع'}, label: {s: 'sing_c', d: 'dual_c', p: 'plur_c'},
+           answer: s => s.n, wrong: 'wrong_g', why: u => reasonNumber(u)},
+  definite: {keys: ['d', 'n'], ar: {d: 'معرفة', n: 'نكرة'}, label: {d: 'def_c', n: 'indef_c'},
+           answer: s => s.df?.[0], wrong: 'wrong_g', why: u => reasonDefinite(u)},
+  compound: {keys: ['idafa', 'naat', 'atf'], ar: {idafa: 'إضافة', naat: 'نعت', atf: 'عطف'},
+           label: {idafa: 'idafa_c', naat: 'naat_c', atf: 'atf_c'}, answer: s => s.cp, wrong: 'wrong_g',
+           why: u => reasonCompound(u)}};
+MODES.kind.why = u => reason(u);
+MODES.state.why = u => reasonState(u) + (FOLLOWS[u.seg.cp] && P.L.practice.only ? ' ' + FOLLOWS[u.seg.cp] : '');
 const label = (M, k) => tr(M.label?.[k] || k);
 const modeOf = L => MODES[L.practice.mode] || MODES.kind;
 function practiceStart(L){
-  const M = modeOf(L);
-  const list = L.practice.suras.flatMap(s => unitsOf(s).list.map(u => ({...u, s}))).filter(u => M.answer(u.seg));
-  P = {L, M, list, i: 0, right: 0, answered: null, started: false}; drawPractice();
+  const M = modeOf(L), only = L.practice.only;
+  // whole sūras, then single āyāt chosen from others (ayas: ["55:5", ...])
+  const picked = (L.practice.ayas || []).map(parseRef);
+  const list = [...L.practice.suras.flatMap(s => unitsOf(s).list.map(u => ({...u, s}))),
+                ...picked.flatMap(([s, a]) => unitsOf(s).list.filter(u => u.a === a).map(u => ({...u, s})))]
+    .filter(u => M.answer(u.seg) && (!only || u.seg.cp === only));
+  P = {L, M, list, i: 0, right: 0, answered: null, started: false, multi: new Set(list.map(u => u.s)).size > 1};
+  drawPractice();
 }
 function drawPractice(){
   const box = $('#practice'); if (!box || !P) return;
@@ -730,9 +775,9 @@ function drawPractice(){
     <div class="count">${esc(tr('progress', {n: P.i + 1, m: total}))}</div>
     <div class="bar"><i style="width:${100 * P.i / total}%"></i></div>
     <div class="pv pv-host" lang="ar">${line} <span class="aya-n">﴿${AR_DIGITS(u.a)}﴾</span></div>
-    ${L.practice.suras.length > 1 ? `<div class="small">${esc(suraName(u.s))} ${u.a}</div>` : ''}
+    ${P.multi ? `<div class="small">${esc(suraName(u.s))} ${u.a}</div>` : ''}
     <div class="choices${M.keys.length > 3 ? ' four' : ''}" role="group" aria-label="${esc(L.practice.ask)}">${M.keys.map(btn).join('')}</div>
-    ${ans ? `<div class="fb ${ans === key ? 'ok' : 'no'}" role="status"><b>${esc(ans === key ? tr('right') : tr(M.wrong, {k: label(M, key).toLowerCase()}))}</b>${esc(M === MODES.kind ? reason(u) : M === MODES.gender ? reasonGender(u) : reasonState(u))}</div>
+    ${ans ? `<div class="fb ${ans === key ? 'ok' : 'no'}" role="status"><b>${esc(ans === key ? tr('right') : tr(M.wrong, {k: label(M, key).toLowerCase()}))}</b>${esc(M.why(u))}</div>
              <button class="btn" type="button" data-next="1">${esc(tr('next'))}</button>` : ''}`;
   if (ans) box.querySelector('[data-next]').focus();
 }

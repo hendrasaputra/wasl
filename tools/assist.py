@@ -1,20 +1,21 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Wasl - a verifiable nasab. Copyright (C) 2026 Hendra Saputra.
-"""Draft with a local model, verify with Wasl's own checks, escalate only what fails.
+"""Draft with a model, verify with Wasl's own checks, escalate only what fails.
 
 Most of this project's text work is bulk and mechanical: translating hundreds of short
 English lines into Indonesian and Malay, pulling formula sentences ("wa-ummuhu X bint Y")
 out of thousands of pages, sorting candidates into yes and no. A large hosted model does it
-well and expensively. A small local model (Qwen or Gemma on Ollama) does it for nothing, fast, and
-less reliably. This module lets the small one do the bulk and makes its unreliability
-harmless:
+well. Drafting goes to the Codex CLI (`codex exec`, read-only sandbox, no saved session),
+which replaced a small local model (qwen3.5 and Gemma on Ollama) in December 2026: those were
+free but got the grammar terms wrong over and over. Whatever drafts, this module makes its
+mistakes harmless:
 
   1. SHRINK THE CONTEXT FIRST. A model sees a page slice, never a book (`window`). Context
      is most of the cost of any model call, and a short context also makes a small model
      more accurate.
-  2. DRAFT LOCALLY. Temperature 0 and thinking off: the same input gives the same output,
-     and a one-line translation takes about a second.
+  2. DRAFT IN PARALLEL. A line takes codex ~13 s, so independent lines run side by side, and
+     the prompt carries the LEXICON rows for the terms in the line.
   3. VERIFY EVERY DRAFT, with deterministic checks built from nasab.py: the Arabic is
      verbatim on the page, the [[term]] markup and {count} placeholders survived, numbers and
      transliterated names are unchanged, the output is in the language asked for.
@@ -28,57 +29,64 @@ Nothing here writes to people.jsonl, claims.jsonl or any content file. Drafts go
 human approves. Passing verification means a draft is not wrong in any way a script can see;
 it does not mean it is right. A translation can keep every marker and still be bad Malay.
 
-    python3 tools/assist.py check                       is the local model there and sane?
+    python3 tools/assist.py check                       is codex there and sane?
     python3 tools/assist.py translate-learn --lang id   draft the learning section in Indonesian
     python3 tools/assist.py extract-mothers IbnSad 3:5 3:30
     python3 tools/assist.py review-sheet --lang id      the passed drafts, for one review pass
     python3 tools/assist.py audit-summaries             verify the committed id/ms translations
-    python3 tools/assist.py escalations [--clear]       what the local model could not do
+    python3 tools/assist.py escalations [--clear]       what the model could not do
     python3 tools/assist.py stats                       what ran where, and what it saved
 
-Stdlib only. Settings: WASL_OLLAMA (default http://localhost:11434), WASL_LOCAL_MODEL
-(default qwen3.5:9b).
+Stdlib only, plus the `codex` command on PATH, signed in. Settings: WASL_CODEX_MODEL (default
+gpt-6-luna, the fast utility model), WASL_CODEX_EFFORT (default low).
 """
-import collections, hashlib, json, os, re, sys, time, urllib.error, urllib.request
+import collections, hashlib, json, os, re, subprocess, sys, tempfile, time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path[:0] = [HERE, ROOT]
 import nasab
 
-OLLAMA = os.environ.get("WASL_OLLAMA", "http://localhost:11434")
-MODEL = os.environ.get("WASL_LOCAL_MODEL", "qwen3.5:9b")
+# A stronger model is still a draft (CLAUDE.md rule 6): the same verifiers, the same review.
+# The task is short and fully specified - one line, its terms given in the prompt - so it gets
+# Codex's fast utility model at low reasoning, set per call: the user's own default (the large
+# model, medium effort) is left alone. Measured: ~11 s a line, the same answer as the large one.
+CODEX_MODEL = os.environ.get("WASL_CODEX_MODEL", "gpt-6-luna")
+CODEX_EFFORT = os.environ.get("WASL_CODEX_EFFORT", "low")
+MODEL = f"codex:{CODEX_MODEL}:{CODEX_EFFORT}"     # the cache key: a different model never matches
 CACHE = os.path.join(ROOT, ".cache", "assist")
 DRAFTS = os.path.join(ROOT, "drafts")
 
 
 # ------------------------------------------------------------------------------ the model
 class LocalUnavailable(RuntimeError):
-    """Ollama is not running, or the model is not pulled."""
+    """The codex command is missing, signed out, or failed."""
 
 
-def generate(prompt, model=MODEL, fmt="json", timeout=300):
-    """One completion from the local model: (text, {prompt_tokens, tokens, seconds}).
-
-    Temperature 0 so a draft is reproducible, and thinking off: with it on, Gemma 4 spent
-    ~575 tokens reasoning before a one-sentence answer; with it off, 26 tokens in 0.9s."""
-    body = {"model": model, "prompt": prompt, "stream": False, "think": False,
-            # capped: in JSON mode qwen3.5 can run on until the timeout; a cut-off answer
-            # fails to parse and is retried, which beats a five-minute stall
-            "options": {"temperature": 0, "num_predict": 1024}}
-    if fmt:
-        body["format"] = fmt
+def generate(prompt, timeout=300):
+    """One completion from the Codex CLI, run non-interactively in a read-only sandbox with no
+    saved session. The final message is read from -o; the first JSON object in it is the
+    answer (the CLI has been seen to write the message twice)."""
     t = time.time()
-    try:
-        req = urllib.request.Request(f"{OLLAMA}/api/generate", data=json.dumps(body).encode(),
-                                     headers={"Content-Type": "application/json"})
-        r = json.load(urllib.request.urlopen(req, timeout=timeout))
-    except (urllib.error.URLError, OSError) as e:
-        raise LocalUnavailable(f"no answer from {OLLAMA} ({e}) - is `ollama serve` running?")
-    if "error" in r:
-        raise LocalUnavailable(r["error"])
-    return r["response"], {"prompt_tokens": r.get("prompt_eval_count", 0),
-                           "tokens": r.get("eval_count", 0), "seconds": round(time.time() - t, 2)}
+    with tempfile.NamedTemporaryFile("r", suffix=".txt", encoding="utf-8") as out:
+        try:
+            r = subprocess.run(["codex", "exec", "-m", CODEX_MODEL, "-c",
+                                f"model_reasoning_effort={CODEX_EFFORT}", "-s", "read-only", "--ephemeral",
+                                "--skip-git-repo-check", "-o", out.name, "-"],
+                               input=prompt, capture_output=True, text=True, timeout=timeout, cwd=ROOT)
+        except (OSError, subprocess.TimeoutExpired) as e:
+            raise LocalUnavailable(f"codex exec failed ({e}) - is the Codex CLI installed and signed in?")
+        text = open(out.name, encoding="utf-8").read().strip()
+    if r.returncode or not text:
+        raise LocalUnavailable(f"codex exec exited {r.returncode}: {r.stderr[-300:]}")
+    i = text.find("{")
+    if i >= 0:
+        try:
+            text = json.dumps(json.JSONDecoder().raw_decode(text[i:])[0], ensure_ascii=False)
+        except ValueError:
+            pass
+    return text, {"prompt_tokens": tokens(prompt), "tokens": tokens(text),
+                  "seconds": round(time.time() - t, 2)}
 
 
 # ------------------------------------------------------------------------------ accounting
@@ -121,7 +129,7 @@ def run(task, prompt, verify, parse=json.loads, model_call=None, pack=None):
 
     `verify(value)` returns a list of error strings; empty means the draft passed. `pack` is
     what a person or a large model would need to finish the job by hand - keep it to the
-    minimum: the slice, not the book. `model_call` is for tests, to stand in for Ollama."""
+    minimum: the slice, not the book. `model_call` is for tests, to stand in for the model."""
     call = model_call or (lambda p: generate(p))
     hit = _cached(task, prompt)
     if hit is not None:
@@ -144,7 +152,7 @@ def run(task, prompt, verify, parse=json.loads, model_call=None, pack=None):
                  "large_tokens_avoided": 0 if errors else tokens(prompt) + tokens(text)})
         if not errors:
             _store(task, prompt, draft)
-            return Result(True, draft, [], "local" if attempt == 1 else "local-retry")
+            return Result(True, draft, [], "model" if attempt == 1 else "model-retry")
         # the second attempt is told exactly what failed: cheaper than a fresh guess
         attempt_prompt = (prompt + "\n\nYour previous answer was rejected for these reasons. "
                           "Fix them and answer again in the same format:\n- " + "\n- ".join(errors))
@@ -182,6 +190,61 @@ TARGET = {"id": set((_SHARED + " ia setelah bahwa karena saat adalah kata sesuda
 # off the vocabulary the learner meets in the Terms part
 GLOSSARY = {"noun": ("isim", "kata benda"), "verb": ("fiil", "fi'il", "kata kerja"),
             "particle": ("huruf", "partikel")}
+
+
+# The terms the local model (qwen3.5) got wrong in review, with the rendering the reviewed translations use. It
+# is both the model's CONTEXT (only the entries whose English is in the line go into the
+# prompt) and a CHECK (a draft that drops the rendering, or uses a known wrong one, fails).
+# Each entry is a mistake that reached review at least once - lesson 5's drafts made the dual
+# "jamak", the sound plural "muannats" and the broken plural "mudaf" in both languages. Add a
+# row when a review finds a new repeated mistake; calibrate on learn_i18n.py first.
+# (English pattern, {lang: accepted renderings}, [(wrong rendering, unless the English has)])
+LEXICON = [
+    (r"\bduals?\b", {"id": ("mutsanna",), "ms": ("muthanna",)}, [("jamak", r"plural")]),
+    (r"sound masculine plural", {"id": ("mudzakkar salim",), "ms": ("muzakkar salim",)},
+     [("muannats", r"feminine"), ("muannas", r"feminine")]),
+    (r"sound feminine plural", {"id": ("muannats salim",), "ms": ("muannas salim",)}, []),
+    (r"broken plural", {"id": ("jamak taksir",), "ms": ("jamak taksir",)},
+     [("mudaf", r"annex"), ("mufrad", r"singular")]),
+    (r"\bmasculine\b", {"id": ("mudzakkar",), "ms": ("muzakkar",)}, []),
+    (r"\bfeminine\b", {"id": ("muannats", "feminin", "perempuan"), "ms": ("muannas", "feminin", "perempuan")}, []),
+    (r"\bannex", {"id": ("disandarkan", "idhafah", "mudhaf"), "ms": ("disandarkan", "idafah", "mudaf")},
+     [("isyār", r"$^")]),
+    (r"\bindefinite\b", {"id": ("nakirah",), "ms": ("nakirah",)}, []),
+    (r"\bdefinite\b(?! article)", {"id": ("makrifat", "ma'rifah"), "ms": ("makrifah",)}, []),
+    # a verse of the Qurʾān is an ayat, never a bait - bait is a line of poetry
+    (r"\b(verse|āya)\b", {"id": ("ayat", "āya"), "ms": ("ayat", "āya")}, [("bait", r"poe")]),
+    (r"\bby God\b", {"id": ("demi Allah",), "ms": ("demi Allah",)}, [("dengan Allah", r"$^")]),
+]
+
+
+def lexicon_rows(src):
+    return [r for r in LEXICON if re.search(r[0], src, re.I)]
+
+
+def lexicon_hint(src, lang):
+    """The prompt lines for the terms in this line, so the model is told before it errs."""
+    rows = lexicon_rows(src)
+    if not rows:
+        return ""
+    out = ["Use these renderings of grammar terms:"]
+    for pat, ok, bad in rows:
+        en = re.sub(r"\\b|s\?|\(\?!.*?\)|[()?]", "", pat).replace("|", " / ")
+        never = [w for w, unless in bad if not re.search(unless, src, re.I)]
+        out.append(f"- {en} -> {' or '.join(ok[lang])}" + (f" (never {', '.join(never)})" if never else ""))
+    return "\n".join(out) + "\n"
+
+
+def terms_ok(src, out, lang):
+    """A known term rendered as the reviewed translations render it, and never as a mistake
+    already caught once."""
+    o, err = out.lower(), []
+    for pat, ok, bad in lexicon_rows(src):
+        if not any(x.lower() in o for x in ok[lang]):
+            err.append(f"'{pat}' must be rendered as one of {list(ok[lang])}")
+        err += [f"'{w}' is a known mistranslation here" for w, unless in bad
+                if re.search(rf"\b{w.lower()}", o) and not re.search(unless, src, re.I)]
+    return err
 
 
 def _marks(text):
@@ -346,7 +409,7 @@ def check_translation(src, out, lang, draft=True):
     return (markup_kept(src, out) + numbers_kept(src, out) + names_kept(src, out)
             + (names_added(src, out) if draft else []) + english_left(out)
             + arabic_from(out, src) + language(out, lang) + length_ok(src, out)
-            + glossary(src, out))
+            + glossary(src, out) + (terms_ok(src, out, lang) if draft else []))
 
 
 # ------------------------------------------------------------------------------ tasks
@@ -362,6 +425,7 @@ def translate(src, lang, model_call=None):
               "- Keep any Arabic script exactly as written.\n"
               "- Say noun as isim, verb as fiil, particle as huruf.\n"
               "- Translate meaning, not word for word. Do not add or drop anything.\n"
+              + lexicon_hint(src, lang) +
               'Reply with JSON only: {"text": "..."}\n'
               # delimited, so a retry note appended below is not mistaken for more text to
               # translate: Gemma translated "Your previous answer was rejected" into Malay
@@ -501,17 +565,11 @@ def extract_mothers(work, vol, page, model_call=None):
 # ------------------------------------------------------------------------------ commands
 def cmd_check():
     try:
-        r = json.load(urllib.request.urlopen(f"{OLLAMA}/api/tags", timeout=5))
-    except (urllib.error.URLError, OSError) as e:
-        print(f"FAIL - Ollama not reachable at {OLLAMA}: {e}")
+        res = translate("A [[ism]] is known by its signs: al-ḥamdu takes the article al-.", "id")
+    except LocalUnavailable as e:
+        print(f"FAIL - {e}")
         return 1
-    names = [m["name"] for m in r.get("models", [])]
-    if MODEL not in names:
-        print(f"FAIL - {MODEL} not pulled. Have: {', '.join(names)}. Set WASL_LOCAL_MODEL.")
-        return 1
-    res = translate("A [[ism]] is known by its signs: al-ḥamdu takes the article al-.", "id")
-    print(f"ok - {MODEL} at {OLLAMA}; a test translation {'passed' if res.ok else 'FAILED'} "
-          f"({res.via}): {res.value}")
+    print(f"ok - {MODEL}; a test translation {'passed' if res.ok else 'FAILED'} ({res.via}): {res.value}")
     return 0 if res.ok else 1
 
 
@@ -551,15 +609,18 @@ def cmd_translate_learn(lang):
     old = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
     out, tally = {}, collections.Counter()
     t0 = time.time()
+    todo = [src for src in strings if not old.get(src, {}).get("reviewed")]
     for src, where in strings.items():
-        if old.get(src, {}).get("reviewed"):
+        if src not in todo:
             out[src] = {**old[src], "where": where}
             tally["reviewed"] += 1
-            continue
-        res = translate(src, lang)
-        tally[res.via] += 1
-        out[src] = {"where": where, "draft": (res.value or {}).get("text") if isinstance(res.value, dict) else res.value,
-                    "ok": res.ok, **({"errors": res.errors} if res.errors else {})}
+    # lines are independent; codex is slow per call but runs side by side
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(6) as pool:
+        for src, res in zip(todo, pool.map(lambda x: translate(x, lang), todo)):
+            tally[res.via] += 1
+            out[src] = {"where": strings[src], "draft": (res.value or {}).get("text") if isinstance(res.value, dict) else res.value,
+                        "ok": res.ok, **({"errors": res.errors} if res.errors else {})}
     json.dump(out, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     passed = sum(v["ok"] for v in out.values())
     print(f"{passed}/{len(out)} strings drafted and verified in {time.time() - t0:.0f}s "
