@@ -883,6 +883,88 @@ LESSONS = [
                      "mode": "state", "only": "atf",
                      "ask": "Which state is each highlighted joined word in? Look at the word it "
                             "is joined to."},
+    },    {
+        "n": 9,
+        "slug": "naat",
+        "title_ar": "النَّعْتُ",
+        "title_en": "The adjective follows its noun",
+        "book": "Ajrumiyya",
+        "pages": (1, 14, 14),
+        "goal": "Find a noun's adjective, and read its state, its definiteness and its gender "
+                "from the noun it follows.",
+        "steps": [
+            {
+                "title": "A follower",
+                "matn": ("Ajrumiyya", "النعت: تابع للمنعوت في رفعه، ونصبه، وخفضه، وتعريفه، وتنكيره"),
+                "en": "Ibn Ājurrūm defines the [[naat|adjective]] as a follower of the noun it "
+                      "describes, the [[manut]]: in rafʿ, naṣb and khafḍ, and in being definite "
+                      "or indefinite. Whatever the noun is, the adjective is too.",
+                "examples": [
+                    ("1:6:3", "naat", "Al-ṣirāṭa l-mustaqīma: al-ṣirāṭa is in naṣb, so "
+                                      "al-mustaqīma is."),
+                    ("105:5:3", "naat", "Ka-ʿaṣfin maʾkūlin, “like eaten straw”: both in "
+                                        "khafḍ."),
+                ],
+            },
+            {
+                "title": "Three states, one rule",
+                "matn": ("Ajrumiyya", "تقول: قام زيد العاقل، ورأيت زيدا العاقل، ومررت بزيد العاقل"),
+                "en": "Ibn Ājurrūm shows the same adjective in all three states: qāma zaydun "
+                      "l-ʿāqilu, “the wise Zayd stood”; raʾaytu zaydan l-ʿāqila, “I saw the wise "
+                      "Zayd”; marartu bi-zaydin l-ʿāqili, “I passed by the wise Zayd”. Only the "
+                      "noun's state changes, and the adjective changes with it.",
+                "examples": [
+                    ("88:12:3", "naat", "ʿAynun jāriyatun, “a flowing spring”: rafʿ."),
+                    ("88:4:3", "naat", "Nāran ḥāmiyatan, “a blazing fire”: naṣb."),
+                    ("88:10:3", "naat", "Jannatin ʿāliyatin, “a lofty garden”: khafḍ."),
+                ],
+            },
+            {
+                "title": "Definite with definite",
+                "matn": ("QatrNada", "ويتبع منعوته في واحد من أوجه الإعراب، ومن التعريف والتنكير"),
+                "en": "A definite noun takes a definite adjective, with al-, and an indefinite "
+                      "noun an indefinite one, usually with tanwīn. That is how lesson 7 told "
+                      "naʿt from iḍāfa: in naʿt both words match.",
+                "examples": [
+                    ("1:1:3", "def", "Allāhi l-raḥmāni: a proper name, and an adjective with "
+                                     "al-."),
+                    ("88:12:3", "indef", "Jāriyatun: indefinite, after the indefinite ʿaynun."),
+                ],
+            },
+            {
+                "title": "Gender and number",
+                "matn": ("QatrNada", "ثم إن رفع ضميرا مستترا تبع في واحد من التذكير والتأنيث"),
+                "en": "When the adjective describes its noun itself, it also follows it in "
+                      "gender, and in being singular, dual or plural. Ibn Hishām's condition, "
+                      "“if it carries a hidden pronoun”, means just that: the adjective is about "
+                      "the noun before it, not about something else.",
+                "examples": [
+                    ("88:10:3", "fem", "ʿĀliyatin: feminine, because jannatin is."),
+                    ("1:6:3", "masc", "Al-mustaqīma: masculine, because al-ṣirāṭa is."),
+                    ("88:15:1", "plural", "Namāriqu maṣfūfatun, “cushions set in rows”: a "
+                                          "plural noun..."),
+                    ("88:15:2", "fem", "...and a feminine adjective, with no plural ending."),
+                ],
+                "note": "The last pair looks like an exception, and you will meet it in the "
+                        "practice: a plural of things, not of people, often takes a feminine "
+                        "singular adjective. Neither book states that rule in these pages, so it "
+                        "is noted here, not taught. The state still follows the noun.",
+            },
+            {
+                "title": "What the adjective is for",
+                "matn": ("QatrNada", "وفائدته تخصيص أو توضيح أو مدح أو ذم أو ترحم أو توكيد"),
+                "en": "Ibn Hishām lists what an adjective does: it narrows the noun, makes it "
+                      "clear, praises, blames, asks mercy for it, or stresses it. A noun may take "
+                      "more than one.",
+                "examples": [
+                    ("1:1:3", "naat", "Al-raḥmāni l-raḥīmi: two adjectives of Allāh, praise."),
+                    ("1:1:4", "naat", "Al-raḥīmi: the second."),
+                ],
+            },
+        ],
+        "practice": {"suras": [1], "ayas": ["88:4", "88:5", "88:10", "88:12", "88:13", "88:14", "88:15", "88:16", "105:3", "105:5"],
+                     "mode": "state", "only": "naat",
+                     "ask": "Which state is each highlighted adjective in? Look at its noun."},
     },
 ]
 
@@ -904,7 +986,7 @@ CURRICULUM = [
     Topic("Kind", "النكرة والمعرفة", ("Ajrumiyya", "والنكرة: كل اسم شائع في جنسه لا يختص به واحد دون آخر"), [("112:1:4", "indef"), ("112:2:2", "def")], (6,)),
     Topic("Introduction to Compounds", "المركبات", ("QatrNada", "والكلام: لفظ مفيد. وأقل ائتلافه من اسمين"), [("112:2", "nominal")], (7,)),
     Topic("Conjunctival Compound", "المركب العطفي", ("Ajrumiyya", "فإن عطفت بها على مرفوع رفعت"), [("55:5:2", "atf")], (8,)),
-    Topic("Adjectival Compound", "المركب التوصيفي", ("Ajrumiyya", "النعت: تابع للمنعوت في رفعه، ونصبه، وخفضه، وتعريفه، وتنكيره"), [("1:6:3", "naat")], ()),
+    Topic("Adjectival Compound", "المركب التوصيفي", ("Ajrumiyya", "النعت: تابع للمنعوت في رفعه، ونصبه، وخفضه، وتعريفه، وتنكيره"), [("1:6:3", "naat")], (9,)),
     Topic("Nominal Sentence", "الجملة الاسمية", ("Ajrumiyya", "المبتدأ: هو الاسم المرفوع العاري عن العوامل اللفظية"), [("112:2", "nominal"), ("1:2:1", "nom")], ()),
     Topic("Detached Nominal Pronouns", "الضمائر المنفصلة المرفوعة", ("Ajrumiyya", "أنا، ونحن، وأنت، وأنت، وأنتما، وأنتم، وأنتن، وهو، وهي، وهما، وهم، وهن"), [("109:4:2", "pron_free"), ("109:3:2", "pron_free")], ()),
     Topic("Additive Compound", "المركب الإضافي", ("Ajrumiyya", "وأما ما يخفض بالإضافة , فنحو قولك: \"غلام زيد\""), [("1:4:2", "idafa")], ()),
@@ -1102,6 +1184,10 @@ TERMS = {
                 "A word joined to the one before it by a particle such as wa-, taking the same "
                 "state: al-shamsu wa-l-qamaru.",
                 ("Ajrumiyya", "وحروف العطف عشرة، وهي: الواو، والفاء، وثم، وأو، وأم")),
+    "manut":   Term("Compounds", "المَنْعُوت", "al-manʿūt", "the noun described",
+                "The noun an adjective describes and follows: al-ṣirāṭa in al-ṣirāṭa "
+                "l-mustaqīma.",
+                ("Ajrumiyya", "النعت: تابع للمنعوت في رفعه، ونصبه، وخفضه، وتعريفه، وتنكيره")),
     "matuf":   Term("Compounds", "المَعْطُوف", "al-maʿṭūf", "the joined word",
                 "The word after the particle of ʿaṭf: al-qamaru in al-shamsu wa-l-qamaru. It "
                 "takes the state of the word it is joined to.",
