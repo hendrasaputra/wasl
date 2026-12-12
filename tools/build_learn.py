@@ -1,0 +1,476 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Wasl - a verifiable nasab. Copyright (C) 2026 Hendra Saputra.
+"""Build learn.html, the Arabic learning section, and prove everything it states.
+
+Four parts, one page routed on the hash:
+  lessons  tools/lessons.py, each step resting on a phrase of the matn
+  terms    the vocabulary of nahw and sarf classes, tools/lessons.py TERMS
+  roots    tools/roots.py: three dictionaries per root, plus every Qurʾān occurrence
+  sources  the pinned texts, the Qurʾān reader, and the corpus's own licence notice
+
+`check()` is the proof and is also run by validate.py, so a lesson cannot reach the site
+unless every matn phrase is on the page it names, every dictionary quotation is inside its
+pinned entry, every example's claim matches the Quranic Arabic Corpus's analysis, and every
+Qurʾān word converts back to the corpus's own encoding character for character.
+
+What it cannot prove, and the page says so: that our English renders the Arabic fairly, and
+that the vowels we put on the TERMS are right. Those are human judgements (CLAUDE.md rule 6).
+
+learn.html is generated and committed, like index.html. It carries only the āyāt the lessons
+use, so it stays small; when the library grows past what fits inline, this builder is the one
+place that changes to write per-root and per-sūra files instead.
+
+  python3 tools/build_learn.py           check, then write learn.html
+  python3 tools/build_learn.py --check   check only (exit 1 on any failure)
+
+Lessons may draw on any sūra: the page carries every sūra a lesson uses (suras_used), and an
+example is sura:aya:word[:segment]. Adding a lesson is a content change in tools/lessons.py.
+"""
+import collections, html, json, os, re, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path[:0] = [HERE, ROOT]
+import nasab, quran, roots, lessons, entries
+from build import PALETTE, script_json, rosette
+
+MIN_ANCHOR = 25            # normalised characters: shorter phrases recur and prove nothing
+
+# ------------------------------------------------------------------------- interface strings
+# The page's own words, in the site's three languages. Lesson TEXT is English for now; these
+# are the buttons and labels around it, which switch with the picker like the rest of Wasl.
+UI = {
+ "section":    {"en": "Learn Arabic", "id": "Belajar bahasa Arab", "ms": "Belajar bahasa Arab"},
+ "nav_lessons": {"en": "Lessons", "id": "Pelajaran", "ms": "Pelajaran"},
+ "nav_terms":  {"en": "Terms", "id": "Istilah", "ms": "Istilah"},
+ "nav_roots":  {"en": "Roots", "id": "Akar kata", "ms": "Akar kata"},
+ "nav_sources": {"en": "Sources", "id": "Sumber", "ms": "Sumber"},
+ "home_h":     {"en": "Read the Qurʾān and the books of fiqh in their own Arabic",
+                "id": "Membaca Al-Qur'an dan kitab-kitab fikih dalam bahasa Arabnya sendiri",
+                "ms": "Membaca al-Quran dan kitab-kitab fiqh dalam bahasa Arabnya sendiri"},
+ "home_p":     {"en": "Grammar from al-Ājurrūmiyya, then morphology, then Qaṭr al-Nadā. Every "
+                      "rule is quoted from the book, and every example is a real verse.",
+                "id": "Nahwu dari al-Ājurrūmiyya, lalu sharaf, lalu Qaṭr al-Nadā. Setiap kaidah "
+                      "dikutip dari kitabnya, dan setiap contoh adalah ayat yang sebenarnya.",
+                "ms": "Nahu daripada al-Ājurrūmiyya, kemudian saraf, kemudian Qaṭr al-Nadā. "
+                      "Setiap kaedah dipetik daripada kitabnya, dan setiap contoh ialah ayat "
+                      "yang sebenar."},
+ "start":      {"en": "Start lesson 1", "id": "Mulai pelajaran 1", "ms": "Mula pelajaran 1"},
+ "continue":   {"en": "Continue with lesson {n}", "id": "Lanjutkan pelajaran {n}",
+                "ms": "Teruskan pelajaran {n}"},
+ "review":     {"en": "Review lesson {n}", "id": "Ulangi pelajaran {n}",
+                "ms": "Ulang kaji pelajaran {n}"},
+ "path":       {"en": "The path", "id": "Urutan belajar", "ms": "Urutan belajar"},
+ "lesson_of":  {"en": "Lesson {n} of {m}", "id": "Pelajaran {n} dari {m}",
+                "ms": "Pelajaran {n} daripada {m}"},
+ "coming":     {"en": "Being written", "id": "Sedang ditulis", "ms": "Sedang ditulis"},
+ "done":       {"en": "Done", "id": "Selesai", "ms": "Selesai"},
+ "from_book":  {"en": "From", "id": "Dari", "ms": "Daripada"},
+ "goal":       {"en": "By the end you can", "id": "Di akhir pelajaran Anda dapat",
+                "ms": "Di akhir pelajaran anda boleh"},
+ "editorial":  {"en": "Our note, not the book's", "id": "Catatan kami, bukan dari kitab",
+                "ms": "Catatan kami, bukan daripada kitab"},
+ "practice":   {"en": "Practice", "id": "Latihan", "ms": "Latihan"},
+ "ism":        {"en": "Noun", "id": "Isim", "ms": "Isim"},
+ "fil":        {"en": "Verb", "id": "Fiil", "ms": "Fiil"},
+ "harf":       {"en": "Particle", "id": "Huruf", "ms": "Huruf"},
+ "right":      {"en": "Right", "id": "Benar", "ms": "Betul"},
+ "wrong":      {"en": "Not this time. It is a {k}.", "id": "Belum tepat. Ini {k}.",
+                "ms": "Belum tepat. Ini {k}."},
+ "next":       {"en": "Next word", "id": "Kata berikutnya", "ms": "Perkataan seterusnya"},
+ "progress":   {"en": "{n} of {m}", "id": "{n} dari {m}", "ms": "{n} daripada {m}"},
+ "score":      {"en": "You sorted {n} of {m} correctly.",
+                "id": "Anda benar {n} dari {m}.", "ms": "Anda betul {n} daripada {m}."},
+ "again":      {"en": "Practise again", "id": "Latihan lagi", "ms": "Berlatih lagi"},
+ "begin":      {"en": "Begin practice", "id": "Mulai latihan", "ms": "Mula latihan"},
+ "up_next":    {"en": "Up next", "id": "Berikutnya", "ms": "Seterusnya"},
+ "all_lessons": {"en": "All lessons", "id": "Semua pelajaran", "ms": "Semua pelajaran"},
+ "tap_hint":   {"en": "Tap any Arabic word to open it.",
+                "id": "Ketuk kata Arab mana pun untuk membukanya.",
+                "ms": "Ketik mana-mana perkataan Arab untuk membukanya."},
+ "lens_parts": {"en": "Its parts", "id": "Bagian-bagiannya", "ms": "Bahagian-bahagiannya"},
+ "lens_root":  {"en": "Root", "id": "Akar", "ms": "Akar"},
+ "lens_close": {"en": "Close", "id": "Tutup", "ms": "Tutup"},
+ "lens_where": {"en": "{s} {a}, word {w}", "id": "{s} {a}, kata ke-{w}",
+                "ms": "{s} {a}, perkataan ke-{w}"},
+ "lens_key":   {"en": "Root letters are dark, added letters are light, and the case ending is "
+                      "gold.",
+                "id": "Huruf akar gelap, huruf tambahan terang, dan akhiran iʿrab berwarna emas.",
+                "ms": "Huruf akar gelap, huruf tambahan cerah, dan akhiran iʿrab berwarna emas."},
+ "terms_h":    {"en": "Terms of the grammar class", "id": "Istilah kelas nahwu dan sharaf",
+                "ms": "Istilah kelas nahu dan saraf"},
+ "terms_p":    {"en": "The words a teacher of nahw and ṣarf uses, in Arabic and English. Where "
+                      "the book defines or names a term, its own words are quoted.",
+                "id": "Kata-kata yang dipakai guru nahwu dan sharaf, dalam bahasa Arab dan "
+                      "Inggris. Bila kitab mendefinisikan atau menyebut istilahnya, kata-katanya "
+                      "dikutip.",
+                "ms": "Perkataan yang digunakan guru nahu dan saraf, dalam bahasa Arab dan "
+                      "Inggeris. Apabila kitab mentakrif atau menyebut sesuatu istilah, "
+                      "kata-katanya dipetik."},
+ "terms_vowels": {"en": "The vowels on each term are ours, as a reading aid. The books are "
+                        "quoted as printed, without vowels.",
+                  "id": "Harakat pada setiap istilah dari kami, sebagai alat bantu baca. "
+                        "Kitab dikutip seperti tercetak, tanpa harakat.",
+                  "ms": "Baris pada setiap istilah daripada kami, sebagai bantuan membaca. "
+                        "Kitab dipetik seperti dicetak, tanpa baris."},
+ "in_book":    {"en": "In the book", "id": "Dalam kitab", "ms": "Dalam kitab"},
+ "first_met":  {"en": "First met in lesson {n}", "id": "Pertama di pelajaran {n}",
+                "ms": "Pertama dalam pelajaran {n}"},
+ "roots_h":    {"en": "Roots", "id": "Akar kata", "ms": "Akar kata"},
+ "roots_p":    {"en": "Most Arabic words grow from three letters. Each root here has its core "
+                      "sense from Ibn Fāris, its Qurʾānic sense from al-Rāghib, and its page in "
+                      "Lisān al-ʿArab.",
+                "id": "Kebanyakan kata Arab tumbuh dari tiga huruf. Setiap akar di sini memuat "
+                      "makna dasar dari Ibn Fāris, makna Qur'ani dari al-Rāghib, dan halamannya "
+                      "di Lisān al-ʿArab.",
+                "ms": "Kebanyakan perkataan Arab tumbuh daripada tiga huruf. Setiap akar di sini "
+                      "memuatkan makna asas daripada Ibn Fāris, makna Qurani daripada al-Rāghib, "
+                      "dan halamannya dalam Lisān al-ʿArab."},
+ "roots_scope": {"en": "Starting with the {n} roots of al-Fātiḥa.",
+                 "id": "Dimulai dengan {n} akar dalam al-Fātiḥah.",
+                 "ms": "Bermula dengan {n} akar dalam al-Fatihah."},
+ "times":      {"en": "{n} times in the Qurʾān", "id": "{n} kali dalam Al-Qur'an",
+                "ms": "{n} kali dalam al-Quran"},
+ "core":       {"en": "Core sense", "id": "Makna dasar", "ms": "Makna asas"},
+ "quranic":    {"en": "In the Qurʾān", "id": "Dalam Al-Qur'an", "ms": "Dalam al-Quran"},
+ "full_entry": {"en": "The full entry", "id": "Entri lengkap", "ms": "Entri lengkap"},
+ "lisan_at":   {"en": "Lisān al-ʿArab, vol. {v}, p. {p}", "id": "Lisān al-ʿArab, jil. {v}, hlm. {p}",
+                "ms": "Lisān al-ʿArab, jil. {v}, hlm. {p}"},
+ "absent":     {"en": "This root has no entry in the pinned text of this book.",
+                "id": "Akar ini tidak memiliki entri dalam teks kitab ini yang dipakai.",
+                "ms": "Akar ini tiada entri dalam teks kitab ini yang digunakan."},
+ "our_gloss":  {"en": "Our English, resting on {w}", "id": "Terjemahan kami, bersandar pada {w}",
+                "ms": "Terjemahan kami, bersandar pada {w}"},
+ "forms":      {"en": "Words from this root", "id": "Kata dari akar ini",
+                "ms": "Perkataan daripada akar ini"},
+ "in_lessons": {"en": "In the verses you study", "id": "Dalam ayat yang Anda pelajari",
+                "ms": "Dalam ayat yang anda pelajari"},
+ "sources_h":  {"en": "The books and the Qurʾān", "id": "Kitab-kitab dan Al-Qur'an",
+                "ms": "Kitab-kitab dan al-Quran"},
+ "sources_p":  {"en": "Every quotation in this section is re-read from these texts before the "
+                      "page is published.",
+                "id": "Setiap kutipan di bagian ini dibaca ulang dari teks-teks ini sebelum "
+                      "halaman diterbitkan.",
+                "ms": "Setiap petikan dalam bahagian ini dibaca semula daripada teks-teks ini "
+                      "sebelum halaman diterbitkan."},
+ "read_h":     {"en": "Read al-Fātiḥa word by word", "id": "Baca al-Fātiḥah kata demi kata",
+                "ms": "Baca al-Fatihah perkataan demi perkataan"},
+ "read_p":     {"en": "The Uthmani text with every vowel, from the Quranic Arabic Corpus.",
+                "id": "Teks Utsmani lengkap dengan harakat, dari Quranic Arabic Corpus.",
+                "ms": "Teks Uthmani lengkap berbaris, daripada Quranic Arabic Corpus."},
+ "the_matn":   {"en": "The passage this lesson teaches", "id": "Bagian yang diajarkan pelajaran ini",
+                "ms": "Petikan yang diajar oleh pelajaran ini"},
+ "notice":     {"en": "Licence notice, reproduced as the corpus requires",
+                "id": "Pemberitahuan lisensi, dimuat sesuai syarat korpus",
+                "ms": "Notis lesen, dimuatkan seperti yang dikehendaki korpus"},
+ "vol":        {"en": "vol.", "id": "jil.", "ms": "jil."},
+ "p":          {"en": "p.", "id": "hlm.", "ms": "hlm."},
+ "home":       {"en": "Wasl home", "id": "Beranda Wasl", "ms": "Laman utama Wasl"},
+ "lang_note":  {"en": "Lessons are in English for now.",
+                "id": "Untuk sementara pelajaran dalam bahasa Inggris.",
+                "ms": "Buat masa ini pelajaran dalam bahasa Inggeris."},
+}
+
+# The name each sūra is shown by. The corpus carries numbers only; a lesson that draws on a
+# new sūra must name it here, and check() fails until it does.
+SURA_NAMES = {1: "al-Fātiḥa"}
+
+
+# ------------------------------------------------------------------------------------ data
+def suras_used():
+    """Every sūra a lesson draws on, in order: its examples and its practice."""
+    used = {L["practice"]["sura"] for L in lessons.LESSONS}
+    for L in lessons.LESSONS:
+        for st in L["steps"]:
+            used |= {int(ex[0].split(":")[0]) for ex in st["examples"]}
+    return sorted(used)
+
+
+def seg_data(seg):
+    """One kalima as the page needs it: no more of the corpus's fields than it shows."""
+    keep = [f for f in seg["feat"][1:] if not f.startswith(("POS:", "LEM:", "ROOT:"))]
+    d = {"ar": seg["ar"], "t": seg["tag"], "k": seg["kind"], "p": seg["part"], "f": keep}
+    for k in ("root", "lemma", "case", "unwritten"):
+        if seg.get(k):
+            d[k] = seg[k]
+    return d
+
+
+def counts(n):
+    """The numbers a lesson sentence may quote about sūra n: {written}, {kalimat}, {tanwin}.
+    An unwritten pronoun is a kalima the grammar counts, so it is counted."""
+    words = [w for _, ws in quran.sura(n) for w in ws]
+    return {"written": len(words), "kalimat": sum(len(w) for w in words),
+            "tanwin": sum(1 for w in words for s in w if re.search("[FNK]", s["bw"])) or "no"}
+
+
+def root_data(r):
+    """One root: letters, our gloss, three dictionaries, and its Qurʾānic occurrences."""
+    ents = {}
+    for work, pin in roots.pins(r).items():
+        e = roots.entry(work, pin)
+        ents[work] = None if e is None else {"vol": e.vol, "page": e.page, "q": e.q}
+    occ = quran.occurrences(r)
+    used = set(suras_used())
+    return {"letters": quran.root_ar(r), "gloss": roots.ROOTS[r].gloss,
+            "gloss_from": roots.ROOTS[r].gloss_from, "entries": ents, "n": len(occ),
+            "lemmas": collections.Counter(l for *_, l in occ).most_common(8),
+            "seen": sorted({f"{s}:{a}:{w}" for s, a, w, _ in occ if s in used},
+                           key=lambda x: [int(y) for y in x.split(":")])}
+
+
+def notice():
+    """The corpus's copyright block, verbatim: its licence requires it be reproduced."""
+    out = []
+    for line in open(quran.PATH, encoding="utf-8"):
+        if line.startswith("LOCATION"):
+            break
+        out.append(line.rstrip("\r\n").lstrip("#").rstrip())
+    return "\n".join(out).strip("=\n ")
+
+
+def passage(work, vol, first, last):
+    """The pages a lesson teaches, as readable blocks, for the Sources part: the whole passage,
+    so the learner can see each quoted phrase in its place. tools/entries.blocks() reads the
+    markup; each block is kept if the page its first line sits on is one of these."""
+    lines, _ = entries.headings(work)
+    return [(k, t) for k, t, i in entries.blocks(work, 0, len(lines))
+            if entries.page_at(work, i)[0] == vol and first <= entries.page_at(work, i)[1] <= last]
+
+
+def at(work, phrase):
+    """A quoted phrase with the volume and page it is found on, for the page to cite."""
+    loc = nasab.locate(work, phrase)
+    return {"work": work, "q": phrase, "vol": loc[0], "page": loc[1]}
+
+
+def build_data():
+    works = {k: v for k, v in nasab.sources().items() if v.get("section") == "learn"}
+    les = []
+    for L in lessons.LESSONS:
+        L = dict(L, steps=[dict(st, matn=at(*st["matn"]) if st["matn"] else None,
+                                examples=[[ex[0], ex[1], ex[2]] + ([at(*ex[3])] if len(ex) > 3 else [])
+                                          for ex in st["examples"]])
+                           for st in L["steps"]])
+        vol, p1, p2 = L["pages"]
+        L["passage"] = passage(L["book"], vol, p1, p2)
+        les.append(L)
+    return {
+        "suras": {n: [[a, [[seg_data(s) for s in w] for w in ws]] for a, ws in quran.sura(n)]
+                  for n in suras_used()},
+        "counts": {n: counts(n) for n in suras_used()},
+        "lessons": les,
+        "coming": lessons.COMING,
+        "terms": {k: {"g": t.group, "ar": t.ar, "lat": t.lat, "en": t.en, "def": t.definition,
+                      **({"book": at(*t.book)} if t.book else {})}
+                  for k, t in lessons.TERMS.items()},
+        "roots": {r: root_data(r) for r in roots.ROOTS},
+        "works": {k: {**{kk: v[kk] for kk in ("title_ar", "title_lat", "author_ar", "author_lat",
+                                              "death_ah", "edition", "version_uri")},
+                      # a citation names the volume only where the work has more than one;
+                      # volume 0 is OpenITI's front matter, not a volume of the book
+                      "vols": 0 if k == "QuranicCorpus" else len({m[1] for m in entries.marks(k) if m[1]})}
+                  for k, v in works.items()},
+        "sura_names": {n: SURA_NAMES[n] for n in suras_used()},
+        "notice": notice(),
+        "ui": {lang: {k: v[lang] for k, v in UI.items()} for lang in ("en", "id", "ms")},
+    }
+
+
+# ----------------------------------------------------------------------------------- check
+Ref = collections.namedtuple("Ref", "sura aya word seg")
+
+
+def parse_ref(ref):
+    """'1:2', '1:2:3' or '1:2:3:1' as Ref(sura, aya, word or None, segment or None)."""
+    p = [int(x) for x in ref.split(":")] + [None, None]
+    return Ref(*p[:4])
+
+
+def unit(ref):
+    """(the word's segments, the referenced segments, the segment before them) for a ref, or
+    (None, None, None) if it names nothing. For an aya ref the word is the whole verse."""
+    r = parse_ref(ref)
+    ayas = dict(quran.sura(r.sura))
+    if r.aya not in ayas:
+        return None, None, None
+    if r.word is None:
+        segs = [g for w in ayas[r.aya] for g in w]
+        return segs, segs, None
+    if not 1 <= r.word <= len(ayas[r.aya]):
+        return None, None, None
+    word = ayas[r.aya][r.word - 1]
+    before = ayas[r.aya][r.word - 2][-1] if r.word > 1 else None
+    if r.seg is None:
+        return word, word, before
+    if not 1 <= r.seg <= len(word):
+        return None, None, None
+    return word, [word[r.seg - 1]], (word[r.seg - 2] if r.seg > 1 else before)
+
+
+def shows(kind, word, segs, prev, ref):
+    """Does the corpus's analysis bear out what the example claims? A whole āya can only
+    claim to be speech; every other claim is about one word or kalima."""
+    whole = parse_ref(ref).word is None
+    if whole:
+        # speech, as far as the analysis can tell: more than one kalima, and a verb or a
+        # noun in rafʿ for the sentence to stand on
+        return kind == "sentence" and len(segs) > 1 and any(
+            s["kind"] == "fil" or s.get("case") == "NOM" for s in segs)
+    stem = next((s for s in segs if s["part"] == "stem"), segs[0])
+    return {
+        "al": any(s["tag"] == "DET" for s in word),
+        "gen": stem.get("case") == "GEN",
+        "after_p": prev is not None and prev["tag"] == "P" and stem["kind"] == "ism",
+        "pron": stem["tag"] == "PRON",
+        "verb": stem["kind"] == "fil",
+        "harf": all(s["kind"] == "harf" for s in segs),
+        "imperative": stem["kind"] == "fil" and "IMPV" in stem["feat"],
+        "two": len(word) == 2,
+        "sentence": False,
+    }[kind]
+
+
+WEAK = set("اويىءأإآؤئ")
+
+
+def about_root(q, r, work):
+    """Is the quotation about this root at all? A quotation can be on the pinned page and still
+    belong to the wrong entry - al-Raghib's text sets some headings inside the previous entry,
+    and pinning the wrong one put a line about hot water (hamim) under hamd. So some word must
+    carry the root's strong letters in order (al-hamd for h-m-d; weak letters vary and are
+    skipped). Ibn Faris names the letters instead of using a word - 'al-ha wa-l-mim wa-l-dal' -
+    so for him the letters must run in order across his first three words.
+
+    It catches a quotation about ANOTHER root, not every misplaced one: a stray passage that
+    happens to use a word of the right root still passes (pinning al-Raghib's ضل#1 does, because
+    the tail it lands in says bi-idlalihim). Pins stay a human judgement, read before writing."""
+    strong = [c for c in quran.root_ar(r).split() if c not in WEAK]
+    strong = [c for i, c in enumerate(strong) if i == 0 or c != strong[i - 1]]   # r-b-b is r-b
+
+    def has(word):
+        it = iter(word)
+        return all(c in it for c in strong)
+    words = nasab.normalise(q).split()
+    return has("".join(words[:3])) if work == "Maqayis" else any(has(w) for w in words)
+
+
+def check_conversion():
+    """Every Qurʾān word the page shows converts back to the corpus's own spelling."""
+    return [f"conversion is not exact at {s['loc']}"
+            for n in suras_used() for _, ws in quran.sura(n) for w in ws for s in w
+            if quran.buckwalter(s["ar"]) != s["bw"]]
+
+
+def anchor_errors(where, work, phrase, pages=None):
+    """A quoted phrase must be long enough to be distinctive, be in the work, and - where the
+    caller names pages - be on them."""
+    err = []
+    if len(nasab.normalise(phrase)) < MIN_ANCHOR:
+        err.append(f"{where}: phrase under {MIN_ANCHOR} characters")
+    loc = nasab.locate(work, phrase)
+    if loc is None:
+        err.append(f"{where}: phrase not in {work}: {phrase[:40]}")
+    elif pages and not (loc[0] == pages[0] and pages[1] <= loc[1] and loc[2] <= pages[2]):
+        err.append(f"{where}: phrase is on {loc}, outside the lesson's pages")
+    return err
+
+
+def check_lessons():
+    """Every step's matn on the lesson's pages, every term and count it names known, every
+    example's claim borne out by the corpus, every example anchor in its book."""
+    err, terms = [], set(lessons.TERMS)
+    for L in lessons.LESSONS:
+        fills = set(counts(L["practice"]["sura"]))
+        for i, st in enumerate(L["steps"], 1):
+            where = f"lesson {L['n']} step {i}"
+            if st["matn"]:
+                work, ar = st["matn"]
+                err += anchor_errors(where, work, ar, L["pages"] if work == L["book"] else None)
+            text = st["en"] + st.get("note", "")
+            err += [f"{where}: unknown term [[{k}]]" for k in re.findall(r"\[\[([a-z_]+)", text)
+                    if k not in terms]
+            err += [f"{where}: unknown count {{{k}}}" for k in re.findall(r"\{([a-z]+)\}", text)
+                    if k not in fills]
+            for ex in st["examples"]:
+                ref, kind = ex[0], ex[1]
+                word, segs, prev = unit(ref)
+                if word is None:
+                    err.append(f"{where}: example {ref} names no word")
+                elif kind not in lessons.SHOWS:
+                    err.append(f"{where}: example {ref} claims unknown '{kind}'")
+                elif not shows(kind, word, segs, prev, ref):
+                    err.append(f"{where}: the corpus does not bear out that {ref} "
+                               f"{lessons.SHOWS[kind]}")
+                if len(ex) > 3:
+                    err += anchor_errors(f"{where} example {ref}", *ex[3])
+    return err
+
+
+def check_terms():
+    """Every term's book phrase is in its book."""
+    return [e for k, t in lessons.TERMS.items() if t.book
+            for e in anchor_errors(f"term {k}", *t.book)]
+
+
+def check_roots():
+    """Every root of the lessons' sūras is in the library, every pin resolves, every quotation
+    is at its pinned entry and is about the root, and every gloss rests on a real entry."""
+    err, used = [], set(suras_used())
+    for r, row in roots.ROOTS.items():
+        if row.gloss_from not in roots.BOOKS or roots.pins(r)[row.gloss_from] is None:
+            err.append(f"root {r}: gloss rests on {row.gloss_from}, which has no entry")
+        if not quran.occurrences(r):
+            err.append(f"root {r}: not a root of the Qurʾān")
+        for work, pin in roots.pins(r).items():
+            try:
+                e = roots.entry(work, pin)
+            except LookupError as x:
+                err.append(f"root {r}: {x}")
+                continue
+            if e is None:
+                continue
+            bad = roots.entry_ok(work, e)
+            if bad:
+                err.append(f"root {r}: {work} {bad}")
+            if not about_root(e.q, r, work):
+                err.append(f"root {r}: {work} quotation does not mention the root - is the pin "
+                           f"on the right entry? {e.q[:50]}")
+    err += [f"sūra {n} is used by a lesson but has no name in SURA_NAMES"
+            for n in used if n not in SURA_NAMES]
+    missing = {s["root"] for n in used for _, ws in quran.sura(n) for w in ws for s in w
+               if s.get("root")} - set(roots.ROOTS)
+    if missing:
+        err.append(f"roots of the lessons' sūras missing from the library: {sorted(missing)}")
+    return err
+
+
+def check():
+    """Every failure, as a list of strings. Empty means the section may be published."""
+    return check_conversion() + check_lessons() + check_terms() + check_roots()
+
+
+# ----------------------------------------------------------------------------------- write
+def main():
+    err = check()
+    for e in err:
+        print("FAIL", e)
+    if err:
+        return 1
+    print("ok - every lesson phrase, term, dictionary quotation and example checked")
+    if "--check" in sys.argv:
+        return 0
+    data = build_data()
+    tpl = open(os.path.join(HERE, "learn_template.html"), encoding="utf-8").read()
+    out = (tpl.replace("{{DATA}}", script_json(data, ensure_ascii=False))
+              .replace("{{ROSETTE}}", rosette())
+              .replace("{{CSSVARS}}", "".join(f"--{k}:{v};" for k, v in PALETTE.items())))
+    open(os.path.join(ROOT, "learn.html"), "w", encoding="utf-8").write(out)
+    print(f"wrote learn.html  {os.path.getsize(os.path.join(ROOT, 'learn.html')) // 1024} KB  "
+          f"{len(data['lessons'])} lesson, {len(data['terms'])} terms, {len(data['roots'])} roots")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

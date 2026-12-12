@@ -24,8 +24,6 @@ import nasab, entries, i18n
 from directory import DIRECTORY
 from build import PALETTE, script_json
 
-PAGE = re.compile(r'PageV(\d+)P(\d+)[AB]?')
-DROP = re.compile(r'\bms\d+\b|%~%')
 # Ibn Sa'd and al-Isti'ab open most reports with a chain of transmission. It is a fixed shape,
 # so it can be set apart without parsing it: dim the isnad, leave the report at full weight.
 ISNAD = re.compile(r'^(?:\d+\s*-\s*)?((?:أخبرنا|حدثنا|أنبأنا|أخبرني|حدثني|نا)\b.{0,600}?(?:قال[^:]{0,25}|قالت)\s*:)')
@@ -72,39 +70,10 @@ UI = {"back": {"en": "Back to", "id": "Kembali ke", "ms": "Kembali ke"},
 
 
 def paragraphs(work, line_no, depth):
-    """The entry as (kind, text, page) blocks. mARkdown: '#' opens a paragraph, '~~'
-    continues it, '###' is a subheading, and a page milestone CLOSES the page it ends."""
-    raw = entries.body(work, line_no, depth)
-    out, buf, start = [], [], line_no + 1
-
-    def flush():
-        """Close the paragraph being accumulated and push it, if it has any text."""
-        if buf:
-            t = DROP.sub(' ', ' '.join(buf))
-            t = re.sub(r'\s+', ' ', PAGE.sub(' ', t)).strip()
-            if t:
-                out.append(('p', t, entries.page_at(work, start)[1]))
-            buf.clear()
-
-    for source_line, ln in enumerate(raw, line_no + 1):
-        if ln.startswith('###'):
-            flush()
-            h = re.sub(r'^###\s*[|$]*\s*(?:\(\d+\))?\s*\d*\s*-?\s*', '', ln).strip()
-            if h:
-                out.append(('h', DROP.sub(' ', PAGE.sub(' ', h)).strip(),
-                            entries.page_at(work, source_line)[1]))
-        else:
-            if ln.startswith('~~'):
-                buf.append(ln[2:])
-            else:
-                flush()
-                start = source_line
-                buf.append(ln.lstrip('# '))
-            m = PAGE.search(ln)
-            if m:
-                flush()
-    flush()
-    return out
+    """The entry opening at line_no as (kind, text, page) blocks: tools/entries.blocks() over
+    the entry's lines, with each block placed on the page its first line sits on."""
+    stop = line_no + 1 + len(entries.body(work, line_no, depth))
+    return [(k, t, entries.page_at(work, i)[1]) for k, t, i in entries.blocks(work, line_no + 1, stop)]
 
 
 def block_html(kind, text, page, seen):

@@ -57,6 +57,32 @@ This is deliberate. It keeps the repository small, it keeps provenance honest, a
 verification in `validate.py` runs against OpenITI's text rather than against a private copy of
 it that might have drifted.
 
+### 3a. One exception: the Quranic Arabic Corpus, committed verbatim
+
+`corpus/QuranicCorpus.txt` **is** committed, and that is the one break with §3. It is the
+Quranic Arabic Corpus, morphology 0.4 (Kais Dukes, 2011), which carries the Tanzil Uthmani
+text 1.0.2 with every vowel and a morphological analysis of every word. Its download page asks
+for an email address, so neither `fetch.sh` nor CI can fetch it; without a committed copy CI
+could not rebuild or re-check the learning section.
+
+Its own terms allow this. The annotation is under the GNU General Public License, with the
+condition that copies be **verbatim** ("CHANGING IT IS NOT ALLOWED"), that the source be named
+with a link to corpus.quran.com, and that its copyright block be reproduced in works containing
+a substantial portion. The Tanzil text inside it is CC BY-ND 3.0, verbatim only, credited with
+a link to tanzil.net. So:
+
+- the file is byte-for-byte the downloaded one, renamed only (`quranic-corpus-morphology-0.4.txt`
+  to `QuranicCorpus.txt`), and its checksum is in `corpus/SHA256SUMS`;
+- `learn.html` credits both with links in every footer and reproduces the copyright block in
+  full on its Sources page, and `test_wasl.py` checks every line of the block is there;
+- converting the corpus's Buckwalter letters to Arabic script for display is a one-to-one
+  re-encoding, not a change to the text, and `test_wasl.py` proves the round trip is exact for
+  every word the page shows.
+
+The grammars and dictionaries of the learning section (al-Ājurrūmiyya, Qaṭr al-Nadā, Maqāyīs
+al-Lugha, al-Mufradāt, Lisān al-ʿArab) are OpenITI texts and fall under §3: fetched, pinned,
+never committed.
+
 ## 4. There are no English references here, and that was a decision
 
 Wasl pinned A. Guillaume's *The Life of Muhammad* (Oxford, 1955) for a while, to cite which

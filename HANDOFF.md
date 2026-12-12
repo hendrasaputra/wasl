@@ -27,6 +27,7 @@ check any line against the book is not. If you change nothing else, keep that.
 | Languages | English, Indonesian, Malay — complete |
 | Data checks | 79 independent + 22 parser regressions |
 | Responsive checks | CI: tree phone/tablet/desktop + biography phone |
+| Learning section | learn.html: lesson 1 of 5 (al-Kalām, al-Ājurrūmiyya p. 5), 36 terms, 18 roots of al-Fātiḥa, practice on its 48 kalimāt (Dec 2026) |
 | Interface | index.html is person-first: search, then one person with their thread of descent (sources on every link), brief, family and the books. tree.html keeps the whole-tree explorer (Sept 2026) |
 | Sources | 8 OpenITI texts, pinned by version URI |
 
@@ -169,6 +170,10 @@ stale page from a fresh one. Sort anything unordered before it reaches the page.
 class of error in the thousands of nodes you did not look at. The replay recipe is in
 CLAUDE.md and takes about ten minutes.
 
+**Learning-section traps are in CLAUDE.md** under "The learning section": escapes a tool
+decodes, spans that break Arabic joining, al-Rāghib's displaced headings, and Ibn Fāris's gap
+at page 188. Each one looked right on screen until it was checked.
+
 ---
 
 ## 7. How to know you have not broken anything
@@ -225,6 +230,18 @@ copy in hand and marked unverifiable by script.
 **196 transliterations are provisional** — the consonant-skeleton fallback, flagged in the data
 and badged in the page. Adding readings to `tools/translit.py` and re-running
 `tools/retranslit.py --write` reduces the count.
+
+**The learning section is one lesson deep.** The machinery is done; what remains is writing.
+Lessons 2-5 are listed in `tools/lessons.py COMING`. Adding a lesson:
+1. Pick the matn pages and set `book` and `pages`. Copy each phrase out of `corpus/`, never
+   from memory; `check()` wants 25+ normalised characters, on those pages.
+2. Write the English step under it. Examples are `sura:aya:word[:segment]` with a `shows`
+   claim the corpus can bear out; a whole āya may only claim "sentence".
+3. A new sūra needs a name in `build_learn.SURA_NAMES` (check() fails until it has one), and
+   every root in it needs a `ROOTS` row (check() lists the missing ones). The Qurʾān reader
+   (`reader()` in the template) still shows sūra 1 only.
+4. Run `tools/build_learn.py`, then the `tools/assist.py` drafts for Indonesian and Malay.
+When the roots library outgrows what fits inline, write per-root files from the builder.
 
 **`build.py:main()` is 371 lines** and stays that way by decision. It is eight banner-marked
 stages, listed in the module docstring. If you ever split it, prove `index.html` is

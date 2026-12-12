@@ -42,6 +42,7 @@ python3 build.py     # regenerate index.html (front door) and tree.html (whole t
 python3 tools/build_entries.py --write   # re-pin the biographical entries
 python3 tools/build_summaries.py --write # check the anchors, write summaries.jsonl
 python3 tools/build_bios.py              # bio/*.html - CI-built, never committed
+python3 tools/build_learn.py             # learn.html - check, then write the learning section
 ```
 
 `bio/` is gitignored. The biography pages carry a quarter of a million words of
@@ -266,6 +267,43 @@ Templated glosses are GENERATED per language from the structured fields, never t
 the English - a translation of a translation drifts for no reason when the fact is 'X, son of
 Y'. Only bespoke prose is hand-translated, and from the Arabic. A claim with no translation
 makes the generator exit nonzero and refuse the write, so stale text cannot survive silently.
+
+## The learning section (learn.html)
+
+The same rules, applied to teaching. `tools/lessons.py` and `tools/roots.py` are composed prose
+like the summaries, and `tools/build_learn.py check()` (run by validate.py) holds them to it:
+
+- **A lesson step rests on a matn phrase** (25+ normalised characters) on the page the lesson
+  names, or it is `matn: None` and shown as our note. Never a grammar rule from memory.
+- **An example is a sura:aya:word[:segment] ref plus a `shows` claim** checked against the
+  Quranic Arabic Corpus's analysis. Add a new kind of claim to `SHOWS` and to `shows()` together.
+- **A dictionary quotation is never typed.** Pin the entry by its heading in `ROOTS`; the
+  builder cuts the opening sentence. A gloss renders only the quotation it rests on.
+- **A count in prose is a placeholder** (`{kalimat}`), filled from the corpus, so it cannot
+  drift. Al-Fātiḥa has no tanwīn; the lesson says so because the count says so.
+- **The corpus file is committed verbatim** and must never be edited (LICENSING.md §3a).
+
+Gotchas found building it, each of which looked right until checked:
+
+- **A tool may decode `\uXXXX` in what you send it.** Escapes written into JS through the
+  file-writing tools came out as literal invisible combining marks. Write them from Python with
+  `chr(92)` and check with grep that the file holds a backslash.
+- **Padding, margin or border on a span inside an Arabic word breaks the joining** - bi- and
+  ism stopped joining into بسم. Background, shadow and colour are safe. So is no change of
+  font weight inside a word: some engines break joining across it too.
+- **Al-Rāghib's digital text sets some headings a few lines BEFORE their entry**, inside the
+  previous one; the real entry opens on a bare `# ضل` line. Both shapes are openers, pinned
+  with `#n`. `about_root()` catches a quotation about another root, not every misplaced one.
+- **Ibn Fāris's text skips عوق to عوه on page 188** (عون among them). An absent entry is shown
+  as absent; it is never filled from another book.
+- **The corpus has 208 segments with no letters**: a pronoun the grammar counts but the text
+  does not write (the "my" of yā-qawmi). And al-Ṣāffāt 37:130 writes one word in two pieces.
+  `tools/quran.py` now refuses any line it cannot read instead of skipping it; skipping had
+  silently dropped all 209.
+- **A reviewer's grammar claim was checked against the text and was wrong.** It said Qaṭr
+  al-Nadā counts the vowelled tāʾ of anʿamta as a verb sign; Ibn Hishām in fact lists it among
+  the NOUN's signs (p. 4). Verify a grammar claim in the corpus before teaching it, whoever
+  makes it.
 
 ## Corpus gotchas
 - OpenITI mARkdown: `#` starts a paragraph, `~~` continues it, `### |` is a heading,

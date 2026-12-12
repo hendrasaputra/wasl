@@ -454,4 +454,82 @@ check("hamza forms fold", nasab.normalise("إلياس") == nasab.normalise("ال
 check("ta marbuta folds", nasab.normalise("خزيمة") == nasab.normalise("خزيمه"))
 check("distinct names stay distinct", nasab.normalise("عمرو") != nasab.normalise("عامر"))
 
+print("\nthe learning section, re-read from the raw files")
+# learn.html is what readers see, so it is what is checked: its data blob, against the raw
+# corpus file split by hand. Nothing here imports tools/quran.py or tools/build_learn.py.
+lpath = f"{ROOT}/learn.html"
+check("learn.html is built and committed", os.path.exists(lpath))
+L = json.loads(re.search(r'<script id="data" type="application/json">(.*?)</script>',
+                         open(lpath, encoding="utf-8").read(), re.S).group(1))
+raw_q = {}
+for line in open(f"{ROOT}/corpus/QuranicCorpus.txt", encoding="utf-8"):
+    if line.startswith("("):
+        loc, form, tag, feat = line.rstrip("\r\n").split("\t")
+        s_, a_, w_, g_ = map(int, loc.strip("()").split(":"))
+        raw_q.setdefault(s_, {}).setdefault(a_, {}).setdefault(w_, {})[g_] = (form, tag)
+check("the corpus holds all 6,236 āyāt", sum(len(v) for v in raw_q.values()) == 6236)
+check("al-Fātiḥa is 29 written words in the raw file",
+      sum(len(ws) for ws in raw_q[1].values()) == 29 == L["counts"]["1"]["written"])
+check("and 48 kalimāt", sum(len(g) for ws in raw_q[1].values() for g in ws.values()) == 48
+      == L["counts"]["1"]["kalimat"])
+# An inverse table written out by code point here, not imported: if the builder's table had
+# a wrong mark, the two would disagree.
+BW_BACK = {0x621: "'", 0x623: ">", 0x624: "&", 0x625: "<", 0x626: "}", 0x627: "A",
+           0x628: "b", 0x629: "p", 0x62A: "t", 0x62B: "v", 0x62C: "j", 0x62D: "H",
+           0x62E: "x", 0x62F: "d", 0x630: "*", 0x631: "r", 0x632: "z", 0x633: "s",
+           0x634: "$", 0x635: "S", 0x636: "D", 0x637: "T", 0x638: "Z", 0x639: "E",
+           0x63A: "g", 0x640: "_", 0x641: "f", 0x642: "q", 0x643: "k", 0x644: "l",
+           0x645: "m", 0x646: "n", 0x647: "h", 0x648: "w", 0x649: "Y", 0x64A: "y",
+           0x64B: "F", 0x64C: "N", 0x64D: "K", 0x64E: "a", 0x64F: "u", 0x650: "i",
+           0x651: "~", 0x652: "o", 0x653: "^", 0x654: "#", 0x670: "`", 0x671: "{",
+           0x6DC: ":", 0x6DF: "@", 0x6E0: '"', 0x6E2: "[", 0x6E3: ";", 0x6E5: ",",
+           0x6E6: ".", 0x6E8: "!", 0x6EA: "-", 0x6EB: "+", 0x6EC: "%", 0x6ED: "]", 0x20: " "}
+NOUNS = {"N", "PN", "ADJ", "IMPN", "PRON", "DEM", "REL", "T", "LOC"}
+bad_form, bad_kind = [], []
+for sura, ayas in L["suras"].items():
+    for a_, ws in ayas:
+        for w_, segs in enumerate(ws, 1):
+            for g_, seg in enumerate(segs, 1):
+                form, tag = raw_q[int(sura)][a_][w_][g_]
+                back = "".join(BW_BACK.get(ord(c), "?") for c in seg["ar"])
+                if back != form:
+                    bad_form.append(f"{sura}:{a_}:{w_}:{g_} {back}!={form}")
+                if ("ism" if tag in NOUNS else "fil" if tag == "V" else "harf") != seg["k"]:
+                    bad_kind.append(f"{sura}:{a_}:{w_}:{g_}")
+check("every published Qurʾān word converts back to the corpus's own spelling",
+      not bad_form, "; ".join(bad_form[:4]))
+check("every practice answer agrees with the corpus's tag", not bad_kind, "; ".join(bad_kind[:4]))
+# every quotation the page shows - lesson matn, example anchors, terms - in the raw page it cites
+quoted = []
+for les in L["lessons"]:
+    for i, st in enumerate(les["steps"], 1):
+        if st["matn"]:
+            quoted.append((f"lesson {les['n']} step {i}", st["matn"]))
+        quoted += [(f"lesson {les['n']} example {ex[0]}", ex[3]) for ex in st["examples"] if len(ex) > 3]
+quoted += [(f"term {k}", t["book"]) for k, t in L["terms"].items() if "book" in t]
+miss = [w for w, q in quoted
+        if nasab.normalise(q["q"]) not in nasab.normalise(raw_page(q["work"], q["vol"], q["page"])
+                                                          + " " + raw_page(q["work"], q["vol"], q["page"] + 1))]
+check(f"all {len(quoted)} lesson, example and term quotations are in the raw page they cite",
+      not miss, "; ".join(miss))
+# and the check can fail: Ibn Ajurrum's definition of i'rab is on page 6, not page 5
+check("a genuine matn phrase from the next page is rejected",
+      nasab.normalise("الإعراب هو تغيير أواخر الكلم") not in
+      nasab.normalise(raw_page("Ajrumiyya", 1, 5)))
+miss = [f"{r} {w}" for r, rt in L["roots"].items() for w, e in rt["entries"].items()
+        if e and nasab.normalise(e["q"]) not in nasab.normalise(
+            raw_page(w, e["vol"], e["page"]) + " " + raw_page(w, e["vol"], e["page"] + 1))]
+check(f"all {sum(1 for rt in L['roots'].values() for e in rt['entries'].values() if e)} "
+      "dictionary quotations are in the raw pages they cite", not miss, "; ".join(miss[:4]))
+# the corpus's licence asks that its notice be reproduced; check every line of it is there
+head = []
+for line in open(f"{ROOT}/corpus/QuranicCorpus.txt", encoding="utf-8"):
+    if line.startswith("LOCATION"):
+        break
+    t = line.strip("#= \r\n")
+    if t:
+        head.append(t)
+check("the corpus's copyright notice is reproduced whole",
+      all(t in L["notice"] for t in head), next((t for t in head if t not in L["notice"]), ""))
+
 print(f"\n{ok} checks passed.")

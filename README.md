@@ -358,21 +358,36 @@ that was made and withdrawn.
 ## Layout
 
 ```
-sources.tsv      the eight texts: version URI, URL, author, editor, edition
+sources.tsv      the pinned texts: version URI, URL, author, editor, edition, and section
+                 (nasab, or learn for the grammars, dictionaries and Qurʾān corpus)
 fetch.sh         downloads them into corpus/ and verifies the committed SHA256SUMS
-corpus/          the pinned texts (gitignored; SHA256SUMS is committed)
+corpus/          the pinned texts (gitignored; SHA256SUMS is committed). One exception:
+                 QuranicCorpus.txt is committed verbatim, see LICENSING.md §3a
 people.jsonl     source of truth — identity only
 claims.jsonl     source of truth — every relationship, name, kunya and date, each cited
 nasab.py         corpus index: resolves a quote to its true volume and page span
 validate.py      the proof. Must pass before every commit
-test_wasl.py     79 independent checks, sharing no code with the indexer
+test_wasl.py     87 independent checks, sharing no code with the indexer
 test_parsers.py  22 focused parser regressions
 build.py         renders index.html (front door) and tree.html (whole tree)
 template.html    the page shell: palette, layout, views, search
 tools/           extraction and maintenance; the replay pipeline is in CLAUDE.md
 index.html       generated, committed, self-contained — one person, their thread, the books
 tree.html        generated, committed — the whole tree as an explorer
+learn.html       generated, committed — learning Arabic: lessons, terms, roots, sources
+                 (tools/build_learn.py from tools/lessons.py and tools/roots.py)
 ```
+
+## Learning Arabic
+
+`learn.html` teaches the Arabic of these books to an English speaker who knows the letters:
+al-Ājurrūmiyya first, then ṣarf, then Qaṭr al-Nadā. It holds to the same rule as the rest of
+Wasl. Every grammar point rests on a phrase of the matn that `validate.py` re-reads on the page
+the lesson names. Every example is a real word of the Qurʾān whose stated property, say "takes
+al-", is checked against the Quranic Arabic Corpus's analysis of that word. Every dictionary
+quotation in the roots library (Ibn Fāris, al-Rāghib, Lisān al-ʿArab) is cut from the pinned
+entry, not typed. What no script can check is stated on the page: the English and the vowels
+on the terms are ours. The plan and its decisions are in [PLAN-arabic.md](PLAN-arabic.md).
 
 ## Use
 

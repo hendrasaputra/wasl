@@ -25,7 +25,7 @@
 /* ---------- tokens: a manuscript page by day, the old green by night ---------- */
 :root{{{CSSVARS}}
   --paper:#F6F0E4; --paper-2:#EDE4D1; --card:#FBF7EE;
-  --ink:#1A2620; --ink-2:#4F5E56; --ink-3:#83908A;
+  --ink:#1A2620; --ink-2:#4F5E56; --ink-3:#56655D; --gold-ink:#765C21;
   --act:#0F5A3C; --act-2:#0B4630;
   --rule:rgba(26,38,32,.13); --rule-2:rgba(169,139,66,.55); --hi:rgba(169,139,66,.15);
   --serif:"Iowan Old Style","Palatino Linotype",Palatino,Charter,Georgia,"Times New Roman",serif;
@@ -34,10 +34,11 @@
 }
 @media (prefers-color-scheme: dark){
   :root{--paper:#08301F; --paper-2:#0C4A31; --card:#0A3A27;
-    --ink:#F2EADB; --ink-2:#B9C9BC; --ink-3:#7E968A;
+    --ink:#F2EADB; --ink-2:#B9C9BC; --ink-3:#94AB9F; --gold-ink:#C9A55F;
     --act:#C9A55F; --act-2:#E0C07A;
     --rule:rgba(201,165,95,.2); --rule-2:rgba(201,165,95,.5); --hi:rgba(169,139,66,.2)}
 }
+/* text gold is darker than the gold of rules and beads: #A98B42 is 2.9:1 on the paper, under WCAG's 4.5 */
 *{box-sizing:border-box}
 [hidden]{display:none !important}
 html{-webkit-text-size-adjust:100%}
@@ -57,7 +58,7 @@ button{font:inherit;color:inherit}
   backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
 .brand{display:flex;align-items:baseline;gap:9px;text-decoration:none;color:var(--ink);flex:0 0 auto}
 .brand b{font:600 22px/1 var(--serif);letter-spacing:.2px}
-.brand .ar{font-size:26px;color:var(--gold);line-height:1}
+.brand .ar{font-size:26px;color:var(--gold-ink);line-height:1}
 .search{position:relative;flex:1;min-width:0;max-width:640px;margin:0 auto}
 .search svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:16px;height:16px;
   color:var(--ink-3);pointer-events:none}
@@ -79,7 +80,7 @@ button{font:inherit;color:inherit}
 .rr .ar{font-size:20px;grid-row:span 2;align-self:center}
 .rr .lat{font-size:15px}
 .rr .path{font:12px var(--sans);color:var(--ink-3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.rr .path b{color:var(--gold);font-weight:600}
+.rr .path b{color:var(--gold-ink);font-weight:600}
 #results .none,#results .more{padding:12px 14px;font:13px var(--sans);color:var(--ink-3)}
 .langs{display:inline-flex;border:1px solid var(--rule);border-radius:8px;overflow:hidden;flex:0 0 auto}
 .langs button{border:0;background:transparent;color:var(--ink-2);font:12px var(--sans);padding:6px 10px;cursor:pointer;min-height:32px}
@@ -89,10 +90,10 @@ main{max-width:1180px;margin:0 auto;padding:0 24px}
 
 /* ---------- home: say what it is, then hand over the people ---------- */
 .hero{position:relative;overflow:hidden;padding:64px 0 34px;text-align:center}
-.hero .rose{position:absolute;width:520px;top:-250px;left:50%;transform:translateX(-50%);color:var(--gold);
+.hero .rose{position:absolute;width:520px;top:-250px;left:50%;transform:translateX(-50%);color:var(--gold-ink);
   opacity:.14;pointer-events:none}
 .hero h1{position:relative;margin:0;font:600 clamp(34px,5.4vw,58px)/1.08 var(--serif);letter-spacing:-.01em}
-.hero h1 .ar{display:block;font-size:.95em;color:var(--gold);font-weight:400;margin-top:4px}
+.hero h1 .ar{display:block;font-size:.95em;color:var(--gold-ink);font-weight:400;margin-top:4px}
 .hero p{position:relative;margin:18px auto 0;max-width:52ch;font-size:clamp(16px,1.6vw,19px);color:var(--ink-2);line-height:1.5}
 .try{position:relative;margin:22px auto 0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center}
 .try .lbl{margin-right:4px}
@@ -110,16 +111,28 @@ main{max-width:1180px;margin:0 auto;padding:0 24px}
 .card:hover{border-color:var(--gold);background:var(--hi)}
 .card .ar{font-size:23px;line-height:1.25;color:var(--ink)}
 .card .lat{font-size:13.5px;color:var(--ink-2)}
-.card .dot{font:10.5px var(--sans);color:var(--gold);margin-top:auto;padding-top:4px}
+.card .dot{font:10.5px var(--sans);color:var(--gold-ink);margin-top:auto;padding-top:4px}
+/* the way into the learning section: the three kinds of word, as al-Ajurrumiyya opens */
+.learnlink{font:14px var(--sans);color:var(--act);text-decoration:none;white-space:nowrap;padding:8px 4px}
+.learnlink:hover{text-decoration:underline}
+.learn{display:grid;grid-template-columns:auto 1fr;gap:6px 24px;align-items:center;margin-top:40px;
+  padding:22px 24px;border:1px solid var(--rule-2);border-radius:14px;background:var(--card);
+  text-decoration:none;color:var(--ink)}
+.learn:hover{border-color:var(--gold)}
+.learn .ar{font-family:var(--arabic);font-size:34px;color:var(--gold-ink);line-height:1.4}
+.learn b{display:block;font:600 21px/1.3 var(--serif)}
+.learn span span{display:block;color:var(--ink-2);font-size:15px;margin-top:4px}
+@media (max-width:640px){.learn{grid-template-columns:1fr;padding:18px}.learn .ar{font-size:28px}
+  .learnlink{display:none}}
 .how{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px 28px;margin-top:14px}
 .how div{padding-left:14px;border-left:2px solid var(--rule-2);font-size:15px;color:var(--ink-2);line-height:1.55}
-.how div b{display:block;font:600 26px/1 var(--serif);color:var(--gold);margin-bottom:8px}
+.how div b{display:block;font:600 26px/1 var(--serif);color:var(--gold-ink);margin-bottom:8px}
 .counts{margin-top:22px;font:13px var(--sans);color:var(--ink-3)}
 
 /* ---------- person: the crown, then the thread beside the life ---------- */
 .crown{padding:34px 0 20px;border-bottom:1px solid var(--rule)}
 .crown .lbl{display:flex;flex-wrap:wrap;gap:6px 14px}
-.crown .lbl em{font-style:normal;color:var(--gold)}
+.crown .lbl em{font-style:normal;color:var(--gold-ink)}
 .crown .name{margin:10px 0 0;font-weight:400;line-height:1.2}
 .crown .name .ar{display:block;font-size:clamp(42px,6vw,64px);color:var(--ink);line-height:1.25;direction:rtl;text-align:left;unicode-bidi:isolate}
 .crown .name .lat{display:block;font:600 clamp(22px,2.6vw,30px)/1.2 var(--serif);margin-top:4px}
@@ -204,7 +217,7 @@ main{max-width:1180px;margin:0 auto;padding:0 24px}
   font:600 14px var(--sans);color:var(--ink)}
 .books summary::-webkit-details-marker{display:none}
 .books summary::before{content:"+";width:18px;height:18px;border:1px solid var(--rule-2);border-radius:4px;
-  font:600 13px/16px var(--sans);text-align:center;color:var(--gold)}
+  font:600 13px/16px var(--sans);text-align:center;color:var(--gold-ink)}
 .books details[open]>summary::before{content:"\2212"}
 .books summary small{font-weight:400;color:var(--ink-3)}
 .cl{margin:0 0 12px 28px;padding:14px 16px;border:1px solid var(--rule);border-radius:10px;background:var(--card)}
@@ -218,7 +231,7 @@ main{max-width:1180px;margin:0 auto;padding:0 24px}
 .cl .flag{display:inline-block;font:600 10.5px/1.7 var(--sans);letter-spacing:.4px;padding:0 8px;border-radius:999px;
   background:var(--hi);color:var(--ink-2);margin:0 4px 8px 0}
 .cl.dissent{border-style:dashed;border-color:var(--rule-2)}
-.cl .tn{font:12px var(--sans);color:var(--gold);margin-top:7px;font-style:italic}
+.cl .tn{font:12px var(--sans);color:var(--gold-ink);margin-top:7px;font-style:italic}
 .edgeq .cl{margin-left:0}
 
 footer{border-top:1px solid var(--rule);margin-top:20px;padding:26px 0 calc(30px + env(safe-area-inset-bottom));
@@ -283,6 +296,7 @@ body.home .mast .search{display:none}
     <button id="qclear" type="button" aria-label="Clear search">×</button>
     <div id="results" hidden></div>
   </div>
+  <a class="learnlink" href="learn.html" id="learnlink"></a>
   <span class="langs" id="langs"></span>
 </header>
 
@@ -299,6 +313,10 @@ body.home .mast .search{display:none}
     <h2 id="startH"></h2>
     <div class="groups" id="groups"></div>
   </div>
+  <a class="learn" href="learn.html" id="learnDoor">
+    <span class="ar" lang="ar" dir="rtl">اسْمٌ وَفِعْلٌ وَحَرْفٌ</span>
+    <span><b id="learnH"></b><span id="learnP"></span></span>
+  </a>
   <div class="sec">
     <h2 id="howH"></h2>
     <div class="how" id="how"></div>
@@ -480,6 +498,8 @@ function homeHTML(){
   $('#groups').innerHTML = D.directory.map(([g, rows]) => `<div class="group"><h3 class="lbl">${esc(dtr(g))}</h3><div class="cards">`
     + rows.map(([label, id]) => `<a class="card" href="#${id}"><span class="ar" dir="rtl" lang="ar">${esc(ara(id))}</span><span class="lat">${esc(label)}</span>${(D.bios&&D.bios[id])?`<span class="dot">◆ ${esc(tr('bio_read'))}</span>`:''}</a>`).join('')
     + '</div></div>').join('');
+  $('#learnH').textContent = tr('learn_h');
+  $('#learnP').textContent = tr('learn_p');
   $('#how').innerHTML = [1,2,3].map(i => `<div><b>${i}</b>${esc(tr('how_' + i))}</div>`).join('');
   $('#counts').textContent = [tr('s_names', S.people.toLocaleString()), tr('s_claims', S.claims.toLocaleString()),
     tr('s_links', S.edges.toLocaleString()), tr('s_works', S.works), tr('s_gens', S.generations)].join(' · ');
@@ -575,6 +595,7 @@ function paintChrome(){
   T = D.ui[LANG];
   document.documentElement.lang = LANG;
   $('#q').placeholder = tr('search_ph', S.people.toLocaleString());
+  $('#learnlink').textContent = tr('learn_link');
   [...$('#langs').children].forEach(b => b.classList.toggle('on', b.dataset.l === LANG));
   $('#foot').innerHTML = `<b>${esc(tr('sources_head'))}</b><br>` + Object.entries(D.works)
     .map(([, w]) => `<b>${esc(w.title_lat)}</b>, ${esc(w.author_lat)} (${esc(tr('died_ah', w.death_ah))}) · ${esc(w.edition)}`).join('<br>')

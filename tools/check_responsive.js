@@ -21,6 +21,40 @@ function waslResponsiveCheck() {
   // The front door (index.html) shows one person and their thread. Its assertions are gated
   // on #thread, the tree explorer's (tree.html) on #tree, so one checker covers both.
   const thread = !!document.getElementById('thread');
+  // The learning section (learn.html): its own shell - a rail on wide screens, a tab bar on
+  // phones - and the word lens, which opens inline on a phone and in its own column when wide.
+  const learn = !!document.getElementById('lensbox');
+  if (learn) {
+    const tabs = [...document.querySelectorAll('nav.tabs a')];
+    t('learn: four parts are always reachable', tabs.length === 4 && tabs.every(a => a.offsetParent),
+      tabs.length + ' tabs');
+    if (phone) {
+      const nb = document.querySelector('nav.tabs').getBoundingClientRect();
+      t('learn: the tab bar sits at the bottom of a phone', Math.abs(nb.bottom - innerHeight) < 2,
+        `bottom ${Math.round(nb.bottom)} of ${innerHeight}`);
+      const lo = tabs.filter(a => a.getBoundingClientRect().height < 44);
+      t('learn: every tab clears 44px', !lo.length, lo.map(a => a.textContent).join(' '));
+    }
+    location.hash = 'lesson/1'; route();
+    const w = document.querySelector('.w');
+    t('learn: Qurʾān words are buttons of at least 44px',
+      w && w.tagName === 'BUTTON' && w.getBoundingClientRect().height >= 44,
+      w ? Math.round(w.getBoundingClientRect().height) + 'px' : 'none');
+    w.click();
+    const inline = document.getElementById('lensinline');
+    const side = document.querySelector('#lensbox .lens');
+    t('learn: the lens opens where it can be read',
+      innerWidth >= 1180 ? !!side && !inline : !!inline,
+      `inline ${!!inline}, column ${!!side}`);
+    closeLens();
+    document.querySelector('[data-begin]').click();
+    const ch = [...document.querySelectorAll('.choices button')];
+    t('learn: three answers, each at least 44px', ch.length === 3 &&
+      ch.every(b => b.getBoundingClientRect().height >= 44));
+    ch[0].click();
+    t('learn: an answer is explained', !!document.querySelector('#practice .fb'));
+    location.hash = ''; route();
+  }
   if (thread) {
     // the front page: the people to start from must be reachable within two screens
     location.hash = ''; render();
@@ -129,7 +163,7 @@ function waslResponsiveCheck() {
   }
 
   // 4. touch targets - only meaningful where there is a touch
-  const ctrls = [...document.querySelectorAll('.bar button, .chip, .seg button, #q, #sheetclose')]
+  const ctrls = learn ? [] : [...document.querySelectorAll('.bar button, .chip, .seg button, #q, #sheetclose')]
     .filter(e => e.offsetParent && e.id !== 'bandhelp' && e.id !== 'aboutbtn');
   const small = ctrls.filter(e => e.getBoundingClientRect().height < 44)
                      .map(e => (e.id || e.className) + ':' + Math.round(e.getBoundingClientRect().height));

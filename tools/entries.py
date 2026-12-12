@@ -60,6 +60,53 @@ def body(work, line_no, depth):
     return lines[line_no + 1:end]
 
 
+# mARkdown scaffolding inside running text: page milestones, Shamela milestones, line joins.
+# Narrower than nasab.NOISE_RE on purpose - that also drops '[1]' footnote marks, which a
+# reader of the entry should still see.
+SCAFFOLD = re.compile(r'PageV\d+P\d+[AB]?|\bms\d+\b|%~%')
+
+
+def blocks(work, first, stop):
+    """mARkdown lines[first:stop] as readable [(kind, text, line_no)] blocks, kind 'h' or 'p'.
+
+    '#' opens a paragraph, '~~' continues it, '###' is a heading, and a page milestone CLOSES
+    the paragraph it sits in, because it closes the page. line_no is where the block starts
+    (0-based, as everything here counts), so the caller can ask page_at() which page it is on.
+    Shared by the biography pages and the learning section, so there is one reader of this
+    markup and not two to keep in step."""
+    lines, _ = headings(work)
+    out, buf, start = [], [], first
+
+    def flush():
+        if buf:
+            t = re.sub(r'\s+', ' ', SCAFFOLD.sub(' ', ' '.join(buf))).strip()
+            if t:
+                out.append(('p', t, start))
+            buf.clear()
+
+    for i in range(first, stop):
+        ln = lines[i]
+        if ln.startswith('#META#'):
+            continue
+        if ln.startswith('###'):
+            flush()
+            h = re.sub(r'^###\s*[|$]*\s*(?:\(\d+\))?\s*\d*\s*-?\s*', '', ln).strip()
+            h = SCAFFOLD.sub(' ', h).strip()
+            if h:
+                out.append(('h', h, i))
+        else:
+            if ln.startswith('~~'):
+                buf.append(ln[2:])
+            else:
+                flush()
+                start = i
+                buf.append(ln.lstrip('# '))
+            if nasab.PAGE_RE.search(ln):
+                flush()
+    flush()
+    return out
+
+
 _marks = {}
 
 

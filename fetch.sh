@@ -11,6 +11,11 @@ refresh=false
 tail -n +2 sources.tsv | while IFS="$(printf '\t')" read -r key uri url rest; do
   [ -z "$key" ] && continue
   if [ -f "corpus/$key.txt" ]; then echo "have  $key"; continue; fi
+  # a source that cannot be downloaded by script is committed instead (see .gitignore)
+  case "$url" in manual:*)
+    echo "error: corpus/$key.txt is missing and must be placed by hand from ${url#manual:}" >&2
+    exit 1;;
+  esac
   echo "fetch $key"
   tmp="corpus/$key.txt.tmp"
   rm -f "$tmp"

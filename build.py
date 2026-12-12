@@ -309,7 +309,10 @@ def main():
     data = {
         "people": people,
         "claims": claims,
-        "works": {k: {kk: v[kk] for kk in ("author_lat", "title_lat", "title_ar", "author_ar", "edition", "death_ah", "version_uri")} for k, v in works.items()},
+        "works": {k: {kk: v[kk] for kk in ("author_lat", "title_lat", "title_ar", "author_ar", "edition", "death_ah", "version_uri")} for k, v in works.items()
+                  # sources.tsv also pins the learning section's grammars and dictionaries;
+                  # they are not sources for the genealogy, so they stay off these pages
+                  if v["section"] == "nasab"},
         "father": father, "mother": mother,
         "below": {k: v for k, v in below.items() if v},
         "prologue": prologue, "starts": starts,

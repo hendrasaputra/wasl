@@ -52,6 +52,16 @@ UI = {
  "g_spouses":   {"en": "Wives", "id": "Istri", "ms": "Isteri"},
  "g_husband":   {"en": "Married to", "id": "Menikah dengan", "ms": "Berkahwin dengan"},
  "whoswho":     {"en": "Who's who", "id": "Tokoh utama", "ms": "Tokoh utama"},
+ "learn_link":  {"en": "Learn Arabic", "id": "Belajar bahasa Arab", "ms": "Belajar bahasa Arab"},
+ "learn_h":     {"en": "Learn to read these books yourself",
+                 "id": "Belajar membaca kitab-kitab ini sendiri",
+                 "ms": "Belajar membaca kitab-kitab ini sendiri"},
+ "learn_p":     {"en": "Arabic grammar from al-Ājurrūmiyya, with every rule quoted from the book and "
+                       "every example a real verse of the Qurʾān.",
+                 "id": "Nahwu dari al-Ājurrūmiyya, setiap kaidah dikutip dari kitabnya dan setiap "
+                       "contoh adalah ayat Al-Qur'an yang sebenarnya.",
+                 "ms": "Nahu daripada al-Ājurrūmiyya, setiap kaedah dipetik daripada kitabnya dan "
+                       "setiap contoh ialah ayat al-Quran yang sebenar."},
  "hero":        {"en": "The Prophet's family, the Companions and the Arab tribes — every link traced to the page that attests it.",
                  "id": "Keluarga Nabi, para Sahabat dan kabilah Arab — setiap tautan ditelusuri ke halaman yang menyebutkannya.",
                  "ms": "Keluarga Nabi, para Sahabat dan kabilah Arab — setiap pautan ditelusuri ke halaman yang menyebutnya."},

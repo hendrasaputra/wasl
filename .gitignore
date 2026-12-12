@@ -7,6 +7,9 @@
 # The source texts are OpenITI's: fetched and pinned, never vendored.
 # corpus/SHA256SUMS IS committed, so drift is detectable.
 corpus/*.txt
+# Except the Quranic Arabic Corpus: its download asks for an email, so CI cannot fetch it.
+# Its licence allows verbatim copies, so it is committed unchanged and checksummed.
+!corpus/QuranicCorpus.txt
 
 __pycache__/
 *.pyc

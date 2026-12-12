@@ -239,12 +239,21 @@ def main():
                     continue
                 n_anchor += 1
 
+    # The learning section states things too: every matn phrase, dictionary quotation, term
+    # and example there is re-read here, by the same check its builder runs before writing.
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tools"))
+    import build_learn
+    learn_err = build_learn.check()
+    err.extend(f"learn: {x}" for x in learn_err)
+
     print(f"people   {len(people)}")
     print(f"claims   {len(claims)}  ({checked} quotes re-read from corpus)")
     print(f"edges    {len(edges)}   works cited: {len({c['work'] for c in usable})}")
     if n_anchor or n_edit:
         print(f"summary  {n_anchor} anchored sentences re-read from the entries they read"
               f", {n_edit} editorial")
+    print(f"learn    lessons, terms, roots and examples re-read"
+          + (f" - {len(learn_err)} failure(s)" if learn_err else ""))
     corr = collections.Counter(len({c['work'] for c in cs}) for cs in edges.values())
     print("corrob.  " + "  ".join(f"{n} work(s): {k} edges" for n, k in sorted(corr.items())))
     if warn:
