@@ -1,18 +1,255 @@
 # -*- coding: utf-8 -*-
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Wasl - a verifiable nasab. Copyright (C) 2026 Hendra Saputra.
-"""Malay for the learning section, reviewed line by line.
+"""Malay and Indonesian for the learning section, reviewed line by line.
 
 Drafted by tools/assist.py (qwen3.5:9b), passed its checks, then reviewed for meaning: 72 of
-117 lines were rewritten, every one of which had passed. build_learn.check() re-runs the
+117 Malay lines and 77 Indonesian were rewritten, every one of which had passed. build_learn.check() re-runs the
 checks on each line and fails on a line whose English no longer exists, so a changed lesson
 cannot keep a stale translation. A string missing here is shown in English. English stays
-the default language of the page; Malay is chosen with the language switch.
+the default language of the page; the others are chosen with the language switch.
 
-To add or refresh: `assist.py translate-learn --lang ms`, review drafts/learn_ms.json, mark
+To add or refresh: `assist.py translate-learn --lang ms|id`, review drafts/learn_<lang>.json, mark
 each line reviewed, and copy it here. Never copy an unreviewed draft."""
 
-TR = {"ms": {
+TR = {
+"id": {
+    "Speech and its three kinds":
+        "Kalam dan tiga jenisnya",
+    "Tell a noun, a verb and a particle apart in a verse of the Qurʾān.":
+        "Membedakan isim, fiil, dan huruf dalam satu ayat Al-Qurʾān.",
+    "Is each highlighted word a noun, a verb or a particle?":
+        "Apakah setiap kata yang disorot adalah isim, fiil, atau huruf?",
+    "What speech is":
+        "Apa itu kalam",
+    "Ibn Ājurrūm opens with [[kalam]], speech, and gives it four conditions. It is an [[lafz|utterance]], made of sounds with letters. It is [[murakkab|composed]] of more than one word. It is [[mufid]]: it leaves the listener with a complete sense. And it is so [[wad|by convention]], the way the language was set.":
+        "Ibn Ājurrūm membuka dengan [[kalam]], yaitu ucapan, dan memberinya empat syarat. Ia berupa [[lafz|lafaz]], yaitu bunyi yang terdiri dari huruf. Ia [[murakkab|tersusun]] dari lebih dari satu kata. Ia [[mufid]]: ia meninggalkan pendengar dengan makna yang utuh. Dan ia demikian [[wad|menurut ketetapan]], yaitu cara bahasa itu ditetapkan.",
+    "Four written words and a complete sense: praise belongs to God, Lord of the worlds.":
+        "Empat kata tertulis dan satu makna yang lengkap: segala puji bagi Allah, Tuhan seluruh alam.",
+    "A word is not yet speech":
+        "Satu kata belum menjadi kalam",
+    "Ibn Hishām defines the single [[kalima]] as “a single utterance”. Speech is built from words, and one word on its own is usually not yet speech: it does not leave you with a complete sense, unless the rest is understood.":
+        "Ibn Hishām mendefinisikan [[kalima]] sebagai “satu lafaz”. Kalam tersusun dari kata-kata, dan satu kata saja biasanya belum menjadi kalam: ia tidak meninggalkan Anda dengan makna yang lengkap, kecuali bagian lainnya dipahami.",
+    "Al-ḥamdu, “the praise”, on its own: a word, not yet a sentence.":
+        "Al-ḥamdu, “pujian”, sendirian: satu kata, belum menjadi kalimat.",
+    "Three kinds, and no fourth":
+        "Tiga jenis, dan tidak ada yang keempat",
+    "Every word is one of three kinds: an [[ism]], a [[fil]], or a [[harf]] “that comes for a meaning”. There is no fourth kind, so every word you meet in the Qurʾān or in al-Shāfiʿī's Risāla is one of these three.":
+        "Setiap kata adalah salah satu dari tiga jenis: [[ism]], [[fil]], atau [[harf]] “yang datang untuk suatu makna”. Tidak ada jenis keempat, sehingga setiap kata yang Anda temui dalam Al-Qurʾān atau dalam Risāla al-Shāfiʿī adalah salah satu dari ketiganya.",
+    "How to recognise a noun":
+        "Cara mengenali isim",
+    "A noun is known by its signs, and one sign is enough: the [[khafd]] ending; [[tanwin]]; the article [[al|al-]]; and coming after one of the [[huruf_khafd]] or the [[huruf_qasam]].":
+        "Isim dikenali dari tanda-tandanya, dan satu tanda sudah cukup: akhiran [[khafd]]; [[tanwin]]; kata sandang [[al|al-]]; dan terletak setelah salah satu [[huruf_khafd]] atau [[huruf_qasam]].",
+    "Al-Fātiḥa has {tanwin} words with tanwīn, so that sign waits for a later sūra. The count is taken from the corpus, not assumed.":
+        "Al-Fātiḥa memiliki {tanwin} kata dengan tanwīn, sehingga tanda itu menunggu sūra berikutnya. Jumlah ini diambil dari korpus, bukan diasumsikan.",
+    "Al-ḥamdu takes the article al-, so it is a noun.":
+        "Al-ḥamdu menerima kata sandang al-, sehingga ia isim.",
+    "Ism comes after the particle bi-, so it is a noun.":
+        "Ism terletak setelah huruf bi-, sehingga ia isim.",
+    "Rabbi ends in khafḍ, the -i of the genitive, so it is a noun.":
+        "Rabbi berakhir dengan khafḍ, yaitu -i genitif, sehingga ia isim.",
+    "The particles of khafḍ":
+        "Huruf-huruf khafḍ",
+    "Ibn Ājurrūm names them: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- and li-. Three of them, bi-, ka- and li-, are a single letter written onto the front of the next word.":
+        "Ibn Ājurrūm menyebutkannya: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- dan li-. Tiga di antaranya, bi-, ka- dan li-, adalah satu huruf yang ditulis menyambung di depan kata berikutnya.",
+    "Li-, “for”, written onto Allāh: li-llāhi.":
+        "Li-, “bagi”, ditulis menyambung pada Allāh: li-llāhi.",
+    "ʿAlā, “upon”, here with the pronoun -him attached.":
+        "ʿAlā, “atas”, di sini dengan kata ganti -him yang menyambung.",
+    "The particles of oath":
+        "Huruf-huruf sumpah",
+    "The particles of oath are wa-, bi- and ta-, as in wa-llāhi, “by God”; ta- comes only before Allāh, as in ta-llāhi. A noun after any of them is a noun for that reason alone.":
+        "Huruf sumpah adalah wa-, bi-, dan ta-, seperti wa-llāhi, “demi Allah”; ta- hanya datang sebelum Allāh, seperti ta-llāhi. Isim setelah salah satunya adalah isim karena alasan itu saja.",
+    "How to recognise a verb":
+        "Cara mengenali fiil",
+    "The verb has four signs of its own: [[qad]]; the [[sin|sa-]] and [[sawfa]] of the future; and the [[ta_tanith]]. A sign shows that a word is a verb, but its absence shows nothing: none of al-Fātiḥa's verbs carries one. The test is whether the word would take one: you can say sa-naʿbudu, “we will worship”, or qad anʿama, “He has blessed”. The command is the exception to this test, as the third example shows.":
+        "Fiil memiliki empat tanda khusus: [[qad]]; [[sin|sa-]] dan [[sawfa]] untuk masa depan; serta [[ta_tanith]]. Tanda menunjukkan bahwa sebuah kata adalah fiil, tetapi ketiadaannya tidak menunjukkan apa pun: tidak ada satu pun fiil dalam al-Fātiḥa yang membawanya. Ujiannya adalah apakah kata itu bisa menerimanya: Anda bisa mengatakan sa-naʿbudu, “kami akan menyembah”, atau qad anʿama, “Dia telah memberi nikmat”. Perintah adalah pengecualian dari ujian ini, seperti ditunjukkan oleh contoh ketiga.",
+    "Naʿbudu, “we worship”: it would take sa- or qad.":
+        "Naʿbudu, “kami menyembah”: ia bisa menerima sa- atau qad.",
+    "A trap: the tāʾ of anʿamta is not the verb's sign. It carries a vowel and is the subject, “you”: a pronoun, and a word of its own. The sign is a tāʾ with no vowel, as in qālat, “she said”. Ibn Hishām counts a tāʾ like this one among the signs of the NOUN: a noun is known by something being said about it, like the tāʾ of ḍarabtu, “I struck”.":
+        "Jebakan: tāʾ pada anʿamta bukan tanda fiil. Ia berharakat dan merupakan pelaku, “Engkau”: kata ganti, dan kata tersendiri. Tandanya adalah tāʾ tanpa harakat, seperti pada qālat, “dia (perempuan) berkata”. Ibn Hishām memasukkan tāʾ seperti ini ke dalam tanda-tanda ISIM: isim dikenali karena ada sesuatu yang diberitakan tentangnya, seperti tāʾ pada ḍarabtu, “aku memukul”.",
+    "Ihdi, “guide”, is a command, and a command takes none of the four. Ibn Ājurrūm's list does not cover the imperative; you will meet its sign later.":
+        "Ihdi, “tunjukilah”, adalah perintah, dan perintah tidak menerima satu pun dari keempat tanda itu. Daftar Ibn Ājurrūm tidak mencakup perintah; Anda akan menemui tandanya nanti.",
+    "The particle":
+        "Huruf",
+    "A [[harf]] is whatever takes neither the noun's signs nor the verb's. Many are short and hang on the front of other words.":
+        "[[harf]] adalah apa saja yang tidak menerima tanda isim maupun tanda fiil. Banyak di antaranya pendek dan menyambung di depan kata lain.",
+    "Wa-, “and”, written onto iyyāka.":
+        "Wa-, “dan”, ditulis menyambung pada iyyāka.",
+    "Bi-, “with”, written onto ismi.":
+        "Bi-, “dengan”, ditulis menyambung pada ismi.",
+    "Count with the grammarians, not the spaces":
+        "Hitung seperti ahli nahwu, bukan menurut spasi",
+    "One written word can hold several words in the grammarians' sense. Bismi is two: the particle bi- and the noun ism. Ihdinā is the verb ihdi and the pronoun -nā, “us”. Pronouns count as nouns. Al-Fātiḥa is {written} words as written and {kalimat} words as the grammarians count them. Sort them all in the practice below.":
+        "Satu kata tertulis bisa memuat beberapa kata menurut ahli nahwu. Bismi terdiri dari dua: huruf bi- dan isim ism. Ihdinā adalah fiil ihdi dan kata ganti -nā, “kami”. Kata ganti dihitung sebagai isim. Al-Fātiḥa terdiri dari {written} kata menurut tulisannya dan {kalimat} kata menurut hitungan ahli nahwu. Kelompokkan semuanya dalam latihan di bawah ini.",
+    "Bi- + ism.":
+        "Bi- + ism.",
+    "Ihdi + -nā.":
+        "Ihdi + -nā.",
+    "Iyyāka, “You”: a pronoun, and so a noun. Placed before its verb, it gives the sense “You alone”.":
+        "Iyyāka, “Engkau”: kata ganti, karena itu isim. Diletakkan sebelum fiilnya, ia memberi makna “hanya Engkau”.",
+    "al-Iʿrāb":
+        "al-Iʿrāb",
+    "Why word endings change, and the four states of an ending.":
+        "Mengapa akhiran kata berubah, dan empat keadaan sebuah akhiran.",
+    "The signs of iʿrāb":
+        "Tanda-tanda iʿrāb",
+    "Ḍamma, wāw, alif and nūn for rafʿ, and the rest.":
+        "Ḍamma, wāw, alif dan nūn untuk rafʿ, dan sisanya.",
+    "The verb":
+        "Fiil",
+    "Past, present and command, and which endings each can take.":
+        "Masa lampau, sekarang dan perintah, serta akhiran mana yang dapat diambil masing-masing.",
+    "Roots and patterns":
+        "Akar dan pola",
+    "The root, the pattern, and how to find a word in the dictionary.":
+        "Akar, pola, dan cara menemukan kata dalam kamus.",
+    "syntax":
+        "sintaksis",
+    "The study of how words combine into sentences and why their endings change.":
+        "Kajian tentang bagaimana kata-kata bergabung menjadi kalimat dan mengapa akhiran-akhirannya berubah.",
+    "morphology":
+        "morfologi",
+    "The study of the forms of a single word: its root, its pattern, and the changes made to them.":
+        "Kajian tentang bentuk satu kata: akarnya, polanya, dan perubahan yang dilakukan padanya.",
+    "speech, a sentence":
+        "ucapan, kalimat",
+    "An utterance, composed of more than one word, that gives a complete sense, by the conventions of the language.":
+        "Lafaz yang tersusun dari lebih dari satu kata, yang memberi makna lengkap, menurut ketetapan bahasa.",
+    "word":
+        "kata",
+    "A single utterance: one noun, verb or particle.":
+        "Satu lafaz: satu isim, fiil, atau huruf.",
+    "utterance":
+        "lafaz",
+    "Sound made up of letters.":
+        "Bunyi yang terdiri dari huruf.",
+    "composed":
+        "tersusun",
+    "Made of two or more words.":
+        "Terdiri dari dua kata atau lebih.",
+    "giving complete sense":
+        "memberikan makna yang lengkap",
+    "Leaving the listener with a full meaning, not waiting for more.":
+        "Meninggalkan pendengar dengan makna yang lengkap, tanpa menunggu lebih lanjut.",
+    "convention":
+        "ketetapan bahasa",
+    "The way the language was set: Arabic words used as the Arabs use them.":
+        "Cara bahasa itu ditetapkan: kata-kata Arab dipakai sebagaimana orang Arab memakainya.",
+    "noun":
+        "isim",
+    "A word with a meaning of its own and no time attached: a person, thing, quality or pronoun.":
+        "Kata yang memiliki makna sendiri dan tidak terikat waktu: orang, benda, sifat, atau kata ganti.",
+    "verb":
+        "fiil",
+    "A word with a meaning of its own and a time attached: past, present or command.":
+        "Kata yang memiliki makna sendiri dan terikat waktu: lampau, sekarang, atau perintah.",
+    "particle":
+        "huruf",
+    "A word that takes neither the noun's signs nor the verb's, and whose meaning shows only with other words.":
+        "Kata yang tidak mengambil tanda isim maupun fiil, dan maknanya hanya tampak bersama kata lain.",
+    "the genitive":
+        "genitif",
+    "The state of a noun after a particle of khafḍ or after another noun it belongs to, usually marked by -i. Al-Ājurrūmiyya calls it khafḍ; most later books call it jarr.":
+        "Keadaan isim setelah huruf khafḍ atau setelah isim lain yang disandarkan kepadanya, biasanya ditandai dengan -i. Al-Ājurrūmiyya menyebutnya khafḍ; sebagian besar kitab sesudahnya menyebutnya jarr.",
+    "nunation":
+        "tanwīn",
+    "An n-sound at the end of a noun, written by doubling the final vowel mark: -un, -an, -in.":
+        "Bunyi n di akhir isim, ditulis dengan menggandakan harakat akhir: -un, -an, -in.",
+    "the article al-":
+        "kata sandang al-",
+    "The definite article al-, “the”. It is itself a particle, and only a noun takes it.":
+        "Kata sandang takrif al-. Ia sendiri adalah huruf, dan hanya isim yang menerimanya.",
+    "particles of the genitive":
+        "huruf-huruf khafḍ",
+    "min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- and li-. A noun after one of them is in khafḍ.":
+        "min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- dan li-. Isim setelah salah satunya berada dalam keadaan khafḍ.",
+    "particles of oath":
+        "huruf-huruf sumpah",
+    "wa-, bi- and ta-, as in wa-llāhi, “by God”.":
+        "wa-, bi-, dan ta-, seperti wa-llāhi, “demi Allah”.",
+    "already, indeed":
+        "sudah, sesungguhnya",
+    "A particle. Before a past verb it means “has already” or “indeed”; before a present verb, “sometimes” or “certainly”. Only a verb takes it.":
+        "Huruf. Sebelum fiil lampau artinya “sudah” atau “sungguh”; sebelum fiil sekarang, “kadang-kadang” atau “pasti”. Hanya fiil yang menerimanya.",
+    "the future sa-":
+        "sa- untuk masa depan",
+    "The prefix sa- on a present verb, making it future: sa-naʿbudu, “we will worship”.":
+        "Awalan sa- pada fiil sekarang, yang menjadikannya masa depan: sa-naʿbudu, “kami akan menyembah”.",
+    "will":
+        "akan",
+    "A particle of the future before a present verb; it is often said to point farther ahead than sa-.":
+        "Huruf masa depan sebelum fiil sekarang; sering dikatakan menunjuk waktu yang lebih jauh daripada sa-.",
+    "the unvowelled feminine t":
+        "t feminin tanpa harakat",
+    "A -t with no vowel on a past verb when the doer is feminine: qālat, “she said”.":
+        "-t tanpa harakat pada fiil lampau ketika pelakunya perempuan: qālat, “dia (perempuan) berkata”.",
+    "inflection, case":
+        "infleksi, iʿrāb",
+    "The change at the end of a word caused by the words that govern it, heard or understood.":
+        "Perubahan di akhir kata yang disebabkan oleh kata-kata yang memengaruhinya, baik terdengar maupun dipahami.",
+    "governor":
+        "pemengaruh (ʿāmil)",
+    "The word that causes another word's ending to change.":
+        "Kata yang menyebabkan perubahan pada akhir kata lain.",
+    "declinable":
+        "yang bisa berubah",
+    "A word whose ending changes with the words that govern it.":
+        "Kata yang akhirnya berubah mengikuti kata-kata yang memengaruhinya.",
+    "indeclinable":
+        "yang tidak berubah",
+    "A word whose ending never changes, such as hāʾulāʾi, “these”.":
+        "Kata yang akhirannya tidak pernah berubah, seperti hāʾulāʾi, \"ini\".",
+    "the nominative":
+        "nominatif",
+    "One of the four states of an ending, usually marked by -u. A word in it is marfūʿ.":
+        "Salah satu dari empat keadaan akhir kata, biasanya ditandai dengan -u. Kata dalam keadaan ini disebut marfūʿ.",
+    "the accusative":
+        "akusatif",
+    "One of the four states, usually marked by -a. A word in it is manṣūb.":
+        "Salah satu dari empat keadaan, biasanya ditandai dengan -a. Kata dalam keadaan itu adalah manṣūb.",
+    "the jussive":
+        "jusif",
+    "A state of the present verb only, usually marked by no vowel. A verb in it is majzūm.":
+        "Keadaan yang khusus bagi fiil sekarang, biasanya ditandai tanpa harakat. Fiil dalam keadaan ini disebut majzūm.",
+    "root":
+        "akar",
+    "A word's root: the letters that carry its core meaning, usually three. Ibn Fāris calls a root with its core sense an aṣl; modern books often say jidhr.":
+        "Akar kata: huruf-huruf yang membawa makna intinya, biasanya tiga. Ibn Fāris menyebut akar beserta makna intinya aṣl; kitab-kitab modern sering menyebutnya jidhr.",
+    "pattern":
+        "pola",
+    "The shape a root is poured into, written with the letters f-ʿ-l: mālik is on the pattern fāʿil.":
+        "Bentuk tempat akar dituangkan, ditulis dengan huruf f-ʿ-l: mālik mengikuti pola fāʿil.",
+    "pronoun":
+        "kata ganti",
+    "A word standing for a person or thing: anā, -nā, -ka, -him. Grammatically a noun.":
+        "Kata yang merujuk pada orang atau benda: anā, -nā, -ka, -him. Secara tata bahasa merupakan isim.",
+    "the past verb":
+        "fiil lampau",
+    "A verb for a finished action: anʿama, “He blessed”.":
+        "Fiil untuk perbuatan yang telah selesai: anʿama, “Dia memberi nikmat”.",
+    "the present verb":
+        "fiil sekarang",
+    "A verb for an action now or to come: naʿbudu, “we worship”.":
+        "Fiil untuk perbuatan sekarang atau yang akan datang: naʿbudu, \"kami menyembah\".",
+    "the command":
+        "perintah",
+    "A verb that orders: ihdi, “guide”.":
+        "Fiil yang memerintah: ihdi, “tunjukilah”.",
+    "active participle":
+        "isim fāʿil",
+    "A noun for the one who does the action, on the pattern fāʿil: mālik, “owner”.":
+        "Isim untuk pelaku perbuatan, dengan pola fāʿil: mālik, \"pemilik\".",
+    "adjective":
+        "sifat",
+    "A noun describing another: al-raḥmān, al-raḥīm.":
+        "Isim yang mendeskripsikan isim lain: al-raḥmān, al-raḥīm.",
+    "augmented form":
+        "bentuk yang ditambah",
+    "A verb with letters added to its root to change the meaning: nastaʿīnu, Form X.":
+        "Fiil yang memiliki huruf tambahan pada akar katanya untuk mengubah makna: nastaʿīnu, Bentuk X.",
+},
+"ms": {
     "Speech and its three kinds":
         "Kalam dan tiga jenisnya",
     "Tell a noun, a verb and a particle apart in a verse of the Qurʾān.":
@@ -247,4 +484,5 @@ TR = {"ms": {
         "bentuk yang ditambah",
     "A verb with letters added to its root to change the meaning: nastaʿīnu, Form X.":
         "Fiil yang ditambah huruf pada akarnya untuk mengubah makna: nastaʿīnu, Bentuk X.",
-}}
+},
+}

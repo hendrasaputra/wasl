@@ -216,9 +216,11 @@ marks each line `reviewed`, keeps the model's text under `model` and the reason 
 `fixed`; `translate-learn` keeps reviewed lines while their English is unchanged. The
 reviewed Malay is committed in `tools/learn_i18n.py` and shown when MS is chosen; the page
 opens in English (its own `wasl-learn-lang` key, so the front door's choice does not carry
-over). `build_learn.check()` re-checks each line and fails on one whose English is gone. Still
-to review: Indonesian (101/117, Gemma; ID shows English), and 18 mother statements from Ibn
-Saʿd 3:5-40.
+over). `build_learn.check()` re-checks each line and fails on one whose English is gone.
+Indonesian went the same way: qwen verified 114/117, the review rewrote 77 ("the genitive"
+as *marfūʿ*, which is the nominative; "the article" as *kata sandung* glossed *siang*,
+midday; "speech" as *kata*, word). Both languages are in `tools/learn_i18n.py`. Still to
+review: 18 mother statements from Ibn Saʿd 3:5-40.
 
 **The biggest untapped seam: mothers.** `tools/assist.py extract-mothers WORK v:p v:p` now does
 the finding: a permissive pattern skips pages with no formula (31 of 36 in the trial), Gemma

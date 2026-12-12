@@ -168,7 +168,7 @@ UI = {
  "p":          {"en": "p.", "id": "hlm.", "ms": "hlm."},
  "home":       {"en": "Wasl home", "id": "Beranda Wasl", "ms": "Laman utama Wasl"},
  "lang_note":  {"en": "Lessons are in English for now.",
-                "id": "Untuk sementara pelajaran dalam bahasa Inggris.",
+                "id": "Pelajaran ini diterjemahkan dari bahasa Inggris, yang menjadi teks aslinya.",
                 "ms": "Pelajaran ini diterjemah daripada bahasa Inggeris, yang menjadi teks asalnya."},
 }
 
