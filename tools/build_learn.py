@@ -75,6 +75,12 @@ UI = {
  "ism":        {"en": "Noun", "id": "Isim", "ms": "Isim"},
  "fil":        {"en": "Verb", "id": "Fiil", "ms": "Fiil"},
  "harf":       {"en": "Particle", "id": "Huruf", "ms": "Huruf"},
+ "raf":        {"en": "Rafʿ", "id": "Rafʿ", "ms": "Rafʿ"},
+ "nasb":       {"en": "Naṣb", "id": "Naṣb", "ms": "Naṣb"},
+ "khafd":      {"en": "Khafḍ", "id": "Khafḍ", "ms": "Khafḍ"},
+ "jazm":       {"en": "Jazm", "id": "Jazm", "ms": "Jazm"},
+ "wrong_state": {"en": "Not this time. It is in {k}.", "id": "Belum tepat. Ia dalam keadaan {k}.",
+                 "ms": "Belum tepat. Ia dalam keadaan {k}."},
  "right":      {"en": "Right", "id": "Benar", "ms": "Betul"},
  "wrong":      {"en": "Not this time. It is a {k}.", "id": "Belum tepat. Ini {k}.",
                 "ms": "Belum tepat. Ini {k}."},
@@ -154,8 +160,8 @@ UI = {
                       "halaman diterbitkan.",
                 "ms": "Setiap petikan dalam bahagian ini dibaca semula daripada teks-teks ini "
                       "sebelum halaman diterbitkan."},
- "read_h":     {"en": "Read al-Fātiḥa word by word", "id": "Baca al-Fātiḥah kata demi kata",
-                "ms": "Baca al-Fatihah perkataan demi perkataan"},
+ "read_h":     {"en": "Read the sūras word by word", "id": "Baca surah kata demi kata",
+                "ms": "Baca surah perkataan demi perkataan"},
  "read_p":     {"en": "The Uthmani text with every vowel, from the Quranic Arabic Corpus.",
                 "id": "Teks Utsmani lengkap dengan harakat, dari Quranic Arabic Corpus.",
                 "ms": "Teks Uthmani lengkap berbaris, daripada Quranic Arabic Corpus."},
@@ -174,13 +180,13 @@ UI = {
 
 # The name each sūra is shown by. The corpus carries numbers only; a lesson that draws on a
 # new sūra must name it here, and check() fails until it does.
-SURA_NAMES = {1: "al-Fātiḥa"}
+SURA_NAMES = {1: "al-Fātiḥa", 112: "al-Ikhlāṣ"}
 
 
 # ------------------------------------------------------------------------------------ data
 def suras_used():
     """Every sūra a lesson draws on, in order: its examples and its practice."""
-    used = {L["practice"]["sura"] for L in lessons.LESSONS}
+    used = {n for L in lessons.LESSONS for n in L["practice"]["suras"]}
     for L in lessons.LESSONS:
         for st in L["steps"]:
             used |= {int(ex[0].split(":")[0]) for ex in st["examples"]}
@@ -194,6 +200,8 @@ def seg_data(seg):
     for k in ("root", "lemma", "case", "unwritten"):
         if seg.get(k):
             d[k] = seg[k]
+    if state(seg):
+        d["st"] = state(seg)    # the practice's answer, decided here once, not again in JS
     return d
 
 
@@ -330,7 +338,29 @@ def shows(kind, word, segs, prev, ref):
         "imperative": stem["kind"] == "fil" and "IMPV" in stem["feat"],
         "two": len(word) == 2,
         "sentence": False,
+        "nom": stem.get("case") == "NOM" and stem["tag"] not in MABNI,
+        "acc": stem.get("case") == "ACC" and stem["tag"] not in MABNI,
+        "ind": stem["kind"] == "fil" and "IMPF" in stem["feat"] and state(stem) == "raf",
+        "jus": stem["kind"] == "fil" and state(stem) == "jazm",
+        "mabni": stem["tag"] in MABNI,
     }[kind]
+
+
+MABNI = {"PRON", "REL", "DEM"}      # their endings never change
+
+
+def state(seg):
+    """Which of the four states a kalima is in, or None if its ending cannot change: a noun by
+    its case, a present verb by its mood (none marked is rafʿ: it 'stays in rafʿ until a
+    particle of naṣb or jazm comes before it'). Particles, mabnī nouns, the past verb and the
+    command have no iʿrāb. The practice of lesson 2 is scored against this."""
+    if seg["tag"] in MABNI:
+        return None
+    if seg["kind"] == "ism":
+        return {"NOM": "raf", "ACC": "nasb", "GEN": "khafd"}.get(seg.get("case"))
+    if seg["kind"] == "fil" and "IMPF" in seg["feat"]:
+        return {"MOOD:SUBJ": "nasb", "MOOD:JUS": "jazm"}.get(seg.get("mood"), "raf")
+    return None
 
 
 WEAK = set("اويىءأإآؤئ")
@@ -383,7 +413,7 @@ def check_lessons():
     example's claim borne out by the corpus, every example anchor in its book."""
     err, terms = [], set(lessons.TERMS)
     for L in lessons.LESSONS:
-        fills = set(counts(L["practice"]["sura"]))
+        fills = set(counts(L["practice"]["suras"][0]))
         for i, st in enumerate(L["steps"], 1):
             where = f"lesson {L['n']} step {i}"
             if st["matn"]:
@@ -483,7 +513,7 @@ def main():
               .replace("{{CSSVARS}}", "".join(f"--{k}:{v};" for k, v in PALETTE.items())))
     open(os.path.join(ROOT, "learn.html"), "w", encoding="utf-8").write(out)
     print(f"wrote learn.html  {os.path.getsize(os.path.join(ROOT, 'learn.html')) // 1024} KB  "
-          f"{len(data['lessons'])} lesson, {len(data['terms'])} terms, {len(data['roots'])} roots")
+          f"{len(data['lessons'])} lessons, {len(data['terms'])} terms, {len(data['roots'])} roots")
     return 0
 
 

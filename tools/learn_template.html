@@ -224,6 +224,7 @@ a.term:hover{color:var(--act)}
 .pv .seg.cur{background:var(--hi);box-shadow:inset 0 -3px 0 var(--gold)}
 .pv .seg.past{color:var(--ink-3)}
 .choices{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.choices.four{grid-template-columns:repeat(4,1fr)}
 .choices button{border:1px solid var(--rule-2);background:var(--paper);border-radius:12px;padding:10px 6px;
   min-height:64px;cursor:pointer;font:600 16px var(--sans);display:flex;flex-direction:column;
   align-items:center;justify-content:center;gap:2px}
@@ -419,6 +420,7 @@ function describe(s){
     const form = (f.find(x => /^\([IVX]+\)$/.test(x)) || '').replace(/[()]/g, '');
     out.push(`a ${asp[0]} verb${form ? ', Form ' + form : ''}${person ? ', its subject “' + SUBJECT[person] + '”' : ''}`);
     terms.push(asp[1]); if (form && form !== 'I') terms.push('mazid');
+    if (s.st) { out.push(`in ${STATE[s.st]}`); terms.push(s.st); }   // only the present verb has a state
   } else { out.push('a particle'); terms.push('harf'); }
   if (s.case) {
     const [name, en, term] = CASE[s.case];
@@ -427,6 +429,20 @@ function describe(s){
     terms.push(MABNI.has(s.t) ? 'mabni' : term);
   }
   return {text: out.filter(Boolean).join(', '), terms: [...new Set(terms)]};
+}
+const STATE = {raf: 'rafʿ', nasb: 'naṣb', khafd: 'khafḍ', jazm: 'jazm'};
+/* Why a kalima is in its state: the reason given after a lesson 2 answer. It names the sign
+   the learner can see, and what came before where that is the cause. */
+function reasonState(u){
+  const s = u.seg, name = STATE[s.st];
+  if (s.k === 'fil') return s.st === 'jazm'
+    ? (u.prev && u.prev.t === 'NEG' ? `After lam, a particle of jazm: the verb is in jazm, its end silenced.` : `The verb is in jazm.`)
+    : `A present verb with no particle of naṣb or jazm before it: ${name}, ending in -u.`;
+  const i = endingAt(s);
+  if (i < 0) return `In ${name}. A dual or plural shows its state by a letter, not a vowel: the next lesson.`;
+  const v = [...s.ar].slice(i).find(c => VOWEL[c]);
+  const why = u.prev && u.prev.t === 'P' ? ' It comes after a particle of khafḍ.' : '';
+  return `Its ending is ${VOWEL[v]}: ${name}.${why}`;
 }
 /* Why a kalima is what it is: the reason given after a practice answer. Built from the same
    analysis, pointed at the signs this lesson teaches. */
@@ -576,7 +592,7 @@ function home(){
       ${LANG !== 'en' ? `<p class="small gap">${esc(tr('lang_note'))}</p>` : ''}</section>
     <h2>${esc(tr('path'))}</h2><ol class="path">${stops}</ol>
     <div class="doors">
-      <a class="door" href="#read"><span class="ar" lang="ar">الفَاتِحَة</span><b>${esc(tr('read_h'))}</b><span class="small">${esc(tr('read_p'))}</span></a>
+      <a class="door" href="#read"><span class="ar" lang="ar">الفَاتِحَة · الإِخْلَاص</span><b>${esc(tr('read_h'))}</b><span class="small">${esc(tr('read_p'))}</span></a>
       <a class="door" href="#terms"><span class="ar" lang="ar">الإِعْرَاب</span><b>${esc(tr('terms_h'))}</b><span class="small">${Object.keys(D.terms).length}</span></a>
       <a class="door" href="#roots"><span class="ar" lang="ar">ح م د</span><b>${esc(tr('roots_h'))}</b><span class="small">${esc(tr('roots_scope', {n: Object.keys(D.roots).length}))}</span></a>
     </div>`;
@@ -595,7 +611,7 @@ function exampleHTML([ref, , note, anchor]){
 }
 
 function lesson(L){
-  const sura = L.practice.sura;
+  const sura = L.practice.suras[0];
   const steps = L.steps.map(st => `<section class="step">
       ${st.title ? `<h2>${esc(st.title)}</h2>` : ''}
       ${st.matn ? quote(st.matn) : `<span class="ed-flag">${esc(tr('editorial'))}</span>`}
@@ -618,10 +634,22 @@ function lesson(L){
 
 /* ---------- practice: sort every written kalima of the sūra, checked against the corpus ---------- */
 let P = null;
-function practiceStart(L){ P = {L, U: unitsOf(L.practice.sura), i: 0, right: 0, answered: null, started: false}; drawPractice(); }
+/* A practice asks one question of many kalimāt. "kind": noun, verb or particle, of every
+   written kalima. "state": rafʿ, naṣb, khafḍ or jazm, of every kalima whose ending can change;
+   the builder decides each answer (st) from the corpus, so it is not decided twice. */
+const MODES = {
+  kind:  {keys: ['ism', 'fil', 'harf'], ar: {ism: 'اسم', fil: 'فعل', harf: 'حرف'}, answer: s => s.k, wrong: 'wrong'},
+  state: {keys: ['raf', 'nasb', 'khafd', 'jazm'], ar: {raf: 'رفع', nasb: 'نصب', khafd: 'خفض', jazm: 'جزم'},
+          answer: s => s.st, wrong: 'wrong_state'}};
+const modeOf = L => MODES[L.practice.mode] || MODES.kind;
+function practiceStart(L){
+  const M = modeOf(L);
+  const list = L.practice.suras.flatMap(s => unitsOf(s).list.map(u => ({...u, s}))).filter(u => M.answer(u.seg));
+  P = {L, M, list, i: 0, right: 0, answered: null, started: false}; drawPractice();
+}
 function drawPractice(){
   const box = $('#practice'); if (!box || !P) return;
-  const L = P.L, U = P.U.list, total = U.length;
+  const L = P.L, M = P.M, U = P.list, total = U.length;
   if (!P.started) {
     const best = prog.best[L.n];
     box.innerHTML = `<h2>${esc(tr('practice'))}</h2><p class="q">${esc(L.practice.ask)}</p>
@@ -638,21 +666,23 @@ function drawPractice(){
       <button class="btn" type="button" data-again="1">${esc(tr('again'))}</button>`;
     return;
   }
-  const u = U[P.i], sura = L.practice.sura;
-  const line = AYAS[sura][u.a].map((w, wi) => w.map((g, gi) => {
-    const idx = P.U.at[`${u.a}:${wi + 1}:${gi + 1}`];
-    return `<span class="seg${idx === P.i ? ' cur' : idx < P.i ? ' past' : ''}">${esc(g.ar)}</span>`;
+  const u = U[P.i], key = M.answer(u.seg);
+  // the āya with this kalima marked: asked ones before it are past, the rest are plain
+  const line = AYAS[u.s][u.a].map((w, wi) => w.map((g, gi) => {
+    const here = wi + 1 === u.w && gi + 1 === u.g;
+    return `<span class="seg${here ? ' cur' : ''}">${esc(g.ar)}</span>`;
   }).join('')).join(' ');
   const ans = P.answered;
   const btn = k => `<button type="button" data-k="${k}" ${ans ? 'disabled' : ''}
-      class="${ans && k === u.seg.k ? 'is-right' : ans && k === ans && k !== u.seg.k ? 'is-wrong' : ''}">
-      ${esc(tr(k))}<span class="ar" lang="ar">${{ism: 'اسم', fil: 'فعل', harf: 'حرف'}[k]}</span></button>`;
+      class="${ans && k === key ? 'is-right' : ans && k === ans && k !== key ? 'is-wrong' : ''}">
+      ${esc(tr(k))}<span class="ar" lang="ar">${M.ar[k]}</span></button>`;
   box.innerHTML = `<h2>${esc(tr('practice'))}</h2><p class="q">${esc(L.practice.ask)}</p>
     <div class="count">${esc(tr('progress', {n: P.i + 1, m: total}))}</div>
     <div class="bar"><i style="width:${100 * P.i / total}%"></i></div>
     <div class="pv pv-host" lang="ar">${line} <span class="aya-n">﴿${AR_DIGITS(u.a)}﴾</span></div>
-    <div class="choices" role="group" aria-label="${esc(L.practice.ask)}">${btn('ism')}${btn('fil')}${btn('harf')}</div>
-    ${ans ? `<div class="fb ${ans === u.seg.k ? 'ok' : 'no'}" role="status"><b>${esc(ans === u.seg.k ? tr('right') : tr('wrong', {k: tr(u.seg.k).toLowerCase()}))}</b>${esc(reason(u))}</div>
+    ${L.practice.suras.length > 1 ? `<div class="small">${esc(suraName(u.s))} ${u.a}</div>` : ''}
+    <div class="choices${M.keys.length > 3 ? ' four' : ''}" role="group" aria-label="${esc(L.practice.ask)}">${M.keys.map(btn).join('')}</div>
+    ${ans ? `<div class="fb ${ans === key ? 'ok' : 'no'}" role="status"><b>${esc(ans === key ? tr('right') : tr(M.wrong, {k: tr(key).toLowerCase()}))}</b>${esc(M === MODES.kind ? reason(u) : reasonState(u))}</div>
              <button class="btn" type="button" data-next="1">${esc(tr('next'))}</button>` : ''}`;
   if (ans) box.querySelector('[data-next]').focus();
 }
@@ -705,11 +735,12 @@ function sources(focus){
   return `<h1>${esc(tr('sources_h'))}</h1><p class="lede">${esc(tr('sources_p'))}</p><ul class="src-list">${qac}${books}</ul>`;
 }
 
+/* Every sūra the lessons draw on, in order, each word a button for the lens. */
 function reader(){
-  const s = 1;
   return `<a class="back" href="#sources">${esc(tr('sources_h'))}</a><h1>${esc(tr('read_h'))}</h1>
-    <p class="lede">${esc(tr('read_p'))}</p><p class="small">${esc(tr('tap_hint'))}</p>
-    <div class="reader">${D.suras[s].map(([a, ws]) => `<p class="aya-line" lang="ar">${ws.map((w, i) => wordBtn(`${s}:${a}:${i + 1}`, w)).join(' ')}<span class="aya-n">﴿${AR_DIGITS(a)}﴾</span></p>`).join('')}</div>`;
+    <p class="lede">${esc(tr('read_p'))}</p><p class="small">${esc(tr('tap_hint'))}</p>`
+    + Object.keys(D.suras).map(s => `<h2>${esc(suraName(s))}</h2>
+    <div class="reader">${D.suras[s].map(([a, ws]) => `<p class="aya-line" lang="ar">${ws.map((w, i) => wordBtn(`${s}:${a}:${i + 1}`, w)).join(' ')}<span class="aya-n">﴿${AR_DIGITS(a)}﴾</span></p>`).join('')}</div>`).join('');
 }
 
 /* ---------- routing ---------- */
@@ -753,11 +784,11 @@ document.addEventListener('click', e => {
   if (e.target.closest('[data-again]')) { P.i = 0; P.right = 0; P.answered = null; drawPractice(); return; }
   if (e.target.closest('[data-next]')) { P.i++; P.answered = null; drawPractice(); $('#practice .choices button')?.focus(); return; }
   const k = e.target.closest('.choices [data-k]');
-  if (k && !P.answered) { P.answered = k.dataset.k; if (P.answered === P.U.list[P.i].seg.k) P.right++; drawPractice(); }
+  if (k && !P.answered) { P.answered = k.dataset.k; if (P.answered === P.M.answer(P.list[P.i].seg)) P.right++; drawPractice(); }
 });
 addEventListener('keydown', e => {
   if (e.key === 'Escape' && lensRef) closeLens();
-  if (P && P.started && !P.answered && P.i < P.U.list.length && ['1','2','3'].includes(e.key) && !e.target.closest('input'))
+  if (P && P.started && !P.answered && P.i < P.list.length && /^[1-4]$/.test(e.key) && e.key <= P.M.keys.length && !e.target.closest('input'))
     document.querySelectorAll('#practice .choices button')[+e.key - 1]?.click();
 });
 addEventListener('hashchange', () => { route(); scrollTo(0, 0); $('#main').focus({preventScroll: true}); });

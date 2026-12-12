@@ -53,6 +53,15 @@ function waslResponsiveCheck() {
       ch.every(b => b.getBoundingClientRect().height >= 44));
     ch[0].click();
     t('learn: an answer is explained', !!document.querySelector('#practice .fb'));
+    // lesson 2 asks for one of four states: four answers must still fit a phone's width
+    location.hash = 'lesson/2'; route();
+    document.querySelector('[data-begin]').click();
+    const c4 = [...document.querySelectorAll('.choices button')];
+    t('learn: four states, each at least 44px and inside the screen', c4.length === 4 &&
+      c4.every(b => { const r = b.getBoundingClientRect(); return r.height >= 44 && r.right <= innerWidth && r.left >= 0; }),
+      c4.map(b => Math.round(b.getBoundingClientRect().width)).join(','));
+    c4[0].click();
+    t('learn: a state answer is explained', !!document.querySelector('#practice .fb'));
     location.hash = ''; route();
   }
   if (thread) {

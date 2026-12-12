@@ -43,6 +43,11 @@ SHOWS = {
     "imperative": "is a command",
     "two":    "is two kalimāt in one written word",
     "sentence": "is complete speech",
+    "nom":    "is in rafʿ (the nominative)",
+    "acc":    "is in naṣb (the accusative)",
+    "ind":    "is a present verb in rafʿ",
+    "jus":    "is a verb in jazm",
+    "mabni":  "is mabnī: a pronoun, relative or demonstrative, whose ending never changes",
 }
 
 # -------------------------------------------------------------------------------- lessons
@@ -170,13 +175,98 @@ LESSONS = [
                 ],
             },
         ],
-        "practice": {"sura": 1,
+        "practice": {"suras": [1], "mode": "kind",
                      "ask": "Is each highlighted word a noun, a verb or a particle?"},
+    },
+    {
+        "n": 2,
+        "slug": "irab",
+        "title_ar": "بَابُ الإِعْرَابِ",
+        "title_en": "Iʿrāb: why endings change",
+        "book": "Ajrumiyya",
+        "pages": (1, 6, 6),
+        "goal": "Say which of the four states a word of the Qurʾān is in, and whether its ending "
+                "can change at all.",
+        "steps": [
+            {
+                "title": "What iʿrāb is",
+                "matn": ("Ajrumiyya", "الإعراب هو تغيير أواخر الكلم، لاختلاف العوامل الداخلة عليها لفظا أو تقديرا"),
+                "en": "Ibn Ājurrūm defines [[irab]] as the change at the ends of words, caused by "
+                      "the different [[amil|governors]] that come onto them, “audibly or by "
+                      "assumption”. So a word's last vowel is not part of its spelling, learned "
+                      "once: it answers to what governs the word. By assumption means the change "
+                      "is there even where it cannot be heard, as on a word ending in a long -ā.",
+                "examples": [
+                    ("1:2:2:2", "gen", "After li-, “for”: Allāhi, ending in -i."),
+                    ("112:1:3", "nom", "In al-Ikhlāṣ the same word is Allāhu, ending in -u. "
+                                       "Nothing in it has changed but the last vowel."),
+                ],
+            },
+            {
+                "title": "Four states",
+                "matn": ("Ajrumiyya", "وأقسامه أربعة: رفع، ونصب، وخفض، وجزم"),
+                "en": "An ending is in one of four states: [[raf]], [[nasb]], [[khafd]] or "
+                      "[[jazm]]. Their usual signs are -u, -a, -i, and no vowel at all. The next "
+                      "lesson gives the other signs, which are letters rather than vowels.",
+                "examples": [
+                    ("1:2:1", "nom", "Al-ḥamdu: -u, so rafʿ."),
+                    ("1:6:2", "acc", "Al-ṣirāṭa: -a, so naṣb."),
+                    ("1:2:3", "gen", "Rabbi: -i, so khafḍ."),
+                    ("112:3:2", "jus", "Yalid: no vowel on its last letter, so jazm."),
+                    ("112:4:4", "acc", "Kufuwan: tanwīn doubles the vowel and the state reads "
+                                       "the same, -an for naṣb. Al-Fātiḥa has no tanwīn; "
+                                       "al-Ikhlāṣ has it twice."),
+                ],
+            },
+            {
+                "title": "Nouns and verbs share three",
+                "matn": ("Ajrumiyya", "فللأسماء من ذلك الرفع، والنصب، والخفض، ولا جزم فيها"),
+                "en": "Nouns take rafʿ, naṣb and khafḍ, and never jazm. Verbs take rafʿ, naṣb "
+                      "and jazm, and never khafḍ. That is why khafḍ was a sign of the noun in "
+                      "lesson 1: a verb cannot have it.",
+                "examples": [
+                    ("1:5:2", "ind",
+                     "Naʿbudu, “we worship”: a present verb in rafʿ, ending in -u. Ibn Ājurrūm "
+                     "says the present verb stays in rafʿ until a particle of naṣb or of jazm "
+                     "comes before it.",
+                     ("Ajrumiyya", "وهو مرفوع أبدا، حتى يدخل عليه ناصب أو جازم")),
+                    ("112:3:4", "jus",
+                     "Wa-lam yūlad, “nor was He born”: lam is first in Ibn Ājurrūm's list of "
+                     "the particles of jazm, and the verb after it ends with no vowel.",
+                     ("Ajrumiyya", "والجوازم ثمانية عشر، وهي: لم، لما، ألم، ألما")),
+                ],
+            },
+            {
+                "title": "Words whose ending never changes",
+                "matn": ("QatrNada", "معرب وهو ما يتغير أواخره بسبب العوامل الداخلة عليه"),
+                "en": "Ibn Hishām divides words in two. A [[murab]] word's ending changes with "
+                      "what governs it. A [[mabni]] word keeps one ending wherever it stands, "
+                      "like hāʾulāʾi, “these”, always with -i. Pronouns and relative nouns are "
+                      "mabnī, and among verbs only the present verb has iʿrāb.",
+                "examples": [
+                    ("112:1:2", "mabni", "Huwa, “He”: a pronoun. Its -a is not naṣb; it is "
+                                         "the word's fixed ending."),
+                    ("1:7:2", "mabni", "Alladhīna, “those who”: a relative noun, mabnī."),
+                    ("1:6:1:1", "imperative",
+                     "Ihdi, “guide”: a command. Here the two books differ, and you should know "
+                     "both. Ibn Ājurrūm says the past verb always ends in -a and the command is "
+                     "always in jazm.",
+                     ("Ajrumiyya", "فالماضي: مفتوح الآخر أبدا. والأمر: مجزوم أبدا")),
+                    ("112:1:1", "imperative",
+                     "Qul, “say”: Ibn Hishām calls the command mabnī, built on its final "
+                     "silence, rather than in jazm. They agree on what you see, an ending that "
+                     "does not move, and differ on what to call it.",
+                     ("QatrNada", "وأمر: ويعرف بدلالته على الطلب مع قبوله ياء المخاطبة. وبناؤه على السكون")),
+                ],
+            },
+        ],
+        "practice": {"suras": [1, 112], "mode": "state",
+                     "ask": "Which state is each highlighted word in? Words whose ending cannot "
+                            "change are left out."},
     },
 ]
 
 COMING = [
-    ("al-Iʿrāb", "Why word endings change, and the four states of an ending."),
     ("The signs of iʿrāb", "Ḍamma, wāw, alif and nūn for rafʿ, and the rest."),
     ("The verb", "Past, present and command, and which endings each can take."),
     ("Roots and patterns", "The root, the pattern, and how to find a word in the dictionary."),

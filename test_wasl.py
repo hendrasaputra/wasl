@@ -466,7 +466,7 @@ for line in open(f"{ROOT}/corpus/QuranicCorpus.txt", encoding="utf-8"):
     if line.startswith("("):
         loc, form, tag, feat = line.rstrip("\r\n").split("\t")
         s_, a_, w_, g_ = map(int, loc.strip("()").split(":"))
-        raw_q.setdefault(s_, {}).setdefault(a_, {}).setdefault(w_, {})[g_] = (form, tag)
+        raw_q.setdefault(s_, {}).setdefault(a_, {}).setdefault(w_, {})[g_] = (form, tag, feat)
 check("the corpus holds all 6,236 āyāt", sum(len(v) for v in raw_q.values()) == 6236)
 check("al-Fātiḥa is 29 written words in the raw file",
       sum(len(ws) for ws in raw_q[1].values()) == 29 == L["counts"]["1"]["written"])
@@ -485,12 +485,23 @@ BW_BACK = {0x621: "'", 0x623: ">", 0x624: "&", 0x625: "<", 0x626: "}", 0x627: "A
            0x6DC: ":", 0x6DF: "@", 0x6E0: '"', 0x6E2: "[", 0x6E3: ";", 0x6E5: ",",
            0x6E6: ".", 0x6E8: "!", 0x6EA: "-", 0x6EB: "+", 0x6EC: "%", 0x6ED: "]", 0x20: " "}
 NOUNS = {"N", "PN", "ADJ", "IMPN", "PRON", "DEM", "REL", "T", "LOC"}
-bad_form, bad_kind = [], []
+bad_form, bad_kind, bad_state = [], [], []
+# lesson 2's answer, re-derived from the raw features by its own rule: a noun's case, a
+# present verb's mood (unmarked = rafʿ), nothing for mabnī nouns, particles, past and command
+def raw_state(tag, feat):
+    f = feat.split("|")
+    if tag in NOUNS - {"PRON", "DEM", "REL"}:
+        return {"NOM": "raf", "ACC": "nasb", "GEN": "khafd"}.get(next((x for x in f if x in ("NOM", "ACC", "GEN")), None))
+    if tag == "V" and "IMPF" in f:
+        return "jazm" if "MOOD:JUS" in f else "nasb" if "MOOD:SUBJ" in f else "raf"
+    return None
 for sura, ayas in L["suras"].items():
     for a_, ws in ayas:
         for w_, segs in enumerate(ws, 1):
             for g_, seg in enumerate(segs, 1):
-                form, tag = raw_q[int(sura)][a_][w_][g_]
+                form, tag, feat = raw_q[int(sura)][a_][w_][g_]
+                if raw_state(tag, feat) != seg.get("st"):
+                    bad_state.append(f"{sura}:{a_}:{w_}:{g_}")
                 back = "".join(BW_BACK.get(ord(c), "?") for c in seg["ar"])
                 if back != form:
                     bad_form.append(f"{sura}:{a_}:{w_}:{g_} {back}!={form}")
@@ -499,6 +510,10 @@ for sura, ayas in L["suras"].items():
 check("every published Qurʾān word converts back to the corpus's own spelling",
       not bad_form, "; ".join(bad_form[:4]))
 check("every practice answer agrees with the corpus's tag", not bad_kind, "; ".join(bad_kind[:4]))
+check("every lesson 2 answer agrees with the corpus's case and mood", not bad_state, "; ".join(bad_state[:4]))
+_st = lambda ref: L["suras"][ref[0]][int(ref[1]) - 1][1][int(ref[2]) - 1][-1].get("st")
+check("lam yalid is in jazm, naʿbudu in rafʿ, and huwa has no state",
+      (_st("112:3:2".split(":")), _st("1:5:2".split(":")), _st("112:1:2".split(":"))) == ("jazm", "raf", None))
 # every quotation the page shows - lesson matn, example anchors, terms - in the raw page it cites
 quoted = []
 for les in L["lessons"]:

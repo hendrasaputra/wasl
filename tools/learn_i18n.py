@@ -3,8 +3,9 @@
 # Wasl - a verifiable nasab. Copyright (C) 2026 Hendra Saputra.
 """Malay and Indonesian for the learning section, reviewed line by line.
 
-Drafted by tools/assist.py (qwen3.5:9b), passed its checks, then reviewed for meaning: 72 of
-117 Malay lines and 77 Indonesian were rewritten, every one of which had passed. build_learn.check() re-runs the
+Drafted by tools/assist.py (qwen3.5:9b), passed its checks, then reviewed for meaning. Lesson 1:
+72 of 117 Malay lines and 77 Indonesian rewritten; lesson 2: most of 24 in each. Every
+rewritten line had passed the checks. build_learn.check() re-runs the
 checks on each line and fails on a line whose English no longer exists, so a changed lesson
 cannot keep a stale translation. A string missing here is shown in English. English stays
 the default language of the page; the others are chosen with the language switch.
@@ -88,10 +89,54 @@ TR = {
         "Ihdi + -nā.",
     "Iyyāka, “You”: a pronoun, and so a noun. Placed before its verb, it gives the sense “You alone”.":
         "Iyyāka, “Engkau”: kata ganti, karena itu isim. Diletakkan sebelum fiilnya, ia memberi makna “hanya Engkau”.",
-    "al-Iʿrāb":
-        "al-Iʿrāb",
-    "Why word endings change, and the four states of an ending.":
-        "Mengapa akhiran kata berubah, dan empat keadaan sebuah akhiran.",
+    "Iʿrāb: why endings change":
+        "Iʿrāb: mengapa akhir kata berubah",
+    "Say which of the four states a word of the Qurʾān is in, and whether its ending can change at all.":
+        "Menyebutkan dalam keadaan mana dari empat keadaan sebuah kata Al-Qurʾān berada, dan apakah akhirnya bisa berubah sama sekali.",
+    "Which state is each highlighted word in? Words whose ending cannot change are left out.":
+        "Dalam keadaan apa setiap kata yang disorot? Kata yang akhirnya tidak bisa berubah tidak diikutkan.",
+    "What iʿrāb is":
+        "Apa itu iʿrāb",
+    "Ibn Ājurrūm defines [[irab]] as the change at the ends of words, caused by the different [[amil|governors]] that come onto them, “audibly or by assumption”. So a word's last vowel is not part of its spelling, learned once: it answers to what governs the word. By assumption means the change is there even where it cannot be heard, as on a word ending in a long -ā.":
+        "Ibn Ājurrūm mendefinisikan [[irab]] sebagai perubahan di akhir kata, yang disebabkan oleh [[amil|ʿāmil]] berbeda yang masuk kepadanya, “secara lafaz atau secara taqdir”. Jadi harakat terakhir sebuah kata bukan bagian dari ejaannya yang dihafal sekali: ia mengikuti apa yang memengaruhi kata itu. Secara taqdir berarti perubahan itu ada walaupun tidak terdengar, seperti pada kata yang berakhir dengan -ā panjang.",
+    "After li-, “for”: Allāhi, ending in -i.":
+        "Setelah li-, “bagi”: Allāhi, berakhir dengan -i.",
+    "In al-Ikhlāṣ the same word is Allāhu, ending in -u. Nothing in it has changed but the last vowel.":
+        "Dalam al-Ikhlāṣ kata yang sama adalah Allāhu, berakhir dengan -u. Tidak ada yang berubah padanya kecuali harakat terakhir.",
+    "Four states":
+        "Empat keadaan",
+    "An ending is in one of four states: [[raf]], [[nasb]], [[khafd]] or [[jazm]]. Their usual signs are -u, -a, -i, and no vowel at all. The next lesson gives the other signs, which are letters rather than vowels.":
+        "Akhir kata berada dalam salah satu dari empat keadaan: [[raf]], [[nasb]], [[khafd]] atau [[jazm]]. Tanda yang biasa adalah -u, -a, -i, dan tanpa harakat sama sekali. Pelajaran berikutnya memberikan tanda-tanda lain, yang berupa huruf, bukan harakat.",
+    "Al-ḥamdu: -u, so rafʿ.":
+        "Al-ḥamdu: -u, jadi rafʿ.",
+    "Al-ṣirāṭa: -a, so naṣb.":
+        "Al-ṣirāṭa: -a, jadi naṣb.",
+    "Rabbi: -i, so khafḍ.":
+        "Rabbi: -i, jadi khafḍ.",
+    "Yalid: no vowel on its last letter, so jazm.":
+        "Yalid: tidak ada harakat pada huruf terakhirnya, jadi jazm.",
+    "Kufuwan: tanwīn doubles the vowel and the state reads the same, -an for naṣb. Al-Fātiḥa has no tanwīn; al-Ikhlāṣ has it twice.":
+        "Kufuwan: tanwīn menggandakan harakat dan keadaannya dibaca sama, -an untuk naṣb. Al-Fātiḥa tidak memiliki tanwīn; al-Ikhlāṣ memilikinya dua kali.",
+    "Nouns and verbs share three":
+        "Isim dan fiil sama-sama punya tiga",
+    "Nouns take rafʿ, naṣb and khafḍ, and never jazm. Verbs take rafʿ, naṣb and jazm, and never khafḍ. That is why khafḍ was a sign of the noun in lesson 1: a verb cannot have it.":
+        "Isim menerima rafʿ, naṣb dan khafḍ, dan tidak pernah jazm. Fiil menerima rafʿ, naṣb dan jazm, dan tidak pernah khafḍ. Itulah sebabnya khafḍ menjadi tanda isim di pelajaran 1: fiil tidak bisa menerimanya.",
+    "Naʿbudu, “we worship”: a present verb in rafʿ, ending in -u. Ibn Ājurrūm says the present verb stays in rafʿ until a particle of naṣb or of jazm comes before it.":
+        "Naʿbudu, “kami menyembah”: fiil sekarang dalam keadaan rafʿ, berakhir dengan -u. Ibn Ājurrūm menyatakan bahwa fiil sekarang tetap dalam keadaan rafʿ sampai huruf naṣb atau huruf jazm datang sebelumnya.",
+    "Wa-lam yūlad, “nor was He born”: lam is first in Ibn Ājurrūm's list of the particles of jazm, and the verb after it ends with no vowel.":
+        "Wa-lam yūlad, “dan tidak pula diperanakkan”: lam adalah yang pertama dalam daftar huruf jazm Ibn Ājurrūm, dan fiil setelahnya berakhir tanpa harakat.",
+    "Words whose ending never changes":
+        "Kata yang akhirnya tidak pernah berubah",
+    "Ibn Hishām divides words in two. A [[murab]] word's ending changes with what governs it. A [[mabni]] word keeps one ending wherever it stands, like hāʾulāʾi, “these”, always with -i. Pronouns and relative nouns are mabnī, and among verbs only the present verb has iʿrāb.":
+        "Ibn Hishām membagi kata menjadi dua. Akhir kata [[murab]] berubah sesuai apa yang memengaruhinya. Kata [[mabni]] tetap pada satu akhir di mana pun letaknya, seperti hāʾulāʾi, “ini”, selalu dengan -i. Kata ganti dan isim mausul adalah mabnī, dan di antara fiil hanya fiil sekarang yang memiliki iʿrāb.",
+    "Huwa, “He”: a pronoun. Its -a is not naṣb; it is the word's fixed ending.":
+        "Huwa, “Dia”: kata ganti. -a-nya bukan naṣb; itu akhir tetap kata tersebut.",
+    "Alladhīna, “those who”: a relative noun, mabnī.":
+        "Alladhīna, “orang-orang yang”: isim mausul, mabnī.",
+    "Ihdi, “guide”: a command. Here the two books differ, and you should know both. Ibn Ājurrūm says the past verb always ends in -a and the command is always in jazm.":
+        "Ihdi, “tunjukilah”: perintah. Di sini kedua kitab berbeda, dan Anda perlu mengetahui keduanya. Ibn Ājurrūm mengatakan fiil lampau selalu berakhir dengan -a dan perintah selalu dalam keadaan jazm.",
+    "Qul, “say”: Ibn Hishām calls the command mabnī, built on its final silence, rather than in jazm. They agree on what you see, an ending that does not move, and differ on what to call it.":
+        "Qul, “katakanlah”: Ibn Hishām menyebut perintah itu mabnī, dibangun di atas sukun di akhirnya, bukan dalam keadaan jazm. Keduanya sepakat tentang apa yang terlihat, akhir yang tidak bergerak, dan berbeda tentang namanya.",
     "The signs of iʿrāb":
         "Tanda-tanda iʿrāb",
     "Ḍamma, wāw, alif and nūn for rafʿ, and the rest.":
@@ -324,10 +369,54 @@ TR = {
         "Ihdi + -nā.",
     "Iyyāka, “You”: a pronoun, and so a noun. Placed before its verb, it gives the sense “You alone”.":
         "Iyyāka, “Engkau”: kata ganti, maka ia isim. Diletakkan sebelum fiilnya, ia memberi makna “Hanya Engkau”.",
-    "al-Iʿrāb":
-        "al-Iʿrāb",
-    "Why word endings change, and the four states of an ending.":
-        "Mengapa akhiran kata berubah, dan empat keadaan bagi sebuah akhiran.",
+    "Iʿrāb: why endings change":
+        "Iʿrāb: mengapa hujung perkataan berubah",
+    "Say which of the four states a word of the Qurʾān is in, and whether its ending can change at all.":
+        "Menyatakan dalam keadaan mana daripada empat keadaan sesuatu perkataan al-Qurʾān berada, dan sama ada hujungnya boleh berubah sama sekali.",
+    "Which state is each highlighted word in? Words whose ending cannot change are left out.":
+        "Dalam keadaan manakah setiap perkataan yang diserlahkan? Perkataan yang hujungnya tidak boleh berubah tidak disertakan.",
+    "What iʿrāb is":
+        "Apakah iʿrāb itu",
+    "Ibn Ājurrūm defines [[irab]] as the change at the ends of words, caused by the different [[amil|governors]] that come onto them, “audibly or by assumption”. So a word's last vowel is not part of its spelling, learned once: it answers to what governs the word. By assumption means the change is there even where it cannot be heard, as on a word ending in a long -ā.":
+        "Ibn Ājurrūm mentakrifkan [[irab]] sebagai perubahan pada hujung perkataan, disebabkan oleh [[amil|ʿāmil]] berbeza yang masuk ke atasnya, “secara lafaz atau secara taqdir”. Jadi baris terakhir sesuatu perkataan bukan sebahagian daripada ejaannya yang dipelajari sekali: ia mengikut apa yang mempengaruhi perkataan itu. Secara taqdir bermaksud perubahan itu ada walaupun tidak dapat didengar, seperti pada perkataan yang berakhir dengan -ā panjang.",
+    "After li-, “for”: Allāhi, ending in -i.":
+        "Selepas li-, “bagi”: Allāhi, berakhir dengan -i.",
+    "In al-Ikhlāṣ the same word is Allāhu, ending in -u. Nothing in it has changed but the last vowel.":
+        "Dalam al-Ikhlāṣ perkataan yang sama ialah Allāhu, berakhir dengan -u. Tiada apa yang berubah padanya kecuali baris terakhir.",
+    "Four states":
+        "Empat keadaan",
+    "An ending is in one of four states: [[raf]], [[nasb]], [[khafd]] or [[jazm]]. Their usual signs are -u, -a, -i, and no vowel at all. The next lesson gives the other signs, which are letters rather than vowels.":
+        "Hujung perkataan berada dalam salah satu daripada empat keadaan: [[raf]], [[nasb]], [[khafd]] atau [[jazm]]. Tanda biasanya ialah -u, -a, -i, dan tiada baris langsung. Pelajaran seterusnya memberikan tanda-tanda lain, yang berupa huruf, bukan baris.",
+    "Al-ḥamdu: -u, so rafʿ.":
+        "Al-ḥamdu: -u, jadi rafʿ.",
+    "Al-ṣirāṭa: -a, so naṣb.":
+        "Al-ṣirāṭa: -a, jadi naṣb.",
+    "Rabbi: -i, so khafḍ.":
+        "Rabbi: -i, jadi khafḍ.",
+    "Yalid: no vowel on its last letter, so jazm.":
+        "Yalid: tiada baris pada huruf terakhirnya, jadi jazm.",
+    "Kufuwan: tanwīn doubles the vowel and the state reads the same, -an for naṣb. Al-Fātiḥa has no tanwīn; al-Ikhlāṣ has it twice.":
+        "Kufuwan: tanwīn menggandakan baris dan keadaannya dibaca sama, -an bagi naṣb. Al-Fātiḥa tiada tanwīn; al-Ikhlāṣ ada dua.",
+    "Nouns and verbs share three":
+        "Isim dan fiil berkongsi tiga",
+    "Nouns take rafʿ, naṣb and khafḍ, and never jazm. Verbs take rafʿ, naṣb and jazm, and never khafḍ. That is why khafḍ was a sign of the noun in lesson 1: a verb cannot have it.":
+        "Isim menerima rafʿ, naṣb dan khafḍ, dan tidak sekali-kali jazm. Fiil menerima rafʿ, naṣb dan jazm, dan tidak sekali-kali khafḍ. Sebab itulah khafḍ menjadi tanda isim dalam pelajaran 1: fiil tidak boleh menerimanya.",
+    "Naʿbudu, “we worship”: a present verb in rafʿ, ending in -u. Ibn Ājurrūm says the present verb stays in rafʿ until a particle of naṣb or of jazm comes before it.":
+        "Naʿbudu, “kami menyembah”: fiil kini dalam rafʿ, berakhir dengan -u. Ibn Ājurrūm berkata fiil kini kekal dalam rafʿ sehingga huruf naṣb atau huruf jazm datang sebelumnya.",
+    "Wa-lam yūlad, “nor was He born”: lam is first in Ibn Ājurrūm's list of the particles of jazm, and the verb after it ends with no vowel.":
+        "Wa-lam yūlad, “dan Dia tidak diperanakkan”: lam ialah yang pertama dalam senarai huruf jazm Ibn Ājurrūm, dan fiil selepasnya berakhir tanpa baris.",
+    "Words whose ending never changes":
+        "Perkataan yang hujungnya tidak pernah berubah",
+    "Ibn Hishām divides words in two. A [[murab]] word's ending changes with what governs it. A [[mabni]] word keeps one ending wherever it stands, like hāʾulāʾi, “these”, always with -i. Pronouns and relative nouns are mabnī, and among verbs only the present verb has iʿrāb.":
+        "Ibn Hishām membahagikan perkataan kepada dua. Hujung perkataan [[murab]] berubah mengikut apa yang mempengaruhinya. Perkataan [[mabni]] mengekalkan satu hujung di mana pun ia berada, seperti hāʾulāʾi, “ini”, sentiasa dengan -i. Kata ganti dan isim mausul adalah mabnī, dan antara fiil hanya fiil kini yang mempunyai iʿrāb.",
+    "Huwa, “He”: a pronoun. Its -a is not naṣb; it is the word's fixed ending.":
+        "Huwa, “Dia”: kata ganti. -a padanya bukan naṣb; ia hujung tetap perkataan itu.",
+    "Alladhīna, “those who”: a relative noun, mabnī.":
+        "Alladhīna, “orang-orang yang”: isim mausul, mabnī.",
+    "Ihdi, “guide”: a command. Here the two books differ, and you should know both. Ibn Ājurrūm says the past verb always ends in -a and the command is always in jazm.":
+        "Ihdi, “tunjukilah”: perintah. Di sini kedua-dua kitab berbeza, dan anda patut mengetahui kedua-duanya. Ibn Ājurrūm berkata fiil lampau sentiasa berakhir dengan -a dan perintah sentiasa dalam jazm.",
+    "Qul, “say”: Ibn Hishām calls the command mabnī, built on its final silence, rather than in jazm. They agree on what you see, an ending that does not move, and differ on what to call it.":
+        "Qul, “katakanlah”: Ibn Hishām menamakan perintah itu mabnī, dibina atas sukun di hujungnya, bukan dalam jazm. Mereka sepakat tentang apa yang anda lihat, iaitu hujung yang tidak bergerak, dan berbeza tentang namanya.",
     "The signs of iʿrāb":
         "Tanda-tanda iʿrāb",
     "Ḍamma, wāw, alif and nūn for rafʿ, and the rest.":

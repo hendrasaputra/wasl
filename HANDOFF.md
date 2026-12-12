@@ -27,7 +27,7 @@ check any line against the book is not. If you change nothing else, keep that.
 | Languages | English, Indonesian, Malay — complete |
 | Data checks | 79 independent + 22 parser regressions |
 | Responsive checks | CI: tree phone/tablet/desktop + biography phone |
-| Learning section | learn.html: lesson 1 of 5 (al-Kalām, al-Ājurrūmiyya p. 5), 36 terms, 18 roots of al-Fātiḥa, practice on its 48 kalimāt (Dec 2026) |
+| Learning section | learn.html: lessons 1-2 of 5 (al-Kalām p. 5; al-Iʿrāb p. 6, al-Ājurrūmiyya), 36 terms, 24 roots of al-Fātiḥa and al-Ikhlāṣ, practice by kind (48 kalimāt) and by state (30), English with reviewed Malay and Indonesian (Dec 2026) |
 | Interface | index.html is person-first: search, then one person with their thread of descent (sources on every link), brief, family and the books. tree.html keeps the whole-tree explorer (Sept 2026) |
 | Sources | 8 OpenITI texts, pinned by version URI |
 
@@ -265,16 +265,21 @@ copy in hand and marked unverifiable by script.
 and badged in the page. Adding readings to `tools/translit.py` and re-running
 `tools/retranslit.py --write` reduces the count.
 
-**The learning section is one lesson deep.** The machinery is done; what remains is writing.
-Lessons 2-5 are listed in `tools/lessons.py COMING`. Adding a lesson:
+**The learning section is two lessons deep.** Lessons 3-5 are listed in `tools/lessons.py
+COMING`. Lesson 2 added a practice MODE (`state`: rafʿ, naṣb, khafḍ, jazm) and a second sūra;
+each word's state is decided once, by `build_learn.state()`, put in the page as `st`, and
+re-derived independently in test_wasl.py. Where the two books disagree - Ibn Ājurrūm calls
+the command "always in jazm", Ibn Hishām mabnī on the sukūn - the lesson shows both, each
+cited. Adding a lesson:
 1. Pick the matn pages and set `book` and `pages`. Copy each phrase out of `corpus/`, never
    from memory; `check()` wants 25+ normalised characters, on those pages.
 2. Write the English step under it. Examples are `sura:aya:word[:segment]` with a `shows`
    claim the corpus can bear out; a whole āya may only claim "sentence".
 3. A new sūra needs a name in `build_learn.SURA_NAMES` (check() fails until it has one), and
-   every root in it needs a `ROOTS` row (check() lists the missing ones). The Qurʾān reader
-   (`reader()` in the template) still shows sūra 1 only.
-4. Run `tools/build_learn.py`, then the `tools/assist.py` drafts for Indonesian and Malay.
+   every root in it needs a `ROOTS` row (check() lists the missing ones); read every pinned
+   quotation with `python3 tools/roots.py` - Ibn Fāris's كفا is k-f-y, not k-f-ʾ (كفء).
+4. Run `tools/build_learn.py`, then `assist.py translate-learn --lang ms` and `--lang id`;
+   review every new line for meaning, then copy into `tools/learn_i18n.py`.
 When the roots library outgrows what fits inline, write per-root files from the builder.
 
 **`build.py:main()` is 371 lines** and stays that way by decision. It is eight banner-marked

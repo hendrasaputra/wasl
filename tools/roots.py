@@ -86,6 +86,25 @@ ROOTS = {
     "Dll": Root("ضل", "ضل#2", "ضلل",
                 "A sound root with one meaning: a thing being lost and going where it should "
                 "not.", "Maqayis"),
+    # al-Ikhlas (112), for lesson 2. al-Raghib's real ahad and kana entries open on a bare
+    # '# heading' line after headings displaced into the entry before: #3 and #2.
+    "qwl": Root("قول", "قول#2", "قول",
+                "One sound root with few words: speaking, the act of utterance.", "Maqayis"),
+    "AHd": Root("أحد", "أحد#3", "أحد",
+                "A branch, says Ibn Fāris: its root is w-ḥ-d, treated under the wāw.",
+                "Maqayis"),
+    "Smd": Root("صمد", "صمد", "صمد",
+                "Two roots: one is making for a thing, the other is firmness in it.", "Maqayis"),
+    "wld": Root("ولد", "ولد", "ولد",
+                "A sound root: offspring and descent, with other words drawn from it by "
+                "analogy.", "Maqayis"),
+    "kwn": Root("كون", "كان#2", "كون",
+                "A root that tells of a thing coming about, in time past or present.",
+                "Maqayis"),
+    # Ibn Faris spells it كفء; his كفا is k-f-y, sufficiency - another root
+    "kfA": Root("كفء", "كفؤ", "كفأ",
+                "Two roots: one is two things being equal, the other is leaning and bending.",
+                "Maqayis"),
 }
 BOOKS = ("Maqayis", "Mufradat", "Lisan")      # the order of Root's first three fields
 
