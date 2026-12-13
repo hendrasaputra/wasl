@@ -538,6 +538,13 @@ function reasonKhafd(u){
     idafa: 'By iḍāfa: the noun before it is annexed to it.',
     tabi: 'Following: it takes the khafḍ of the word it follows, as an adjective or joined by wa-.'}[u.seg.kh];
 }
+/* Near or far (lesson 16): the builder's `dm`, glossed from the word's own letters. */
+function reasonPointing(u){
+  const s = u.seg, f = s.f || [], far = s.dm === 'far';
+  const what = f.includes('FS') ? 'feminine' : f.includes('MD') || f.includes('FD') ? 'two'
+    : f.includes('P') || f.includes('MP') ? 'many' : 'masculine';
+  return (far ? 'Far: it has the kāf.' : 'Near: no kāf.') + ` Pointing at ${what === 'two' ? 'two' : what === 'many' ? 'many' : 'one, ' + what}.`;
+}
 function reasonCompound(u){
   return {idafa: 'Iḍāfa: a noun in khafḍ after a noun with neither al- nor tanwīn, “the … of …”.',
     naat: 'Naʿt: an adjective after its noun, in the same state.',
@@ -766,7 +773,9 @@ const MODES = {
            answer: s => s.vc?.split(':')[0], wrong: 'wrong_p', why: u => reasonVocative(u)},
   khafd: {keys: ['harf', 'idafa', 'tabi'], ar: {harf: 'حرف', idafa: 'إضافة', tabi: 'تابع'},
            label: {harf: 'harf_c', idafa: 'idafa_c', tabi: 'tabi_c'},
-           answer: s => s.kh, wrong: 'wrong_p', why: u => reasonKhafd(u)}};
+           answer: s => s.kh, wrong: 'wrong_p', why: u => reasonKhafd(u)},
+  pointing: {keys: ['near', 'far'], ar: {near: 'قريب', far: 'بعيد'}, label: {near: 'near_c', far: 'far_c'},
+           answer: s => s.dm, wrong: 'wrong_p', why: u => reasonPointing(u)}};
 MODES.kind.why = u => reason(u);
 MODES.state.why = u => reasonState(u) + (!P.L.practice.only ? '' : FOLLOWS[u.seg.cp] ? ' ' + FOLLOWS[u.seg.cp]
   : u.seg.c1 ? ' ' + FIRST : '');

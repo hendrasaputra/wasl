@@ -99,6 +99,9 @@ SHOWS = {
     "addressee": "is a pronoun of the one spoken to, standing on its own",
     "absent": "is a pronoun of someone absent, standing on its own",
     # joined pronouns in khafḍ (lesson 13), by build_learn.attached()
+    # near and far (lesson 16), by build_learn.pointing()
+    "dem_near": "is a demonstrative for something near",
+    "dem_far": "is a demonstrative for something far, with the kāf",
     # why a noun is in khafḍ (lesson 15), by build_learn.khafd_why()
     "kh_harf": "is in khafḍ by a particle",
     "kh_idafa": "is in khafḍ by iḍāfa",
@@ -1492,6 +1495,74 @@ LESSONS = [
                      "ask": "Each highlighted noun is in khafḍ. What put it there: a particle, "
                             "iḍāfa, or the word it follows?"},
     },
+    {
+        "n": 16,
+        "slug": "ishara",
+        "title_ar": "اسْمُ الإِشَارَةِ",
+        "title_en": "Pointing words: this and that",
+        "book": "QatrNada",
+        "pages": (1, 8, 8),
+        "goal": "Find a demonstrative, say what it points at, and say whether it is for something near or far.",
+        "steps": [
+            {
+                "title": "A word that points",
+                "matn": ("Ajrumiyya", "والاسم المبهم، نحو: هذا وهذه وهؤلاء، والاسم الذي فيه الألف واللام"),
+                "en": "Among the definite, lesson 6 met the [[mubham]], the word that points: "
+                      "hādhā, hādhihi, hāʾulāʾi, “this, these”. It is definite because it points "
+                      "at one thing in front of the speaker, and like the pronoun it is mabnī.",
+                "examples": [
+                    ("2:2:1", "dem", "Dhālika l-kitābu, “that Book”."),
+                    ("106:3:3", "mabni", "Rabba hādhā l-bayti, “the Lord of this House”: hādhā, "
+                                         "mabnī."),
+                ],
+            },
+            {
+                "title": "One, two, many",
+                "matn": ("QatrNada", "ثم الإشارة وهي ذا للمذكر، وذي وذه وتي وته وتا للمؤنث"),
+                "en": "Ibn Hishām lists them: dhā for one masculine; dhī, dhih, tī, tih and tā for "
+                      "one feminine; dhāni and tāni for two, with an alif in rafʿ and a yāʾ in "
+                      "khafḍ and naṣb, as the dual of lesson 5; and ulāʾi for many, masculine or "
+                      "feminine.",
+                "examples": [
+                    ("2:35:14", "fem", "Hādhihi l-shajarata, “this tree”: hādhihi, for one "
+                                       "feminine."),
+                    ("28:27:8", "dual", "Ibnatayya hātayni, “these two daughters of mine”: "
+                                        "hātayni, for two, with the yāʾ.",
+                     ("QatrNada", "وذان وتان للمثنى بالألف رفعا وبالياء جرا ونصبا، وأولاء لجمعهما")),
+                ],
+            },
+            {
+                "title": "Near and far",
+                "matn": ("QatrNada", "والبعيد بالكاف مجردة من اللام مطلقا أو مقرونة بها"),
+                "en": "For something far, a kāf is added: dhāka, or with a lām before the kāf, "
+                      "dhālika. The feminine is tilka, the plural ulāʾika. Ibn Hishām adds that the "
+                      "lām never comes in the dual. So a [[mubham]] with a kāf points far, and one "
+                      "without points near.",
+                "examples": [
+                    ("2:2:1", "dem_far", "Dhālika: the lām and the kāf, so far."),
+                    ("2:5:1", "dem_far", "Ulāʾika, “those”: far, for many."),
+                    ("20:17:2", "dem_far", "Wa-mā tilka bi-yamīnika, “what is that in your right "
+                                           "hand”: tilka, far and feminine."),
+                ],
+            },
+            {
+                "title": "The hā of attention",
+                "matn": ("QatrNada", "وفي الجمع في لغة من مده وفيما تقدمته ها التنبيه"),
+                "en": "The hā- in front of hādhā, hādhihi and hāʾulāʾi is hā al-tanbīh, “the hā "
+                      "that calls attention”. Where it stands, Ibn Hishām says, the lām of the far "
+                      "form does not: one says hādhā and dhālika, but not hā-dhālika.",
+                "examples": [
+                    ("87:18:2", "dem_near", "Inna hādhā la-fī l-ṣuḥufi l-ūlā, “this is in the "
+                                            "former scriptures”: hādhā, near."),
+                    ("95:3:1", "dem_near", "Wa-hādhā l-baladi l-amīni, “and this safe land”."),
+                ],
+            },
+        ],
+        "practice": {"suras": [], "ayas": ["2:2", "2:5", "2:35", "106:3", "95:3", "20:17", "2:252", "87:18", "83:17",
+                                              "76:22", "98:7", "98:8", "2:16"],
+                     "mode": "pointing",
+                     "ask": "Does each highlighted word point at something near or something far?"},
+    },
 ]
 
 # ----------------------------------------------------------------------------- curriculum
@@ -1519,7 +1590,7 @@ CURRICULUM = [
     Topic("Attached Genitive Pronouns", "الضمائر المتصلة المجرورة", ("QatrNada", "أو بارز وهو إما متصل ك\"تاء\" \"قمت\" وكاف \"أكرمك\" وهاء \"غلامه\""), [("109:6:2", "pron_suffix")], (13,)),
     Topic("Interjections", "حروف النداء", ("Ajrumiyya", "المنادى خمسة أنواع: المفرد العلم، والنكرة المقصودة"), [("109:1:2", "voc")], (14,)),
     Topic("Genitive Compound", "شبه الجملة: الجار والمجرور", ("Ajrumiyya", "فأما المخفوض بالحرف فهو: ما يخفض بمن، وإلى، وعن، وعلى"), [("103:2:4", "after_p")], (15,)),
-    Topic("Demonstrative Compound", "المركب الإشاري", ("QatrNada", "ثم الإشارة وهي ذا للمذكر، وذي وذه وتي وته وتا للمؤنث"), [("2:2:1", "dem")], ()),
+    Topic("Demonstrative Compound", "المركب الإشاري", ("QatrNada", "ثم الإشارة وهي ذا للمذكر، وذي وذه وتي وته وتا للمؤنث"), [("2:2:1", "dem")], (16,)),
     Topic("Interrogative Pronouns", "أسماء الاستفهام", ("QatrNada", "وذا بعد ما أو من الاستفهاميتين"), [("105:1:3", "intg")], ()),
     Topic("Relative Pronouns", "الأسماء الموصولة", ("QatrNada", "ثم الموصول، وهو الذي والتي، واللذان واللتان"), [("1:7:2", "rel")], ()),
     Topic("Root Words and Patterns", "المادة والوزن", ("Miftah", "فالثلاثي ثلاثة أبنية: فعل، وفعل، وفعل"), [("1:4:1", "wazn:fāʿil"), ("105:1:4", "wazn:faʿala")], ()),

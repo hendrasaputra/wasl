@@ -1298,6 +1298,44 @@ TR = {
         "Lakum: la- beserta kata gantinya, khabar.",
     "Li-llāhi, in al-ḥamdu li-llāhi: the khabar of al-ḥamdu.":
         "Li-llāhi, dalam al-ḥamdu li-llāhi: khabar dari al-ḥamdu.",
+    "Pointing words: this and that":
+        "Kata tunjuk: ini dan itu",
+    "Find a demonstrative, say what it points at, and say whether it is for something near or far.":
+        "Temukan isim isyarah, sebutkan apa yang ditunjuknya, dan katakan apakah itu untuk sesuatu yang dekat atau jauh.",
+    "Does each highlighted word point at something near or something far?":
+        "Apakah setiap kata yang disorot menunjuk pada sesuatu yang dekat atau jauh?",
+    "A word that points":
+        "Kata yang menunjukkan",
+    "Among the definite, lesson 6 met the [[mubham]], the word that points: hādhā, hādhihi, hāʾulāʾi, “this, these”. It is definite because it points at one thing in front of the speaker, and like the pronoun it is mabnī.":
+        "Di antara isim makrifat, pelajaran 6 membahas [[mubham]], kata yang menunjuk: hādhā, hādhihi, hāʾulāʾi, “ini, mereka ini”. Isim ini makrifat karena menunjuk pada sesuatu yang berada di hadapan pembicara, dan seperti kata ganti, isim ini mabnī.",
+    "Dhālika l-kitābu, “that Book”.":
+        "Dhālika l-kitābu, “Kitab itu”.",
+    "Rabba hādhā l-bayti, “the Lord of this House”: hādhā, mabnī.":
+        "Rabba hādhā l-bayti, “Tuhan rumah ini”: hādhā, mabnī.",
+    "Ibn Hishām lists them: dhā for one masculine; dhī, dhih, tī, tih and tā for one feminine; dhāni and tāni for two, with an alif in rafʿ and a yāʾ in khafḍ and naṣb, as the dual of lesson 5; and ulāʾi for many, masculine or feminine.":
+        "Ibn Hishām menyebutkan bentuk-bentuknya: dhā untuk satu mudzakkar; dhī, dhih, tī, tih, dan tā untuk satu muannats; dhāni dan tāni untuk dua, dengan alif pada rafʿ dan yāʾ pada khafḍ dan naṣb, seperti mutsanna pada pelajaran 5; serta ulāʾi untuk banyak, baik mudzakkar maupun muannats.",
+    "Hādhihi l-shajarata, “this tree”: hādhihi, for one feminine.":
+        "Hādhihi l-shajarata, “pohon ini”: hādhihi, untuk satu muannats.",
+    "Ibnatayya hātayni, “these two daughters of mine”: hātayni, for two, with the yāʾ.":
+        "Ibnatayya hātayni, “kedua putriku ini”: hātayni, untuk dua, dengan yāʾ.",
+    "Near and far":
+        "Dekat dan jauh",
+    "For something far, a kāf is added: dhāka, or with a lām before the kāf, dhālika. The feminine is tilka, the plural ulāʾika. Ibn Hishām adds that the lām never comes in the dual. So a [[mubham]] with a kāf points far, and one without points near.":
+        "Untuk sesuatu yang jauh, ditambahkan kāf: dhāka, atau dengan lām sebelum kāf, dhālika. Bentuk muannatsnya adalah tilka, bentuk jamaknya ulāʾika. Ibn Hishām menambahkan bahwa lām tidak pernah digunakan pada mutsanna. Jadi, [[mubham]] dengan kāf menunjukkan sesuatu yang jauh, sedangkan tanpa kāf menunjukkan sesuatu yang dekat.",
+    "Dhālika: the lām and the kāf, so far.":
+        "Dhālika: ada lām dan kāf, maka jauh.",
+    "Ulāʾika, “those”: far, for many.":
+        "Ulāʾika, “mereka itu”: jauh, untuk jumlah banyak.",
+    "Wa-mā tilka bi-yamīnika, “what is that in your right hand”: tilka, far and feminine.":
+        "Wa-mā tilka bi-yamīnika, “apakah itu yang di tangan kananmu”: tilka, jauh dan muannats.",
+    "The hā of attention":
+        "Hā untuk menarik perhatian",
+    "The hā- in front of hādhā, hādhihi and hāʾulāʾi is hā al-tanbīh, “the hā that calls attention”. Where it stands, Ibn Hishām says, the lām of the far form does not: one says hādhā and dhālika, but not hā-dhālika.":
+        "Hā di depan hādhā, hādhihi, dan hāʾulāʾi adalah hā al-tanbīh, “hā yang menarik perhatian”. Menurut Ibn Hishām, jika hā itu digunakan, lām pada bentuk jauh tidak digunakan: yang diucapkan adalah hādhā dan dhālika, bukan hā-dhālika.",
+    "Inna hādhā la-fī l-ṣuḥufi l-ūlā, “this is in the former scriptures”: hādhā, near.":
+        "Inna hādhā la-fī l-ṣuḥufi l-ūlā, “ini terdapat dalam kitab-kitab terdahulu”: hādhā, dekat.",
+    "Wa-hādhā l-baladi l-amīni, “and this safe land”.":
+        "Wa-hādhā l-baladi l-amīni, “dan negeri yang aman ini”.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -2582,5 +2620,43 @@ TR = {
         "Lakum: la- bersama kata ganti namanya, khabar.",
     "Li-llāhi, in al-ḥamdu li-llāhi: the khabar of al-ḥamdu.":
         "Li-llāhi, dalam al-ḥamdu li-llāhi: khabar bagi al-ḥamdu.",
+    "Pointing words: this and that":
+        "Kata tunjuk: ini dan itu",
+    "Find a demonstrative, say what it points at, and say whether it is for something near or far.":
+        "Cari kata tunjuk, nyatakan perkara yang ditunjukkannya, dan nyatakan sama ada kata itu merujuk kepada sesuatu yang dekat atau jauh.",
+    "Does each highlighted word point at something near or something far?":
+        "Adakah setiap perkataan yang diserlahkan merujuk kepada sesuatu yang dekat atau jauh?",
+    "A word that points":
+        "Perkataan yang menunjukkan",
+    "Among the definite, lesson 6 met the [[mubham]], the word that points: hādhā, hādhihi, hāʾulāʾi, “this, these”. It is definite because it points at one thing in front of the speaker, and like the pronoun it is mabnī.":
+        "Antara isim makrifah, dalam pelajaran 6 kita bertemu dengan [[mubham]], iaitu perkataan yang menunjuk: hādhā, hādhihi, hāʾulāʾi, “ini, ini semua”. Ia makrifah kerana menunjuk kepada satu benda di hadapan orang yang bercakap, dan seperti kata ganti nama, ia mabnī.",
+    "Dhālika l-kitābu, “that Book”.":
+        "Dhālika l-kitābu, “Kitab itu”.",
+    "Rabba hādhā l-bayti, “the Lord of this House”: hādhā, mabnī.":
+        "Rabba hādhā l-bayti, “Tuhan Rumah ini”: hādhā, mabnī.",
+    "Ibn Hishām lists them: dhā for one masculine; dhī, dhih, tī, tih and tā for one feminine; dhāni and tāni for two, with an alif in rafʿ and a yāʾ in khafḍ and naṣb, as the dual of lesson 5; and ulāʾi for many, masculine or feminine.":
+        "Ibn Hishām menyenaraikannya: dhā untuk satu muzakkar; dhī, dhih, tī, tih dan tā untuk satu muannas; dhāni dan tāni untuk dua, dengan alif dalam rafʿ dan yāʾ dalam khafḍ dan naṣb, seperti muthanna dalam pelajaran 5; dan ulāʾi untuk ramai, sama ada muzakkar atau muannas.",
+    "Hādhihi l-shajarata, “this tree”: hādhihi, for one feminine.":
+        "Hādhihi l-shajarata, “pokok ini”: hādhihi, untuk satu muannas.",
+    "Ibnatayya hātayni, “these two daughters of mine”: hātayni, for two, with the yāʾ.":
+        "Ibnatayya hātayni, “kedua-dua anak perempuan saya ini”: hātayni, untuk dua, dengan yāʾ.",
+    "Near and far":
+        "Dekat dan jauh",
+    "For something far, a kāf is added: dhāka, or with a lām before the kāf, dhālika. The feminine is tilka, the plural ulāʾika. Ibn Hishām adds that the lām never comes in the dual. So a [[mubham]] with a kāf points far, and one without points near.":
+        "Untuk menunjukkan sesuatu yang jauh, huruf kāf ditambah: dhāka, atau dengan lām sebelum kāf, dhālika. Bentuk muannasnya ialah tilka, bentuk jamaknya ulāʾika. Ibn Hishām menambah bahawa lām tidak pernah digunakan dalam muthanna. Jadi, [[mubham]] yang mempunyai kāf menunjukkan sesuatu yang jauh, manakala yang tanpa kāf menunjukkan sesuatu yang dekat.",
+    "Dhālika: the lām and the kāf, so far.":
+        "Dhālika: ada lām dan kāf, maka jauh.",
+    "Ulāʾika, “those”: far, for many.":
+        "Ulāʾika, “mereka itu”: jauh, untuk ramai.",
+    "Wa-mā tilka bi-yamīnika, “what is that in your right hand”: tilka, far and feminine.":
+        "Wa-mā tilka bi-yamīnika, “apakah itu yang di tangan kananmu”: tilka, jauh dan muannas.",
+    "The hā of attention":
+        "Hā perhatian",
+    "The hā- in front of hādhā, hādhihi and hāʾulāʾi is hā al-tanbīh, “the hā that calls attention”. Where it stands, Ibn Hishām says, the lām of the far form does not: one says hādhā and dhālika, but not hā-dhālika.":
+        "Hā di hadapan hādhā, hādhihi dan hāʾulāʾi ialah hā al-tanbīh, “hā yang menarik perhatian”. Menurut Ibn Hishām, apabila hā ini digunakan, lām bagi bentuk jauh tidak digunakan: kita menyebut hādhā dan dhālika, tetapi bukan hā-dhālika.",
+    "Inna hādhā la-fī l-ṣuḥufi l-ūlā, “this is in the former scriptures”: hādhā, near.":
+        "Inna hādhā la-fī l-ṣuḥufi l-ūlā, “ini terdapat dalam kitab-kitab terdahulu”: hādhā, dekat.",
+    "Wa-hādhā l-baladi l-amīni, “and this safe land”.":
+        "Wa-hādhā l-baladi l-amīni, “dan negeri yang aman ini”.",
 },
 }

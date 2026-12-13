@@ -113,6 +113,8 @@ UI = {
  "nasb_c":     {"en": "Naṣb", "id": "Naṣb", "ms": "Naṣb"},
  "harf_c":     {"en": "A particle", "id": "Huruf", "ms": "Huruf"},
  "tabi_c":     {"en": "Following", "id": "Tābiʿ", "ms": "Tābiʿ"},
+ "near_c":     {"en": "Near", "id": "Dekat", "ms": "Dekat"},
+ "far_c":      {"en": "Far", "id": "Jauh", "ms": "Jauh"},
  "p1_c":       {"en": "Speaker", "id": "Mutakallim", "ms": "Mutakallim"},
  "p2_c":       {"en": "Spoken to", "id": "Mukhāṭab", "ms": "Mukhāṭab"},
  "p3_c":       {"en": "Absent", "id": "Ghāʾib", "ms": "Ghāʾib"},
@@ -219,6 +221,7 @@ SURA_NAMES = {1: "al-Fātiḥa", 2: "al-Baqara", 7: "al-Aʿrāf", 10: "Yūnus", 
               23: "al-Muʾminūn", 49: "al-Ḥujurāt", 88: "al-Ghāshiya", 3: "Āl ʿImrān",
               12: "Yūsuf", 80: "ʿAbasa", 85: "al-Burūj", 91: "al-Shams", 97: "al-Qadr",
               99: "al-Zalzala", 102: "al-Takāthur", 104: "al-Humaza", 110: "al-Naṣr", 114: "al-Nās",
+              28: "al-Qaṣaṣ", 76: "al-Insān", 83: "al-Muṭaffifīn", 87: "al-Aʿlā", 98: "al-Bayyina",
               89: "al-Fajr", 95: "al-Tīn", 113: "al-Falaq",
               19: "Maryam", 21: "al-Anbiyāʾ", 34: "Sabaʾ", 36: "Yā Sīn", 11: "Hūd",
               93: "al-Ḍuḥā", 101: "al-Qāriʿa", 106: "Quraysh", 108: "al-Kawthar", 94: "al-Sharḥ", 20: "Ṭā Hā",
@@ -289,6 +292,8 @@ def seg_data(seg, word, df=None, cp=None):
         d["cp"] = cp          # the second word of a compound, and which (lesson 7)
     if person(seg, word):
         d["pp"] = person(seg, word)   # a detached pronoun of rafʿ, and whose (lesson 11)
+    if pointing(seg):
+        d["dm"] = pointing(seg)        # a demonstrative, near or far (lesson 16)
     if attached(seg, word):
         d["pa"] = attached(seg, word)  # a joined pronoun in khafḍ, whose, and why (lesson 13)
     if state(seg, word):
@@ -559,6 +564,7 @@ def shows(kind, word, segs, prev, ref):
                  and before[-1] is bstem and "INDEF" not in bstem["feat"]
                  and not any(s["tag"] == "DET" for s in before),
         "doer": stem.get("case") == "NOM" and bstem is not None and bstem["kind"] == "fil",
+        "dem_near": pointing(stem) == "near", "dem_far": pointing(stem) == "far",
         "pron_annexed": (attached(stem, word) or "").endswith(":i"),
         "pron_after_p": (attached(stem, word) or "").endswith(":p"),
         "speaker": (person(stem, word) or "")[:1] == "1",
@@ -710,6 +716,15 @@ def attached(seg, word):
     else:
         why = "p" if seg["part"] == "stem" and any(s["tag"] == "P" for s in word[:i]) else None
     return f"{pers}:{why}" if pers and why else None
+
+
+def pointing(seg):
+    """'near' or 'far' for a demonstrative (lesson 16). Qaṭr p. 8: 'the far one is with the
+    kāf', so a kāf in the word decides it - dhālika, tilka, ulāʾika, dhālikum. Left out: dhā alone,
+    which after mā or man is the relative of lesson 17; hunā, a place; and hākadhā, 'thus'."""
+    if seg["tag"] != "DEM" or seg.get("lemma_id") in ("*aA", "hunaA", "ha`ka*aA"):
+        return None
+    return "far" if "k" in END_MARKS.sub("", seg["bw"]) else "near"
 
 
 def khafd_why(ws, wi, cp):
@@ -894,7 +909,7 @@ PRACTICE = {"kind": lambda d: d["k"], "state": lambda d: d.get("st"), "gender": 
             "compound": lambda d: d.get("cp"), "person": lambda d: (d.get("pp") or "")[:1] or None,
             "attached": lambda d: (d.get("pa") or "")[:1] or None,
             "vocative": lambda d: (d.get("vc") or ":").split(":")[0] or None,
-            "khafd": lambda d: d.get("kh")}
+            "khafd": lambda d: d.get("kh"), "pointing": lambda d: d.get("dm")}
 
 
 def practice_items(L):

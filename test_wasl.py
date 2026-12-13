@@ -684,6 +684,19 @@ _kh = lambda ref: [g.get("kh") for g in _any(ref) if g.get("kh")] or [None]
 KHKEY = {"1:1:1": "harf", "1:1:2": "idafa", "1:1:3": "tabi", "103:1:1": "harf", "1:2:3": None}
 bad_kh = [f"{r} {_kh(r)}" for r, k in KHKEY.items() if _kh(r) != [k]]
 check(f"the reason for khafḍ is right on all {len(KHKEY)} words of the key", not bad_kh, "; ".join(bad_kh))
+# lesson 16: near or far, re-read from the letters - Qaṭr's "the far one is with the kāf"
+dm_bad = [f"{sura}:{a_}:{w_ + 1} {g['ar']} {g['dm']}"
+          for sura, ayas in list(L["suras"].items()) + list(L["extra"].items())
+          for a_, ws in ayas for w_, segs in enumerate(ws) for g in segs
+          if g.get("dm") and g["dm"] != ("far" if "ك" in _letters(g["ar"]) else "near")]
+dm_n = sum(1 for ayas in list(L["suras"].values()) + list(L["extra"].values())
+           for _, ws in ayas for segs in ws for g in segs if g.get("dm"))
+check(f"every demonstrative ({dm_n}) is far exactly when it has a kāf", dm_n >= 14 and not dm_bad,
+      "; ".join(dm_bad[:4]))
+_dm = lambda ref: [g.get("dm") for g in _any(ref) if g.get("dm")] or [None]
+DMKEY = {"2:2:1": "far", "2:5:1": "far", "106:3:3": "near", "2:35:14": "near", "2:2:2": None}
+bad_dm = [f"{r} {_dm(r)}" for r, k in DMKEY.items() if _dm(r) != [k]]
+check(f"near or far is right on all {len(DMKEY)} words of the key", not bad_dm, "; ".join(bad_dm))
 # the curriculum follows IQL's fifty topics in order, and every written lesson sits in one
 check("the curriculum has 50 topics, each with its book's words or a written lesson",
       len(L["curriculum"]) == 50 and all(t["matn"] or t["lessons"] for t in L["curriculum"]))

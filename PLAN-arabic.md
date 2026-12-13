@@ -3,7 +3,7 @@
 
 # PLAN — learning Arabic in Wasl
 
-Status: lessons 1-15 built 2026-12-13 (topics 1-14 of 50; lesson 15 is a particle and its noun). The curriculum follows IQL's fifty
+Status: lessons 1-16 built 2026-12-13 (topics 1-15 of 50; lesson 16 is the demonstratives). The curriculum follows IQL's fifty
 topics; every one of the 47 still to write has its matn and checked Qurʾān examples on the page.
 
 A fifth decision, taken while building: **a Terms part** for the vocabulary of a nahw and
@@ -122,7 +122,7 @@ treatment of the cases (the seven nouns in rafʿ, the fifteen in naṣb), not th
 | 12 | Attached Genitive Pronouns | الضمائر المتصلة المجرورة | lesson 13 | QatrNada p. 8: أو بارز وهو إما متصل ك"تاء" "قمت" وكاف "أكرمك" وهاء "غلامه" | 109:6:2 carries a pronoun joined to it |
 | 13 | Interjections | حروف النداء | lesson 14 | Ajrumiyya p. 21: المنادى خمسة أنواع: المفرد العلم، والنكرة المقصودة | 109:1:2 is called with yā |
 | 14 | Genitive Compound | شبه الجملة: الجار والمجرور | lesson 15 | Ajrumiyya p. 23: فأما المخفوض بالحرف فهو: ما يخفض بمن، وإلى، وعن، وعلى | 103:2:4 follows a particle of khafḍ |
-| 15 | Demonstrative Compound | المركب الإشاري | being written | QatrNada p. 8: ثم الإشارة وهي ذا للمذكر، وذي وذه وتي وته وتا للمؤنث | 2:2:1 is a demonstrative |
+| 15 | Demonstrative Compound | المركب الإشاري | lesson 16 | QatrNada p. 8: ثم الإشارة وهي ذا للمذكر، وذي وذه وتي وته وتا للمؤنث | 2:2:1 is a demonstrative |
 | 16 | Interrogative Pronouns | أسماء الاستفهام | being written | QatrNada p. 9: وذا بعد ما أو من الاستفهاميتين | 105:1:3 is a word of asking |
 | 17 | Relative Pronouns | الأسماء الموصولة | being written | QatrNada p. 9: ثم الموصول، وهو الذي والتي، واللذان واللتان | 1:7:2 is a relative noun |
 | 18 | Root Words and Patterns | المادة والوزن | being written | Miftah p. 36: فالثلاثي ثلاثة أبنية: فعل، وفعل، وفعل | 1:4:1 is on the pattern fāʿil; 105:1:4 is on the pattern faʿala |
