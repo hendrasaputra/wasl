@@ -34,6 +34,44 @@ PALETTE = {  # from the project palette: brass golds into deepening greens
     "grn-3":  "#0C4A31", "grn-4":   "#08301F",
 }
 
+# The theme switch every page shares. Auto follows the device's light or dark setting, which is
+# why the site looked cream on one machine and green on another; Light and Dark override it. The
+# choice is kept beside the language and applied in <head>, before the first paint, so a page
+# never flashes the other theme. Each page's colours are light-dark() pairs: this only sets
+# data-theme, and the CSS maps that to color-scheme.
+THEME = """<style>
+:root{color-scheme:light dark} :root[data-theme=light]{color-scheme:light} :root[data-theme=dark]{color-scheme:dark}
+#theme{display:inline-flex;align-items:center;justify-content:center;width:30px;height:28px;min-height:0;
+  padding:0;border:1px solid color-mix(in srgb,currentColor 28%,transparent);border-radius:8px;
+  background:transparent;color:inherit;font:15px/1 system-ui,sans-serif;cursor:pointer;flex:0 0 auto}
+#theme:hover{border-color:currentColor}
+</style>
+<script>
+(function(){
+  var K = 'wasl-theme', MODES = ['auto', 'light', 'dark'], ICON = {auto: '◐', light: '☀', dark: '☾'},
+      NAME = {en: ['Theme', 'Auto', 'Light', 'Dark'], id: ['Tema', 'Otomatis', 'Terang', 'Gelap'],
+              ms: ['Tema', 'Automatik', 'Cerah', 'Gelap']}, root = document.documentElement;
+  function get(){ try { return MODES.indexOf(localStorage.getItem(K)) > 0 ? localStorage.getItem(K) : 'auto'; } catch (e) { return 'auto'; } }
+  function apply(m){ if (m === 'auto') delete root.dataset.theme; else root.dataset.theme = m; }
+  function paint(){
+    var b = document.getElementById('theme'); if (!b) return;
+    var m = get(), l = NAME[root.lang] || NAME.en, t = l[0] + ': ' + l[1 + MODES.indexOf(m)];
+    b.textContent = ICON[m]; b.title = t; b.setAttribute('aria-label', t);
+  }
+  apply(get());
+  document.addEventListener('click', function(e){
+    if (!e.target.closest) return;
+    if (e.target.closest('#theme')) {
+      var m = MODES[(MODES.indexOf(get()) + 1) % 3];
+      try { localStorage.setItem(K, m); } catch (x) { /* unsaved, not fatal */ }
+      apply(m);
+    }
+    if (e.target.closest('#theme,[data-l]')) setTimeout(paint);   // a language button renames it
+  });
+  document.addEventListener('DOMContentLoaded', paint);
+})();
+</script>"""
+
 
 def script_json(value, **kwargs):
     """JSON safe inside an HTML script element; a data string cannot close the element."""
@@ -461,6 +499,7 @@ def main():
                   .replace("{{DATA}}", script_json(data, ensure_ascii=False))
                   .replace("{{ROSETTE}}", rosette())
                   .replace("{{STATS}}", script_json(stats))
+                  .replace("{{THEME}}", THEME)
                   .replace("{{CSSVARS}}", "".join(f"--{k}:{v};" for k, v in PALETTE.items())))
         open(f"{ROOT}/{out_name}", "w", encoding="utf-8").write(out)
         print(f"wrote {out_name}  {os.path.getsize(f'{ROOT}/{out_name}')//1024} KB  "

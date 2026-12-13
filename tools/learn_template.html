@@ -27,22 +27,17 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Learn Arabic — Wasl</title>
 <meta name="color-scheme" content="light dark">
+{{THEME}}
 <style>
 :root{{{CSSVARS}}
-  --paper:#F6F0E4; --paper-2:#EDE4D1; --card:#FBF7EE;
-  --ink:#1A2620; --ink-2:#4F5E56; --ink-3:#56655D; --gold-ink:#765C21;
-  --act:#0F5A3C; --rule:rgba(26,38,32,.13); --rule-2:rgba(169,139,66,.55); --hi:rgba(169,139,66,.15);
-  --wrong:#8E3A2C; --wrong-bg:rgba(142,58,44,.09); --right-bg:rgba(15,90,60,.09);
+  --paper:light-dark(#F6F0E4,#08301F); --paper-2:light-dark(#EDE4D1,#0C4A31); --card:light-dark(#FBF7EE,#0A3A27);
+  --ink:light-dark(#1A2620,#F2EADB); --ink-2:light-dark(#4F5E56,#B9C9BC); --ink-3:light-dark(#56655D,#94AB9F); --gold-ink:light-dark(#765C21,#C9A55F);
+  --act:light-dark(#0F5A3C,#C9A55F); --rule:light-dark(rgba(26,38,32,.13),rgba(201,165,95,.2)); --rule-2:light-dark(rgba(169,139,66,.55),rgba(201,165,95,.5)); --hi:light-dark(rgba(169,139,66,.15),rgba(169,139,66,.2));
+  --wrong:light-dark(#8E3A2C,#E39A86); --wrong-bg:light-dark(rgba(142,58,44,.09),rgba(227,154,134,.12)); --right-bg:light-dark(rgba(15,90,60,.09),rgba(201,165,95,.14));
   --serif:"Iowan Old Style","Palatino Linotype",Palatino,Charter,Georgia,"Times New Roman",serif;
   --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
   --arabic:"Amiri","Scheherazade New","Noto Naskh Arabic","Geeza Pro","Traditional Arabic",serif;
   --tabh:64px;
-}
-@media (prefers-color-scheme: dark){
-  :root{--paper:#08301F; --paper-2:#0C4A31; --card:#0A3A27;
-    --ink:#F2EADB; --ink-2:#B9C9BC; --ink-3:#94AB9F; --gold-ink:#C9A55F; --act:#C9A55F;
-    --rule:rgba(201,165,95,.2); --rule-2:rgba(201,165,95,.5); --hi:rgba(169,139,66,.2);
-    --wrong:#E39A86; --wrong-bg:rgba(227,154,134,.12); --right-bg:rgba(201,165,95,.14)}
 }
 /* text gold is darker than the gold of rules and beads: #A98B42 is 2.9:1 on the paper, under WCAG's 4.5 */
 *{box-sizing:border-box}
@@ -331,6 +326,7 @@ footer.credits a{color:var(--ink-2)}
   <a class="brand" href="index.html"><b>Wasl</b><span class="ar" lang="ar">وصل</span></a>
   <span class="where" id="where"></span>
   <span class="langs" id="langs"></span>
+  <button id="theme" type="button"></button>
 </header>
 <div class="frame" id="frame">
   <nav class="tabs" id="tabs" aria-label="Learning sections"></nav>

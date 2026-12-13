@@ -21,22 +21,17 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Wasl — the lineage of the Prophet Muḥammad, traced to its sources</title>
 <meta name="color-scheme" content="light dark">
+{{THEME}}
 <style>
 /* ---------- tokens: a manuscript page by day, the old green by night ---------- */
 :root{{{CSSVARS}}
-  --paper:#F6F0E4; --paper-2:#EDE4D1; --card:#FBF7EE;
-  --ink:#1A2620; --ink-2:#4F5E56; --ink-3:#56655D; --gold-ink:#765C21;
-  --act:#0F5A3C; --act-2:#0B4630;
-  --rule:rgba(26,38,32,.13); --rule-2:rgba(169,139,66,.55); --hi:rgba(169,139,66,.15);
+  --paper:light-dark(#F6F0E4,#08301F); --paper-2:light-dark(#EDE4D1,#0C4A31); --card:light-dark(#FBF7EE,#0A3A27);
+  --ink:light-dark(#1A2620,#F2EADB); --ink-2:light-dark(#4F5E56,#B9C9BC); --ink-3:light-dark(#56655D,#94AB9F); --gold-ink:light-dark(#765C21,#C9A55F);
+  --act:light-dark(#0F5A3C,#C9A55F); --act-2:light-dark(#0B4630,#E0C07A);
+  --rule:light-dark(rgba(26,38,32,.13),rgba(201,165,95,.2)); --rule-2:light-dark(rgba(169,139,66,.55),rgba(201,165,95,.5)); --hi:light-dark(rgba(169,139,66,.15),rgba(169,139,66,.2));
   --serif:"Iowan Old Style","Palatino Linotype",Palatino,Charter,Georgia,"Times New Roman",serif;
   --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
   --arabic:"Amiri","Scheherazade New","Noto Naskh Arabic","Geeza Pro","Traditional Arabic",serif;
-}
-@media (prefers-color-scheme: dark){
-  :root{--paper:#08301F; --paper-2:#0C4A31; --card:#0A3A27;
-    --ink:#F2EADB; --ink-2:#B9C9BC; --ink-3:#94AB9F; --gold-ink:#C9A55F;
-    --act:#C9A55F; --act-2:#E0C07A;
-    --rule:rgba(201,165,95,.2); --rule-2:rgba(201,165,95,.5); --hi:rgba(169,139,66,.2)}
 }
 /* text gold is darker than the gold of rules and beads: #A98B42 is 2.9:1 on the paper, under WCAG's 4.5 */
 *{box-sizing:border-box}
@@ -242,7 +237,7 @@ footer .inner{max-width:1180px;margin:0 auto;padding:0 24px}
 /* ---------- phones: one column, every target 44px, nothing modal ---------- */
 @media (max-width:640px){
   .mast{flex-wrap:wrap;gap:10px;padding:8px 14px}
-  .brand{order:0}.langs{order:1;margin-left:auto}
+  .brand{order:0}.langs{order:1;margin-left:auto}#theme{order:1;width:36px;height:36px}
   .search{order:2;flex:1 1 100%;max-width:none}
   body.home .search{display:none}      /* the hero carries the search on the front page */
   .hero{padding:26px 0 20px}
@@ -298,6 +293,7 @@ body.home .mast .search{display:none}
   </div>
   <a class="learnlink" href="learn.html" id="learnlink"></a>
   <span class="langs" id="langs"></span>
+  <button id="theme" type="button"></button>
 </header>
 
 <main>

@@ -33,7 +33,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path[:0] = [HERE, ROOT]
 import nasab, quran, roots, lessons, entries, learn_i18n
-from build import PALETTE, script_json, rosette
+from build import PALETTE, THEME, script_json, rosette
 
 MIN_ANCHOR = 25            # normalised characters: shorter phrases recur and prove nothing
 
@@ -921,6 +921,7 @@ def main():
     tpl = open(os.path.join(HERE, "learn_template.html"), encoding="utf-8").read()
     out = (tpl.replace("{{DATA}}", script_json(data, ensure_ascii=False))
               .replace("{{ROSETTE}}", rosette())
+              .replace("{{THEME}}", THEME)
               .replace("{{CSSVARS}}", "".join(f"--{k}:{v};" for k, v in PALETTE.items())))
     open(os.path.join(ROOT, "learn.html"), "w", encoding="utf-8").write(out)
     print(f"wrote learn.html  {os.path.getsize(os.path.join(ROOT, 'learn.html')) // 1024} KB  "

@@ -22,7 +22,7 @@ sys.path.insert(0, HERE)
 sys.path.insert(0, ROOT)
 import nasab, entries, i18n
 from directory import DIRECTORY
-from build import PALETTE, script_json
+from build import PALETTE, THEME, script_json
 
 # Ibn Sa'd and al-Isti'ab open most reports with a chain of transmission. It is a fixed shape,
 # so it can be set apart without parsing it: dim the isnad, leave the report at full weight.
@@ -201,7 +201,7 @@ def main():
                     .replace("{{PID}}", html.escape(pid))
                     .replace("{{BODY}}", "\n".join(secs))
                     .replace("{{UI}}", script_json(UI, ensure_ascii=False))
-                    .replace("{{PALETTE}}", "\n".join(f"  --{k}: {v};" for k, v in PALETTE.items())))
+                    .replace("{{THEME}}", THEME).replace("{{PALETTE}}", "\n".join(f"  --{k}: {v};" for k, v in PALETTE.items())))
         open(f"{ROOT}/bio/{pid}.html", "w", encoding="utf-8").write(out)
         made += 1
     total = sum(os.path.getsize(f"{ROOT}/bio/{f}") for f in os.listdir(f"{ROOT}/bio")
