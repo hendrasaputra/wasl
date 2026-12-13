@@ -525,6 +525,13 @@ function reasonAttached(u){
   return {1: 'The speaker', 2: 'The one spoken to', 3: 'Someone absent'}[pers[0]] + `: ${w}, “${en}”. `
     + (why === 'i' ? 'In khafḍ: the noun before it is annexed to it.' : 'In khafḍ: a particle of khafḍ governs it.');
 }
+/* Why the called noun is built on ḍamma or in naṣb (lesson 14): the builder's `vc`. */
+function reasonVocative(u){
+  return {alam: 'Built on ḍamma: a proper name, called on its own.',
+    maqsuda: 'Built on ḍamma: one particular thing called, with no tanwīn.',
+    mudaf: 'Naṣb: it is annexed, to the word after it or to a pronoun.',
+    tanwin: 'Naṣb, with tanwīn: not annexed, but not one particular thing either.'}[u.seg.vc.split(':')[1]];
+}
 function reasonCompound(u){
   return {idafa: 'Iḍāfa: a noun in khafḍ after a noun with neither al- nor tanwīn, “the … of …”.',
     naat: 'Naʿt: an adjective after its noun, in the same state.',
@@ -748,7 +755,9 @@ const MODES = {
   person: {keys: ['1', '2', '3'], ar: {1: 'متكلم', 2: 'مخاطب', 3: 'غائب'}, label: {1: 'p1_c', 2: 'p2_c', 3: 'p3_c'},
            answer: s => s.pp?.[0], wrong: 'wrong_p', why: u => reasonPerson(u)},
   attached: {keys: ['1', '2', '3'], ar: {1: 'متكلم', 2: 'مخاطب', 3: 'غائب'}, label: {1: 'p1_c', 2: 'p2_c', 3: 'p3_c'},
-           answer: s => s.pa?.[0], wrong: 'wrong_p', why: u => reasonAttached(u)}};
+           answer: s => s.pa?.[0], wrong: 'wrong_p', why: u => reasonAttached(u)},
+  vocative: {keys: ['damm', 'nasb'], ar: {damm: 'مبني على الضم', nasb: 'منصوب'}, label: {damm: 'damm_c', nasb: 'nasb_c'},
+           answer: s => s.vc?.split(':')[0], wrong: 'wrong_p', why: u => reasonVocative(u)}};
 MODES.kind.why = u => reason(u);
 MODES.state.why = u => reasonState(u) + (!P.L.practice.only ? '' : FOLLOWS[u.seg.cp] ? ' ' + FOLLOWS[u.seg.cp]
   : u.seg.c1 ? ' ' + FIRST : '');

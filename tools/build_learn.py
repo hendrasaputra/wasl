@@ -109,6 +109,8 @@ UI = {
  "atf_c":      {"en": "ʿAṭf", "id": "ʿAṭf", "ms": "ʿAṭf"},
  "wrong_p":    {"en": "Not this time. The answer: {k}.", "id": "Belum tepat. Jawabannya: {k}.",
                 "ms": "Belum tepat. Jawapannya: {k}."},
+ "damm_c":     {"en": "Built on ḍamma", "id": "Mabnī atas ḍamma", "ms": "Mabnī atas ḍamma"},
+ "nasb_c":     {"en": "Naṣb", "id": "Naṣb", "ms": "Naṣb"},
  "p1_c":       {"en": "Speaker", "id": "Mutakallim", "ms": "Mutakallim"},
  "p2_c":       {"en": "Spoken to", "id": "Mukhāṭab", "ms": "Mukhāṭab"},
  "p3_c":       {"en": "Absent", "id": "Ghāʾib", "ms": "Ghāʾib"},
@@ -215,6 +217,7 @@ SURA_NAMES = {1: "al-Fātiḥa", 2: "al-Baqara", 7: "al-Aʿrāf", 10: "Yūnus", 
               23: "al-Muʾminūn", 49: "al-Ḥujurāt", 88: "al-Ghāshiya", 3: "Āl ʿImrān",
               12: "Yūsuf", 80: "ʿAbasa", 85: "al-Burūj", 91: "al-Shams", 97: "al-Qadr",
               99: "al-Zalzala", 102: "al-Takāthur", 104: "al-Humaza", 110: "al-Naṣr", 114: "al-Nās",
+              19: "Maryam", 21: "al-Anbiyāʾ", 34: "Sabaʾ", 36: "Yā Sīn", 11: "Hūd",
               93: "al-Ḍuḥā", 101: "al-Qāriʿa", 106: "Quraysh", 108: "al-Kawthar", 94: "al-Sharḥ", 20: "Ṭā Hā",
               24: "al-Nūr", 31: "Luqmān", 55: "al-Raḥmān", 71: "Nūḥ", 96: "al-ʿAlaq",
               103: "al-ʿAṣr", 105: "al-Fīl", 109: "al-Kāfirūn", 111: "al-Masad", 112: "al-Ikhlāṣ"}
@@ -247,9 +250,16 @@ def aya_data(n, a, ws):
     around a kalima - definiteness and the compound - decided here with the rest."""
     out = []
     cps = [compound(w, f"{n}:{a}:{wi + 1}") for wi, w in enumerate(ws)]
+    vcs = {}
+    for wi in range(len(ws)):
+        v = vocative(ws, wi, cps)
+        if v:   # on the called noun: the word itself, or the one after a free-standing yā
+            vcs[wi if any(s["part"] == "stem" and s["tag"] != "VOC" for s in ws[wi]) else wi + 1] = v
     for wi, w in enumerate(ws):
         stem, df, cp = stem_of(w), definite(ws, wi), cps[wi]
         out.append([seg_data(s, w, **({"df": df, "cp": cp} if s is stem else {})) for s in w])
+        if wi in vcs:
+            next(d for d, s in zip(out[-1], w) if s["part"] == "stem" and s["tag"] != "VOC")["vc"] = vcs[wi]
         if wi + 1 < len(ws) and cps[wi + 1] == "idafa":
             # the first term of an iḍāfa (lesson 12): the word the next one is annexed to
             next(d for d, s in zip(out[-1], w) if s is stem)["c1"] = "idafa"
@@ -445,6 +455,15 @@ def word_before(ref):
     return ws[r.word - 2] if r.word and r.word > 1 else None
 
 
+def voc_of(ref):
+    """vocative() for the word a ref names, whether yā is on it or stands just before it."""
+    ws, i = aya_of(ref)
+    cps = [compound(w, f"{parse_ref(ref).sura}:{parse_ref(ref).aya}:{j + 1}") if j in (i, i + 1) else None
+           for j, w in enumerate(ws)]
+    own = any(s["part"] == "stem" and s["tag"] != "VOC" for s in ws[i])
+    return (vocative(ws, i, cps) if own else None) or (vocative(ws, i - 1, cps) if i else None) or ""
+
+
 def aya_of(ref):
     """(the āya's words, the index of the ref's word) - for answers that look at neighbours."""
     r = parse_ref(ref)
@@ -479,6 +498,8 @@ def shows(kind, word, segs, prev, ref):
         return stem["kind"] == "fil" and f"({kind[5:]})" in f if kind[5:] in FORMS else False
     if kind.startswith("root_"):
         return weak_class(stem.get("root")) == kind[5:]
+    if kind in ("voc_damm", "voc_nasb"):    # here, not in the table below: voc_of() calls
+        return voc_of(ref).startswith(kind[4:])   # compound(), which calls shows() for every kind
     return {
         "al": any(s["tag"] == "DET" for s in word),
         "gen": stem.get("case") == "GEN",
@@ -682,6 +703,40 @@ def attached(seg, word):
     return f"{pers}:{why}" if pers and why else None
 
 
+def vocative(ws, wi, cps):
+    """'damm:alam', 'damm:maqsuda', 'nasb:mudaf' or 'nasb:tanwin' for the noun called by yā
+    (lesson 14), or None. Decided by al-Ājurrūmiyya's five kinds (p. 21) from the shape of the
+    words, never from the corpus's case: it tags yā qawmi rafʿ forty times and naṣb thirty, and
+    yā Mūsā both ways. A proper name alone, and a common noun with a written ḍamma and no
+    tanwīn - one particular thing called - are built on ḍamma. Annexed to a word or to a
+    pronoun (written, or the unwritten -ī of yā qawmi) it is in naṣb; so is a noun with the
+    tanwīn of fatḥa, which may be an indefinite not meant for one or like an annexed one - the
+    shape cannot tell those two apart, and both are naṣb. Left out: ayyuhā, whose noun is the
+    word after it; allāhumma; and the yā of layta and of a lament."""
+    w = ws[wi]
+    if not any(s["tag"] == "VOC" for s in w):
+        return None
+    called = [s for s in w if s["part"] == "stem" and s["tag"] != "VOC"]
+    if not called and wi + 1 < len(ws):
+        wi, w = wi + 1, ws[wi + 1]
+        called = [s for s in w if s["part"] == "stem"]
+    if not called or called[0]["tag"] not in ("N", "PN") or called[0].get("lemma_id") in ("Oay~", ">ay~"):
+        return None
+    stem = called[0]
+    if stem.get("lemma_id", "").startswith("{ll~ahum"):     # allāhumma: its -mma stands for the yā
+        return None
+    annexed = any(s["part"] == "suffix" and s["tag"] == "PRON" for s in w) or \
+        (wi + 1 < len(ws) and cps[wi + 1] == "idafa")
+    if annexed:
+        return "nasb:mudaf"
+    bw = END_MARKS.sub("", stem["bw"])
+    if stem["tag"] == "PN":
+        return "damm:alam"
+    if bw.endswith("F"):
+        return "nasb:tanwin"
+    return "damm:maqsuda" if bw.endswith("u") else None
+
+
 # --------------------------------------------------------------------------- definiteness
 # Al-Ājurrūmiyya p. 14: the definite are five - the pronoun, the proper name, the mubham
 # (this, these), the noun with al-, and what is annexed to one of these four; Qaṭr p. 8 adds
@@ -810,7 +865,8 @@ def check_lessons():
 PRACTICE = {"kind": lambda d: d["k"], "state": lambda d: d.get("st"), "gender": lambda d: d.get("g"),
             "number": lambda d: d.get("n"), "definite": lambda d: (d.get("df") or "")[:1] or None,
             "compound": lambda d: d.get("cp"), "person": lambda d: (d.get("pp") or "")[:1] or None,
-            "attached": lambda d: (d.get("pa") or "")[:1] or None}
+            "attached": lambda d: (d.get("pa") or "")[:1] or None,
+            "vocative": lambda d: (d.get("vc") or ":").split(":")[0] or None}
 
 
 def practice_items(L):

@@ -27,7 +27,7 @@ check any line against the book is not. If you change nothing else, keep that.
 | Languages | English, Indonesian, Malay — complete |
 | Data checks | 79 independent + 22 parser regressions |
 | Responsive checks | CI: tree phone/tablet/desktop + biography phone |
-| Learning section | learn.html: a 50-topic curriculum in IQL's order (Fundamentals of Arabic Grammar and Morphology), every topic with its matn and checked Qurʾān examples; lessons 1-13 written (topics 1-12); 70 terms, 49 roots; sources al-Ājurrūmiyya, Qaṭr al-Nadā, al-Miftāḥ fī l-Ṣarf; English with reviewed Malay and Indonesian (Dec 2026) |
+| Learning section | learn.html: a 50-topic curriculum in IQL's order (Fundamentals of Arabic Grammar and Morphology), every topic with its matn and checked Qurʾān examples; lessons 1-14 written (topics 1-13); 71 terms, 49 roots; sources al-Ājurrūmiyya, Qaṭr al-Nadā, al-Miftāḥ fī l-Ṣarf; English with reviewed Malay and Indonesian (Dec 2026) |
 | Interface | index.html is person-first: search, then one person with their thread of descent (sources on every link), brief, family and the books. tree.html keeps the whole-tree explorer (Sept 2026) |
 | Sources | 8 OpenITI texts, pinned by version URI |
 
@@ -265,7 +265,7 @@ copy in hand and marked unverifiable by script.
 and badged in the page. Adding readings to `tools/translit.py` and re-running
 `tools/retranslit.py --write` reduces the count.
 
-**The learning section is thirteen lessons deep, in a fifty-topic curriculum.** The order is the
+**The learning section is fourteen lessons deep, in a fifty-topic curriculum.** The order is the
 IQL Foundation's course (`lessons.CURRICULUM`, table in PLAN-arabic.md); that page names topics
 only, so each topic rests on a matn phrase (al-Ājurrūmiyya, Qaṭr al-Nadā, or al-Miftāḥ for
 ṣarf) and Qurʾān examples whose claims the corpus bears out. Writing a lesson for a topic means
@@ -294,6 +294,10 @@ test_wasl re-reads each from its letters against the list. Lesson 12 (iḍāfa) 
 term too (`c1`, set in aya_data from the next word's `cp`), so `only: "idafa"` drills both
 terms. Lesson 13 adds `attached()`: `pa` ("3MP:i") on a joined pronoun in khafḍ, annexed to a
 noun (i) or after a particle (p); a pronoun on a verb, on inna or on another pronoun is not one.
+Lesson 14 adds `vocative()`: `vc` ("damm:alam", "nasb:mudaf") on the noun yā calls, decided
+from al-Ajurrumiyya's five kinds and the written shape - never the corpus's case, which tags
+yā qawmi both ways. Its claims are a branch in shows(), not the table: shows() builds every
+claim eagerly, and voc_of() calls compound(), which calls shows() - in the table it recursed.
 Open questions for the owner are in DECISIONS.md. Drafts are
 now written by the Codex CLI, not qwen, with `assist.LEXICON` in the prompt. Lesson 3 added the SIGN of iʿrāb, `build_learn.sign()`, put in the page as `sg`: the
 lens and the practice say it rather than read the last vowel, because dīni ('my religion')

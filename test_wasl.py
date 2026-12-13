@@ -626,7 +626,10 @@ for sura, ayas in list(L["suras"].items()) + list(L["extra"].items()):
                     host = segs[gi - 1] if gi else None
                     ok_why = (why == "p" and any(x["t"] == "P" for x in segs[:gi])) or \
                              (why == "i" and host is not None and host["k"] == "ism" and host["t"] != "PRON")
-                    if pers not in JOINED.get(_letters(g["ar"]), "").split() or not ok_why:
+                    lt = _letters(g["ar"])
+                    if lt == "ا" and gi and _letters(segs[gi - 1]["ar"]).endswith("ن"):
+                        lt = "نا"     # minnā, ʿannā: the pronoun's nūn merged into the particle's
+                    if pers not in JOINED.get(lt, "").split() or not ok_why:
                         pa_bad.append(f"{sura}:{a_}:{w_ + 1}:{gi + 1} {g['ar']} {g['pa']}")
 check(f"every joined pronoun in khafḍ ({pa_n}) has the person its letters say, after a noun or a particle",
       pa_n > 20 and not pa_bad, "; ".join(pa_bad[:4]))
@@ -634,6 +637,33 @@ _pa = lambda ref: [g.get("pa") for g in _any(ref) if g.get("pa")] or [None]
 PAKEY = {"109:6:2": "2MP:i", "109:6:1": "2MP:p", "1:7:4": "3MP:p", "1:6:1": None, "1:7:3": None}
 bad_pa = [f"{r} {_pa(r)}" for r, k in PAKEY.items() if _pa(r) != [k]]
 check(f"the joined pronoun is right on all {len(PAKEY)} words of the key", not bad_pa, "; ".join(bad_pa))
+# lesson 14: the called noun, re-read from the written word - a ḍamma or the tanwīn of fatḥa
+# on its last letter, a pronoun joined to it, the next word annexed to it - not from the
+# corpus's case, which disagrees with itself on yā qawmi and yā Mūsā
+DAMMA, FATHATAN = "\u064f", "\u064b"
+_last_vowel = lambda ar: next((c for c in reversed(ar) if c in DAMMA + FATHATAN + "\u0650\u064e"), "")
+vc_bad, vc_n = [], 0
+for sura, ayas in list(L["suras"].items()) + list(L["extra"].items()):
+    for a_, ws in ayas:
+        for w_, segs in enumerate(ws):
+            for gi, g in enumerate(segs):
+                if g.get("vc"):
+                    vc_n += 1
+                    annexed = any(x["t"] == "PRON" and x["p"] == "suffix" for x in segs) or \
+                        (w_ + 1 < len(ws) and any(x.get("cp") == "idafa" for x in ws[w_ + 1]))
+                    shape_ok = {"damm:alam": g["t"] == "PN" and not annexed,
+                          "damm:maqsuda": g["t"] == "N" and not annexed and _last_vowel(g["ar"]) == DAMMA,
+                          "nasb:mudaf": annexed,
+                          "nasb:tanwin": not annexed and _last_vowel(g["ar"]) == FATHATAN}[g["vc"]]
+                    if not shape_ok:
+                        vc_bad.append(f"{sura}:{a_}:{w_ + 1} {g['ar']} {g['vc']}")
+check(f"every called noun ({vc_n}) is built on ḍamma or in naṣb as its written shape says",
+      vc_n >= 16 and not vc_bad, "; ".join(vc_bad[:4]))
+_vc = lambda ref: [g.get("vc") for g in _any(ref) if g.get("vc")] or [None]
+VCKEY = {"2:35:2": "damm:alam", "11:44:2": "damm:maqsuda", "36:30:1": "nasb:tanwin", "12:4:5": "nasb:mudaf",
+         "71:2:2": "nasb:mudaf", "12:4:3": None}
+bad_vc = [f"{r} {_vc(r)}" for r, k in VCKEY.items() if _vc(r) != [k]]
+check(f"the called noun is right on all {len(VCKEY)} words of the key", not bad_vc, "; ".join(bad_vc))
 # the curriculum follows IQL's fifty topics in order, and every written lesson sits in one
 check("the curriculum has 50 topics, each with its book's words or a written lesson",
       len(L["curriculum"]) == 50 and all(t["matn"] or t["lessons"] for t in L["curriculum"]))

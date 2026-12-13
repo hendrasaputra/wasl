@@ -59,3 +59,29 @@ does not tag it, so no script can check an answer.
 - **A. Leave it unpractised.** Every answer the site checks stays machine-checked. *(recommended)*
 - B. Hand-tag a small answer key (say 15 iḍāfas), shown as "our reading", like the summaries'
   editorial lines.
+
+## 5. Yā ayyuhā is left out of the vocative
+
+**Found:** yā ayyuhā l-nāsu / yā ayyuhā lladhīna āmanū is the commonest call in the Qurʾān (173
+times), but neither al-Ājurrūmiyya nor Qaṭr al-Nadā treats ayyuhā on the pages lesson 14
+rests on. The corpus also calls ayyu rafʿ where the grammarians call it built on ḍamma.
+
+**Now:** lesson 14 says so in a note and its practice leaves ayyuhā out.
+
+**Options:**
+- **A. Keep it out until a lesson reaches a matn that treats it** (Qaṭr's fuller chapters, or a
+  commentary added to sources.tsv). *(recommended)*
+- B. Teach it now as our note, unanchored, and practise it.
+
+## 6. The corpus's case for called nouns is not used
+
+**Found:** the Quranic Arabic Corpus tags yā qawmi as rafʿ 40 times and naṣb 30 times, and yā
+Mūsā both ways. Lesson 14 therefore decides built-on-ḍamma or naṣb from al-Ājurrūmiyya's five
+kinds and the written shape of the word, and test_wasl re-checks every answer from the shape.
+
+**Now:** the shape decides; the corpus's case is ignored for these words only.
+
+**Options:**
+- **A. Keep it so.** *(recommended)*
+- B. Report the inconsistency upstream to the corpus's maintainers (their contact details are
+  in the corpus notice). You'd send that yourself.

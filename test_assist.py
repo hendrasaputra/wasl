@@ -154,6 +154,8 @@ check("a sound masculine plural made 'muannats' is rejected",
       assist.terms_ok("The sound masculine plural", "Jamak muannats", "id"))
 check("a term of an iḍāfa made 'istilah' is rejected",
       assist.terms_ok("The second term is in khafḍ", "Istilah kedua dalam keadaan khafḍ", "ms"))
+check("'built on ḍamma' rendered without mabnī is rejected",
+      assist.terms_ok("It is built on ḍamma", "Ia dibina atas ḍamma", "ms"))
 check("a pronoun made 'pronomina' is rejected, a relative pronoun left to its own name",
       assist.terms_ok("It holds a pronoun", "Ia memuat pronomina", "id")
       and not assist.terms_ok("Relative Pronouns", "Isim maushul", "id"))

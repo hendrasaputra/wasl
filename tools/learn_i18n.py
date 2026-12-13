@@ -1208,6 +1208,54 @@ TR = {
         "-nā, -ka, dan -hu yang sama juga datang setelah fiil, dan dalam posisi itu bukan dalam khafḍ: dalam ihdinā, “tunjukilah kami”, -nā adalah pihak yang diberi petunjuk, seperti kāf pada akramaka. Latihan di bawah ini hanya menanyakan kata ganti dalam khafḍ, setelah isim atau huruf.",
     "Ihdinā: -nā after a verb.":
         "Ihdinā: -nā setelah fiil.",
+    "Calling: the vocative":
+        "Panggilan: munādā",
+    "Find the noun called with yā, say which of the five kinds it is, and say whether it is built on ḍamma or in naṣb.":
+        "Temukan isim yang dipanggil dengan yā, sebutkan termasuk jenis yang mana dari lima jenis, dan sebutkan apakah mabnī dengan ḍamma atau dalam keadaan naṣb.",
+    "Is each highlighted noun, called with yā, built on ḍamma or in naṣb?":
+        "Apakah setiap isim yang dipanggil dengan yā dan disorot itu mabnī atas ḍamma atau dalam keadaan naṣb?",
+    "The one called":
+        "Yang dipanggil",
+    "The [[munada]] is the noun called with yā, “O”. Ibn Hishām counts it among the objects, the nouns in naṣb, and it is in naṣb in three of its five kinds. In the other two it is built on ḍamma.":
+        "[[munada]] adalah isim yang dipanggil dengan yā, “Wahai”. Ibn Hishām memasukkannya ke dalam golongan mafʿūl, yaitu isim-isim dalam keadaan naṣb, dan munādā dalam keadaan naṣb pada tiga dari lima jenisnya. Pada dua jenis lainnya, ia mabnī atas ḍamma.",
+    "Yā qawmi, “O my people”: called with yā.":
+        "Yā qawmi, “Wahai kaumku”: dipanggil dengan yā.",
+    "Five kinds":
+        "Lima jenis",
+    "Ibn Ājurrūm sorts the munādā into five: a proper name on its own, yā zaydu; an indefinite noun meant for one particular thing, yā rajulu said to a man in front of you; an indefinite meant for no one in particular; an annexed noun, yā ʿabda llāhi; and a noun like an annexed one, completed by the word after it, yā ṭāliʿan jabalan, “O you climbing a mountain”.":
+        "Ibn Ājurrūm membagi munādā menjadi lima: nama khusus yang berdiri sendiri, yā zaydu; isim nakirah yang ditujukan kepada satu orang tertentu, yā rajulu yang diucapkan kepada seorang lelaki di hadapanmu; isim nakirah yang ditujukan kepada siapa pun secara umum; isim yang disandarkan, yā ʿabda llāhi; dan isim yang seperti disandarkan, yang dilengkapi oleh kata sesudahnya, yā ṭāliʿan jabalan, “Wahai orang yang sedang mendaki gunung”.",
+    "Nūdiya yā mūsā, “he was called: O Mūsā”: a proper name on its own.":
+        "Nūdiya yā mūsā, “dia dipanggil: Wahai Mūsā”: sebuah nama diri yang berdiri sendiri.",
+    "Built on ḍamma":
+        "Mabnī atas ḍamma",
+    "The first two are built on ḍamma, with no tanwīn: yā zaydu, yā rajulu. Built, not declined: like the mabnī words of lesson 2, the ending stays. Ibn Hishām puts it more widely: such a noun is built on whatever shows its rafʿ, so a dual is yā zaydāni and a plural yā zaydūna.":
+        "Dua yang pertama mabnī atas ḍamma, tanpa tanwīn: yā zaydu, yā rajulu. Mabnī, bukan muʿrab: seperti kata-kata mabnī pada pelajaran 2, akhirnya tetap. Ibn Hishām menyatakannya lebih luas: isim seperti itu mabnī atas tanda rafʿ-nya, sehingga mutsanna menjadi yā zaydāni dan jamak menjadi yā zaydūna.",
+    "Yā ayyuhā l-nāsu, “O people”, is the commonest call in the Qurʾān, but neither book treats ayyuhā on these pages, so the practice leaves it out.":
+        "Yā ayyuhā l-nāsu, “Wahai manusia”, adalah seruan yang paling umum dalam Al-Qurʾān, tetapi kedua buku tidak membahas ayyuhā pada halaman-halaman ini, sehingga latihan ini tidak menyertakannya.",
+    "Yā ādamu: a proper name, ḍamma, no tanwīn.":
+        "Yā ādamu: nama diri, ḍamma, tanpa tanwīn.",
+    "Yā nāru kūnī bardan, “O fire, be cool”: one fire, the one in front of the speaker, so ḍamma.":
+        "Yā nāru kūnī bardan, “Wahai api, jadilah dingin”: satu api, yaitu api yang berada di depan pembicara, maka ḍamma.",
+    "The other three: naṣb":
+        "Tiga yang lainnya: naṣb",
+    "The rest are in naṣb: an annexed noun, yā ahla l-kitābi, “O People of the Book”; a noun like an annexed one, yā ṭāliʿan jabalan; and an indefinite meant for no one, as when a blind man calls out yā rajulan khudh bi-yadī, “someone, take my hand!”":
+        "Selebihnya termasuk naṣb: isim yang diidhafahkan, yā ahla l-kitābi, “Wahai Ahli Kitab”; isim yang seperti isim mudhaf, yā ṭāliʿan jabalan; dan nakirah yang ditujukan kepada siapa saja, seperti ketika seorang tunanetra berseru yā rajulan khudh bi-yadī, “Wahai seseorang, tuntunlah tanganku!”",
+    "Yā banī isrāʾīla, “O Children of Israel”: annexed, so naṣb.":
+        "Yā banī isrāʾīla, “Wahai Bani Israel”: disandarkan, sehingga naṣb.",
+    "Yā ḥasratan ʿalā l-ʿibādi, “alas for the servants”: naṣb, with tanwīn.":
+        "Yā ḥasratan ʿalā l-ʿibādi, “alangkah malangnya para hamba”: naṣb, dengan tanwīn.",
+    "Yā qawmi, yā abati":
+        "Yā qawmi, yā abati",
+    "A noun annexed to “my” is in naṣb too, and in calling its -ī is often dropped, leaving a kasra: yā qawmi, “O my people”. Ibn Hishām lists the ways one may say yā ghulāmī, “O my boy”, and adds yā abati, “O my father”, said with fatḥa or with kasra.":
+        "Isim yang disandarkan kepada “-ku” juga dalam keadaan naṣb, dan akhiran -ī-nya sering dihilangkan ketika dipanggil, sehingga tersisa kasra: yā qawmi, “Wahai kaumku”. Ibn Hishām menyebutkan cara-cara untuk mengucapkan yā ghulāmī, “Wahai anakku”, dan menambahkan yā abati, “Wahai ayahku”, yang diucapkan dengan fatḥa atau kasra.",
+    "Yā qawmi: annexed to an -ī the text does not write, so naṣb, though it ends in kasra.":
+        "Yā qawmi: disandarkan pada -ī yang tidak ditulis dalam teks, sehingga berstatus naṣb, meskipun berakhir dengan kasra.",
+    "Yā abati, “O my father”.":
+        "Yā abati, “Wahai ayahku”.",
+    "the one called":
+        "yang dipanggil",
+    "The noun called with yā, “O”: built on ḍamma when it is a proper name or one particular thing, in naṣb otherwise.":
+        "Isim yang dipanggil dengan yā, “Wahai”: mabnī atas ḍamma jika berupa nama diri atau sesuatu yang tertentu, dan dalam keadaan naṣb selain itu.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -2402,5 +2450,53 @@ TR = {
         "-nā, -ka dan -hu yang sama juga hadir selepas fiil, dan dalam konteks itu, ia bukan dalam keadaan khafḍ: dalam ihdinā, “berilah kami petunjuk”, -nā ialah pihak yang diberi petunjuk, seperti kāf dalam akramaka. Latihan di bawah hanya bertanya tentang kata ganti nama dalam khafḍ, selepas isim atau huruf.",
     "Ihdinā: -nā after a verb.":
         "Ihdinā: -nā selepas fiil.",
+    "Calling: the vocative":
+        "Seruan: munādā",
+    "Find the noun called with yā, say which of the five kinds it is, and say whether it is built on ḍamma or in naṣb.":
+        "Kenal pasti isim yang diseru dengan yā, nyatakan yang manakah antara lima jenisnya, dan nyatakan sama ada ia mabnī atas ḍamma atau dalam keadaan naṣb.",
+    "Is each highlighted noun, called with yā, built on ḍamma or in naṣb?":
+        "Adakah setiap isim yang diserlahkan, yang diseru dengan yā, mabnī atas ḍamma atau dalam keadaan naṣb?",
+    "The one called":
+        "Yang dipanggil",
+    "The [[munada]] is the noun called with yā, “O”. Ibn Hishām counts it among the objects, the nouns in naṣb, and it is in naṣb in three of its five kinds. In the other two it is built on ḍamma.":
+        "[[munada]] ialah isim yang diseru dengan yā, “Wahai”. Ibn Hishām memasukkannya dalam golongan mafʿūl, iaitu isim-isim dalam keadaan naṣb, dan ia dalam keadaan naṣb pada tiga daripada lima jenisnya. Dalam dua jenis yang lain, ia mabnī atas ḍamma.",
+    "Yā qawmi, “O my people”: called with yā.":
+        "Yā qawmi, “Wahai kaumku”: diseru dengan yā.",
+    "Five kinds":
+        "Lima jenis",
+    "Ibn Ājurrūm sorts the munādā into five: a proper name on its own, yā zaydu; an indefinite noun meant for one particular thing, yā rajulu said to a man in front of you; an indefinite meant for no one in particular; an annexed noun, yā ʿabda llāhi; and a noun like an annexed one, completed by the word after it, yā ṭāliʿan jabalan, “O you climbing a mountain”.":
+        "Ibn Ājurrūm membahagikan munādā kepada lima: nama khas yang berdiri sendiri, yā zaydu; isim nakirah yang merujuk kepada seseorang tertentu, yā rajulu yang ditujukan kepada lelaki di hadapan anda; isim nakirah yang tidak merujuk kepada sesiapa secara khusus; isim yang disandarkan, yā ʿabda llāhi; dan isim yang seperti isim yang disandarkan, yang dilengkapkan oleh perkataan selepasnya, yā ṭāliʿan jabalan, “Wahai orang yang sedang mendaki gunung”.",
+    "Nūdiya yā mūsā, “he was called: O Mūsā”: a proper name on its own.":
+        "Nūdiya yā mūsā, “dia dipanggil: Wahai Mūsā”: nama khas yang berdiri sendiri.",
+    "Built on ḍamma":
+        "Mabnī atas ḍamma",
+    "The first two are built on ḍamma, with no tanwīn: yā zaydu, yā rajulu. Built, not declined: like the mabnī words of lesson 2, the ending stays. Ibn Hishām puts it more widely: such a noun is built on whatever shows its rafʿ, so a dual is yā zaydāni and a plural yā zaydūna.":
+        "Dua yang pertama mabnī atas ḍamma, tanpa tanwīn: yā zaydu, yā rajulu. Mabnī, bukan muʿrab: seperti perkataan mabnī dalam pelajaran 2, hujungnya kekal. Ibn Hishām menyatakannya dengan lebih luas: isim seperti ini mabnī atas tanda rafʿnya, maka muthanna menjadi yā zaydāni dan jamak menjadi yā zaydūna.",
+    "Yā ayyuhā l-nāsu, “O people”, is the commonest call in the Qurʾān, but neither book treats ayyuhā on these pages, so the practice leaves it out.":
+        "Yā ayyuhā l-nāsu, “Wahai manusia”, ialah seruan yang paling lazim dalam al-Qurʾān, tetapi kedua-dua buku tidak membincangkan ayyuhā pada halaman-halaman ini, jadi latihan ini tidak memasukkannya.",
+    "Yā ādamu: a proper name, ḍamma, no tanwīn.":
+        "Yā ādamu: nama khas, ḍamma, tanpa tanwīn.",
+    "Yā nāru kūnī bardan, “O fire, be cool”: one fire, the one in front of the speaker, so ḍamma.":
+        "Yā nāru kūnī bardan, “Wahai api, jadilah sejuk”: satu api, iaitu api yang berada di hadapan orang yang bercakap, maka ḍamma.",
+    "The other three: naṣb":
+        "Tiga yang lain: naṣb",
+    "The rest are in naṣb: an annexed noun, yā ahla l-kitābi, “O People of the Book”; a noun like an annexed one, yā ṭāliʿan jabalan; and an indefinite meant for no one, as when a blind man calls out yā rajulan khudh bi-yadī, “someone, take my hand!”":
+        "Selebihnya berada dalam keadaan naṣb: isim yang disandarkan, yā ahla l-kitābi, “Wahai Ahli Kitab”; isim seperti isim yang disandarkan, yā ṭāliʿan jabalan; dan nakirah yang ditujukan kepada sesiapa sahaja, seperti apabila seorang lelaki buta berseru yā rajulan khudh bi-yadī, “seseorang, pimpinlah tangan saya!”",
+    "Yā banī isrāʾīla, “O Children of Israel”: annexed, so naṣb.":
+        "Yā banī isrāʾīla, “Wahai Bani Israel”: disandarkan, maka naṣb.",
+    "Yā ḥasratan ʿalā l-ʿibādi, “alas for the servants”: naṣb, with tanwīn.":
+        "Yā ḥasratan ʿalā l-ʿibādi, “alangkah ruginya para hamba”: naṣb, dengan tanwīn.",
+    "Yā qawmi, yā abati":
+        "Yā qawmi, yā abati",
+    "A noun annexed to “my” is in naṣb too, and in calling its -ī is often dropped, leaving a kasra: yā qawmi, “O my people”. Ibn Hishām lists the ways one may say yā ghulāmī, “O my boy”, and adds yā abati, “O my father”, said with fatḥa or with kasra.":
+        "Isim yang disandarkan kepada “-ku” juga dalam keadaan naṣb, dan dalam seruan, akhiran -ī sering digugurkan sehingga tinggal kasra: yā qawmi, “Wahai kaumku”. Ibn Hishām menyenaraikan cara-cara menyebut yā ghulāmī, “Wahai anak lelakiku”, dan menambah yā abati, “Wahai ayahku”, yang disebut dengan fatḥa atau kasra.",
+    "Yā qawmi: annexed to an -ī the text does not write, so naṣb, though it ends in kasra.":
+        "Yā qawmi: disandarkan pada -ī yang tidak ditulis dalam teks, maka naṣb, walaupun berakhir dengan kasra.",
+    "Yā abati, “O my father”.":
+        "Yā abati, “Wahai ayahku”.",
+    "the one called":
+        "yang dipanggil",
+    "The noun called with yā, “O”: built on ḍamma when it is a proper name or one particular thing, in naṣb otherwise.":
+        "Isim yang diseru dengan yā, “Wahai”: mabnī atas ḍamma apabila berupa nama khas atau sesuatu yang tertentu, dan dalam keadaan naṣb selainnya.",
 },
 }

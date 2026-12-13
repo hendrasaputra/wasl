@@ -99,6 +99,9 @@ SHOWS = {
     "addressee": "is a pronoun of the one spoken to, standing on its own",
     "absent": "is a pronoun of someone absent, standing on its own",
     # joined pronouns in khafḍ (lesson 13), by build_learn.attached()
+    # the vocative (lesson 14), by build_learn.vocative()
+    "voc_damm": "is called with yā and built on ḍamma",
+    "voc_nasb": "is called with yā and in naṣb",
     "pron_annexed": "is a joined pronoun in khafḍ: the noun before it is annexed to it",
     "pron_after_p": "is a joined pronoun in khafḍ after a particle",
 }
@@ -1331,6 +1334,90 @@ LESSONS = [
                      "ask": "Who does each highlighted joined pronoun point to: the speaker, the one "
                             "spoken to, or someone absent?"},
     },
+    {
+        "n": 14,
+        "slug": "munada",
+        "title_ar": "المُنَادَى",
+        "title_en": "Calling: the vocative",
+        "book": "Ajrumiyya",
+        "pages": (1, 21, 21),
+        "goal": "Find the noun called with yā, say which of the five kinds it is, and say whether it is built on ḍamma or in naṣb.",
+        "steps": [
+            {
+                "title": "The one called",
+                "matn": ("QatrNada", "المفعول به، وهو ما وقع عليه فعل الفاعل ك \"ضربت زيدا\" ومنه المنادى"),
+                "en": "The [[munada]] is the noun called with yā, “O”. Ibn Hishām counts it among "
+                      "the objects, the nouns in naṣb, and it is in naṣb in three of its five "
+                      "kinds. In the other two it is built on ḍamma.",
+                "examples": [
+                    ("71:2:2", "voc", "Yā qawmi, “O my people”: called with yā."),
+                ],
+            },
+            {
+                "title": "Five kinds",
+                "matn": ("Ajrumiyya", "المنادى خمسة أنواع: المفرد العلم، والنكرة المقصودة"),
+                "en": "Ibn Ājurrūm sorts the munādā into five: a proper name on its own, yā zaydu; "
+                      "an indefinite noun meant for one particular thing, yā rajulu said to a man "
+                      "in front of you; an indefinite meant for no one in particular; an annexed "
+                      "noun, yā ʿabda llāhi; and a noun like an annexed one, completed by the word "
+                      "after it, yā ṭāliʿan jabalan, “O you climbing a mountain”.",
+                "examples": [
+                    ("20:11:4", "voc_damm", "Nūdiya yā mūsā, “he was called: O Mūsā”: a proper "
+                                            "name on its own.",
+                     ("QatrNada", "ك \"يا حسنا وجهه\" و \"يا طالعا جبلا\" و \"يا رفيقا بالعباد\"")),
+                ],
+            },
+            {
+                "title": "Built on ḍamma",
+                "matn": ("Ajrumiyya", "فأما المفرد العلم والنكرة المقصودة فيبنيان على الضم من غير تنوين"),
+                "en": "The first two are built on ḍamma, with no tanwīn: yā zaydu, yā rajulu. "
+                      "Built, not declined: like the mabnī words of lesson 2, the ending stays. Ibn "
+                      "Hishām puts it more widely: such a noun is built on whatever shows its rafʿ, "
+                      "so a dual is yā zaydāni and a plural yā zaydūna.",
+                "examples": [
+                    ("2:35:2", "voc_damm", "Yā ādamu: a proper name, ḍamma, no tanwīn.",
+                     ("QatrNada", "والمفرد المعرفة يبنى على ما يرفع به")),
+                    ("21:69:2", "voc_damm", "Yā nāru kūnī bardan, “O fire, be cool”: one fire, "
+                                            "the one in front of the speaker, so ḍamma."),
+                ],
+                "note": "Yā ayyuhā l-nāsu, “O people”, is the commonest call in the Qurʾān, but "
+                        "neither book treats ayyuhā on these pages, so the practice leaves it out.",
+            },
+            {
+                "title": "The other three: naṣb",
+                "matn": ("Ajrumiyya", "والثلاثة الباقية منصوبة لا غير"),
+                "en": "The rest are in naṣb: an annexed noun, yā ahla l-kitābi, “O People of the "
+                      "Book”; a noun like an annexed one, yā ṭāliʿan jabalan; and an indefinite "
+                      "meant for no one, as when a blind man calls out yā rajulan khudh bi-yadī, "
+                      "“someone, take my hand!”",
+                "examples": [
+                    ("2:40:1", "voc_nasb", "Yā banī isrāʾīla, “O Children of Israel”: annexed, so "
+                                           "naṣb."),
+                    ("36:30:1", "voc_nasb", "Yā ḥasratan ʿalā l-ʿibādi, “alas for the servants”: "
+                                            "naṣb, with tanwīn.",
+                     ("QatrNada", "أو نكرة غير مقصودة كقول الأعمى: \"يا رجلا خذ بيدي\"")),
+                ],
+            },
+            {
+                "title": "Yā qawmi, yā abati",
+                "matn": ("QatrNada", "وتقول: \"يا غلام\" بالثلاث وبالياء فتحا وإسكانا وبالألف"),
+                "en": "A noun annexed to “my” is in naṣb too, and in calling its -ī is often "
+                      "dropped, leaving a kasra: yā qawmi, “O my people”. Ibn Hishām lists the "
+                      "ways one may say yā ghulāmī, “O my boy”, and adds yā abati, “O my father”, "
+                      "said with fatḥa or with kasra.",
+                "examples": [
+                    ("71:2:2", "voc_nasb", "Yā qawmi: annexed to an -ī the text does not write, so "
+                                           "naṣb, though it ends in kasra."),
+                    ("12:4:5", "voc_nasb", "Yā abati, “O my father”.",
+                     ("QatrNada", "ويا أمت، ويا ابن أم، ويا ابن عم\" بفتح وكسر")),
+                ],
+            },
+        ],
+        "practice": {"suras": [], "ayas": ["20:11", "20:49", "19:12", "3:42", "2:35", "11:44", "21:69", "34:10",
+                                              "36:30", "2:40", "71:2", "12:4", "19:28", "2:179", "12:11"],
+                     "mode": "vocative",
+                     "ask": "Is each highlighted noun, called with yā, built on ḍamma or in naṣb?"},
+    },
 ]
 
 # ----------------------------------------------------------------------------- curriculum
@@ -1356,7 +1443,7 @@ CURRICULUM = [
     Topic("Detached Nominal Pronouns", "الضمائر المنفصلة المرفوعة", ("Ajrumiyya", "أنا، ونحن، وأنت، وأنت، وأنتما، وأنتم، وأنتن، وهو، وهي، وهما، وهم، وهن"), [("109:4:2", "pron_free"), ("109:3:2", "pron_free")], (11,)),
     Topic("Additive Compound", "المركب الإضافي", ("Ajrumiyya", "وأما ما يخفض بالإضافة , فنحو قولك: \"غلام زيد\""), [("1:4:2", "idafa")], (12,)),
     Topic("Attached Genitive Pronouns", "الضمائر المتصلة المجرورة", ("QatrNada", "أو بارز وهو إما متصل ك\"تاء\" \"قمت\" وكاف \"أكرمك\" وهاء \"غلامه\""), [("109:6:2", "pron_suffix")], (13,)),
-    Topic("Interjections", "حروف النداء", ("Ajrumiyya", "المنادى خمسة أنواع: المفرد العلم، والنكرة المقصودة"), [("109:1:2", "voc")], ()),
+    Topic("Interjections", "حروف النداء", ("Ajrumiyya", "المنادى خمسة أنواع: المفرد العلم، والنكرة المقصودة"), [("109:1:2", "voc")], (14,)),
     Topic("Genitive Compound", "شبه الجملة: الجار والمجرور", ("Ajrumiyya", "فأما المخفوض بالحرف فهو: ما يخفض بمن، وإلى، وعن، وعلى"), [("103:2:4", "after_p")], ()),
     Topic("Demonstrative Compound", "المركب الإشاري", ("QatrNada", "ثم الإشارة وهي ذا للمذكر، وذي وذه وتي وته وتا للمؤنث"), [("2:2:1", "dem")], ()),
     Topic("Interrogative Pronouns", "أسماء الاستفهام", ("QatrNada", "وذا بعد ما أو من الاستفهاميتين"), [("105:1:3", "intg")], ()),
@@ -1644,6 +1731,11 @@ TERMS = {
     "mudaf_ilayh": Term("Compounds", "المُضَاف إِلَيْه", "al-muḍāf ilayhi", "what it is annexed to",
                 "The second term of an iḍāfa, always in khafḍ: zaydin in ghulāmu zaydin.",
                 ("Ajrumiyya", "وأما ما يخفض بالإضافة , فنحو قولك: \"غلام زيد\"")),
+    # the vocative (lesson 14)
+    "munada":  Term("The sentence", "المُنَادَى", "al-munādā", "the one called",
+                "The noun called with yā, “O”: built on ḍamma when it is a proper name or one "
+                "particular thing, in naṣb otherwise.",
+                ("Ajrumiyya", "المنادى خمسة أنواع: المفرد العلم، والنكرة المقصودة")),
     "damir":   Term("Roots and patterns", "الضَّمِير", "ḍamīr", "pronoun",
                 "A word standing for a person or thing: anā, -nā, -ka, -him. Grammatically a "
                 "noun.", None),
