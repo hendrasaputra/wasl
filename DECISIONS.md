@@ -76,7 +76,8 @@ rests on. The corpus also calls ayyu rafʿ where the grammarians call it built o
 ## 6. The corpus's case for called nouns is not used
 
 **Found:** the Quranic Arabic Corpus tags yā qawmi as rafʿ 40 times and naṣb 30 times, and yā
-Mūsā both ways. Lesson 14 therefore decides built-on-ḍamma or naṣb from al-Ājurrūmiyya's five
+Mūsā both ways. (Lesson 17 found another: it tags ayyi in min ayyi shayʾin, 80:18, as rafʿ, though
+the kasra after min is plain; the site gives words of asking no state at all.) Lesson 14 therefore decides built-on-ḍamma or naṣb from al-Ājurrūmiyya's five
 kinds and the written shape of the word, and test_wasl re-checks every answer from the shape.
 
 **Now:** the shape decides; the corpus's case is ignored for these words only.
@@ -85,3 +86,20 @@ kinds and the written shape of the word, and test_wasl re-checks every answer fr
 - **A. Keep it so.** *(recommended)*
 - B. Report the inconsistency upstream to the corpus's maintainers (their contact details are
   in the corpus notice). You'd send that yourself.
+
+## 7. Kayfa, ayna, matā, annā, ayyāna: noun or particle?
+
+**Found:** the corpus tags every word of asking INTG, a particle. Qaṭr al-Nadā says otherwise for
+some: man and kam are mabnī nouns (p. 4), mā is man's partner in asking (p. 9), and his example of
+a particle is hal (p. 5). So lesson 17 now counts man, mā, mādhā, kam and ayy as nouns, site-wide
+(the word lens says "noun" for them too). For kayfa ("how"), ayna ("where"), matā and ayyāna
+("when") and annā ("how, whence"), neither book in the corpus says which they are.
+
+**Now:** those five keep the corpus's "particle" in the lens, and lesson 17's practice leaves them
+out with a note.
+
+**Options:**
+- **A. Add a source that classes them** (Ibn Hishām's own Sharḥ Qaṭr al-Nadā, or Sharḥ Shudhūr
+  al-Dhahab, from OpenITI) to sources.tsv, then reclassify with a citation. *(recommended)*
+- B. Reclassify them now as nouns, as the grammar books generally do, with the reason as our note.
+- C. Leave them.

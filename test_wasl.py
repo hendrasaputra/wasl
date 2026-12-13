@@ -517,7 +517,10 @@ for sura, ayas in list(L["suras"].items()) + list(L["extra"].items()):
                 back = "".join(BW_BACK.get(ord(c), "?") for c in seg["ar"])
                 if back != form:
                     bad_form.append(f"{sura}:{a_}:{w_}:{g_} {back}!={form}")
-                if ("ism" if tag in NOUNS else "fil" if tag == "V" else "harf") != seg["k"]:
+                # lesson 17: the words of asking the books count as nouns, read from the raw lemma
+                noun_intg = tag == "INTG" and any(x in ("LEM:man", "LEM:maA", "LEM:kam", "LEM:>aY~", "LEM:maA*aA")
+                                                  for x in feat.split("|"))
+                if ("ism" if tag in NOUNS or noun_intg else "fil" if tag == "V" else "harf") != seg["k"]:
                     bad_kind.append(f"{sura}:{a_}:{w_}:{g_}")
 check("every published Qurʾān word converts back to the corpus's own spelling",
       not bad_form, "; ".join(bad_form[:4]))
@@ -697,6 +700,24 @@ _dm = lambda ref: [g.get("dm") for g in _any(ref) if g.get("dm")] or [None]
 DMKEY = {"2:2:1": "far", "2:5:1": "far", "106:3:3": "near", "2:35:14": "near", "2:2:2": None}
 bad_dm = [f"{r} {_dm(r)}" for r, k in DMKEY.items() if _dm(r) != [k]]
 check(f"near or far is right on all {len(DMKEY)} words of the key", not bad_dm, "; ".join(bad_dm))
+# lesson 17: a word of asking, noun or particle, re-read from its letters: hal and the a- of
+# asking are particles (Qaṭr's example of a particle is hal); man, kam, mā, mādhā, ayy nouns
+ASKS = {"هل": "harf", "ا": "harf", "من": "ism", "كم": "ism", "ما": "ism", "ماذا": "ism", "اي": "ism"}
+qa_bad, qa_n = [], 0
+for sura, ayas in list(L["suras"].items()) + list(L["extra"].items()):
+    for a_, ws in ayas:
+        for w_, segs in enumerate(ws):
+            for g in segs:
+                if g.get("qa"):
+                    qa_n += 1
+                    if ASKS.get(_letters(g["ar"])) != g["qa"].split(":")[0] or g["k"] != g["qa"].split(":")[0]:
+                        qa_bad.append(f"{sura}:{a_}:{w_ + 1} {g['ar']} {g['qa']}")
+check(f"every word of asking ({qa_n}) is the noun or particle its letters say", qa_n >= 15 and not qa_bad,
+      "; ".join(qa_bad[:4]))
+_qa = lambda ref: [g.get("qa", "").split(":")[0] for g in _any(ref) if g.get("qa")] or [None]
+QAKEY = {"88:1:1": "harf", "23:112:2": "ism", "101:2:1": "ism", "105:1:3": None}
+bad_qa = [f"{r} {_qa(r)}" for r, k in QAKEY.items() if _qa(r) != [k]]
+check(f"noun or particle is right on all {len(QAKEY)} words of asking in the key", not bad_qa, "; ".join(bad_qa))
 # the curriculum follows IQL's fifty topics in order, and every written lesson sits in one
 check("the curriculum has 50 topics, each with its book's words or a written lesson",
       len(L["curriculum"]) == 50 and all(t["matn"] or t["lessons"] for t in L["curriculum"]))

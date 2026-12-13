@@ -221,7 +221,8 @@ SURA_NAMES = {1: "al-Fātiḥa", 2: "al-Baqara", 7: "al-Aʿrāf", 10: "Yūnus", 
               23: "al-Muʾminūn", 49: "al-Ḥujurāt", 88: "al-Ghāshiya", 3: "Āl ʿImrān",
               12: "Yūsuf", 80: "ʿAbasa", 85: "al-Burūj", 91: "al-Shams", 97: "al-Qadr",
               99: "al-Zalzala", 102: "al-Takāthur", 104: "al-Humaza", 110: "al-Naṣr", 114: "al-Nās",
-              28: "al-Qaṣaṣ", 76: "al-Insān", 83: "al-Muṭaffifīn", 87: "al-Aʿlā", 98: "al-Bayyina",
+              28: "al-Qaṣaṣ", 51: "al-Dhāriyāt", 69: "al-Ḥāqqa", 82: "al-Infiṭār",
+              76: "al-Insān", 83: "al-Muṭaffifīn", 87: "al-Aʿlā", 98: "al-Bayyina",
               89: "al-Fajr", 95: "al-Tīn", 113: "al-Falaq",
               19: "Maryam", 21: "al-Anbiyāʾ", 34: "Sabaʾ", 36: "Yā Sīn", 11: "Hūd",
               93: "al-Ḍuḥā", 101: "al-Qāriʿa", 106: "Quraysh", 108: "al-Kawthar", 94: "al-Sharḥ", 20: "Ṭā Hā",
@@ -294,6 +295,8 @@ def seg_data(seg, word, df=None, cp=None):
         d["pp"] = person(seg, word)   # a detached pronoun of rafʿ, and whose (lesson 11)
     if pointing(seg):
         d["dm"] = pointing(seg)        # a demonstrative, near or far (lesson 16)
+    if asking(seg):
+        d["qa"] = asking(seg)          # a word of asking, noun or particle (lesson 17)
     if attached(seg, word):
         d["pa"] = attached(seg, word)  # a joined pronoun in khafḍ, whose, and why (lesson 13)
     if state(seg, word):
@@ -564,6 +567,7 @@ def shows(kind, word, segs, prev, ref):
                  and before[-1] is bstem and "INDEF" not in bstem["feat"]
                  and not any(s["tag"] == "DET" for s in before),
         "doer": stem.get("case") == "NOM" and bstem is not None and bstem["kind"] == "fil",
+        "ask_noun": (asking(stem) or "").startswith("ism"), "ask_harf": (asking(stem) or "").startswith("harf"),
         "dem_near": pointing(stem) == "near", "dem_far": pointing(stem) == "far",
         "pron_annexed": (attached(stem, word) or "").endswith(":i"),
         "pron_after_p": (attached(stem, word) or "").endswith(":p"),
@@ -593,6 +597,10 @@ def state(seg, word=()):
     ayyuhā rafʿ, the grammarians mabnī, and the vocative is not yet taught. The practice of
     lessons 2 and 3 is scored against this."""
     if seg["tag"] in MABNI or any(x["tag"] == "VOC" for x in word):
+        return None
+    # a word of asking has no state to ask: man, mā and kam are mabnī (Qaṭr p. 4), and for ayy
+    # the corpus's case is not to be trusted - it calls ayyi in min ayyi shayʾin (80:18) rafʿ
+    if seg["tag"] == "INTG":
         return None
     if seg["kind"] == "ism":
         return {"NOM": "raf", "ACC": "nasb", "GEN": "khafd"}.get(seg.get("case"))
@@ -716,6 +724,19 @@ def attached(seg, word):
     else:
         why = "p" if seg["part"] == "stem" and any(s["tag"] == "P" for s in word[:i]) else None
     return f"{pers}:{why}" if pers and why else None
+
+
+UNCLASSED_INTG = {"kayof", ">ayon", "mataY`", ">an~aY`", ">ay~aAn"}   # see quran.NOUN_INTG
+
+
+def asking(seg):
+    """'ism' or 'harf' for a word of asking (lesson 17): man, mā, mādhā, kam and ayy are nouns,
+    hal and the a- of asking particles (quran.NOUN_INTG says why). None for kayfa, ayna, matā,
+    annā and ayyāna, which the books in the corpus do not class."""
+    if seg["tag"] != "INTG" or seg.get("lemma_id") in UNCLASSED_INTG:
+        return None
+    which = {"hal": "hal", "man": "man", "kam": "kam", "maA": "ma", "maA*aA": "madha", ">aY~": "ayy"}
+    return seg["kind"] + ":" + which.get(seg.get("lemma_id"), "a")
 
 
 def pointing(seg):
@@ -909,7 +930,8 @@ PRACTICE = {"kind": lambda d: d["k"], "state": lambda d: d.get("st"), "gender": 
             "compound": lambda d: d.get("cp"), "person": lambda d: (d.get("pp") or "")[:1] or None,
             "attached": lambda d: (d.get("pa") or "")[:1] or None,
             "vocative": lambda d: (d.get("vc") or ":").split(":")[0] or None,
-            "khafd": lambda d: d.get("kh"), "pointing": lambda d: d.get("dm")}
+            "khafd": lambda d: d.get("kh"), "pointing": lambda d: d.get("dm"),
+            "asking": lambda d: (d.get("qa") or ":").split(":")[0] or None}
 
 
 def practice_items(L):

@@ -1336,6 +1336,50 @@ TR = {
         "Inna hādhā la-fī l-ṣuḥufi l-ūlā, “ini terdapat dalam kitab-kitab terdahulu”: hādhā, dekat.",
     "Wa-hādhā l-baladi l-amīni, “and this safe land”.":
         "Wa-hādhā l-baladi l-amīni, “dan negeri yang aman ini”.",
+    "Asking: question words":
+        "Bertanya: kata tanya",
+    "Find the word that asks, and say whether it is a particle, like hal, or a noun, like man and kam.":
+        "Temukan kata yang digunakan untuk bertanya, lalu tentukan apakah kata itu huruf, seperti hal, atau isim, seperti man dan kam.",
+    "Is each highlighted word of asking a noun or a particle?":
+        "Apakah setiap kata tanya yang disorot merupakan isim atau huruf?",
+    "Asking with a particle":
+        "Bertanya dengan huruf",
+    "A question can open with a particle. Hal, “is it that…?”, is Ibn Hishām's own example of one: it takes none of the signs of the noun or of the verb. The a- of asking, joined to the front of a word, is a particle too.":
+        "Sebuah pertanyaan dapat diawali dengan huruf. Hal, “apakah…?”, adalah contoh huruf yang diberikan sendiri oleh Ibn Hishām: hal tidak menerima satu pun tanda isim maupun fiil. A- untuk bertanya, yang dilekatkan di depan kata, juga merupakan huruf.",
+    "Hal atāka ḥadīthu l-ghāshiyati, “has the story of the Overwhelming come to you?”: hal, a particle.":
+        "Hal atāka ḥadīthu l-ghāshiyati, “apakah kisah tentang Al-Ghasyiyah telah sampai kepadamu?”: hal, huruf.",
+    "A-lam nashraḥ laka ṣadraka, “did We not open your breast for you?”: the a-, a particle.":
+        "A-lam nashraḥ laka ṣadraka, “bukankah Kami telah melapangkan dadamu?”: a-, sebuah huruf.",
+    "Man and kam: nouns that keep their sukūn":
+        "Man dan kam: isim yang tetap dengan sukūn",
+    "Other words of asking are nouns. Ibn Hishām names man, “who?”, and kam, “how many?”, among the mabnī nouns: they keep their sukūn, which he calls the root of all building. A noun, so it can do a noun's work in its sentence.":
+        "Kata-kata tanya lainnya adalah isim. Ibn Hishām memasukkan man, “siapa?”, dan kam, “berapa?”, ke dalam isim mabnī: keduanya mempertahankan sukūn, yang ia sebut dasar segala binaan. Karena isim, ia dapat menjalankan fungsi isim dalam kalimatnya.",
+    "Kam labithtum fī l-arḍi ʿadada sinīna, “how many years did you remain on the earth?”: kam, a noun.":
+        "Kam labithtum fī l-arḍi ʿadada sinīna, “berapa tahun kalian tinggal di bumi?”: kam, isim.",
+    "Mā, and mādhā":
+        "Mā dan mādhā",
+    "Ibn Hishām pairs mā, “what?”, with man as “the two of asking”, and notes that dhā after either of them can be a relative noun: mādhā, “what is it that…?”. Lesson 18 takes up the relatives.":
+        "Ibn Hishām memasangkan mā, “apa?”, dengan man sebagai “dua kata tanya”, dan mencatat bahwa dhā setelah salah satunya dapat menjadi isim maushul: mādhā, “apa yang…?”. Pelajaran 18 membahas isim maushul.",
+    "Mā l-qāriʿatu, “what is the Striking?”: mā, a noun.":
+        "Mā l-qāriʿatu, “apakah yang Menghentak?”: mā, sebuah isim.",
+    "Mādhā arāda llāhu, “what did God mean?”: mā with dhā after it.":
+        "Mādhā arāda llāhu, “apa yang Allah maksudkan?”: mā yang diikuti dhā.",
+    "What kam counts":
+        "Apa yang dihitung oleh kam",
+    "The noun that says what kam is counting comes after it in naṣb: kam ʿabdan malakta, “how many slaves did you own?”. When a particle of khafḍ comes before kam, Ibn Hishām allows that noun khafḍ as well as naṣb.":
+        "Isim yang menjelaskan apa yang dihitung oleh kam terletak setelahnya dalam keadaan naṣb: kam ʿabdan malakta, “berapa banyak budak yang kamu miliki?”. Ketika huruf khafḍ mendahului kam, Ibn Hishām membolehkan isim tersebut dalam keadaan khafḍ maupun naṣb.",
+    "ʿAdada sinīna: what kam counts, in naṣb.":
+        "ʿAdada sinīna: yang dihitung oleh kam, dalam keadaan naṣb.",
+    "Ayy takes endings":
+        "Ayy menerima akhiran",
+    "Ayy, “which?”, shows it is a noun in the plainest way lesson 1 taught: it takes khafḍ after a particle, and rafʿ or naṣb elsewhere, as its place requires.":
+        "Ayy, “yang mana?”, menunjukkan bahwa kata tersebut adalah isim dengan cara paling sederhana seperti yang diajarkan pada pelajaran 1: kata itu menerima khafḍ setelah huruf, dan rafʿ atau naṣb di tempat lain, sesuai dengan posisinya.",
+    "Kayfa, ayna, matā, annā and ayyāna also ask, but neither book here says which kind of word they are, so the practice leaves them out.":
+        "Kayfa, ayna, matā, annā dan ayyāna juga digunakan untuk bertanya, tetapi kedua buku di sini tidak menyebutkan jenis kata apa mereka, jadi latihan tidak menyertakannya.",
+    "Min ayyi shayʾin khalaqahu, “from what thing did He create him?”: ayyi, a noun.":
+        "Min ayyi shayʾin khalaqahu, “dari benda apa Dia menciptakannya?”: ayyi adalah isim.",
+    "Ayyi: after the particle min, so in khafḍ.":
+        "Ayyi: setelah huruf min, sehingga dalam keadaan khafḍ.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -2658,5 +2702,49 @@ TR = {
         "Inna hādhā la-fī l-ṣuḥufi l-ūlā, “ini terdapat dalam kitab-kitab terdahulu”: hādhā, dekat.",
     "Wa-hādhā l-baladi l-amīni, “and this safe land”.":
         "Wa-hādhā l-baladi l-amīni, “dan negeri yang aman ini”.",
+    "Asking: question words":
+        "Bertanya: kata tanya",
+    "Find the word that asks, and say whether it is a particle, like hal, or a noun, like man and kam.":
+        "Cari perkataan tanya, dan nyatakan sama ada ia huruf, seperti hal, atau isim, seperti man dan kam.",
+    "Is each highlighted word of asking a noun or a particle?":
+        "Adakah setiap perkataan tanya yang diserlahkan itu isim atau huruf?",
+    "Asking with a particle":
+        "Bertanya dengan huruf",
+    "A question can open with a particle. Hal, “is it that…?”, is Ibn Hishām's own example of one: it takes none of the signs of the noun or of the verb. The a- of asking, joined to the front of a word, is a particle too.":
+        "Soalan boleh dimulakan dengan huruf. Hal, “adakah…?”, ialah contoh huruf yang diberikan sendiri oleh Ibn Hishām: huruf ini tidak menerima mana-mana tanda isim atau fiil. Huruf a- untuk pertanyaan, yang dicantumkan pada awal perkataan, juga ialah huruf.",
+    "Hal atāka ḥadīthu l-ghāshiyati, “has the story of the Overwhelming come to you?”: hal, a particle.":
+        "Hal atāka ḥadīthu l-ghāshiyati, “sudahkah sampai kepadamu kisah al-Ghasyiyah?”: hal, huruf.",
+    "A-lam nashraḥ laka ṣadraka, “did We not open your breast for you?”: the a-, a particle.":
+        "A-lam nashraḥ laka ṣadraka, “Bukankah Kami telah melapangkan dadamu?”: a-, satu huruf.",
+    "Man and kam: nouns that keep their sukūn":
+        "Man dan kam: isim yang mengekalkan sukūn",
+    "Other words of asking are nouns. Ibn Hishām names man, “who?”, and kam, “how many?”, among the mabnī nouns: they keep their sukūn, which he calls the root of all building. A noun, so it can do a noun's work in its sentence.":
+        "Kata-kata lain untuk bertanya ialah isim. Ibn Hishām menyenaraikan man, “siapa?”, dan kam, “berapa banyak?”, sebagai isim mabnī: kedua-duanya mengekalkan sukūn, yang disebutnya sebagai asas bagi segala binaan. Kerana ia isim, ia dapat menjalankan fungsi isim dalam ayatnya.",
+    "Kam labithtum fī l-arḍi ʿadada sinīna, “how many years did you remain on the earth?”: kam, a noun.":
+        "Kam labithtum fī l-arḍi ʿadada sinīna, “berapa tahun kamu tinggal di bumi?”: kam, isim.",
+    "Mā, and mādhā":
+        "Mā dan mādhā",
+    "Ibn Hishām pairs mā, “what?”, with man as “the two of asking”, and notes that dhā after either of them can be a relative noun: mādhā, “what is it that…?”. Lesson 18 takes up the relatives.":
+        "Ibn Hishām menggandingkan mā, “apa?”, dengan man sebagai “dua kata tanya”, dan menyatakan bahawa dhā selepas salah satu daripadanya boleh menjadi isim mawṣūl: mādhā, “apakah yang…?”. Pelajaran 18 membincangkan isim mawṣūl.",
+    "Mā l-qāriʿatu, “what is the Striking?”: mā, a noun.":
+        "Mā l-qāriʿatu, “apakah yang Menghentak itu?”: mā ialah isim.",
+    "Mādhā arāda llāhu, “what did God mean?”: mā with dhā after it.":
+        "Mādhā arāda llāhu, “apakah yang dimaksudkan oleh Allah?”: mā diikuti dhā.",
+    "What kam counts":
+        "Apakah yang dikira oleh kam",
+    "The noun that says what kam is counting comes after it in naṣb: kam ʿabdan malakta, “how many slaves did you own?”. When a particle of khafḍ comes before kam, Ibn Hishām allows that noun khafḍ as well as naṣb.":
+        "Isim yang menyatakan perkara yang dihitung oleh kam datang selepasnya dalam keadaan naṣb: kam ʿabdan malakta, “berapa orang hamba yang kamu miliki?”. Apabila huruf khafḍ mendahului kam, Ibn Hishām membenarkan isim itu dalam keadaan khafḍ mahupun naṣb.",
+    "ʿAdada sinīna: what kam counts, in naṣb.":
+        "ʿAdada sinīna: yang dikira oleh kam, dalam keadaan naṣb.",
+    "Ayy takes endings":
+        "Ayy menerima akhiran",
+    "Ayy, “which?”, shows it is a noun in the plainest way lesson 1 taught: it takes khafḍ after a particle, and rafʿ or naṣb elsewhere, as its place requires.":
+        "Ayy, “yang mana?”, menunjukkan dengan cara paling jelas seperti yang diajar dalam pelajaran 1 bahawa ia ialah isim: ia menerima khafḍ selepas huruf, dan rafʿ atau naṣb pada keadaan lain, mengikut kedudukannya.",
+    "Kayfa, ayna, matā, annā and ayyāna also ask, but neither book here says which kind of word they are, so the practice leaves them out.":
+        "Kayfa, ayna, matā, annā dan ayyāna juga digunakan untuk bertanya, tetapi kedua-dua kitab di sini tidak menyatakan jenis perkataan bagi kata-kata ini, jadi latihan ini tidak memasukkannya.",
+    "Min ayyi shayʾin khalaqahu, “from what thing did He create him?”: ayyi, a noun.":
+        "Min ayyi shayʾin khalaqahu, “daripada benda apakah Dia menciptakannya?”: ayyi, isim.",
+    "Ayyi: after the particle min, so in khafḍ.":
+        "Ayyi: selepas huruf min, jadi dalam keadaan khafḍ.",
 },
 }

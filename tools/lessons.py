@@ -99,6 +99,9 @@ SHOWS = {
     "addressee": "is a pronoun of the one spoken to, standing on its own",
     "absent": "is a pronoun of someone absent, standing on its own",
     # joined pronouns in khafḍ (lesson 13), by build_learn.attached()
+    # words of asking (lesson 17), by build_learn.asking()
+    "ask_noun": "is a word of asking that is a noun",
+    "ask_harf": "is a word of asking that is a particle",
     # near and far (lesson 16), by build_learn.pointing()
     "dem_near": "is a demonstrative for something near",
     "dem_far": "is a demonstrative for something far, with the kāf",
@@ -1563,6 +1566,82 @@ LESSONS = [
                      "mode": "pointing",
                      "ask": "Does each highlighted word point at something near or something far?"},
     },
+    {
+        "n": 17,
+        "slug": "istifham",
+        "title_ar": "الاسْتِفْهَامُ",
+        "title_en": "Asking: question words",
+        "book": "QatrNada",
+        "pages": (1, 4, 18),
+        "goal": "Find the word that asks, and say whether it is a particle, like hal, or a noun, like man and kam.",
+        "steps": [
+            {
+                "title": "Asking with a particle",
+                "matn": ("QatrNada", "وأما الحرف: فيعرف بأن لا يقبل شيئا من علامات الاسم والفعل، نحو هل وبل"),
+                "en": "A question can open with a particle. Hal, “is it that…?”, is Ibn Hishām's "
+                      "own example of one: it takes none of the signs of the noun or of the verb. "
+                      "The a- of asking, joined to the front of a word, is a particle too.",
+                "examples": [
+                    ("88:1:1", "ask_harf", "Hal atāka ḥadīthu l-ghāshiyati, “has the story of the "
+                                           "Overwhelming come to you?”: hal, a particle."),
+                    ("94:1:1:1", "ask_harf", "A-lam nashraḥ laka ṣadraka, “did We not open your "
+                                             "breast for you?”: the a-, a particle."),
+                ],
+            },
+            {
+                "title": "Man and kam: nouns that keep their sukūn",
+                "matn": ("QatrNada", "وكمن وكم في لزوم السكون وهو أصل البناء"),
+                "en": "Other words of asking are nouns. Ibn Hishām names man, “who?”, and kam, “how "
+                      "many?”, among the mabnī nouns: they keep their sukūn, which he calls the "
+                      "root of all building. A noun, so it can do a noun's work in its sentence.",
+                "examples": [
+                    ("23:112:2", "ask_noun", "Kam labithtum fī l-arḍi ʿadada sinīna, “how many "
+                                             "years did you remain on the earth?”: kam, a noun."),
+                ],
+            },
+            {
+                "title": "Mā, and mādhā",
+                "matn": ("QatrNada", "وذا بعد ما أو من الاستفهاميتين"),
+                "en": "Ibn Hishām pairs mā, “what?”, with man as “the two of asking”, and notes "
+                      "that dhā after either of them can be a relative noun: mādhā, “what is it "
+                      "that…?”. Lesson 18 takes up the relatives.",
+                "examples": [
+                    ("101:2:1", "ask_noun", "Mā l-qāriʿatu, “what is the Striking?”: mā, a noun."),
+                    ("2:26:24", "ask_noun", "Mādhā arāda llāhu, “what did God mean?”: mā with dhā "
+                                            "after it."),
+                ],
+            },
+            {
+                "title": "What kam counts",
+                "matn": ("QatrNada", "ومنه تمييز كم الاستفهامية نحو \"كم عبدا ملكت؟ \""),
+                "en": "The noun that says what kam is counting comes after it in naṣb: kam ʿabdan "
+                      "malakta, “how many slaves did you own?”. When a particle of khafḍ comes "
+                      "before kam, Ibn Hishām allows that noun khafḍ as well as naṣb.",
+                "examples": [
+                    ("23:112:6", "acc", "ʿAdada sinīna: what kam counts, in naṣb.",
+                     ("QatrNada", "ولك في تمييز الاستفهامية المجرورة بالحرف جر ونصب")),
+                ],
+            },
+            {
+                "title": "Ayy takes endings",
+                "matn": ("Ajrumiyya", "فالاسم يعرف: بالخفض، والتنوين، ودخول الألف واللام، وحروف الخفض"),
+                "en": "Ayy, “which?”, shows it is a noun in the plainest way lesson 1 taught: it "
+                      "takes khafḍ after a particle, and rafʿ or naṣb elsewhere, as its place "
+                      "requires.",
+                "examples": [
+                    ("80:18:2", "ask_noun", "Min ayyi shayʾin khalaqahu, “from what thing did He "
+                                            "create him?”: ayyi, a noun."),
+                    ("80:18:2", "after_p", "Ayyi: after the particle min, so in khafḍ."),
+                ],
+                "note": "Kayfa, ayna, matā, annā and ayyāna also ask, but neither book here says "
+                        "which kind of word they are, so the practice leaves them out.",
+            },
+        ],
+        "practice": {"suras": [], "ayas": ["88:1", "76:1", "51:24", "94:1", "95:8", "88:17", "105:1", "23:112",
+                                              "20:17", "101:2", "101:3", "82:17", "69:2", "80:18"],
+                     "mode": "asking",
+                     "ask": "Is each highlighted word of asking a noun or a particle?"},
+    },
 ]
 
 # ----------------------------------------------------------------------------- curriculum
@@ -1591,7 +1670,7 @@ CURRICULUM = [
     Topic("Interjections", "حروف النداء", ("Ajrumiyya", "المنادى خمسة أنواع: المفرد العلم، والنكرة المقصودة"), [("109:1:2", "voc")], (14,)),
     Topic("Genitive Compound", "شبه الجملة: الجار والمجرور", ("Ajrumiyya", "فأما المخفوض بالحرف فهو: ما يخفض بمن، وإلى، وعن، وعلى"), [("103:2:4", "after_p")], (15,)),
     Topic("Demonstrative Compound", "المركب الإشاري", ("QatrNada", "ثم الإشارة وهي ذا للمذكر، وذي وذه وتي وته وتا للمؤنث"), [("2:2:1", "dem")], (16,)),
-    Topic("Interrogative Pronouns", "أسماء الاستفهام", ("QatrNada", "وذا بعد ما أو من الاستفهاميتين"), [("105:1:3", "intg")], ()),
+    Topic("Interrogative Pronouns", "أسماء الاستفهام", ("QatrNada", "وذا بعد ما أو من الاستفهاميتين"), [("105:1:3", "intg")], (17,)),
     Topic("Relative Pronouns", "الأسماء الموصولة", ("QatrNada", "ثم الموصول، وهو الذي والتي، واللذان واللتان"), [("1:7:2", "rel")], ()),
     Topic("Root Words and Patterns", "المادة والوزن", ("Miftah", "فالثلاثي ثلاثة أبنية: فعل، وفعل، وفعل"), [("1:4:1", "wazn:fāʿil"), ("105:1:4", "wazn:faʿala")], ()),
     Topic("Past Tense, Active Voice", "الفعل الماضي المعروف", ("Miftah", "فالماضي:ما دل على زمان قبل زمان إخبارك"), [("105:1:4", "perf")], ()),

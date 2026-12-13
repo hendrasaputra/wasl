@@ -545,6 +545,14 @@ function reasonPointing(u){
     : f.includes('P') || f.includes('MP') ? 'many' : 'masculine';
   return (far ? 'Far: it has the kāf.' : 'Near: no kāf.') + ` Pointing at ${what === 'two' ? 'two' : what === 'many' ? 'many' : 'one, ' + what}.`;
 }
+/* Noun or particle, for a word of asking (lesson 17): the builder's `qa`. */
+function reasonAsking(u){
+  return {hal: 'A particle: hal is Ibn Hishām’s own example of one, taking no sign of the noun or the verb.',
+    a: 'A particle: the a- of asking, joined to the front of the word.',
+    man: 'A noun: man, “who?”, mabnī, keeping its sukūn.', kam: 'A noun: kam, “how many?”, mabnī, keeping its sukūn.',
+    ma: 'A noun: mā, “what?”, the partner of man in asking.', madha: 'A noun: mā, “what?”, with dhā after it.',
+    ayy: 'A noun: ayy, “which?”: it takes the noun’s endings.'}[u.seg.qa.split(':')[1]];
+}
 function reasonCompound(u){
   return {idafa: 'Iḍāfa: a noun in khafḍ after a noun with neither al- nor tanwīn, “the … of …”.',
     naat: 'Naʿt: an adjective after its noun, in the same state.',
@@ -775,7 +783,9 @@ const MODES = {
            label: {harf: 'harf_c', idafa: 'idafa_c', tabi: 'tabi_c'},
            answer: s => s.kh, wrong: 'wrong_p', why: u => reasonKhafd(u)},
   pointing: {keys: ['near', 'far'], ar: {near: 'قريب', far: 'بعيد'}, label: {near: 'near_c', far: 'far_c'},
-           answer: s => s.dm, wrong: 'wrong_p', why: u => reasonPointing(u)}};
+           answer: s => s.dm, wrong: 'wrong_p', why: u => reasonPointing(u)},
+  asking: {keys: ['ism', 'harf'], ar: {ism: 'اسم', harf: 'حرف'}, answer: s => s.qa?.split(':')[0], wrong: 'wrong',
+           why: u => reasonAsking(u)}};
 MODES.kind.why = u => reason(u);
 MODES.state.why = u => reasonState(u) + (!P.L.practice.only ? '' : FOLLOWS[u.seg.cp] ? ' ' + FOLLOWS[u.seg.cp]
   : u.seg.c1 ? ' ' + FIRST : '');

@@ -88,8 +88,19 @@ def buckwalter(ar):
     return "".join(BW_BACK[c] for c in ar)
 
 
-def kind(tag):
-    """'ism', 'fil' or 'harf' for a part-of-speech tag."""
+# Words of asking the corpus tags INTG, a particle, that the books count as nouns (lesson 17).
+# Qaṭr p. 4 names man and kam among the mabnī nouns, "keeping sukūn"; mā goes with man as "the
+# two of asking" (p. 9), and mādhā is that mā with the relative dhā after it; ayy takes the
+# noun's endings, khafḍ among them (fī ayyi ṣūratin, 82:8). Hal and the a- of asking stay
+# particles: Qaṭr's own example of a particle is hal. Kayfa, ayna, matā, annā and ayyāna keep
+# the corpus's tag - the books in the corpus do not class them; see DECISIONS.md.
+NOUN_INTG = {"man", "maA", "kam", ">aY~", "maA*aA"}
+
+
+def kind(tag, lemma=None):
+    """'ism', 'fil' or 'harf' for a part-of-speech tag (and, for a word of asking, its lemma)."""
+    if tag == "INTG" and lemma in NOUN_INTG:
+        return "ism"
     return "ism" if tag in NOUN_TAGS else "fil" if tag in VERB_TAGS else "harf"
 
 
@@ -117,6 +128,9 @@ def segments():
                "feat": f}
         if not form:
             seg["unwritten"] = True               # counted by the grammar, not in the text
+        lem = next((x[4:] for x in f if x.startswith("LEM:")), None)
+        if tag == "INTG" and lem:
+            seg["kind"] = kind(tag, lem)
         for x in f:
             if x.startswith("ROOT:"):
                 seg["root"] = x[5:]
