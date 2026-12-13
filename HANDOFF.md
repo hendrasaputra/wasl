@@ -27,7 +27,7 @@ check any line against the book is not. If you change nothing else, keep that.
 | Languages | English, Indonesian, Malay — complete |
 | Data checks | 79 independent + 22 parser regressions |
 | Responsive checks | CI: tree phone/tablet/desktop + biography phone |
-| Learning section | learn.html: a 50-topic curriculum in IQL's order (Fundamentals of Arabic Grammar and Morphology), every topic with its matn and checked Qurʾān examples; lessons 1-17 written (topics 1-16); 71 terms, 49 roots; sources al-Ājurrūmiyya, Qaṭr al-Nadā, al-Miftāḥ fī l-Ṣarf; English with reviewed Malay and Indonesian (Dec 2026) |
+| Learning section | learn.html: a 50-topic curriculum in IQL's order (Fundamentals of Arabic Grammar and Morphology), every topic with its matn and checked Qurʾān examples; lessons 1-18 written (topics 1-17); 73 terms, 49 roots; sources al-Ājurrūmiyya, Qaṭr al-Nadā, al-Miftāḥ fī l-Ṣarf; English with reviewed Malay and Indonesian (Dec 2026) |
 | Interface | index.html is person-first: search, then one person with their thread of descent (sources on every link), brief, family and the books. tree.html keeps the whole-tree explorer (Sept 2026) |
 | Sources | 8 OpenITI texts, pinned by version URI |
 
@@ -265,7 +265,7 @@ copy in hand and marked unverifiable by script.
 and badged in the page. Adding readings to `tools/translit.py` and re-running
 `tools/retranslit.py --write` reduces the count.
 
-**The learning section is seventeen lessons deep, in a fifty-topic curriculum.** The order is the
+**The learning section is eighteen lessons deep, in a fifty-topic curriculum.** The order is the
 IQL Foundation's course (`lessons.CURRICULUM`, table in PLAN-arabic.md); that page names topics
 only, so each topic rests on a matn phrase (al-Ājurrūmiyya, Qaṭr al-Nadā, or al-Miftāḥ for
 ṣarf) and Qurʾān examples whose claims the corpus bears out. Writing a lesson for a topic means
@@ -306,6 +306,7 @@ Lesson 17 changes `quran.kind()`: man, mā, mādhā, kam and ayy are nouns (`NOU
 the corpus's INTG particle, site-wide; and `state()` gives no word of asking a state, because
 the corpus calls ayyi in min ayyi shayʾin (80:18) rafʿ. test_wasl's raw-tag re-derivation
 knows the same lemmas.
+Lesson 18 adds `relative()`: `rl` specific (the alladhī family) or shared (man, mā), Qaṭr p. 9.
 Open questions for the owner are in DECISIONS.md. Drafts are
 now written by the Codex CLI, not qwen, with `assist.LEXICON` in the prompt. Lesson 3 added the SIGN of iʿrāb, `build_learn.sign()`, put in the page as `sg`: the
 lens and the practice say it rather than read the last vowel, because dīni ('my religion')

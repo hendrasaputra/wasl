@@ -553,6 +553,14 @@ function reasonAsking(u){
     ma: 'A noun: mā, “what?”, the partner of man in asking.', madha: 'A noun: mā, “what?”, with dhā after it.',
     ayy: 'A noun: ayy, “which?”: it takes the noun’s endings.'}[u.seg.qa.split(':')[1]];
 }
+/* Its own form, or shared (lesson 18): the builder's `rl`; the form named from its features. */
+function reasonRelative(u){
+  const f = u.seg.f || [];
+  if (u.seg.rl === 'shared') return 'Shared: the same word for one or many, masculine or feminine.';
+  const who = f.includes('FS') ? 'one feminine' : f.includes('MS') ? 'one masculine' : f.includes('FP') ? 'women'
+    : f.includes('MP') ? 'men' : 'two';
+  return `Its own form: this one is for ${who}.`;
+}
 function reasonCompound(u){
   return {idafa: 'Iḍāfa: a noun in khafḍ after a noun with neither al- nor tanwīn, “the … of …”.',
     naat: 'Naʿt: an adjective after its noun, in the same state.',
@@ -785,7 +793,9 @@ const MODES = {
   pointing: {keys: ['near', 'far'], ar: {near: 'قريب', far: 'بعيد'}, label: {near: 'near_c', far: 'far_c'},
            answer: s => s.dm, wrong: 'wrong_p', why: u => reasonPointing(u)},
   asking: {keys: ['ism', 'harf'], ar: {ism: 'اسم', harf: 'حرف'}, answer: s => s.qa?.split(':')[0], wrong: 'wrong',
-           why: u => reasonAsking(u)}};
+           why: u => reasonAsking(u)},
+  relative: {keys: ['specific', 'shared'], ar: {specific: 'مختص', shared: 'مشترك'}, label: {specific: 'spec_c', shared: 'shared_c'},
+           answer: s => s.rl, wrong: 'wrong_p', why: u => reasonRelative(u)}};
 MODES.kind.why = u => reason(u);
 MODES.state.why = u => reasonState(u) + (!P.L.practice.only ? '' : FOLLOWS[u.seg.cp] ? ' ' + FOLLOWS[u.seg.cp]
   : u.seg.c1 ? ' ' + FIRST : '');

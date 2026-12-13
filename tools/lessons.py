@@ -99,6 +99,9 @@ SHOWS = {
     "addressee": "is a pronoun of the one spoken to, standing on its own",
     "absent": "is a pronoun of someone absent, standing on its own",
     # joined pronouns in khafḍ (lesson 13), by build_learn.attached()
+    # relative nouns (lesson 18), by build_learn.relative()
+    "rel_specific": "is a relative noun with a form of its own for one gender and number",
+    "rel_shared": "is a relative noun shared by every gender and number",
     # words of asking (lesson 17), by build_learn.asking()
     "ask_noun": "is a word of asking that is a noun",
     "ask_harf": "is a word of asking that is a particle",
@@ -1642,6 +1645,84 @@ LESSONS = [
                      "mode": "asking",
                      "ask": "Is each highlighted word of asking a noun or a particle?"},
     },
+    {
+        "n": 18,
+        "slug": "mawsul",
+        "title_ar": "الاسْمُ المَوْصُولُ",
+        "title_en": "Relative nouns: alladhī, man and mā",
+        "book": "QatrNada",
+        "pages": (1, 9, 9),
+        "goal": "Find a relative noun and its ṣila, and say whether it has a form of its own for one gender and number, or is shared by all.",
+        "steps": [
+            {
+                "title": "A form for each",
+                "matn": ("QatrNada", "ثم الموصول، وهو الذي والتي، واللذان واللتان"),
+                "en": "Ibn Hishām lists the [[mawsul]], the relative noun, among the definite: "
+                      "alladhī for one masculine, allatī for one feminine, alladhāni and allatāni "
+                      "for two, with an alif in rafʿ and a yāʾ in khafḍ and naṣb; alladhīna for "
+                      "men, with the yāʾ always, and al-ulā; allāʾī and allātī for women.",
+                "examples": [
+                    ("1:7:2", "rel_specific", "Ṣirāṭa lladhīna, “the path of those who”: "
+                                              "alladhīna, for men.",
+                     ("QatrNada", "ولجمع المذكر الذين بالياء مطلقا والألى، ولجمع المؤنث اللائي واللاتي")),
+                    ("89:8:1", "rel_specific", "Allatī lam yukhlaq mithluhā, “the like of which "
+                                               "was never created”: allatī, for one feminine."),
+                ],
+            },
+            {
+                "title": "Man and mā, shared by all",
+                "matn": ("QatrNada", "واللاتي، وبمعنى الجميع من وما وأي"),
+                "en": "Then, Ibn Hishām says, “with the sense of all of them”: man, mā and ayy. "
+                      "The same word serves for one or many, masculine or feminine. Lesson 17 met "
+                      "mā and man asking; here they join a sentence instead.",
+                "examples": [
+                    ("2:8:3", "rel_shared", "Wa-mina l-nāsi man yaqūlu, “and among the people is "
+                                            "one who says”: man."),
+                    ("109:2:3", "rel_shared", "Lā aʿbudu mā taʿbudūna, “I do not worship what you "
+                                              "worship”: mā."),
+                ],
+            },
+            {
+                "title": "The ṣila and its pronoun",
+                "matn": ("QatrNada", "وصلة غيرها إما جملة خبرية ذات ضمير طبق للموصول يسمى عائدا"),
+                "en": "A relative noun is not complete alone. A [[sila]] follows it: a sentence "
+                      "that tells something and holds a pronoun matching the relative, called the "
+                      "[[aid]], “the one that returns”. In alladhīna anʿamta ʿalayhim, “those whom "
+                      "You blessed”, anʿamta ʿalayhim is the ṣila, and the -him returns to "
+                      "alladhīna.",
+                "examples": [
+                    ("1:7:3", "verb", "Anʿamta: the ṣila begins."),
+                    ("1:7:4:2", "pron_after_p", "ʿAlayhim: -him, the ʿāʾid."),
+                ],
+            },
+            {
+                "title": "When the pronoun is dropped",
+                "matn": ("QatrNada", "وقد يحذف نحو {أيهم أشد} ، {وما عملته أيديهم} ، {فاقض ما أنت قاض}"),
+                "en": "The ʿāʾid may be left unsaid, and Ibn Hishām's examples come from the "
+                      "Qurʾān. In fa-qḍi mā anta qāḍin, “so decree whatever you will decree”, the "
+                      "ṣila anta qāḍin has no pronoun for mā: it is understood.",
+                "examples": [
+                    ("20:72:12", "rel_shared", "Mā anta qāḍin: mā, its ʿāʾid unsaid."),
+                ],
+            },
+            {
+                "title": "A phrase as the ṣila",
+                "matn": ("QatrNada", "أو ظرف أو جار ومجرور تامان"),
+                "en": "The ṣila may also be an adverb, or a particle with its noun, as long as it "
+                      "is complete: man fī l-samāwāti, “whoever is in the heavens”.",
+                "examples": [
+                    ("19:93:3", "rel_shared", "In kullu man fī l-samāwāti wa-l-arḍi, “there is "
+                                              "none in the heavens and the earth”: man, its ṣila "
+                                              "fī l-samāwāti."),
+                ],
+            },
+        ],
+        "practice": {"suras": [], "ayas": ["1:7", "96:1", "96:4", "96:5", "87:2", "104:2", "107:5", "106:4", "89:8",
+                                              "2:8", "109:2", "109:3", "111:2", "19:93", "2:3"],
+                     "mode": "relative",
+                     "ask": "Does each highlighted relative noun have a form of its own, or is it "
+                            "shared by every gender and number?"},
+    },
 ]
 
 # ----------------------------------------------------------------------------- curriculum
@@ -1671,7 +1752,7 @@ CURRICULUM = [
     Topic("Genitive Compound", "شبه الجملة: الجار والمجرور", ("Ajrumiyya", "فأما المخفوض بالحرف فهو: ما يخفض بمن، وإلى، وعن، وعلى"), [("103:2:4", "after_p")], (15,)),
     Topic("Demonstrative Compound", "المركب الإشاري", ("QatrNada", "ثم الإشارة وهي ذا للمذكر، وذي وذه وتي وته وتا للمؤنث"), [("2:2:1", "dem")], (16,)),
     Topic("Interrogative Pronouns", "أسماء الاستفهام", ("QatrNada", "وذا بعد ما أو من الاستفهاميتين"), [("105:1:3", "intg")], (17,)),
-    Topic("Relative Pronouns", "الأسماء الموصولة", ("QatrNada", "ثم الموصول، وهو الذي والتي، واللذان واللتان"), [("1:7:2", "rel")], ()),
+    Topic("Relative Pronouns", "الأسماء الموصولة", ("QatrNada", "ثم الموصول، وهو الذي والتي، واللذان واللتان"), [("1:7:2", "rel")], (18,)),
     Topic("Root Words and Patterns", "المادة والوزن", ("Miftah", "فالثلاثي ثلاثة أبنية: فعل، وفعل، وفعل"), [("1:4:1", "wazn:fāʿil"), ("105:1:4", "wazn:faʿala")], ()),
     Topic("Past Tense, Active Voice", "الفعل الماضي المعروف", ("Miftah", "فالماضي:ما دل على زمان قبل زمان إخبارك"), [("105:1:4", "perf")], ()),
     Topic("The Subject with the Past Tense, and Negation", "الفاعل مع الماضي والنفي", ("Ajrumiyya", "الفاعل هو: الاسم المرفوع المذكور قبله فعله"), [("111:2:1", "neg"), ("111:2:4", "nom")], ()),
@@ -1960,6 +2041,14 @@ TERMS = {
                 "The noun called with yā, “O”: built on ḍamma when it is a proper name or one "
                 "particular thing, in naṣb otherwise.",
                 ("Ajrumiyya", "المنادى خمسة أنواع: المفرد العلم، والنكرة المقصودة")),
+    # relative nouns (lesson 18)
+    "sila":    Term("Definite and indefinite", "الصِّلَة", "al-ṣila", "the relative clause",
+                "The sentence or phrase after a relative noun that completes it: anʿamta "
+                "ʿalayhim after alladhīna.",
+                ("QatrNada", "وصلة غيرها إما جملة خبرية ذات ضمير طبق للموصول يسمى عائدا")),
+    "aid":     Term("Definite and indefinite", "العَائِد", "al-ʿāʾid", "the returning pronoun",
+                "The pronoun in the ṣila that points back to the relative noun: the -him of "
+                "ʿalayhim. It may be left unsaid.", None),
     "damir":   Term("Roots and patterns", "الضَّمِير", "ḍamīr", "pronoun",
                 "A word standing for a person or thing: anā, -nā, -ka, -him. Grammatically a "
                 "noun.", None),

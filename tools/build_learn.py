@@ -115,6 +115,8 @@ UI = {
  "tabi_c":     {"en": "Following", "id": "Tābiʿ", "ms": "Tābiʿ"},
  "near_c":     {"en": "Near", "id": "Dekat", "ms": "Dekat"},
  "far_c":      {"en": "Far", "id": "Jauh", "ms": "Jauh"},
+ "spec_c":     {"en": "Its own form", "id": "Bentuk khusus", "ms": "Bentuk khusus"},
+ "shared_c":   {"en": "Shared", "id": "Musytarak", "ms": "Musytarak"},
  "p1_c":       {"en": "Speaker", "id": "Mutakallim", "ms": "Mutakallim"},
  "p2_c":       {"en": "Spoken to", "id": "Mukhāṭab", "ms": "Mukhāṭab"},
  "p3_c":       {"en": "Absent", "id": "Ghāʾib", "ms": "Ghāʾib"},
@@ -221,7 +223,7 @@ SURA_NAMES = {1: "al-Fātiḥa", 2: "al-Baqara", 7: "al-Aʿrāf", 10: "Yūnus", 
               23: "al-Muʾminūn", 49: "al-Ḥujurāt", 88: "al-Ghāshiya", 3: "Āl ʿImrān",
               12: "Yūsuf", 80: "ʿAbasa", 85: "al-Burūj", 91: "al-Shams", 97: "al-Qadr",
               99: "al-Zalzala", 102: "al-Takāthur", 104: "al-Humaza", 110: "al-Naṣr", 114: "al-Nās",
-              28: "al-Qaṣaṣ", 51: "al-Dhāriyāt", 69: "al-Ḥāqqa", 82: "al-Infiṭār",
+              28: "al-Qaṣaṣ", 107: "al-Māʿūn", 51: "al-Dhāriyāt", 69: "al-Ḥāqqa", 82: "al-Infiṭār",
               76: "al-Insān", 83: "al-Muṭaffifīn", 87: "al-Aʿlā", 98: "al-Bayyina",
               89: "al-Fajr", 95: "al-Tīn", 113: "al-Falaq",
               19: "Maryam", 21: "al-Anbiyāʾ", 34: "Sabaʾ", 36: "Yā Sīn", 11: "Hūd",
@@ -297,6 +299,8 @@ def seg_data(seg, word, df=None, cp=None):
         d["dm"] = pointing(seg)        # a demonstrative, near or far (lesson 16)
     if asking(seg):
         d["qa"] = asking(seg)          # a word of asking, noun or particle (lesson 17)
+    if relative(seg):
+        d["rl"] = relative(seg)        # a relative noun, its own form or shared (lesson 18)
     if attached(seg, word):
         d["pa"] = attached(seg, word)  # a joined pronoun in khafḍ, whose, and why (lesson 13)
     if state(seg, word):
@@ -567,6 +571,7 @@ def shows(kind, word, segs, prev, ref):
                  and before[-1] is bstem and "INDEF" not in bstem["feat"]
                  and not any(s["tag"] == "DET" for s in before),
         "doer": stem.get("case") == "NOM" and bstem is not None and bstem["kind"] == "fil",
+        "rel_specific": relative(stem) == "specific", "rel_shared": relative(stem) == "shared",
         "ask_noun": (asking(stem) or "").startswith("ism"), "ask_harf": (asking(stem) or "").startswith("harf"),
         "dem_near": pointing(stem) == "near", "dem_far": pointing(stem) == "far",
         "pron_annexed": (attached(stem, word) or "").endswith(":i"),
@@ -724,6 +729,17 @@ def attached(seg, word):
     else:
         why = "p" if seg["part"] == "stem" and any(s["tag"] == "P" for s in word[:i]) else None
     return f"{pers}:{why}" if pers and why else None
+
+
+def relative(seg):
+    """'specific' or 'shared' for a relative noun (lesson 18). Qaṭr p. 9 lists alladhī, allatī,
+    alladhāni, allatāni, alladhīna, allāʾī and allātī - a form for each gender and number - and
+    then 'with the sense of all of them, man, mā and ayy'. None for the rest the corpus tags
+    REL: ulāʾi and hāʾulāʾi, which Qaṭr lists as demonstratives."""
+    if seg["tag"] != "REL":
+        return None
+    lem = seg.get("lemma_id")
+    return "specific" if lem in ("{l~a*iY", "{l~a`^_#iY") else "shared" if lem in ("man", "maA") else None
 
 
 UNCLASSED_INTG = {"kayof", ">ayon", "mataY`", ">an~aY`", ">ay~aAn"}   # see quran.NOUN_INTG
@@ -931,7 +947,8 @@ PRACTICE = {"kind": lambda d: d["k"], "state": lambda d: d.get("st"), "gender": 
             "attached": lambda d: (d.get("pa") or "")[:1] or None,
             "vocative": lambda d: (d.get("vc") or ":").split(":")[0] or None,
             "khafd": lambda d: d.get("kh"), "pointing": lambda d: d.get("dm"),
-            "asking": lambda d: (d.get("qa") or ":").split(":")[0] or None}
+            "asking": lambda d: (d.get("qa") or ":").split(":")[0] or None,
+            "relative": lambda d: d.get("rl")}
 
 
 def practice_items(L):

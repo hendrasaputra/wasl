@@ -718,6 +718,26 @@ _qa = lambda ref: [g.get("qa", "").split(":")[0] for g in _any(ref) if g.get("qa
 QAKEY = {"88:1:1": "harf", "23:112:2": "ism", "101:2:1": "ism", "105:1:3": None}
 bad_qa = [f"{r} {_qa(r)}" for r, k in QAKEY.items() if _qa(r) != [k]]
 check(f"noun or particle is right on all {len(QAKEY)} words of asking in the key", not bad_qa, "; ".join(bad_qa))
+# lesson 18: a relative noun's own form or a shared one, re-read from its letters - Qaṭr's list
+# (alladhī, allatī, alladhīna, allātī, allāʾī: the l-dh / l-t forms) against man and mā
+def _rel_kind(ar):
+    lt = _letters(ar)
+    return "shared" if lt in ("من", "ما") else "specific" if any(x in lt for x in ("لذ", "لت", "لا")) else None
+rl_bad, rl_n = [], 0
+for sura, ayas in list(L["suras"].items()) + list(L["extra"].items()):
+    for a_, ws in ayas:
+        for w_, segs in enumerate(ws):
+            for g in segs:
+                if g.get("rl"):
+                    rl_n += 1
+                    if _rel_kind(g["ar"]) != g["rl"]:
+                        rl_bad.append(f"{sura}:{a_}:{w_ + 1} {g['ar']} {g['rl']}")
+check(f"every relative noun ({rl_n}) is specific or shared as its letters say", rl_n >= 16 and not rl_bad,
+      "; ".join(rl_bad[:4]))
+_rl = lambda ref: [g.get("rl") for g in _any(ref) if g.get("rl")] or [None]
+RLKEY = {"1:7:2": "specific", "89:8:1": "specific", "2:8:3": "shared", "109:2:3": "shared", "1:7:1": None}
+bad_rl = [f"{r} {_rl(r)}" for r, k in RLKEY.items() if _rl(r) != [k]]
+check(f"specific or shared is right on all {len(RLKEY)} words of the key", not bad_rl, "; ".join(bad_rl))
 # the curriculum follows IQL's fifty topics in order, and every written lesson sits in one
 check("the curriculum has 50 topics, each with its book's words or a written lesson",
       len(L["curriculum"]) == 50 and all(t["matn"] or t["lessons"] for t in L["curriculum"]))

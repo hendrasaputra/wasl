@@ -1380,6 +1380,56 @@ TR = {
         "Min ayyi shayʾin khalaqahu, “dari benda apa Dia menciptakannya?”: ayyi adalah isim.",
     "Ayyi: after the particle min, so in khafḍ.":
         "Ayyi: setelah huruf min, sehingga dalam keadaan khafḍ.",
+    "Relative nouns: alladhī, man and mā":
+        "Isim maushul: alladhī, man, dan mā",
+    "Find a relative noun and its ṣila, and say whether it has a form of its own for one gender and number, or is shared by all.":
+        "Temukan isim maushul dan ṣila-nya, lalu jelaskan apakah ia memiliki bentuk tersendiri untuk satu gender dan jumlah, atau musytarak untuk semuanya.",
+    "Does each highlighted relative noun have a form of its own, or is it shared by every gender and number?":
+        "Apakah setiap isim maushul yang disorot memiliki bentuk tersendiri, ataukah bentuknya sama untuk semua gender dan jumlah?",
+    "A form for each":
+        "Satu bentuk untuk masing-masing",
+    "Ibn Hishām lists the [[mawsul]], the relative noun, among the definite: alladhī for one masculine, allatī for one feminine, alladhāni and allatāni for two, with an alif in rafʿ and a yāʾ in khafḍ and naṣb; alladhīna for men, with the yāʾ always, and al-ulā; allāʾī and allātī for women.":
+        "Ibn Hishām memasukkan [[mawsul]], isim maushul, ke dalam isim makrifat: alladhī untuk satu mudzakkar, allatī untuk satu muannats, alladhāni dan allatāni untuk dua, dengan alif pada rafʿ serta yāʾ pada khafḍ dan naṣb; alladhīna untuk laki-laki, selalu dengan yāʾ, dan al-ulā; allāʾī dan allātī untuk perempuan.",
+    "Ṣirāṭa lladhīna, “the path of those who”: alladhīna, for men.":
+        "Ṣirāṭa lladhīna, “jalan orang-orang yang”: alladhīna, untuk laki-laki.",
+    "Allatī lam yukhlaq mithluhā, “the like of which was never created”: allatī, for one feminine.":
+        "Allatī lam yukhlaq mithluhā, “yang sepertinya tidak pernah diciptakan”: allatī, untuk satu muannats.",
+    "Man and mā, shared by all":
+        "Man dan mā, musytarak untuk semuanya",
+    "Then, Ibn Hishām says, “with the sense of all of them”: man, mā and ayy. The same word serves for one or many, masculine or feminine. Lesson 17 met mā and man asking; here they join a sentence instead.":
+        "Kemudian, Ibn Hishām berkata, “dengan makna semuanya”: man, mā, dan ayy. Kata yang sama digunakan untuk satu atau banyak, mudzakkar atau muannats. Pada Pelajaran 17 kita telah membahas mā dan man sebagai kata tanya; di sini keduanya menghubungkan sebuah kalimat.",
+    "Wa-mina l-nāsi man yaqūlu, “and among the people is one who says”: man.":
+        "Wa-mina l-nāsi man yaqūlu, “dan di antara manusia ada yang berkata”: man.",
+    "Lā aʿbudu mā taʿbudūna, “I do not worship what you worship”: mā.":
+        "Lā aʿbudu mā taʿbudūna, “Aku tidak menyembah apa yang kalian sembah”: mā.",
+    "The ṣila and its pronoun":
+        "Ṣila dan kata gantinya",
+    "A relative noun is not complete alone. A [[sila]] follows it: a sentence that tells something and holds a pronoun matching the relative, called the [[aid]], “the one that returns”. In alladhīna anʿamta ʿalayhim, “those whom You blessed”, anʿamta ʿalayhim is the ṣila, and the -him returns to alladhīna.":
+        "Isim maushul tidak sempurna jika berdiri sendiri. Setelahnya ada [[sila]]: kalimat yang menyampaikan informasi dan mengandung kata ganti yang sesuai dengan isim maushul, disebut [[aid]], “yang kembali”. Dalam alladhīna anʿamta ʿalayhim, “orang-orang yang Engkau beri nikmat”, anʿamta ʿalayhim adalah ṣila, dan -him merujuk kembali kepada alladhīna.",
+    "Anʿamta: the ṣila begins.":
+        "Anʿamta: ṣila dimulai.",
+    "ʿAlayhim: -him, the ʿāʾid.":
+        "ʿAlayhim: -him, ʿāʾid.",
+    "When the pronoun is dropped":
+        "Ketika kata ganti dihilangkan",
+    "The ʿāʾid may be left unsaid, and Ibn Hishām's examples come from the Qurʾān. In fa-qḍi mā anta qāḍin, “so decree whatever you will decree”, the ṣila anta qāḍin has no pronoun for mā: it is understood.":
+        "ʿĀʾid boleh tidak disebutkan, dan contoh-contoh Ibn Hishām berasal dari Qurʾān. Dalam fa-qḍi mā anta qāḍin, “maka tetapkanlah apa pun yang akan kamu tetapkan”, ṣila anta qāḍin tidak memiliki kata ganti untuk mā: kata ganti itu dipahami.",
+    "Mā anta qāḍin: mā, its ʿāʾid unsaid.":
+        "Mā anta qāḍin: mā, ʿāʾid-nya tidak disebutkan.",
+    "A phrase as the ṣila":
+        "Frasa sebagai ṣila",
+    "The ṣila may also be an adverb, or a particle with its noun, as long as it is complete: man fī l-samāwāti, “whoever is in the heavens”.":
+        "Ṣila juga bisa berupa adverbia, atau huruf beserta isimnya, asalkan lengkap: man fī l-samāwāti, “siapa pun yang berada di langit”.",
+    "In kullu man fī l-samāwāti wa-l-arḍi, “there is none in the heavens and the earth”: man, its ṣila fī l-samāwāti.":
+        "Pada kullu man fī l-samāwāti wa-l-arḍi, “tidak ada seorang pun di langit dan di bumi”: man, ṣila-nya adalah fī l-samāwāti.",
+    "the relative clause":
+        "klausa relatif",
+    "The sentence or phrase after a relative noun that completes it: anʿamta ʿalayhim after alladhīna.":
+        "Kalimat atau frasa setelah isim maushul yang melengkapinya: anʿamta ʿalayhim setelah alladhīna.",
+    "the returning pronoun":
+        "kata ganti yang kembali",
+    "The pronoun in the ṣila that points back to the relative noun: the -him of ʿalayhim. It may be left unsaid.":
+        "Kata ganti dalam ṣila yang merujuk kembali pada isim maushul: -him pada ʿalayhim. Kata ganti ini boleh tidak disebutkan.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -2746,5 +2796,55 @@ TR = {
         "Min ayyi shayʾin khalaqahu, “daripada benda apakah Dia menciptakannya?”: ayyi, isim.",
     "Ayyi: after the particle min, so in khafḍ.":
         "Ayyi: selepas huruf min, jadi dalam keadaan khafḍ.",
+    "Relative nouns: alladhī, man and mā":
+        "Isim mawsul: alladhī, man dan mā",
+    "Find a relative noun and its ṣila, and say whether it has a form of its own for one gender and number, or is shared by all.":
+        "Cari isim mawsul dan ṣila-nya, kemudian nyatakan sama ada isim itu mempunyai bentuk tersendiri bagi satu jantina dan bilangan, atau dikongsi oleh semua.",
+    "Does each highlighted relative noun have a form of its own, or is it shared by every gender and number?":
+        "Adakah setiap isim mawsul yang diserlahkan mempunyai bentuknya yang tersendiri, atau bentuk itu dikongsi oleh semua jantina dan bilangan?",
+    "A form for each":
+        "Satu bentuk bagi setiap satu",
+    "Ibn Hishām lists the [[mawsul]], the relative noun, among the definite: alladhī for one masculine, allatī for one feminine, alladhāni and allatāni for two, with an alif in rafʿ and a yāʾ in khafḍ and naṣb; alladhīna for men, with the yāʾ always, and al-ulā; allāʾī and allātī for women.":
+        "Ibn Hishām menyenaraikan [[mawsul]], isim mawsul, sebagai makrifah: alladhī untuk seorang muzakkar, allatī untuk seorang muannas, alladhāni dan allatāni untuk dua orang, dengan alif dalam rafʿ dan yāʾ dalam khafḍ dan naṣb; alladhīna untuk lelaki, dengan yāʾ sentiasa, dan al-ulā; allāʾī dan allātī untuk perempuan.",
+    "Ṣirāṭa lladhīna, “the path of those who”: alladhīna, for men.":
+        "Ṣirāṭa lladhīna, “jalan mereka yang”: alladhīna, untuk lelaki.",
+    "Allatī lam yukhlaq mithluhā, “the like of which was never created”: allatī, for one feminine.":
+        "Allatī lam yukhlaq mithluhā, “yang seumpamanya tidak pernah dicipta”: allatī, untuk satu muannas.",
+    "Man and mā, shared by all":
+        "Man dan mā, dikongsi oleh semua",
+    "Then, Ibn Hishām says, “with the sense of all of them”: man, mā and ayy. The same word serves for one or many, masculine or feminine. Lesson 17 met mā and man asking; here they join a sentence instead.":
+        "Kemudian, Ibn Hishām berkata, “dengan maksud kesemuanya”: man, mā dan ayy. Perkataan yang sama digunakan untuk satu atau ramai, muzakkar atau muannas. Dalam Pelajaran 17, kita telah menemui mā dan man yang digunakan untuk bertanya; di sini, kedua-duanya menghubungkan ayat.",
+    "Wa-mina l-nāsi man yaqūlu, “and among the people is one who says”: man.":
+        "Wa-mina l-nāsi man yaqūlu, “dan dalam kalangan manusia ada orang yang berkata”: man.",
+    "Lā aʿbudu mā taʿbudūna, “I do not worship what you worship”: mā.":
+        "Lā aʿbudu mā taʿbudūna, “Saya tidak menyembah apa yang kamu sembah”: mā.",
+    "The ṣila and its pronoun":
+        "Ṣila dan kata ganti namanya",
+    "A relative noun is not complete alone. A [[sila]] follows it: a sentence that tells something and holds a pronoun matching the relative, called the [[aid]], “the one that returns”. In alladhīna anʿamta ʿalayhim, “those whom You blessed”, anʿamta ʿalayhim is the ṣila, and the -him returns to alladhīna.":
+        "Isim mawsul tidak lengkap jika berdiri sendiri. Selepasnya terdapat [[sila]]: ayat yang menyampaikan sesuatu dan mengandungi kata ganti nama yang sepadan dengan isim mawsul itu, yang dipanggil [[aid]], “yang kembali”. Dalam alladhīna anʿamta ʿalayhim, “mereka yang Engkau kurniakan nikmat”, anʿamta ʿalayhim ialah ṣila, dan -him kembali kepada alladhīna.",
+    "Anʿamta: the ṣila begins.":
+        "Anʿamta: ṣila bermula.",
+    "ʿAlayhim: -him, the ʿāʾid.":
+        "ʿAlayhim: -him, ʿāʾid.",
+    "When the pronoun is dropped":
+        "Apabila kata ganti nama digugurkan",
+    "The ʿāʾid may be left unsaid, and Ibn Hishām's examples come from the Qurʾān. In fa-qḍi mā anta qāḍin, “so decree whatever you will decree”, the ṣila anta qāḍin has no pronoun for mā: it is understood.":
+        "ʿāʾid boleh tidak disebut, dan contoh-contoh Ibn Hishām diambil daripada Qurʾān. Dalam fa-qḍi mā anta qāḍin, “maka tetapkanlah apa sahaja yang hendak kamu tetapkan”, ṣila anta qāḍin tidak mempunyai kata ganti nama bagi mā: kata ganti nama itu difahami.",
+    "Mā anta qāḍin: mā, its ʿāʾid unsaid.":
+        "Mā anta qāḍin: mā, ʿāʾidnya tidak disebut.",
+    "A phrase as the ṣila":
+        "Frasa sebagai ṣila",
+    "The ṣila may also be an adverb, or a particle with its noun, as long as it is complete: man fī l-samāwāti, “whoever is in the heavens”.":
+        "Ṣila juga boleh berupa kata keterangan, atau huruf bersama isimnya, selagi lengkap: man fī l-samāwāti, “sesiapa yang berada di langit”.",
+    "In kullu man fī l-samāwāti wa-l-arḍi, “there is none in the heavens and the earth”: man, its ṣila fī l-samāwāti.":
+        "Dalam kullu man fī l-samāwāti wa-l-arḍi, “tiada sesiapa pun di langit dan di bumi”: man, ṣilanya ialah fī l-samāwāti.",
+    "the relative clause":
+        "klausa relatif",
+    "The sentence or phrase after a relative noun that completes it: anʿamta ʿalayhim after alladhīna.":
+        "Ayat atau frasa selepas isim mawsul yang melengkapkannya: anʿamta ʿalayhim selepas alladhīna.",
+    "the returning pronoun":
+        "kata ganti nama yang kembali",
+    "The pronoun in the ṣila that points back to the relative noun: the -him of ʿalayhim. It may be left unsaid.":
+        "Kata ganti nama dalam ṣila yang merujuk kembali kepada isim mawsul: akhiran -him dalam ʿalayhim. Kata ganti nama ini boleh tidak disebut.",
 },
 }

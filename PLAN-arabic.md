@@ -3,7 +3,7 @@
 
 # PLAN — learning Arabic in Wasl
 
-Status: lessons 1-17 built 2026-12-13 (topics 1-16 of 50; lesson 17 is the question words). The curriculum follows IQL's fifty
+Status: lessons 1-18 built 2026-12-13 (topics 1-17 of 50; lesson 18 is the relative nouns). The curriculum follows IQL's fifty
 topics; every one of the 47 still to write has its matn and checked Qurʾān examples on the page.
 
 A fifth decision, taken while building: **a Terms part** for the vocabulary of a nahw and
@@ -124,7 +124,7 @@ treatment of the cases (the seven nouns in rafʿ, the fifteen in naṣb), not th
 | 14 | Genitive Compound | شبه الجملة: الجار والمجرور | lesson 15 | Ajrumiyya p. 23: فأما المخفوض بالحرف فهو: ما يخفض بمن، وإلى، وعن، وعلى | 103:2:4 follows a particle of khafḍ |
 | 15 | Demonstrative Compound | المركب الإشاري | lesson 16 | QatrNada p. 8: ثم الإشارة وهي ذا للمذكر، وذي وذه وتي وته وتا للمؤنث | 2:2:1 is a demonstrative |
 | 16 | Interrogative Pronouns | أسماء الاستفهام | lesson 17 | QatrNada p. 9: وذا بعد ما أو من الاستفهاميتين | 105:1:3 is a word of asking |
-| 17 | Relative Pronouns | الأسماء الموصولة | being written | QatrNada p. 9: ثم الموصول، وهو الذي والتي، واللذان واللتان | 1:7:2 is a relative noun |
+| 17 | Relative Pronouns | الأسماء الموصولة | lesson 18 | QatrNada p. 9: ثم الموصول، وهو الذي والتي، واللذان واللتان | 1:7:2 is a relative noun |
 | 18 | Root Words and Patterns | المادة والوزن | being written | Miftah p. 36: فالثلاثي ثلاثة أبنية: فعل، وفعل، وفعل | 1:4:1 is on the pattern fāʿil; 105:1:4 is on the pattern faʿala |
 | 19 | Past Tense, Active Voice | الفعل الماضي المعروف | being written | Miftah p. 53: فالماضي:ما دل على زمان قبل زمان إخبارك | 105:1:4 is a past verb |
 | 20 | The Subject with the Past Tense, and Negation | الفاعل مع الماضي والنفي | being written | Ajrumiyya p. 11: الفاعل هو: الاسم المرفوع المذكور قبله فعله | 111:2:1 is a particle of negation; 111:2:4 is in rafʿ (the nominative) |
