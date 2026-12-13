@@ -610,6 +610,30 @@ _pp = lambda ref: [g.get("pp") for g in _any(ref) if g.get("pp")] or [None]
 PPKEY = {"109:4:2": "1S", "112:1:2": "3MS", "109:3:2": "2MP", "109:6:1": None, "1:5:1": None}
 bad_pp = [f"{r} {_pp(r)}" for r, k in PPKEY.items() if _pp(r) != [k]]
 check(f"the person is right on all {len(PPKEY)} words of the key", not bad_pp, "; ".join(bad_pp))
+# lesson 13: a joined pronoun in khafḍ, re-read from its letters (whose) and from the kalima
+# before it in the same word (why: a noun annexed to it, or a particle) - not from the tags the
+# builder reads
+JOINED = {"ي": "1S", "نا": "1P", "ك": "2MS 2FS", "كما": "2D", "كم": "2MP", "كن": "2FP",
+          "ه": "3MS", "ها": "3FS", "هما": "3D", "هم": "3MP", "هن": "3FP"}
+pa_bad, pa_n = [], 0
+for sura, ayas in list(L["suras"].items()) + list(L["extra"].items()):
+    for a_, ws in ayas:
+        for w_, segs in enumerate(ws):
+            for gi, g in enumerate(segs):
+                if g.get("pa"):
+                    pa_n += 1
+                    pers, why = g["pa"].split(":")
+                    host = segs[gi - 1] if gi else None
+                    ok_why = (why == "p" and any(x["t"] == "P" for x in segs[:gi])) or \
+                             (why == "i" and host is not None and host["k"] == "ism" and host["t"] != "PRON")
+                    if pers not in JOINED.get(_letters(g["ar"]), "").split() or not ok_why:
+                        pa_bad.append(f"{sura}:{a_}:{w_ + 1}:{gi + 1} {g['ar']} {g['pa']}")
+check(f"every joined pronoun in khafḍ ({pa_n}) has the person its letters say, after a noun or a particle",
+      pa_n > 20 and not pa_bad, "; ".join(pa_bad[:4]))
+_pa = lambda ref: [g.get("pa") for g in _any(ref) if g.get("pa")] or [None]
+PAKEY = {"109:6:2": "2MP:i", "109:6:1": "2MP:p", "1:7:4": "3MP:p", "1:6:1": None, "1:7:3": None}
+bad_pa = [f"{r} {_pa(r)}" for r, k in PAKEY.items() if _pa(r) != [k]]
+check(f"the joined pronoun is right on all {len(PAKEY)} words of the key", not bad_pa, "; ".join(bad_pa))
 # the curriculum follows IQL's fifty topics in order, and every written lesson sits in one
 check("the curriculum has 50 topics, each with its book's words or a written lesson",
       len(L["curriculum"]) == 50 and all(t["matn"] or t["lessons"] for t in L["curriculum"]))

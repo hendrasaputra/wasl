@@ -98,6 +98,9 @@ SHOWS = {
     "speaker": "is a pronoun of the speaker, standing on its own",
     "addressee": "is a pronoun of the one spoken to, standing on its own",
     "absent": "is a pronoun of someone absent, standing on its own",
+    # joined pronouns in khafḍ (lesson 13), by build_learn.attached()
+    "pron_annexed": "is a joined pronoun in khafḍ: the noun before it is annexed to it",
+    "pron_after_p": "is a joined pronoun in khafḍ after a particle",
 }
 
 # -------------------------------------------------------------------------------- lessons
@@ -1247,6 +1250,87 @@ LESSONS = [
                      "ask": "Which state is each highlighted word in? Each is one term of an iḍāfa: "
                             "the second is in khafḍ, the first in the state of its place."},
     },
+    {
+        "n": 13,
+        "slug": "muttasil",
+        "title_ar": "الضَّمَائِرُ المُتَّصِلَةُ المَجْرُورَةُ",
+        "title_en": "Joined pronouns in khafḍ",
+        "book": "QatrNada",
+        "pages": (1, 8, 9),
+        "goal": "Find a pronoun joined to a noun or a particle, say whose it is, and say why it is in khafḍ.",
+        "steps": [
+            {
+                "title": "Three joined pronouns, three states",
+                "matn": ("QatrNada", "أو بارز وهو إما متصل ك\"تاء\" \"قمت\" وكاف \"أكرمك\" وهاء \"غلامه\""),
+                "en": "Ibn Hishām's three examples of a [[muttasil]] pronoun, one joined to the word "
+                      "before it, stand in three states. The tāʾ of qumtu, “I stood”, is the doer, "
+                      "in rafʿ; the kāf of akramaka, “he honoured you”, is the one honoured, in "
+                      "naṣb; the hāʾ of ghulāmuhu, “his boy”, is what ghulāmu is annexed to, in "
+                      "khafḍ. This lesson is the third.",
+                "examples": [
+                    ("1:7:3:2", "pron", "Anʿamta, “You blessed”: the -ta is the doer."),
+                    ("101:9:1:3", "pron_annexed", "Fa-ummuhu, “his mother”: -hu, what ummu is "
+                                                  "annexed to."),
+                ],
+            },
+            {
+                "title": "After a noun",
+                "matn": ("QatrNada", "والمضاف إلى واحد مما ذكر وهو بحسب ما يضاف إليه، إلا المضاف إلى الضمير فكالعلم"),
+                "en": "A pronoun joined to a noun is what the noun is annexed to. In dīnukum, "
+                      "“your religion”, dīnu is the [[mudaf]] and -kum the [[mudaf_ilayh]], in "
+                      "khafḍ, so dīnu has no tanwīn, as lesson 12 said. It is definite too: a noun "
+                      "annexed to a pronoun, Ibn Hishām says, is definite as a proper name is.",
+                "examples": [
+                    ("109:6:2:2", "pron_annexed", "Dīnukum: -kum, in khafḍ."),
+                    ("106:2:1:2", "pron_annexed", "Īlāfihim, “their custom”: -him, in khafḍ."),
+                ],
+            },
+            {
+                "title": "After a particle",
+                "matn": ("Ajrumiyya", "فأما المخفوض بالحرف فهو: ما يخفض بمن، وإلى، وعن، وعلى"),
+                "en": "The particles of khafḍ take a pronoun as they take a noun: lakum, “to you”, "
+                      "ʿalayhim, “upon them”, minhu, fīhā. The pronoun is mabnī, so nothing on it "
+                      "changes: it stands where a noun in khafḍ would stand.",
+                "examples": [
+                    ("109:6:1:2", "pron_after_p", "Lakum: -kum after la-."),
+                    ("1:7:4:2", "pron_after_p", "ʿAlayhim, “upon them”: -him after ʿalā."),
+                ],
+            },
+            {
+                "title": "The forms",
+                "matn": None,
+                "en": "The books give the rule, not a table. These are the joined pronouns of khafḍ "
+                      "as the Qurʾān writes them: -ī, “my”; -nā, “our”; -ka and -ki, “your”, to a "
+                      "man and to a woman; -kumā, to two; -kum and -kunna, to men and to women; "
+                      "-hu, “his”; -hā, “her”; -humā, “their”, of two; -hum and -hunna, of men and "
+                      "of women. After i or y, -hu, -hum and -hunna are said -hi, -him and -hinna: "
+                      "bihi, ʿalayhim.",
+                "examples": [
+                    ("97:4:6:2", "pron_annexed", "Rabbihim, “their Lord”: -him after the i of "
+                                                 "rabbi."),
+                    ("111:5:2:2", "pron_annexed", "Jīdihā, “her neck”: -hā."),
+                    ("88:25:2:2", "pron_after_p", "Ilaynā, “to Us”: -nā."),
+                ],
+            },
+            {
+                "title": "The same pronoun after a verb",
+                "matn": None,
+                "en": "The same -nā, -ka and -hu come after verbs too, and there they are not in "
+                      "khafḍ: in ihdinā, “guide us”, -nā is the one guided, like the kāf of "
+                      "akramaka. The practice below asks only the pronouns in khafḍ, after a noun "
+                      "or a particle.",
+                "examples": [
+                    ("1:6:1:2", "pron", "Ihdinā: -nā after a verb."),
+                ],
+            },
+        ],
+        "practice": {"suras": [], "ayas": ["109:6", "1:7", "111:2", "111:5", "108:2", "106:2", "112:4", "97:4",
+                                              "93:11", "101:9", "88:25", "88:26", "99:4", "94:1", "94:2", "94:4",
+                                              "20:25", "20:26"],
+                     "mode": "attached",
+                     "ask": "Who does each highlighted joined pronoun point to: the speaker, the one "
+                            "spoken to, or someone absent?"},
+    },
 ]
 
 # ----------------------------------------------------------------------------- curriculum
@@ -1271,7 +1355,7 @@ CURRICULUM = [
     Topic("Nominal Sentence", "الجملة الاسمية", ("Ajrumiyya", "المبتدأ: هو الاسم المرفوع العاري عن العوامل اللفظية"), [("112:2", "nominal"), ("1:2:1", "nom")], (10,)),
     Topic("Detached Nominal Pronouns", "الضمائر المنفصلة المرفوعة", ("Ajrumiyya", "أنا، ونحن، وأنت، وأنت، وأنتما، وأنتم، وأنتن، وهو، وهي، وهما، وهم، وهن"), [("109:4:2", "pron_free"), ("109:3:2", "pron_free")], (11,)),
     Topic("Additive Compound", "المركب الإضافي", ("Ajrumiyya", "وأما ما يخفض بالإضافة , فنحو قولك: \"غلام زيد\""), [("1:4:2", "idafa")], (12,)),
-    Topic("Attached Genitive Pronouns", "الضمائر المتصلة المجرورة", ("QatrNada", "أو بارز وهو إما متصل ك\"تاء\" \"قمت\" وكاف \"أكرمك\" وهاء \"غلامه\""), [("109:6:2", "pron_suffix")], ()),
+    Topic("Attached Genitive Pronouns", "الضمائر المتصلة المجرورة", ("QatrNada", "أو بارز وهو إما متصل ك\"تاء\" \"قمت\" وكاف \"أكرمك\" وهاء \"غلامه\""), [("109:6:2", "pron_suffix")], (13,)),
     Topic("Interjections", "حروف النداء", ("Ajrumiyya", "المنادى خمسة أنواع: المفرد العلم، والنكرة المقصودة"), [("109:1:2", "voc")], ()),
     Topic("Genitive Compound", "شبه الجملة: الجار والمجرور", ("Ajrumiyya", "فأما المخفوض بالحرف فهو: ما يخفض بمن، وإلى، وعن، وعلى"), [("103:2:4", "after_p")], ()),
     Topic("Demonstrative Compound", "المركب الإشاري", ("QatrNada", "ثم الإشارة وهي ذا للمذكر، وذي وذه وتي وته وتا للمؤنث"), [("2:2:1", "dem")], ()),

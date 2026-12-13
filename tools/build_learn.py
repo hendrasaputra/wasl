@@ -107,8 +107,8 @@ UI = {
  "idafa_c":    {"en": "Iḍāfa", "id": "Iḍāfa", "ms": "Iḍāfa"},
  "naat_c":     {"en": "Naʿt", "id": "Naʿt", "ms": "Naʿt"},
  "atf_c":      {"en": "ʿAṭf", "id": "ʿAṭf", "ms": "ʿAṭf"},
- "wrong_p":    {"en": "Not this time. The answer is {k}.", "id": "Belum tepat. Jawabannya {k}.",
-                "ms": "Belum tepat. Jawapannya {k}."},
+ "wrong_p":    {"en": "Not this time. The answer: {k}.", "id": "Belum tepat. Jawabannya: {k}.",
+                "ms": "Belum tepat. Jawapannya: {k}."},
  "p1_c":       {"en": "Speaker", "id": "Mutakallim", "ms": "Mutakallim"},
  "p2_c":       {"en": "Spoken to", "id": "Mukhāṭab", "ms": "Mukhāṭab"},
  "p3_c":       {"en": "Absent", "id": "Ghāʾib", "ms": "Ghāʾib"},
@@ -215,6 +215,7 @@ SURA_NAMES = {1: "al-Fātiḥa", 2: "al-Baqara", 7: "al-Aʿrāf", 10: "Yūnus", 
               23: "al-Muʾminūn", 49: "al-Ḥujurāt", 88: "al-Ghāshiya", 3: "Āl ʿImrān",
               12: "Yūsuf", 80: "ʿAbasa", 85: "al-Burūj", 91: "al-Shams", 97: "al-Qadr",
               99: "al-Zalzala", 102: "al-Takāthur", 104: "al-Humaza", 110: "al-Naṣr", 114: "al-Nās",
+              93: "al-Ḍuḥā", 101: "al-Qāriʿa", 106: "Quraysh", 108: "al-Kawthar", 94: "al-Sharḥ", 20: "Ṭā Hā",
               24: "al-Nūr", 31: "Luqmān", 55: "al-Raḥmān", 71: "Nūḥ", 96: "al-ʿAlaq",
               103: "al-ʿAṣr", 105: "al-Fīl", 109: "al-Kāfirūn", 111: "al-Masad", 112: "al-Ikhlāṣ"}
 
@@ -272,6 +273,8 @@ def seg_data(seg, word, df=None, cp=None):
         d["cp"] = cp          # the second word of a compound, and which (lesson 7)
     if person(seg, word):
         d["pp"] = person(seg, word)   # a detached pronoun of rafʿ, and whose (lesson 11)
+    if attached(seg, word):
+        d["pa"] = attached(seg, word)  # a joined pronoun in khafḍ, whose, and why (lesson 13)
     if state(seg, word):
         d["st"] = state(seg, word)    # the practice's answer, decided here once, not in JS
         d["sg"] = sign(word, word.index(seg))
@@ -526,6 +529,8 @@ def shows(kind, word, segs, prev, ref):
                  and before[-1] is bstem and "INDEF" not in bstem["feat"]
                  and not any(s["tag"] == "DET" for s in before),
         "doer": stem.get("case") == "NOM" and bstem is not None and bstem["kind"] == "fil",
+        "pron_annexed": (attached(stem, word) or "").endswith(":i"),
+        "pron_after_p": (attached(stem, word) or "").endswith(":p"),
         "speaker": (person(stem, word) or "")[:1] == "1",
         "addressee": (person(stem, word) or "")[:1] == "2",
         "absent": (person(stem, word) or "")[:1] == "3",
@@ -658,6 +663,25 @@ def person(seg, word):
     return next((f for f in seg["feat"] if f[:1] in "123"), None)
 
 
+def attached(seg, word):
+    """'2MP:i' and so on for a joined pronoun in khafḍ (lesson 13): the person, then why -
+    'i' when the noun before it is annexed to it (dīnu-kum), 'p' when a particle of khafḍ
+    governs it (la-kum, ʿalay-him). A joined pronoun on a verb or on inna is not in khafḍ (the
+    -ka of akramaka is naṣb) and gets None, as does one the text does not write."""
+    if seg["tag"] != "PRON" or seg.get("unwritten"):
+        return None
+    pers = next((f.replace("PRON:", "") for f in seg["feat"] if f.replace("PRON:", "")[:1] in "123"), None)
+    i = word.index(seg)
+    if seg["part"] == "suffix" and i:
+        host = word[i - 1]
+        # a pronoun is never the noun a pronoun is annexed to: the -hum of razaqnā-hum, "We
+        # provided them", follows the subject -nā and is the verb's object
+        why = "p" if host["tag"] == "P" else "i" if host["kind"] == "ism" and host["tag"] != "PRON" else None
+    else:
+        why = "p" if seg["part"] == "stem" and any(s["tag"] == "P" for s in word[:i]) else None
+    return f"{pers}:{why}" if pers and why else None
+
+
 # --------------------------------------------------------------------------- definiteness
 # Al-Ājurrūmiyya p. 14: the definite are five - the pronoun, the proper name, the mubham
 # (this, these), the noun with al-, and what is annexed to one of these four; Qaṭr p. 8 adds
@@ -785,7 +809,8 @@ def check_lessons():
 # what each practice mode asks of a kalima, as aya_data() put it in the page
 PRACTICE = {"kind": lambda d: d["k"], "state": lambda d: d.get("st"), "gender": lambda d: d.get("g"),
             "number": lambda d: d.get("n"), "definite": lambda d: (d.get("df") or "")[:1] or None,
-            "compound": lambda d: d.get("cp"), "person": lambda d: (d.get("pp") or "")[:1] or None}
+            "compound": lambda d: d.get("cp"), "person": lambda d: (d.get("pp") or "")[:1] or None,
+            "attached": lambda d: (d.get("pa") or "")[:1] or None}
 
 
 def practice_items(L):

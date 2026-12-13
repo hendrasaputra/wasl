@@ -515,6 +515,16 @@ function reasonPerson(u){
   const [w, en] = TWELVE[u.seg.pp];
   return {1: 'The speaker', 2: 'The one spoken to', 3: 'Someone absent'}[u.seg.pp[0]] + `: ${w}, “${en}”.`;
 }
+/* Whose joined pronoun, and why it is in khafḍ (lesson 13): the builder's `pa`. */
+const JOINED = {'1S': ['-ī', 'my, me'], '1P': ['-nā', 'our, us'], '2MS': ['-ka', 'your, one man'],
+  '2FS': ['-ki', 'your, one woman'], '2D': ['-kumā', 'your, two'], '2MP': ['-kum', 'your, men'],
+  '2FP': ['-kunna', 'your, women'], '3MS': ['-hu', 'his, him'], '3FS': ['-hā', 'her'],
+  '3D': ['-humā', 'their, two'], '3MP': ['-hum', 'their, them, men'], '3FP': ['-hunna', 'their, them, women']};
+function reasonAttached(u){
+  const [pers, why] = u.seg.pa.split(':'), [w, en] = JOINED[pers];
+  return {1: 'The speaker', 2: 'The one spoken to', 3: 'Someone absent'}[pers[0]] + `: ${w}, “${en}”. `
+    + (why === 'i' ? 'In khafḍ: the noun before it is annexed to it.' : 'In khafḍ: a particle of khafḍ governs it.');
+}
 function reasonCompound(u){
   return {idafa: 'Iḍāfa: a noun in khafḍ after a noun with neither al- nor tanwīn, “the … of …”.',
     naat: 'Naʿt: an adjective after its noun, in the same state.',
@@ -736,7 +746,9 @@ const MODES = {
            label: {idafa: 'idafa_c', naat: 'naat_c', atf: 'atf_c'}, answer: s => s.cp, wrong: 'wrong_g',
            why: u => reasonCompound(u)},
   person: {keys: ['1', '2', '3'], ar: {1: 'متكلم', 2: 'مخاطب', 3: 'غائب'}, label: {1: 'p1_c', 2: 'p2_c', 3: 'p3_c'},
-           answer: s => s.pp?.[0], wrong: 'wrong_p', why: u => reasonPerson(u)}};
+           answer: s => s.pp?.[0], wrong: 'wrong_p', why: u => reasonPerson(u)},
+  attached: {keys: ['1', '2', '3'], ar: {1: 'متكلم', 2: 'مخاطب', 3: 'غائب'}, label: {1: 'p1_c', 2: 'p2_c', 3: 'p3_c'},
+           answer: s => s.pa?.[0], wrong: 'wrong_p', why: u => reasonAttached(u)}};
 MODES.kind.why = u => reason(u);
 MODES.state.why = u => reasonState(u) + (!P.L.practice.only ? '' : FOLLOWS[u.seg.cp] ? ' ' + FOLLOWS[u.seg.cp]
   : u.seg.c1 ? ' ' + FIRST : '');
