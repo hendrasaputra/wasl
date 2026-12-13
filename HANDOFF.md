@@ -27,7 +27,7 @@ check any line against the book is not. If you change nothing else, keep that.
 | Languages | English, Indonesian, Malay — complete |
 | Data checks | 79 independent + 22 parser regressions |
 | Responsive checks | CI: tree phone/tablet/desktop + biography phone |
-| Learning section | learn.html: a 50-topic curriculum in IQL's order (Fundamentals of Arabic Grammar and Morphology), every topic with its matn and checked Qurʾān examples; lessons 1-11 written (topics 1-10); 68 terms, 49 roots; sources al-Ājurrūmiyya, Qaṭr al-Nadā, al-Miftāḥ fī l-Ṣarf; English with reviewed Malay and Indonesian (Dec 2026) |
+| Learning section | learn.html: a 50-topic curriculum in IQL's order (Fundamentals of Arabic Grammar and Morphology), every topic with its matn and checked Qurʾān examples; lessons 1-12 written (topics 1-11); 70 terms, 49 roots; sources al-Ājurrūmiyya, Qaṭr al-Nadā, al-Miftāḥ fī l-Ṣarf; English with reviewed Malay and Indonesian (Dec 2026) |
 | Interface | index.html is person-first: search, then one person with their thread of descent (sources on every link), brief, family and the books. tree.html keeps the whole-tree explorer (Sept 2026) |
 | Sources | 8 OpenITI texts, pinned by version URI |
 
@@ -265,7 +265,7 @@ copy in hand and marked unverifiable by script.
 and badged in the page. Adding readings to `tools/translit.py` and re-running
 `tools/retranslit.py --write` reduces the count.
 
-**The learning section is eleven lessons deep, in a fifty-topic curriculum.** The order is the
+**The learning section is twelve lessons deep, in a fifty-topic curriculum.** The order is the
 IQL Foundation's course (`lessons.CURRICULUM`, table in PLAN-arabic.md); that page names topics
 only, so each topic rests on a matn phrase (al-Ājurrūmiyya, Qaṭr al-Nadā, or al-Miftāḥ for
 ṣarf) and Qurʾān examples whose claims the corpus bears out. Writing a lesson for a topic means
@@ -290,7 +290,9 @@ sentence) practises on chosen āyāt only (`suras: []`), so al-Ikhlāṣ's verba
 nominal-sentence drill. Lesson 11 (the detached pronouns) adds the `person` mode: the
 builder's `person()` puts `pp` (1S, 3MP...) on al-Ājurrūmiyya's twelve only - a pronoun after
 a particle (la-kum) is attached, and iyyā- is the detached pronoun of naṣb, not of the twelve.
-test_wasl re-reads each from its letters against the list. Drafts are
+test_wasl re-reads each from its letters against the list. Lesson 12 (iḍāfa) marks the FIRST
+term too (`c1`, set in aya_data from the next word's `cp`), so `only: "idafa"` drills both
+terms. Open questions for the owner are in DECISIONS.md. Drafts are
 now written by the Codex CLI, not qwen, with `assist.LEXICON` in the prompt. Lesson 3 added the SIGN of iʿrāb, `build_learn.sign()`, put in the page as `sg`: the
 lens and the practice say it rather than read the last vowel, because dīni ('my religion')
 is rafʿ ending in -i and sa-yaṣlā is rafʿ ending in an alif. test_wasl.py holds it to a

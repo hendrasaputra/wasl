@@ -503,7 +503,9 @@ function reasonDefinite(u){
 }
 /* What joins a word to the one before it (lesson 7). */
 const FOLLOWS = {naat: 'An adjective takes the state of the noun it describes.',
-  atf: 'Joined by a particle of ʿaṭf, it takes the state of the word it is joined to.'};
+  atf: 'Joined by a particle of ʿaṭf, it takes the state of the word it is joined to.',
+  idafa: 'The second term of an iḍāfa is always in khafḍ.'};
+const FIRST = 'The first term of an iḍāfa: its state comes from its place in the sentence.';
 /* Whose pronoun it is (lesson 11): the builder's `pp`, read as al-Ājurrūmiyya's twelve. */
 const TWELVE = {'1S': ['anā', 'I'], '1P': ['naḥnu', 'we'], '2MS': ['anta', 'you, one man'],
   '2FS': ['anti', 'you, one woman'], '2D': ['antumā', 'you two'], '2MP': ['antum', 'you, men'],
@@ -736,7 +738,8 @@ const MODES = {
   person: {keys: ['1', '2', '3'], ar: {1: 'متكلم', 2: 'مخاطب', 3: 'غائب'}, label: {1: 'p1_c', 2: 'p2_c', 3: 'p3_c'},
            answer: s => s.pp?.[0], wrong: 'wrong_p', why: u => reasonPerson(u)}};
 MODES.kind.why = u => reason(u);
-MODES.state.why = u => reasonState(u) + (FOLLOWS[u.seg.cp] && P.L.practice.only ? ' ' + FOLLOWS[u.seg.cp] : '');
+MODES.state.why = u => reasonState(u) + (!P.L.practice.only ? '' : FOLLOWS[u.seg.cp] ? ' ' + FOLLOWS[u.seg.cp]
+  : u.seg.c1 ? ' ' + FIRST : '');
 const label = (M, k) => tr(M.label?.[k] || k);
 const modeOf = L => MODES[L.practice.mode] || MODES.kind;
 function practiceStart(L){
@@ -745,7 +748,7 @@ function practiceStart(L){
   const picked = (L.practice.ayas || []).map(parseRef);
   const list = [...L.practice.suras.flatMap(s => unitsOf(s).list.map(u => ({...u, s}))),
                 ...picked.flatMap(([s, a]) => unitsOf(s).list.filter(u => u.a === a).map(u => ({...u, s})))]
-    .filter(u => M.answer(u.seg) && (!only || u.seg.cp === only));
+    .filter(u => M.answer(u.seg) && (!only || u.seg.cp === only || u.seg.c1 === only));
   P = {L, M, list, i: 0, right: 0, answered: null, started: false, multi: new Set(list.map(u => u.s)).size > 1};
   drawPractice();
 }

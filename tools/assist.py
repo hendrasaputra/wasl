@@ -224,6 +224,9 @@ LEXICON = [
      [("kata sambung", r"$^"), ("kata majmuk", r"$^"), ("kata gabung", r"$^")]),
     # Codex (lesson 10): three Malay names in one lesson - ayat nominal, ayat namaan, ayat isim
     (r"nominal sentence", {"id": ("jumlah ismiyyah",), "ms": ("jumlah ismiyyah",)}, []),
+    # Codex (lesson 12): a term of an iḍāfa made "istilah", a technical term, in fourteen lines
+    (r"\b(first|second|last|two) terms?\b|\bterms? of an", {"id": ("unsur", "mudhaf"), "ms": ("unsur", "mudaf")},
+     [("istilah", r"$^")]),
     # Codex (lesson 11): the pronoun came back as "pronomina" and "isim pengganti" in one lesson
     (r"(?<!relative )\bpronouns?\b", {"id": ("kata ganti", "dhamir", "isim istifham"),
                              "ms": ("kata ganti", "damir", "isim istifham")},

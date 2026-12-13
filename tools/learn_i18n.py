@@ -1102,6 +1102,66 @@ TR = {
         "tersembunyi",
     "A pronoun understood but not heard: the “I” in aʿbudu, “I worship”.":
         "Kata ganti yang dipahami tetapi tidak terdengar: “saya” dalam aʿbudu, “saya menyembah”.",
+    "Iḍāfa: one noun annexed to another":
+        "Iḍāfa: satu isim disandarkan kepada isim lainnya",
+    "Find the two terms of an iḍāfa, and say why the second is in khafḍ and the first has neither al- nor tanwīn.":
+        "Temukan dua unsur iḍāfa, lalu jelaskan mengapa unsur kedua berstatus khafḍ dan unsur pertama tidak memakai al- maupun tanwīn.",
+    "Which state is each highlighted word in? Each is one term of an iḍāfa: the second is in khafḍ, the first in the state of its place.":
+        "Dalam keadaan apa setiap kata yang disorot? Masing-masing adalah salah satu unsur iḍāfa: unsur kedua dalam keadaan khafḍ, unsur pertama dalam keadaan sesuai dengan kedudukannya.",
+    "The second way into khafḍ":
+        "Cara kedua untuk khafḍ",
+    "Ibn Ājurrūm names three things that put a noun in khafḍ: a particle, [[idafa]], and following a word that is in khafḍ. Lesson 7 met iḍāfa as a compound; this is its rule. In ghulāmu zaydin, “Zayd's boy”, the first noun, the [[mudaf]], is annexed to the second, the [[mudaf_ilayh]], and the second is in khafḍ.":
+        "Ibn Ājurrūm menyebutkan tiga hal yang menyebabkan isim berstatus khafḍ: huruf, [[idafa]], dan mengikuti kata yang berstatus khafḍ. Pada Pelajaran 7, iḍāfa telah dibahas sebagai susunan gabungan; berikut kaidahnya. Dalam ghulāmu zaydin, “anak laki-laki Zayd”, isim pertama, [[mudaf]], disandarkan kepada isim kedua, [[mudaf_ilayh]], dan isim kedua berstatus khafḍ.",
+    "Maliki l-nāsi, “King of mankind”: al-nāsi, in khafḍ, is what maliki is annexed to.":
+        "Maliki l-nāsi, “Raja manusia”: al-nāsi, dalam keadaan khafḍ, adalah kata yang menjadi tempat maliki disandarkan.",
+    "“Of”, “made of”, “in”":
+        "“Dari”, “terbuat dari”, “di dalam”",
+    "Ibn Ājurrūm sorts iḍāfa by the particle it stands for. Ghulāmu zaydin is a boy belonging to Zayd, the sense of li-; thawbu khazzin is a garment made of silk, the sense of min. Ibn Hishām adds a third, the sense of fī, “in”: makru l-layli, “scheming in the night”.":
+        "Ibn Ājurrūm mengelompokkan iḍāfa berdasarkan huruf yang diwakilinya. Ghulāmu zaydin berarti seorang anak laki-laki milik Zayd, dengan makna li-; thawbu khazzin berarti pakaian yang terbuat dari sutra, dengan makna min. Ibn Hishām menambahkan jenis ketiga, dengan makna fī, “di dalam”: makru l-layli, “bersekongkol pada malam hari”.",
+    "Aṣḥābi l-fīli, “the companions of the elephant”.":
+        "Aṣḥābi l-fīli, “pasukan bergajah”.",
+    "Mithqāla dharratin, “the weight of an atom”.":
+        "Mithqāla dharratin, “berat sebutir zarah”.",
+    "No tanwīn, no nūn, no al-":
+        "Tidak ada tanwīn, nūn, maupun al-",
+    "The first term gives something up. Iḍāfa, Ibn Hishām says, never goes with tanwīn, nor with the nūn that follows an ending: the -āni of the dual, the -ūna of the plural. Yadāni, “two hands”, annexed becomes yadā. Nor does the first term take al-, apart from a few adjectives he lists.":
+        "Unsur pertama melepaskan sesuatu. Menurut Ibn Hishām, iḍāfa tidak pernah menggunakan tanwīn maupun nūn yang mengikuti akhiran: -āni pada mutsanna dan -ūna pada bentuk jamak. Yadāni, “dua tangan”, ketika disandarkan menjadi yadā. Unsur pertama juga tidak memakai al-, kecuali beberapa naʿt yang ia sebutkan.",
+    "Tabbat yadā abī lahabin, “perish the hands of Abū Lahab”: yadā, a dual, its nūn gone.":
+        "Tabbat yadā abī lahabin, “binasalah kedua tangan Abū Lahab”: yadā, mutsanna, nūn-nya dihilangkan.",
+    "Rabbi l-ʿālamīna: rabbi has neither al- nor tanwīn, and is definite through al-ʿālamīna.":
+        "Rabbi l-ʿālamīna: rabbi tidak memiliki al- maupun tanwīn, dan berstatus makrifat melalui al-ʿālamīna.",
+    "A chain":
+        "Sebuah rangkaian",
+    "The second term can itself be annexed. In māliki yawmi l-dīni, “Master of the Day of Judgement”, māliki is annexed to yawmi, and yawmi to al-dīni. Every term after the first is in khafḍ.":
+        "Unsur kedua itu sendiri dapat disandarkan. Dalam māliki yawmi l-dīni, “Penguasa Hari Pembalasan”, māliki disandarkan kepada yawmi, dan yawmi kepada al-dīni. Setiap unsur setelah yang pertama dalam keadaan khafḍ.",
+    "Yawmi: in khafḍ, and annexed in its turn.":
+        "Yawmi: dalam keadaan khafḍ, dan disandarkan pada gilirannya.",
+    "Al-dīni: the last term, in khafḍ.":
+        "Al-dīni: unsur terakhir, dalam keadaan khafḍ.",
+    "The first term keeps its own state":
+        "Unsur pertama mempertahankan keadaannya sendiri",
+    "Only the second term is put in khafḍ by the iḍāfa. The first is in whatever state its place in the sentence gives it: rafʿ as a mubtadaʾ, naṣb after a verb, khafḍ after a particle.":
+        "Hanya unsur kedua yang menjadi khafḍ karena iḍāfa. Unsur pertama berada dalam keadaan yang diberikan oleh kedudukannya dalam kalimat: rafʿ sebagai mubtadaʾ, naṣb setelah fiil, khafḍ setelah huruf.",
+    "Laylatu l-qadri khayrun, “the Night of Decree is better”: laylatu, the mubtadaʾ, in rafʿ.":
+        "Laylatu l-qadri khayrun, “Lailatulqadar lebih baik”: laylatu, mubtadaʾ, dalam keadaan rafʿ.",
+    "Man yaʿmal mithqāla dharratin, “whoever does an atom's weight”: mithqāla, in naṣb after the verb.":
+        "Man yaʿmal mithqāla dharratin, “siapa pun yang melakukan seberat zarah”: mithqāla, dalam keadaan naṣb setelah fiil.",
+    "Bi-aṣḥābi l-fīli: aṣḥābi, in khafḍ after bi-.":
+        "Bi-aṣḥābi l-fīli: aṣḥābi, dalam keadaan khafḍ setelah bi-.",
+    "Of meaning, and of form":
+        "Dari segi makna dan bentuk",
+    "Ibn Hishām calls all of this iḍāfa maʿnawiyya, “of meaning”, because it makes the first term definite or specific. When an adjective is annexed to what it governs, as bālighu l-kaʿbati, “reaching the Kaʿba”, the iḍāfa is lafẓiyya, “of form”: it is only for lightness, and does not make the adjective definite, as lesson 6 said.":
+        "Ibn Hishām menyebut semua iḍāfa ini maʿnawiyya, “secara makna”, karena menjadikan unsur pertama makrifat atau khusus. Ketika naʿt disandarkan kepada kata yang dipengaruhinya, seperti bālighu l-kaʿbati, “mencapai Kaʿba”, iḍāfa itu disebut lafẓiyya, “secara lafaz”: tujuannya hanya untuk meringankan, dan tidak menjadikan naʿt itu makrifat, sebagaimana disebutkan dalam pelajaran 6.",
+    "Ḥammālata l-ḥaṭabi, “carrier of the firewood”: the second term in khafḍ all the same.":
+        "Ḥammālata l-ḥaṭabi, “pembawa kayu bakar”: unsur kedua tetap dalam keadaan khafḍ.",
+    "the annexed":
+        "yang disandarkan",
+    "The first term of an iḍāfa: ghulāmu in ghulāmu zaydin. It drops its tanwīn, its nūn and al-, and takes the state of its place in the sentence.":
+        "Unsur pertama dalam iḍāfa: ghulāmu dalam ghulāmu zaydin. Unsur ini menghilangkan tanwīn, nūn, dan al-, serta mengambil keadaan sesuai kedudukannya dalam kalimat.",
+    "what it is annexed to":
+        "sesuatu yang disandarkan kepadanya",
+    "The second term of an iḍāfa, always in khafḍ: zaydin in ghulāmu zaydin.":
+        "Unsur kedua dalam iḍāfa, selalu dalam keadaan khafḍ: zaydin dalam ghulāmu zaydin.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -2190,5 +2250,65 @@ TR = {
         "tersembunyi",
     "A pronoun understood but not heard: the “I” in aʿbudu, “I worship”.":
         "Kata ganti nama yang difahami tetapi tidak didengar: “saya” dalam aʿbudu, “saya menyembah”.",
+    "Iḍāfa: one noun annexed to another":
+        "Iḍāfa: satu isim disandarkan kepada isim yang lain",
+    "Find the two terms of an iḍāfa, and say why the second is in khafḍ and the first has neither al- nor tanwīn.":
+        "Kenal pasti dua unsur dalam iḍāfa, dan nyatakan sebab unsur kedua dalam keadaan khafḍ manakala unsur pertama tidak mempunyai al- atau tanwīn.",
+    "Which state is each highlighted word in? Each is one term of an iḍāfa: the second is in khafḍ, the first in the state of its place.":
+        "Apakah keadaan setiap perkataan yang diserlahkan? Setiap satunya ialah satu unsur dalam iḍāfa: unsur kedua dalam keadaan khafḍ, unsur pertama dalam keadaan mengikut kedudukannya.",
+    "The second way into khafḍ":
+        "Cara kedua untuk khafḍ",
+    "Ibn Ājurrūm names three things that put a noun in khafḍ: a particle, [[idafa]], and following a word that is in khafḍ. Lesson 7 met iḍāfa as a compound; this is its rule. In ghulāmu zaydin, “Zayd's boy”, the first noun, the [[mudaf]], is annexed to the second, the [[mudaf_ilayh]], and the second is in khafḍ.":
+        "Ibn Ājurrūm menyebut tiga perkara yang menyebabkan isim menjadi khafḍ: huruf, [[idafa]], dan mengikut perkataan yang berada dalam khafḍ. Pelajaran 7 telah memperkenalkan iḍāfa sebagai gabungan; inilah hukumnya. Dalam ghulāmu zaydin, “budak lelaki milik Zayd”, isim pertama, [[mudaf]], disandarkan kepada isim kedua, [[mudaf_ilayh]], dan isim kedua berada dalam khafḍ.",
+    "Maliki l-nāsi, “King of mankind”: al-nāsi, in khafḍ, is what maliki is annexed to.":
+        "Maliki l-nāsi, “Raja manusia”: al-nāsi, dalam keadaan khafḍ, ialah perkataan yang kepadanya maliki disandarkan.",
+    "“Of”, “made of”, “in”":
+        "“Daripada”, “diperbuat daripada”, “di dalam”",
+    "Ibn Ājurrūm sorts iḍāfa by the particle it stands for. Ghulāmu zaydin is a boy belonging to Zayd, the sense of li-; thawbu khazzin is a garment made of silk, the sense of min. Ibn Hishām adds a third, the sense of fī, “in”: makru l-layli, “scheming in the night”.":
+        "Ibn Ājurrūm mengelaskan iḍāfa mengikut huruf yang diwakilinya. Ghulāmu zaydin ialah seorang budak milik Zayd, dengan maksud li-; thawbu khazzin ialah pakaian yang diperbuat daripada sutera, dengan maksud min. Ibn Hishām menambah satu lagi, dengan maksud fī, “dalam”: makru l-layli, “helah pada waktu malam”.",
+    "Aṣḥābi l-fīli, “the companions of the elephant”.":
+        "Aṣḥābi l-fīli, “tentera bergajah”.",
+    "Mithqāla dharratin, “the weight of an atom”.":
+        "Mithqāla dharratin, “berat sebutir zarah”.",
+    "No tanwīn, no nūn, no al-":
+        "Tiada tanwīn, tiada nūn, tiada al-",
+    "The first term gives something up. Iḍāfa, Ibn Hishām says, never goes with tanwīn, nor with the nūn that follows an ending: the -āni of the dual, the -ūna of the plural. Yadāni, “two hands”, annexed becomes yadā. Nor does the first term take al-, apart from a few adjectives he lists.":
+        "Unsur pertama menggugurkan sesuatu. Menurut Ibn Hishām, iḍāfa tidak pernah menggunakan tanwīn, mahupun nūn yang mengikuti akhiran: -āni bagi muthanna, -ūna bagi jamak. Yadāni, “dua tangan”, apabila disandarkan menjadi yadā. Unsur pertama juga tidak menerima al-, kecuali beberapa naʿt yang disenaraikannya.",
+    "Tabbat yadā abī lahabin, “perish the hands of Abū Lahab”: yadā, a dual, its nūn gone.":
+        "Tabbat yadā abī lahabin, “binasalah kedua-dua tangan Abū Lahab”: yadā ialah muthanna, nūn-nya digugurkan.",
+    "Rabbi l-ʿālamīna: rabbi has neither al- nor tanwīn, and is definite through al-ʿālamīna.":
+        "Rabbi l-ʿālamīna: rabbi tidak mempunyai al- mahupun tanwīn, dan merupakan makrifah melalui al-ʿālamīna.",
+    "A chain":
+        "Rantaian",
+    "The second term can itself be annexed. In māliki yawmi l-dīni, “Master of the Day of Judgement”, māliki is annexed to yawmi, and yawmi to al-dīni. Every term after the first is in khafḍ.":
+        "Unsur kedua boleh disandarkan pula. Dalam māliki yawmi l-dīni, “Tuan Hari Pembalasan”, māliki disandarkan kepada yawmi, dan yawmi kepada al-dīni. Setiap unsur selepas yang pertama berada dalam khafḍ.",
+    "Yawmi: in khafḍ, and annexed in its turn.":
+        "Yawmi: dalam keadaan khafḍ, dan disandarkan pula.",
+    "Al-dīni: the last term, in khafḍ.":
+        "Al-dīni: unsur terakhir, dalam keadaan khafḍ.",
+    "The first term keeps its own state":
+        "Unsur pertama mengekalkan keadaannya sendiri",
+    "Only the second term is put in khafḍ by the iḍāfa. The first is in whatever state its place in the sentence gives it: rafʿ as a mubtadaʾ, naṣb after a verb, khafḍ after a particle.":
+        "Hanya unsur kedua yang berada dalam keadaan khafḍ kerana iḍāfa. Unsur pertama pula mengikut keadaan yang ditentukan oleh kedudukannya dalam ayat: rafʿ sebagai mubtadaʾ, naṣb selepas fiil, khafḍ selepas huruf.",
+    "Laylatu l-qadri khayrun, “the Night of Decree is better”: laylatu, the mubtadaʾ, in rafʿ.":
+        "Laylatu l-qadri khayrun, “Malam al-Qadr lebih baik”: laylatu, mubtadaʾ, dalam keadaan rafʿ.",
+    "Man yaʿmal mithqāla dharratin, “whoever does an atom's weight”: mithqāla, in naṣb after the verb.":
+        "Man yaʿmal mithqāla dharratin, “sesiapa yang melakukan seberat zarah”: mithqāla, dalam keadaan naṣb selepas fiil.",
+    "Bi-aṣḥābi l-fīli: aṣḥābi, in khafḍ after bi-.":
+        "Bi-aṣḥābi l-fīli: aṣḥābi, dalam keadaan khafḍ selepas bi-.",
+    "Of meaning, and of form":
+        "Dari segi makna dan bentuk",
+    "Ibn Hishām calls all of this iḍāfa maʿnawiyya, “of meaning”, because it makes the first term definite or specific. When an adjective is annexed to what it governs, as bālighu l-kaʿbati, “reaching the Kaʿba”, the iḍāfa is lafẓiyya, “of form”: it is only for lightness, and does not make the adjective definite, as lesson 6 said.":
+        "Ibn Hishām menamakan semua ini iḍāfa maʿnawiyya, “dari segi makna”, kerana ia menjadikan unsur pertama makrifah atau khusus. Apabila sesuatu naʿt disandarkan kepada perkataan yang dipengaruhinya, seperti bālighu l-kaʿbati, “mencapai Kaʿba”, iḍāfa itu ialah lafẓiyya, “dari segi bentuk”: ia hanya untuk meringankan sebutan dan tidak menjadikan naʿt itu makrifah, seperti yang dinyatakan dalam pelajaran 6.",
+    "Ḥammālata l-ḥaṭabi, “carrier of the firewood”: the second term in khafḍ all the same.":
+        "Ḥammālata l-ḥaṭabi, “pembawa kayu api”: unsur kedua tetap dalam keadaan khafḍ.",
+    "the annexed":
+        "yang disandarkan",
+    "The first term of an iḍāfa: ghulāmu in ghulāmu zaydin. It drops its tanwīn, its nūn and al-, and takes the state of its place in the sentence.":
+        "Unsur pertama bagi iḍāfa: ghulāmu dalam ghulāmu zaydin. Ia menggugurkan tanwīn, nūn dan al-, serta mengambil keadaan mengikut kedudukannya dalam ayat.",
+    "what it is annexed to":
+        "perkara yang disandarkan kepadanya",
+    "The second term of an iḍāfa, always in khafḍ: zaydin in ghulāmu zaydin.":
+        "Unsur kedua dalam iḍāfa, sentiasa dalam khafḍ: zaydin dalam ghulāmu zaydin.",
 },
 }

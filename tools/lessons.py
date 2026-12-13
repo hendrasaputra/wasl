@@ -1152,6 +1152,101 @@ LESSONS = [
                      "ask": "Who does each highlighted pronoun point to: the speaker, the one "
                             "spoken to, or someone absent?"},
     },
+    {
+        "n": 12,
+        "slug": "idafa",
+        "title_ar": "الإِضَافَةُ",
+        "title_en": "Iḍāfa: one noun annexed to another",
+        "book": "Ajrumiyya",
+        "pages": (1, 22, 23),
+        "goal": "Find the two terms of an iḍāfa, and say why the second is in khafḍ and the first has neither al- nor tanwīn.",
+        "steps": [
+            {
+                "title": "The second way into khafḍ",
+                "matn": ("Ajrumiyya", "مخفوض بالحرف، ومخفوض بالإضافة، وتابع للمخفوض"),
+                "en": "Ibn Ājurrūm names three things that put a noun in khafḍ: a particle, "
+                      "[[idafa]], and following a word that is in khafḍ. Lesson 7 met iḍāfa as a "
+                      "compound; this is its rule. In ghulāmu zaydin, “Zayd's boy”, the first "
+                      "noun, the [[mudaf]], is annexed to the second, the [[mudaf_ilayh]], and the "
+                      "second is in khafḍ.",
+                "examples": [
+                    ("114:2:2", "idafa", "Maliki l-nāsi, “King of mankind”: al-nāsi, in khafḍ, "
+                                         "is what maliki is annexed to."),
+                ],
+            },
+            {
+                "title": "“Of”, “made of”, “in”",
+                "matn": ("Ajrumiyya", "وهو على قسمين: ما يقدر باللام، وما يقدر بمن"),
+                "en": "Ibn Ājurrūm sorts iḍāfa by the particle it stands for. Ghulāmu zaydin is a "
+                      "boy belonging to Zayd, the sense of li-; thawbu khazzin is a garment made of "
+                      "silk, the sense of min. Ibn Hishām adds a third, the sense of fī, “in”: "
+                      "makru l-layli, “scheming in the night”.",
+                "examples": [
+                    ("105:1:7", "idafa", "Aṣḥābi l-fīli, “the companions of the elephant”.",
+                     ("QatrNada", "معنى اللام ك \"غلام زيد\" أو من ك\"خاتم حديد\" أو في ك \"مكر الليل\"")),
+                    ("99:7:4", "idafa", "Mithqāla dharratin, “the weight of an atom”."),
+                ],
+            },
+            {
+                "title": "No tanwīn, no nūn, no al-",
+                "matn": ("QatrNada", "ولا تجامع الإضافة تنوينا ولا نونا تالية للإعراب مطلقا"),
+                "en": "The first term gives something up. Iḍāfa, Ibn Hishām says, never goes with "
+                      "tanwīn, nor with the nūn that follows an ending: the -āni of the dual, the "
+                      "-ūna of the plural. Yadāni, “two hands”, annexed becomes yadā. Nor does the "
+                      "first term take al-, apart from a few adjectives he lists.",
+                "examples": [
+                    ("111:1:2", "dual", "Tabbat yadā abī lahabin, “perish the hands of Abū "
+                                        "Lahab”: yadā, a dual, its nūn gone."),
+                    ("1:2:3", "def_annexed", "Rabbi l-ʿālamīna: rabbi has neither al- nor tanwīn, "
+                                             "and is definite through al-ʿālamīna."),
+                ],
+            },
+            {
+                "title": "A chain",
+                "matn": None,
+                "en": "The second term can itself be annexed. In māliki yawmi l-dīni, “Master of "
+                      "the Day of Judgement”, māliki is annexed to yawmi, and yawmi to al-dīni. "
+                      "Every term after the first is in khafḍ.",
+                "examples": [
+                    ("1:4:2", "idafa", "Yawmi: in khafḍ, and annexed in its turn."),
+                    ("1:4:3", "idafa", "Al-dīni: the last term, in khafḍ."),
+                ],
+            },
+            {
+                "title": "The first term keeps its own state",
+                "matn": None,
+                "en": "Only the second term is put in khafḍ by the iḍāfa. The first is in "
+                      "whatever state its place in the sentence gives it: rafʿ as a mubtadaʾ, naṣb "
+                      "after a verb, khafḍ after a particle.",
+                "examples": [
+                    ("97:3:1", "nom", "Laylatu l-qadri khayrun, “the Night of Decree is better”: "
+                                      "laylatu, the mubtadaʾ, in rafʿ."),
+                    ("99:7:3", "acc", "Man yaʿmal mithqāla dharratin, “whoever does an atom's "
+                                      "weight”: mithqāla, in naṣb after the verb."),
+                    ("105:1:6:2", "after_p", "Bi-aṣḥābi l-fīli: aṣḥābi, in khafḍ after bi-."),
+                ],
+            },
+            {
+                "title": "Of meaning, and of form",
+                "matn": ("QatrNada", "وتسمى معنوية لأنها للتعريف أو التخصيص"),
+                "en": "Ibn Hishām calls all of this iḍāfa maʿnawiyya, “of meaning”, because it "
+                      "makes the first term definite or specific. When an adjective is annexed to "
+                      "what it governs, as bālighu l-kaʿbati, “reaching the Kaʿba”, the iḍāfa is "
+                      "lafẓiyya, “of form”: it is only for lightness, and does not make the "
+                      "adjective definite, as lesson 6 said.",
+                "examples": [
+                    ("111:4:3", "idafa", "Ḥammālata l-ḥaṭabi, “carrier of the firewood”: the "
+                                         "second term in khafḍ all the same.",
+                     ("QatrNada", "\"حسن الوجه\" وتسمى لفظية لأنها لمجرد التخفيف")),
+                ],
+            },
+        ],
+        "practice": {"suras": [], "ayas": ["1:4", "97:3", "110:1", "85:4", "104:6", "99:7", "102:5", "91:13",
+                                              "105:1", "114:2", "114:3", "111:1"],
+                     "mode": "state", "only": "idafa",
+                     "ask": "Which state is each highlighted word in? Each is one term of an iḍāfa: "
+                            "the second is in khafḍ, the first in the state of its place."},
+    },
 ]
 
 # ----------------------------------------------------------------------------- curriculum
@@ -1175,7 +1270,7 @@ CURRICULUM = [
     Topic("Adjectival Compound", "المركب التوصيفي", ("Ajrumiyya", "النعت: تابع للمنعوت في رفعه، ونصبه، وخفضه، وتعريفه، وتنكيره"), [("1:6:3", "naat")], (9,)),
     Topic("Nominal Sentence", "الجملة الاسمية", ("Ajrumiyya", "المبتدأ: هو الاسم المرفوع العاري عن العوامل اللفظية"), [("112:2", "nominal"), ("1:2:1", "nom")], (10,)),
     Topic("Detached Nominal Pronouns", "الضمائر المنفصلة المرفوعة", ("Ajrumiyya", "أنا، ونحن، وأنت، وأنت، وأنتما، وأنتم، وأنتن، وهو، وهي، وهما، وهم، وهن"), [("109:4:2", "pron_free"), ("109:3:2", "pron_free")], (11,)),
-    Topic("Additive Compound", "المركب الإضافي", ("Ajrumiyya", "وأما ما يخفض بالإضافة , فنحو قولك: \"غلام زيد\""), [("1:4:2", "idafa")], ()),
+    Topic("Additive Compound", "المركب الإضافي", ("Ajrumiyya", "وأما ما يخفض بالإضافة , فنحو قولك: \"غلام زيد\""), [("1:4:2", "idafa")], (12,)),
     Topic("Attached Genitive Pronouns", "الضمائر المتصلة المجرورة", ("QatrNada", "أو بارز وهو إما متصل ك\"تاء\" \"قمت\" وكاف \"أكرمك\" وهاء \"غلامه\""), [("109:6:2", "pron_suffix")], ()),
     Topic("Interjections", "حروف النداء", ("Ajrumiyya", "المنادى خمسة أنواع: المفرد العلم، والنكرة المقصودة"), [("109:1:2", "voc")], ()),
     Topic("Genitive Compound", "شبه الجملة: الجار والمجرور", ("Ajrumiyya", "فأما المخفوض بالحرف فهو: ما يخفض بمن، وإلى، وعن، وعلى"), [("103:2:4", "after_p")], ()),
@@ -1457,6 +1552,14 @@ TERMS = {
     "mustatir": Term("Pronouns", "المُسْتَتِر", "al-mustatir", "hidden",
                 "A pronoun understood but not heard: the “I” in aʿbudu, “I worship”.",
                 ("QatrNada", "وهو إما مستتر كالمقدر وجوبا في نحو \"أقوم\" و \"تقوم\"")),
+    # iḍāfa (lesson 12)
+    "mudaf":   Term("Compounds", "المُضَاف", "al-muḍāf", "the annexed",
+                "The first term of an iḍāfa: ghulāmu in ghulāmu zaydin. It drops its tanwīn, its "
+                "nūn and al-, and takes the state of its place in the sentence.",
+                ("QatrNada", "ولا تجامع الإضافة تنوينا ولا نونا تالية للإعراب مطلقا")),
+    "mudaf_ilayh": Term("Compounds", "المُضَاف إِلَيْه", "al-muḍāf ilayhi", "what it is annexed to",
+                "The second term of an iḍāfa, always in khafḍ: zaydin in ghulāmu zaydin.",
+                ("Ajrumiyya", "وأما ما يخفض بالإضافة , فنحو قولك: \"غلام زيد\"")),
     "damir":   Term("Roots and patterns", "الضَّمِير", "ḍamīr", "pronoun",
                 "A word standing for a person or thing: anā, -nā, -ka, -him. Grammatically a "
                 "noun.", None),

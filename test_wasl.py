@@ -564,6 +564,16 @@ CKEY = {"1:4:3": "idafa", "1:2:4": "idafa", "105:1:7": "idafa", "1:6:3": "naat",
 _cp = lambda ref: [g.get("cp") for g in _any(ref) if g.get("cp")] or [None]
 bad_cp = [f"{r} {_cp(r)}!={k}" for r, k in CKEY.items() if _cp(r) != [k]]
 check(f"the compound is right on all {len(CKEY)} words of the key", not bad_cp, "; ".join(bad_cp))
+# lesson 12: the first term of an iḍāfa - and li-llāhi before rabbi (1:2), which is not one,
+# because a proper name is never annexed
+C1KEY = {"1:4:1": "idafa", "1:4:2": "idafa", "1:2:3": "idafa", "1:4:3": None, "1:2:2": None}
+_c1 = lambda ref: [g.get("c1") for g in _any(ref) if g.get("c1")] or [None]
+bad_c1 = [f"{r} {_c1(r)}!={k}" for r, k in C1KEY.items() if _c1(r) != [k]]
+check(f"the first term of an iḍāfa is right on all {len(C1KEY)} words of the key", not bad_c1, "; ".join(bad_c1))
+c1_bad = [f"{sura}:{a_}:{w_ + 1}" for sura, ayas in list(L["suras"].items()) + list(L["extra"].items())
+          for a_, ws in ayas for w_, segs in enumerate(ws)
+          if any(g.get("c1") for g in segs) != (w_ + 1 < len(ws) and any(g.get("cp") == "idafa" for g in ws[w_ + 1]))]
+check("a word is a first term exactly when the next word is annexed to it", not c1_bad, "; ".join(c1_bad[:4]))
 # lessons 8 and 9: a joined word and an adjective take the state of the word before - checked
 # on every one the page carries, from the page's own data
 follow_bad = []

@@ -213,7 +213,8 @@ UI = {
 # new sūra must name it here, and check() fails until it does.
 SURA_NAMES = {1: "al-Fātiḥa", 2: "al-Baqara", 7: "al-Aʿrāf", 10: "Yūnus", 17: "al-Isrāʾ",
               23: "al-Muʾminūn", 49: "al-Ḥujurāt", 88: "al-Ghāshiya", 3: "Āl ʿImrān",
-              12: "Yūsuf", 80: "ʿAbasa",
+              12: "Yūsuf", 80: "ʿAbasa", 85: "al-Burūj", 91: "al-Shams", 97: "al-Qadr",
+              99: "al-Zalzala", 102: "al-Takāthur", 104: "al-Humaza", 110: "al-Naṣr", 114: "al-Nās",
               24: "al-Nūr", 31: "Luqmān", 55: "al-Raḥmān", 71: "Nūḥ", 96: "al-ʿAlaq",
               103: "al-ʿAṣr", 105: "al-Fīl", 109: "al-Kāfirūn", 111: "al-Masad", 112: "al-Ikhlāṣ"}
 
@@ -244,10 +245,13 @@ def aya_data(n, a, ws):
     """One āya's words as the page needs them, with the answers that depend on the words
     around a kalima - definiteness and the compound - decided here with the rest."""
     out = []
+    cps = [compound(w, f"{n}:{a}:{wi + 1}") for wi, w in enumerate(ws)]
     for wi, w in enumerate(ws):
-        stem, ref = stem_of(w), f"{n}:{a}:{wi + 1}"
-        df, cp = definite(ws, wi), compound(w, ref)
+        stem, df, cp = stem_of(w), definite(ws, wi), cps[wi]
         out.append([seg_data(s, w, **({"df": df, "cp": cp} if s is stem else {})) for s in w])
+        if wi + 1 < len(ws) and cps[wi + 1] == "idafa":
+            # the first term of an iḍāfa (lesson 12): the word the next one is annexed to
+            next(d for d, s in zip(out[-1], w) if s is stem)["c1"] = "idafa"
     return [a, out]
 
 
@@ -796,7 +800,7 @@ def practice_items(L):
         for wi, w in enumerate(aya_data(n, a, ws)[1], 1):
             for gi, d in enumerate(w, 1):
                 ans = PRACTICE[P["mode"]](d)
-                if ans and not d.get("unwritten") and (not P.get("only") or d.get("cp") == P["only"]):
+                if ans and not d.get("unwritten") and (not P.get("only") or P["only"] in (d.get("cp"), d.get("c1"))):
                     out.append((f"{n}:{a}:{wi}:{gi}", ans))
     return out
 
