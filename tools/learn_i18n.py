@@ -1256,6 +1256,48 @@ TR = {
         "yang dipanggil",
     "The noun called with yā, “O”: built on ḍamma when it is a proper name or one particular thing, in naṣb otherwise.":
         "Isim yang dipanggil dengan yā, “Wahai”: mabnī atas ḍamma jika berupa nama diri atau sesuatu yang tertentu, dan dalam keadaan naṣb selain itu.",
+    "A particle and its noun":
+        "Huruf dan isimnya",
+    "Find a noun in khafḍ and say which of the three things put it there: a particle, iḍāfa, or the word it follows.":
+        "Temukan isim dalam keadaan khafḍ dan sebutkan mana dari tiga hal yang menyebabkannya: huruf, iḍāfa, atau kata yang diikutinya.",
+    "Each highlighted noun is in khafḍ. What put it there: a particle, iḍāfa, or the word it follows?":
+        "Setiap isim yang disorot berada dalam keadaan khafḍ. Apa yang menyebabkannya demikian: huruf, iḍāfa, atau kata yang diikutinya?",
+    "Three ways into khafḍ":
+        "Tiga sebab khafḍ",
+    "Ibn Ājurrūm names three: a noun is in khafḍ after a particle, as the ism of bismi; by iḍāfa, as llāhi in bismi llāhi; or by following a word in khafḍ, as al-raḥmāni follows llāhi. Lessons 8, 9 and 12 taught the last two. This lesson is the first, and its practice asks all three.":
+        "Ibn Ājurrūm menyebutkan tiga keadaan: isim berada dalam khafḍ setelah huruf, seperti isim pada bismi; karena iḍāfa, seperti llāhi dalam bismi llāhi; atau karena mengikuti kata yang berada dalam khafḍ, seperti al-raḥmāni yang mengikuti llāhi. Pelajaran 8, 9, dan 12 membahas dua keadaan terakhir. Pelajaran ini membahas yang pertama, dan latihannya mencakup ketiganya.",
+    "Bismi: in khafḍ after bi-.":
+        "Bismi: dalam keadaan khafḍ setelah bi-.",
+    "Llāhi: in khafḍ, ismi annexed to it.":
+        "Llāhi: dalam keadaan khafḍ, ismi disandarkan kepadanya.",
+    "Al-raḥmāni: in khafḍ, an adjective following llāhi.":
+        "Al-raḥmāni: dalam keadaan khafḍ, naʿt yang mengikuti llāhi.",
+    "The particles":
+        "Huruf",
+    "Ibn Ājurrūm lists them as lesson 1 did: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- and li-; the particles of oath wa-, bi- and ta-; the wāw that stands for rubba; and mudh and mundhu, “since”. The particle with its noun is called al-jārr wa-l-majrūr, “what puts in khafḍ and what is put in it”.":
+        "Ibn Ājurrūm menyebutkannya seperti pada pelajaran 1: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- dan li-; huruf sumpah wa-, bi- dan ta-; wāw yang berfungsi sebagai pengganti rubba; serta mudh dan mundhu, “sejak”. Huruf beserta isimnya disebut al-jārr wa-l-majrūr, “yang menyebabkan khafḍ dan yang dikenai khafḍ”.",
+    "Fī laylati l-qadri, “in the Night of Decree”: laylati after fī, and al-qadri annexed to.":
+        "Fī laylati l-qadri, “pada Malam Ketetapan”: laylati setelah fī, dan al-qadri, tempat laylati disandarkan.",
+    "Laylati: in khafḍ after fī.":
+        "Laylati: dalam keadaan khafḍ setelah fī.",
+    "Ilā l-ibili, “at the camels”: after ilā.":
+        "Ilā l-ibili, “kepada unta-unta”: setelah ilā.",
+    "Shared particles, and particles for nouns only":
+        "Huruf musytarak, dan huruf khusus untuk isim",
+    "Ibn Hishām sorts the particles in two. Most are shared: they take a noun or a pronoun, so min gives minhu and ʿalā gives ʿalayhim. Others take only a noun that is seen, never a pronoun: rubba, mudh, mundhu, ka-, ḥattā, and the wāw and tāʾ of oath.":
+        "Ibn Hishām membagi huruf menjadi dua. Sebagian besar musytarak: masuk pada isim atau kata ganti, sehingga min menjadi minhu dan ʿalā menjadi ʿalayhim. Yang lain hanya masuk pada isim yang tampak, tidak pernah pada kata ganti: rubba, mudh, mundhu, ka-, ḥattā, serta wāw dan tāʾ sumpah.",
+    "ʿAlayhim, “upon them”: ʿalā is shared, so it takes a pronoun.":
+        "ʿAlayhim, “atas mereka”: ʿalā musytarak, jadi ia menerima kata ganti.",
+    "Wa-l-ʿaṣri, “By the time”: the wāw of oath, with a noun.":
+        "Wa-l-ʿaṣri, “Demi masa”: wāw sumpah, yang diikuti isim.",
+    "The phrase at work":
+        "Fungsi frasa ini",
+    "A particle and its noun together make a phrase that does a noun's work in the sentence. Lesson 10 showed one as a khabar: in lakum dīnukum, “to you your religion”, lakum is the khabar, put first.":
+        "Huruf dan isim-nya bersama-sama membentuk frasa yang berfungsi sebagai isim dalam kalimat. Pelajaran 10 menunjukkan salah satunya sebagai khabar: dalam lakum dīnukum, “bagimu agamamu”, lakum adalah khabar yang didahulukan.",
+    "Lakum: la- with its pronoun, the khabar.":
+        "Lakum: la- beserta kata gantinya, khabar.",
+    "Li-llāhi, in al-ḥamdu li-llāhi: the khabar of al-ḥamdu.":
+        "Li-llāhi, dalam al-ḥamdu li-llāhi: khabar dari al-ḥamdu.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -2498,5 +2540,47 @@ TR = {
         "yang dipanggil",
     "The noun called with yā, “O”: built on ḍamma when it is a proper name or one particular thing, in naṣb otherwise.":
         "Isim yang diseru dengan yā, “Wahai”: mabnī atas ḍamma apabila berupa nama khas atau sesuatu yang tertentu, dan dalam keadaan naṣb selainnya.",
+    "A particle and its noun":
+        "Huruf dan isimnya",
+    "Find a noun in khafḍ and say which of the three things put it there: a particle, iḍāfa, or the word it follows.":
+        "Cari satu isim dalam keadaan khafḍ dan nyatakan yang manakah antara tiga perkara yang menyebabkan isim itu berada dalam keadaan tersebut: huruf, iḍāfa atau perkataan yang diikutinya.",
+    "Each highlighted noun is in khafḍ. What put it there: a particle, iḍāfa, or the word it follows?":
+        "Setiap isim yang diserlahkan berada dalam keadaan khafḍ. Apakah yang menyebabkannya: huruf, iḍāfa atau perkataan yang diikutinya?",
+    "Three ways into khafḍ":
+        "Tiga sebab khafḍ",
+    "Ibn Ājurrūm names three: a noun is in khafḍ after a particle, as the ism of bismi; by iḍāfa, as llāhi in bismi llāhi; or by following a word in khafḍ, as al-raḥmāni follows llāhi. Lessons 8, 9 and 12 taught the last two. This lesson is the first, and its practice asks all three.":
+        "Ibn Ājurrūm menyebut tiga keadaan: isim berada dalam khafḍ selepas huruf, seperti isim dalam bismi; melalui iḍāfa, seperti llāhi dalam bismi llāhi; atau dengan mengikuti perkataan dalam khafḍ, seperti al-raḥmāni yang mengikuti llāhi. Pelajaran 8, 9 dan 12 mengajar dua keadaan yang terakhir. Pelajaran ini membincangkan yang pertama, dan latihannya merangkumi ketiga-tiganya.",
+    "Bismi: in khafḍ after bi-.":
+        "Bismi: dalam keadaan khafḍ selepas bi-.",
+    "Llāhi: in khafḍ, ismi annexed to it.":
+        "Llāhi: dalam khafḍ, ismi disandarkan kepadanya.",
+    "Al-raḥmāni: in khafḍ, an adjective following llāhi.":
+        "Al-raḥmāni: dalam keadaan khafḍ, naʿt yang mengikuti llāhi.",
+    "The particles":
+        "Huruf",
+    "Ibn Ājurrūm lists them as lesson 1 did: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- and li-; the particles of oath wa-, bi- and ta-; the wāw that stands for rubba; and mudh and mundhu, “since”. The particle with its noun is called al-jārr wa-l-majrūr, “what puts in khafḍ and what is put in it”.":
+        "Ibn Ājurrūm menyenaraikannya seperti dalam pelajaran 1: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- dan li-; huruf sumpah wa-, bi- dan ta-; wāw yang menggantikan rubba; serta mudh dan mundhu, “sejak”. Huruf bersama isimnya disebut al-jārr wa-l-majrūr, “yang menyebabkan khafḍ dan yang dikenakan khafḍ”.",
+    "Fī laylati l-qadri, “in the Night of Decree”: laylati after fī, and al-qadri annexed to.":
+        "Fī laylati l-qadri, “pada Malam Ketetapan”: laylati selepas fī, dan al-qadri, tempat laylati disandarkan.",
+    "Laylati: in khafḍ after fī.":
+        "Laylati: dalam keadaan khafḍ selepas fī.",
+    "Ilā l-ibili, “at the camels”: after ilā.":
+        "Ilā l-ibili, “pada unta-unta”: selepas ilā.",
+    "Shared particles, and particles for nouns only":
+        "Huruf yang dikongsi, dan huruf untuk isim sahaja",
+    "Ibn Hishām sorts the particles in two. Most are shared: they take a noun or a pronoun, so min gives minhu and ʿalā gives ʿalayhim. Others take only a noun that is seen, never a pronoun: rubba, mudh, mundhu, ka-, ḥattā, and the wāw and tāʾ of oath.":
+        "Ibn Hishām membahagikan huruf kepada dua jenis. Kebanyakannya dikongsi: masuk pada isim atau kata ganti nama, maka min menjadi minhu dan ʿalā menjadi ʿalayhim. Yang lain hanya masuk pada isim yang jelas, tidak pernah pada kata ganti nama: rubba, mudh, mundhu, ka-, ḥattā, serta wāw dan tāʾ sumpah.",
+    "ʿAlayhim, “upon them”: ʿalā is shared, so it takes a pronoun.":
+        "ʿAlayhim, “ke atas mereka”: ʿalā dikongsi, jadi ia menerima kata ganti nama.",
+    "Wa-l-ʿaṣri, “By the time”: the wāw of oath, with a noun.":
+        "Wa-l-ʿaṣri, “Demi masa”: wāw sumpah, bersama isim.",
+    "The phrase at work":
+        "Fungsi frasa ini",
+    "A particle and its noun together make a phrase that does a noun's work in the sentence. Lesson 10 showed one as a khabar: in lakum dīnukum, “to you your religion”, lakum is the khabar, put first.":
+        "Huruf bersama isimnya membentuk frasa yang berfungsi seperti isim dalam ayat. Pelajaran 10 menunjukkan satu sebagai khabar: dalam lakum dīnukum, “bagi kamu agama kamu”, lakum ialah khabar yang didahulukan.",
+    "Lakum: la- with its pronoun, the khabar.":
+        "Lakum: la- bersama kata ganti namanya, khabar.",
+    "Li-llāhi, in al-ḥamdu li-llāhi: the khabar of al-ḥamdu.":
+        "Li-llāhi, dalam al-ḥamdu li-llāhi: khabar bagi al-ḥamdu.",
 },
 }

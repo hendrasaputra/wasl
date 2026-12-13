@@ -532,6 +532,12 @@ function reasonVocative(u){
     mudaf: 'Naṣb: it is annexed, to the word after it or to a pronoun.',
     tanwin: 'Naṣb, with tanwīn: not annexed, but not one particular thing either.'}[u.seg.vc.split(':')[1]];
 }
+/* Why a noun is in khafḍ (lesson 15): the builder's `kh`, al-Ājurrūmiyya's three. */
+function reasonKhafd(u){
+  return {harf: 'By a particle: a particle of khafḍ comes before it.',
+    idafa: 'By iḍāfa: the noun before it is annexed to it.',
+    tabi: 'Following: it takes the khafḍ of the word it follows, as an adjective or joined by wa-.'}[u.seg.kh];
+}
 function reasonCompound(u){
   return {idafa: 'Iḍāfa: a noun in khafḍ after a noun with neither al- nor tanwīn, “the … of …”.',
     naat: 'Naʿt: an adjective after its noun, in the same state.',
@@ -757,7 +763,10 @@ const MODES = {
   attached: {keys: ['1', '2', '3'], ar: {1: 'متكلم', 2: 'مخاطب', 3: 'غائب'}, label: {1: 'p1_c', 2: 'p2_c', 3: 'p3_c'},
            answer: s => s.pa?.[0], wrong: 'wrong_p', why: u => reasonAttached(u)},
   vocative: {keys: ['damm', 'nasb'], ar: {damm: 'مبني على الضم', nasb: 'منصوب'}, label: {damm: 'damm_c', nasb: 'nasb_c'},
-           answer: s => s.vc?.split(':')[0], wrong: 'wrong_p', why: u => reasonVocative(u)}};
+           answer: s => s.vc?.split(':')[0], wrong: 'wrong_p', why: u => reasonVocative(u)},
+  khafd: {keys: ['harf', 'idafa', 'tabi'], ar: {harf: 'حرف', idafa: 'إضافة', tabi: 'تابع'},
+           label: {harf: 'harf_c', idafa: 'idafa_c', tabi: 'tabi_c'},
+           answer: s => s.kh, wrong: 'wrong_p', why: u => reasonKhafd(u)}};
 MODES.kind.why = u => reason(u);
 MODES.state.why = u => reasonState(u) + (!P.L.practice.only ? '' : FOLLOWS[u.seg.cp] ? ' ' + FOLLOWS[u.seg.cp]
   : u.seg.c1 ? ' ' + FIRST : '');

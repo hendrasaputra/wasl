@@ -111,6 +111,8 @@ UI = {
                 "ms": "Belum tepat. Jawapannya: {k}."},
  "damm_c":     {"en": "Built on ḍamma", "id": "Mabnī atas ḍamma", "ms": "Mabnī atas ḍamma"},
  "nasb_c":     {"en": "Naṣb", "id": "Naṣb", "ms": "Naṣb"},
+ "harf_c":     {"en": "A particle", "id": "Huruf", "ms": "Huruf"},
+ "tabi_c":     {"en": "Following", "id": "Tābiʿ", "ms": "Tābiʿ"},
  "p1_c":       {"en": "Speaker", "id": "Mutakallim", "ms": "Mutakallim"},
  "p2_c":       {"en": "Spoken to", "id": "Mukhāṭab", "ms": "Mukhāṭab"},
  "p3_c":       {"en": "Absent", "id": "Ghāʾib", "ms": "Ghāʾib"},
@@ -217,6 +219,7 @@ SURA_NAMES = {1: "al-Fātiḥa", 2: "al-Baqara", 7: "al-Aʿrāf", 10: "Yūnus", 
               23: "al-Muʾminūn", 49: "al-Ḥujurāt", 88: "al-Ghāshiya", 3: "Āl ʿImrān",
               12: "Yūsuf", 80: "ʿAbasa", 85: "al-Burūj", 91: "al-Shams", 97: "al-Qadr",
               99: "al-Zalzala", 102: "al-Takāthur", 104: "al-Humaza", 110: "al-Naṣr", 114: "al-Nās",
+              89: "al-Fajr", 95: "al-Tīn", 113: "al-Falaq",
               19: "Maryam", 21: "al-Anbiyāʾ", 34: "Sabaʾ", 36: "Yā Sīn", 11: "Hūd",
               93: "al-Ḍuḥā", 101: "al-Qāriʿa", 106: "Quraysh", 108: "al-Kawthar", 94: "al-Sharḥ", 20: "Ṭā Hā",
               24: "al-Nūr", 31: "Luqmān", 55: "al-Raḥmān", 71: "Nūḥ", 96: "al-ʿAlaq",
@@ -258,6 +261,9 @@ def aya_data(n, a, ws):
     for wi, w in enumerate(ws):
         stem, df, cp = stem_of(w), definite(ws, wi), cps[wi]
         out.append([seg_data(s, w, **({"df": df, "cp": cp} if s is stem else {})) for s in w])
+        kh = khafd_why(ws, wi, cp)
+        if kh:   # why the noun is in khafḍ (lesson 15)
+            next(d for d, s in zip(out[-1], w) if s is stem)["kh"] = kh
         if wi in vcs:
             next(d for d, s in zip(out[-1], w) if s["part"] == "stem" and s["tag"] != "VOC")["vc"] = vcs[wi]
         if wi + 1 < len(ws) and cps[wi + 1] == "idafa":
@@ -498,6 +504,9 @@ def shows(kind, word, segs, prev, ref):
         return stem["kind"] == "fil" and f"({kind[5:]})" in f if kind[5:] in FORMS else False
     if kind.startswith("root_"):
         return weak_class(stem.get("root")) == kind[5:]
+    if kind in ("kh_harf", "kh_idafa", "kh_tabi"):     # also a branch: compound() calls shows()
+        ws, i = aya_of(ref)
+        return khafd_why(ws, i, compound(word, ref)) == kind[3:]
     if kind in ("voc_damm", "voc_nasb"):    # here, not in the table below: voc_of() calls
         return voc_of(ref).startswith(kind[4:])   # compound(), which calls shows() for every kind
     return {
@@ -703,6 +712,24 @@ def attached(seg, word):
     return f"{pers}:{why}" if pers and why else None
 
 
+def khafd_why(ws, wi, cp):
+    """'harf', 'idafa' or 'tabi' for a noun in khafḍ (lesson 15): al-Ājurrūmiyya's three kinds
+    of makhfūḍ (p. 22) - by a particle, by iḍāfa, or following a word in khafḍ (an adjective, or
+    a noun joined by ʿaṭf). None where the word is not in khafḍ or the reason is none of these
+    three as the earlier lessons decide them: a badal, rabbi after Allāhi, a pronoun."""
+    w = ws[wi]
+    stem = stem_of(w)
+    if stem["kind"] != "ism" or stem["tag"] in MABNI or state(stem, w) != "khafd":
+        return None
+    i = w.index(stem)
+    # the particle is in the word (bi-rabbi, wa-l-samāʾi: the oath's wāw, before al-) or is the
+    # whole of the word before (ilā l-ibili), with nothing but al- between
+    if any(s["tag"] == "P" for s in w[:i]) or \
+            (wi and ws[wi - 1][-1]["tag"] == "P" and all(s["tag"] == "DET" for s in w[:i])):
+        return "harf"
+    return {"idafa": "idafa", "naat": "tabi", "atf": "tabi"}.get(cp)
+
+
 def vocative(ws, wi, cps):
     """'damm:alam', 'damm:maqsuda', 'nasb:mudaf' or 'nasb:tanwin' for the noun called by yā
     (lesson 14), or None. Decided by al-Ājurrūmiyya's five kinds (p. 21) from the shape of the
@@ -866,7 +893,8 @@ PRACTICE = {"kind": lambda d: d["k"], "state": lambda d: d.get("st"), "gender": 
             "number": lambda d: d.get("n"), "definite": lambda d: (d.get("df") or "")[:1] or None,
             "compound": lambda d: d.get("cp"), "person": lambda d: (d.get("pp") or "")[:1] or None,
             "attached": lambda d: (d.get("pa") or "")[:1] or None,
-            "vocative": lambda d: (d.get("vc") or ":").split(":")[0] or None}
+            "vocative": lambda d: (d.get("vc") or ":").split(":")[0] or None,
+            "khafd": lambda d: d.get("kh")}
 
 
 def practice_items(L):

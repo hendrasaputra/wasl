@@ -99,6 +99,10 @@ SHOWS = {
     "addressee": "is a pronoun of the one spoken to, standing on its own",
     "absent": "is a pronoun of someone absent, standing on its own",
     # joined pronouns in khafḍ (lesson 13), by build_learn.attached()
+    # why a noun is in khafḍ (lesson 15), by build_learn.khafd_why()
+    "kh_harf": "is in khafḍ by a particle",
+    "kh_idafa": "is in khafḍ by iḍāfa",
+    "kh_tabi": "is in khafḍ following a word in khafḍ",
     # the vocative (lesson 14), by build_learn.vocative()
     "voc_damm": "is called with yā and built on ḍamma",
     "voc_nasb": "is called with yā and in naṣb",
@@ -1418,6 +1422,76 @@ LESSONS = [
                      "mode": "vocative",
                      "ask": "Is each highlighted noun, called with yā, built on ḍamma or in naṣb?"},
     },
+    {
+        "n": 15,
+        "slug": "jarr",
+        "title_ar": "الجَارُّ وَالمَجْرُورُ",
+        "title_en": "A particle and its noun",
+        "book": "Ajrumiyya",
+        "pages": (1, 22, 23),
+        "goal": "Find a noun in khafḍ and say which of the three things put it there: a particle, iḍāfa, or the word it follows.",
+        "steps": [
+            {
+                "title": "Three ways into khafḍ",
+                "matn": ("Ajrumiyya", "مخفوض بالحرف، ومخفوض بالإضافة، وتابع للمخفوض"),
+                "en": "Ibn Ājurrūm names three: a noun is in khafḍ after a particle, as the ism of "
+                      "bismi; by iḍāfa, as llāhi in bismi llāhi; or by following a word in khafḍ, "
+                      "as al-raḥmāni follows llāhi. Lessons 8, 9 and 12 taught the last two. This "
+                      "lesson is the first, and its practice asks all three.",
+                "examples": [
+                    ("1:1:1", "kh_harf", "Bismi: in khafḍ after bi-."),
+                    ("1:1:2", "kh_idafa", "Llāhi: in khafḍ, ismi annexed to it."),
+                    ("1:1:3", "kh_tabi", "Al-raḥmāni: in khafḍ, an adjective following llāhi."),
+                ],
+            },
+            {
+                "title": "The particles",
+                "matn": ("Ajrumiyya", "فأما المخفوض بالحرف فهو: ما يخفض بمن، وإلى، وعن، وعلى"),
+                "en": "Ibn Ājurrūm lists them as lesson 1 did: min, ilā, ʿan, ʿalā, fī, rubba, bi-, "
+                      "ka- and li-; the particles of oath wa-, bi- and ta-; the wāw that stands "
+                      "for rubba; and mudh and mundhu, “since”. The particle with its noun is "
+                      "called al-jārr wa-l-majrūr, “what puts in khafḍ and what is put in it”.",
+                "examples": [
+                    ("97:1:5", "kh_idafa", "Fī laylati l-qadri, “in the Night of Decree”: laylati "
+                                           "after fī, and al-qadri annexed to."),
+                    ("97:1:4", "kh_harf", "Laylati: in khafḍ after fī."),
+                    ("88:17:4", "kh_harf", "Ilā l-ibili, “at the camels”: after ilā."),
+                ],
+            },
+            {
+                "title": "Shared particles, and particles for nouns only",
+                "matn": ("QatrNada", "يخفض الاسم إما بحرف مشترك"),
+                "en": "Ibn Hishām sorts the particles in two. Most are shared: they take a noun or "
+                      "a pronoun, so min gives minhu and ʿalā gives ʿalayhim. Others take only a "
+                      "noun that is seen, never a pronoun: rubba, mudh, mundhu, ka-, ḥattā, and "
+                      "the wāw and tāʾ of oath.",
+                "examples": [
+                    ("1:7:4:2", "pron_after_p", "ʿAlayhim, “upon them”: ʿalā is shared, so it "
+                                                "takes a pronoun."),
+                    ("103:1:1", "kh_harf", "Wa-l-ʿaṣri, “By the time”: the wāw of oath, with a "
+                                           "noun.",
+                     ("QatrNada", "وهو رب ومذ ومنذ والكاف وحتى وواو القسم وتاؤه")),
+                ],
+            },
+            {
+                "title": "The phrase at work",
+                "matn": None,
+                "en": "A particle and its noun together make a phrase that does a noun's work in "
+                      "the sentence. Lesson 10 showed one as a khabar: in lakum dīnukum, “to you "
+                      "your religion”, lakum is the khabar, put first.",
+                "examples": [
+                    ("109:6:1:2", "pron_after_p", "Lakum: la- with its pronoun, the khabar."),
+                    ("1:2:2:2", "after_p", "Li-llāhi, in al-ḥamdu li-llāhi: the khabar of "
+                                           "al-ḥamdu."),
+                ],
+            },
+        ],
+        "practice": {"suras": [], "ayas": ["1:1", "1:2", "1:3", "113:1", "113:2", "97:1", "97:3", "105:1", "85:1",
+                                              "85:2", "89:1", "89:2", "95:1", "95:3", "88:17", "103:1"],
+                     "mode": "khafd",
+                     "ask": "Each highlighted noun is in khafḍ. What put it there: a particle, "
+                            "iḍāfa, or the word it follows?"},
+    },
 ]
 
 # ----------------------------------------------------------------------------- curriculum
@@ -1444,7 +1518,7 @@ CURRICULUM = [
     Topic("Additive Compound", "المركب الإضافي", ("Ajrumiyya", "وأما ما يخفض بالإضافة , فنحو قولك: \"غلام زيد\""), [("1:4:2", "idafa")], (12,)),
     Topic("Attached Genitive Pronouns", "الضمائر المتصلة المجرورة", ("QatrNada", "أو بارز وهو إما متصل ك\"تاء\" \"قمت\" وكاف \"أكرمك\" وهاء \"غلامه\""), [("109:6:2", "pron_suffix")], (13,)),
     Topic("Interjections", "حروف النداء", ("Ajrumiyya", "المنادى خمسة أنواع: المفرد العلم، والنكرة المقصودة"), [("109:1:2", "voc")], (14,)),
-    Topic("Genitive Compound", "شبه الجملة: الجار والمجرور", ("Ajrumiyya", "فأما المخفوض بالحرف فهو: ما يخفض بمن، وإلى، وعن، وعلى"), [("103:2:4", "after_p")], ()),
+    Topic("Genitive Compound", "شبه الجملة: الجار والمجرور", ("Ajrumiyya", "فأما المخفوض بالحرف فهو: ما يخفض بمن، وإلى، وعن، وعلى"), [("103:2:4", "after_p")], (15,)),
     Topic("Demonstrative Compound", "المركب الإشاري", ("QatrNada", "ثم الإشارة وهي ذا للمذكر، وذي وذه وتي وته وتا للمؤنث"), [("2:2:1", "dem")], ()),
     Topic("Interrogative Pronouns", "أسماء الاستفهام", ("QatrNada", "وذا بعد ما أو من الاستفهاميتين"), [("105:1:3", "intg")], ()),
     Topic("Relative Pronouns", "الأسماء الموصولة", ("QatrNada", "ثم الموصول، وهو الذي والتي، واللذان واللتان"), [("1:7:2", "rel")], ()),

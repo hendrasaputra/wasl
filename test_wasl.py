@@ -664,6 +664,26 @@ VCKEY = {"2:35:2": "damm:alam", "11:44:2": "damm:maqsuda", "36:30:1": "nasb:tanw
          "71:2:2": "nasb:mudaf", "12:4:3": None}
 bad_vc = [f"{r} {_vc(r)}" for r, k in VCKEY.items() if _vc(r) != [k]]
 check(f"the called noun is right on all {len(VCKEY)} words of the key", not bad_vc, "; ".join(bad_vc))
+# lesson 15: why a noun is in khafḍ, re-derived from the page's own segments - a particle in the
+# word or as the whole word before (with only al- between), else the compound the word closes
+kh_bad, kh_n = [], 0
+for sura, ayas in list(L["suras"].items()) + list(L["extra"].items()):
+    for a_, ws in ayas:
+        for w_, segs in enumerate(ws):
+            for gi, g in enumerate(segs):
+                if g.get("kh"):
+                    kh_n += 1
+                    by_p = any(x["t"] == "P" for x in segs[:gi]) or \
+                        (w_ and ws[w_ - 1][-1]["t"] == "P" and all(x["t"] == "DET" for x in segs[:gi]))
+                    want = "harf" if by_p else {"idafa": "idafa", "naat": "tabi", "atf": "tabi"}.get(g.get("cp"))
+                    if g.get("st") != "khafd" or g["kh"] != want:
+                        kh_bad.append(f"{sura}:{a_}:{w_ + 1} {g['ar']} {g['kh']}")
+check(f"every noun's reason for khafḍ ({kh_n}) is the particle, iḍāfa or following the page shows",
+      kh_n > 20 and not kh_bad, "; ".join(kh_bad[:4]))
+_kh = lambda ref: [g.get("kh") for g in _any(ref) if g.get("kh")] or [None]
+KHKEY = {"1:1:1": "harf", "1:1:2": "idafa", "1:1:3": "tabi", "103:1:1": "harf", "1:2:3": None}
+bad_kh = [f"{r} {_kh(r)}" for r, k in KHKEY.items() if _kh(r) != [k]]
+check(f"the reason for khafḍ is right on all {len(KHKEY)} words of the key", not bad_kh, "; ".join(bad_kh))
 # the curriculum follows IQL's fifty topics in order, and every written lesson sits in one
 check("the curriculum has 50 topics, each with its book's words or a written lesson",
       len(L["curriculum"]) == 50 and all(t["matn"] or t["lessons"] for t in L["curriculum"]))
