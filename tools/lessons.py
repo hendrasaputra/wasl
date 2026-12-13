@@ -94,6 +94,10 @@ SHOWS = {
     "indef_annexed": "is annexed to an indefinite word, and stays indefinite",
     "indef_nun": "is indefinite: no al-, and its nūn shows it is not annexed",
     "fem_nosign": "is feminine, with no sign at all",
+    # whose pronoun (lesson 11): al-Ājurrūmiyya's twelve, by build_learn.person()
+    "speaker": "is a pronoun of the speaker, standing on its own",
+    "addressee": "is a pronoun of the one spoken to, standing on its own",
+    "absent": "is a pronoun of someone absent, standing on its own",
 }
 
 # -------------------------------------------------------------------------------- lessons
@@ -1060,6 +1064,94 @@ LESSONS = [
                      "ask": "Which state is each highlighted word in? In a nominal sentence both "
                             "parts are in rafʿ."},
     },
+    {
+        "n": 11,
+        "slug": "damir",
+        "title_ar": "الضَّمَائِرُ المُنْفَصِلَةُ",
+        "title_en": "The detached pronouns",
+        "book": "Ajrumiyya",
+        "pages": (1, 13, 13),
+        "goal": "Name the twelve pronouns that stand on their own, and say whether each is the speaker, the one spoken to, or someone absent.",
+        "steps": [
+            {
+                "title": "Three persons",
+                "matn": ("QatrNada", "الضمير وهو ما دل على متكلم أو مخاطب أو غائب"),
+                "en": "A [[damir]], a pronoun, is in Ibn Hishām's words what points to a "
+                      "[[mutakallim]], the speaker; a [[mukhatab]], the one spoken to; or a "
+                      "[[ghaib]], someone absent: the one spoken about. Every pronoun is one of "
+                      "the three.",
+                "examples": [
+                    ("109:4:2", "speaker", "Anā, “I”: the speaker."),
+                    ("109:3:2", "addressee", "Antum, “you”: those spoken to."),
+                    ("112:1:2", "absent", "Huwa, “He”: the one spoken about."),
+                ],
+            },
+            {
+                "title": "The twelve",
+                "matn": ("Ajrumiyya", "أنا، ونحن، وأنت، وأنت، وأنتما، وأنتم، وأنتن، وهو، وهي، وهما، وهم، وهن"),
+                "en": "Ibn Ājurrūm counts twelve. Two belong to the speaker: anā, “I”, and naḥnu, "
+                      "“we”. Five to the one spoken to: anta to a man, anti to a woman, antumā to "
+                      "two, antum to men, antunna to women. Five to the absent: huwa, “he”; hiya, "
+                      "“she”; humā, “they two”; hum and hunna, “they”, men and women. His list "
+                      "writes anta and anti alike: only the vowel, unwritten, tells them apart.",
+                "examples": [
+                    ("23:96:6", "speaker", "Naḥnu aʿlamu, “We know best”: naḥnu, the speaker, "
+                                           "more than one."),
+                    ("7:107:4", "absent", "Fa-idhā hiya thuʿbānun, “and there it was, a "
+                                          "serpent”: hiya, the absent and feminine."),
+                ],
+            },
+            {
+                "title": "A pronoun as the mubtadaʾ",
+                "matn": ("Ajrumiyya", "نحو قولك: \"أنا قائم\" و\"نحن قائمون\" وما أشبه ذلك"),
+                "en": "These twelve are the pronouns that begin a nominal sentence: anā qāʾimun, "
+                      "“I am standing”, naḥnu qāʾimūna, “we are standing”. The pronoun is the "
+                      "mubtadaʾ, and the khabar after it is in rafʿ. The pronoun is mabnī, as "
+                      "lesson 2 said, so it shows no sign: the rafʿ is seen on the khabar.",
+                "examples": [
+                    ("88:21:3", "addressee", "Innamā anta mudhakkirun, “you are only a "
+                                             "reminder”: anta, the mubtadaʾ."),
+                    ("88:21:4", "nom", "Mudhakkirun: the khabar, in rafʿ."),
+                    ("23:118:5", "mabni", "Wa-anta khayru l-rāḥimīna, “and You are the best of "
+                                          "those who have mercy”: anta keeps its -a."),
+                ],
+            },
+            {
+                "title": "Joined or standing alone",
+                "matn": ("QatrNada", "وهاء \"غلامه\"، أو منفصل ك\"أنا وأنت وإياي\""),
+                "en": "A pronoun that is heard is either [[muttasil]], joined to the word before "
+                      "it, like the -tu of qumtu, “I stood”, the -ka of akramaka, “he honoured "
+                      "you”, and the -hu of ghulāmuhu, “his boy”; or [[munfasil]], standing as a "
+                      "word of its own, like anā and anta. The twelve are all of this second "
+                      "kind. Iyyāya, Ibn Hishām's third example, stands alone too, but it is not "
+                      "among Ibn Ājurrūm's twelve: it is not a pronoun of rafʿ.",
+                "examples": [
+                    ("109:6:2", "pron_suffix", "Dīnukum, “your religion”: the “you” is -kum, "
+                                               "joined to the noun."),
+                    ("109:5:2", "pron_free", "Antum, the same “you”, standing alone."),
+                    ("1:5:1", "pron_free", "Iyyāka, “You”: alone, but not one of the twelve."),
+                ],
+            },
+            {
+                "title": "The pronoun not heard",
+                "matn": ("QatrNada", "وهو إما مستتر كالمقدر وجوبا في نحو \"أقوم\" و \"تقوم\""),
+                "en": "Some pronouns are not heard at all. Ibn Hishām calls them [[mustatir]], "
+                      "hidden: the doer of aqūmu, “I stand”, and taqūmu, “you stand”, is "
+                      "understood in the verb and must stay hidden. In zaydun yaqūmu, “Zayd "
+                      "stands”, the “he” of yaqūmu is hidden too, but Ibn Hishām calls that hidden by "
+                      "choice, not of necessity.",
+                "examples": [
+                    ("109:2:2", "impf", "Lā aʿbudu, “I do not worship”: the “I” is hidden in "
+                                        "the verb."),
+                ],
+            },
+        ],
+        "practice": {"suras": [], "ayas": ["109:3", "109:4", "109:5", "112:1", "88:21", "80:6", "80:9",
+                                              "80:10", "7:68", "7:107", "23:52", "23:96", "12:14", "23:118"],
+                     "mode": "person",
+                     "ask": "Who does each highlighted pronoun point to: the speaker, the one "
+                            "spoken to, or someone absent?"},
+    },
 ]
 
 # ----------------------------------------------------------------------------- curriculum
@@ -1082,7 +1174,7 @@ CURRICULUM = [
     Topic("Conjunctival Compound", "المركب العطفي", ("Ajrumiyya", "فإن عطفت بها على مرفوع رفعت"), [("55:5:2", "atf")], (8,)),
     Topic("Adjectival Compound", "المركب التوصيفي", ("Ajrumiyya", "النعت: تابع للمنعوت في رفعه، ونصبه، وخفضه، وتعريفه، وتنكيره"), [("1:6:3", "naat")], (9,)),
     Topic("Nominal Sentence", "الجملة الاسمية", ("Ajrumiyya", "المبتدأ: هو الاسم المرفوع العاري عن العوامل اللفظية"), [("112:2", "nominal"), ("1:2:1", "nom")], (10,)),
-    Topic("Detached Nominal Pronouns", "الضمائر المنفصلة المرفوعة", ("Ajrumiyya", "أنا، ونحن، وأنت، وأنت، وأنتما، وأنتم، وأنتن، وهو، وهي، وهما، وهم، وهن"), [("109:4:2", "pron_free"), ("109:3:2", "pron_free")], ()),
+    Topic("Detached Nominal Pronouns", "الضمائر المنفصلة المرفوعة", ("Ajrumiyya", "أنا، ونحن، وأنت، وأنت، وأنتما، وأنتم، وأنتن، وهو، وهي، وهما، وهم، وهن"), [("109:4:2", "pron_free"), ("109:3:2", "pron_free")], (11,)),
     Topic("Additive Compound", "المركب الإضافي", ("Ajrumiyya", "وأما ما يخفض بالإضافة , فنحو قولك: \"غلام زيد\""), [("1:4:2", "idafa")], ()),
     Topic("Attached Genitive Pronouns", "الضمائر المتصلة المجرورة", ("QatrNada", "أو بارز وهو إما متصل ك\"تاء\" \"قمت\" وكاف \"أكرمك\" وهاء \"غلامه\""), [("109:6:2", "pron_suffix")], ()),
     Topic("Interjections", "حروف النداء", ("Ajrumiyya", "المنادى خمسة أنواع: المفرد العلم، والنكرة المقصودة"), [("109:1:2", "voc")], ()),
@@ -1348,6 +1440,23 @@ TERMS = {
     "wazn":    Term("Roots and patterns", "الوَزْن", "wazn", "pattern",
                 "The shape a root is poured into, written with the letters f-ʿ-l: mālik is on the "
                 "pattern fāʿil.", None),
+    # pronouns (lesson 11)
+    "mutakallim": Term("Pronouns", "المُتَكَلِّم", "al-mutakallim", "the speaker",
+                "The one speaking: anā, “I”, and naḥnu, “we”.",
+                ("QatrNada", "الضمير وهو ما دل على متكلم أو مخاطب أو غائب")),
+    "mukhatab": Term("Pronouns", "المُخَاطَب", "al-mukhāṭab", "the one spoken to",
+                "The one addressed: anta, anti, antumā, antum, antunna.", None),
+    "ghaib":   Term("Pronouns", "الغَائِب", "al-ghāʾib", "the absent",
+                "The one spoken about, not present in the talk: huwa, hiya, humā, hum, "
+                "hunna.", None),
+    "munfasil": Term("Pronouns", "المُنْفَصِل", "al-munfaṣil", "detached",
+                "A pronoun that stands as a word of its own: anā, anta, huwa.",
+                ("QatrNada", "وهاء \"غلامه\"، أو منفصل ك\"أنا وأنت وإياي\"")),
+    "muttasil": Term("Pronouns", "المُتَّصِل", "al-muttaṣil", "joined",
+                "A pronoun joined to the word before it: the -kum of dīnukum.", None),
+    "mustatir": Term("Pronouns", "المُسْتَتِر", "al-mustatir", "hidden",
+                "A pronoun understood but not heard: the “I” in aʿbudu, “I worship”.",
+                ("QatrNada", "وهو إما مستتر كالمقدر وجوبا في نحو \"أقوم\" و \"تقوم\"")),
     "damir":   Term("Roots and patterns", "الضَّمِير", "ḍamīr", "pronoun",
                 "A word standing for a person or thing: anā, -nā, -ka, -him. Grammatically a "
                 "noun.", None),

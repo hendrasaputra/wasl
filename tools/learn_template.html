@@ -416,7 +416,7 @@ const quote = a => `<div class="matn ar" lang="ar">${esc(a.q)}</div><p class="ci
 // a pronoun's person names who it stands for; a verb's names its subject, so never "us"
 const PRONOUN = {'1S':'“I”, “me”','1P':'“we”, “us”','2MS':'“you”','2FS':'“you”, to a woman','2MP':'“you”, plural',
   '2FP':'“you”, women','2D':'“you two”','3MS':'“he”, “him”','3FS':'“she”, “her”','3MP':'“they”, “them”',
-  '3FP':'“they”, women','3MD':'“they two”','3FD':'“they two”, women'};
+  '3FP':'“they”, women','3D':'“they two”','3MD':'“they two”','3FD':'“they two”, women'};
 const SUBJECT = {'1S':'I','1P':'we','2MS':'you','2FS':'you, a woman','2MP':'you, plural','2FP':'you, women',
   '2D':'you two','3MS':'he','3FS':'she','3MP':'they','3FP':'they, women','3MD':'they two','3FD':'they two, women'};
 const PLAIN = {   // tag -> [description, term]; the corpus's P is a preposition: a particle of khafḍ
@@ -508,6 +508,15 @@ function reasonDefinite(u){
 /* What joins a word to the one before it (lesson 7). */
 const FOLLOWS = {naat: 'An adjective takes the state of the noun it describes.',
   atf: 'Joined by a particle of ʿaṭf, it takes the state of the word it is joined to.'};
+/* Whose pronoun it is (lesson 11): the builder's `pp`, read as al-Ājurrūmiyya's twelve. */
+const TWELVE = {'1S': ['anā', 'I'], '1P': ['naḥnu', 'we'], '2MS': ['anta', 'you, one man'],
+  '2FS': ['anti', 'you, one woman'], '2D': ['antumā', 'you two'], '2MP': ['antum', 'you, men'],
+  '2FP': ['antunna', 'you, women'], '3MS': ['huwa', 'he'], '3FS': ['hiya', 'she'],
+  '3D': ['humā', 'they two'], '3MP': ['hum', 'they, men'], '3FP': ['hunna', 'they, women']};
+function reasonPerson(u){
+  const [w, en] = TWELVE[u.seg.pp];
+  return {1: 'The speaker', 2: 'The one spoken to', 3: 'Someone absent'}[u.seg.pp[0]] + `: ${w}, “${en}”.`;
+}
 function reasonCompound(u){
   return {idafa: 'Iḍāfa: a noun in khafḍ after a noun with neither al- nor tanwīn, “the … of …”.',
     naat: 'Naʿt: an adjective after its noun, in the same state.',
@@ -727,7 +736,9 @@ const MODES = {
            answer: s => s.df?.[0], wrong: 'wrong_g', why: u => reasonDefinite(u)},
   compound: {keys: ['idafa', 'naat', 'atf'], ar: {idafa: 'إضافة', naat: 'نعت', atf: 'عطف'},
            label: {idafa: 'idafa_c', naat: 'naat_c', atf: 'atf_c'}, answer: s => s.cp, wrong: 'wrong_g',
-           why: u => reasonCompound(u)}};
+           why: u => reasonCompound(u)},
+  person: {keys: ['1', '2', '3'], ar: {1: 'متكلم', 2: 'مخاطب', 3: 'غائب'}, label: {1: 'p1_c', 2: 'p2_c', 3: 'p3_c'},
+           answer: s => s.pp?.[0], wrong: 'wrong_p', why: u => reasonPerson(u)}};
 MODES.kind.why = u => reason(u);
 MODES.state.why = u => reasonState(u) + (FOLLOWS[u.seg.cp] && P.L.practice.only ? ' ' + FOLLOWS[u.seg.cp] : '');
 const label = (M, k) => tr(M.label?.[k] || k);

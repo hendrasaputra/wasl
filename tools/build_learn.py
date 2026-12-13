@@ -107,6 +107,11 @@ UI = {
  "idafa_c":    {"en": "Iḍāfa", "id": "Iḍāfa", "ms": "Iḍāfa"},
  "naat_c":     {"en": "Naʿt", "id": "Naʿt", "ms": "Naʿt"},
  "atf_c":      {"en": "ʿAṭf", "id": "ʿAṭf", "ms": "ʿAṭf"},
+ "wrong_p":    {"en": "Not this time. The answer is {k}.", "id": "Belum tepat. Jawabannya {k}.",
+                "ms": "Belum tepat. Jawapannya {k}."},
+ "p1_c":       {"en": "Speaker", "id": "Mutakallim", "ms": "Mutakallim"},
+ "p2_c":       {"en": "Spoken to", "id": "Mukhāṭab", "ms": "Mukhāṭab"},
+ "p3_c":       {"en": "Absent", "id": "Ghāʾib", "ms": "Ghāʾib"},
  "right":      {"en": "Right", "id": "Benar", "ms": "Betul"},
  "wrong":      {"en": "Not this time. It is a {k}.", "id": "Belum tepat. Ini {k}.",
                 "ms": "Belum tepat. Ini {k}."},
@@ -261,6 +266,8 @@ def seg_data(seg, word, df=None, cp=None):
         d["df"] = df          # definite or indefinite (lesson 6), and why: see definite()
     if cp:
         d["cp"] = cp          # the second word of a compound, and which (lesson 7)
+    if person(seg, word):
+        d["pp"] = person(seg, word)   # a detached pronoun of rafʿ, and whose (lesson 11)
     if state(seg, word):
         d["st"] = state(seg, word)    # the practice's answer, decided here once, not in JS
         d["sg"] = sign(word, word.index(seg))
@@ -515,6 +522,9 @@ def shows(kind, word, segs, prev, ref):
                  and before[-1] is bstem and "INDEF" not in bstem["feat"]
                  and not any(s["tag"] == "DET" for s in before),
         "doer": stem.get("case") == "NOM" and bstem is not None and bstem["kind"] == "fil",
+        "speaker": (person(stem, word) or "")[:1] == "1",
+        "addressee": (person(stem, word) or "")[:1] == "2",
+        "absent": (person(stem, word) or "")[:1] == "3",
         "fem_verb": stem["kind"] == "fil" and bool(f & {"3FS", "3FD", "3FP"}),
         "fem_nosign": gender(stem) == "f" and gender_sign(stem) == "none",
         "fem_taa": gender(stem) == "f" and gender_sign(stem) == "taa",
@@ -631,6 +641,17 @@ def number(seg):
         return None
     f = set(seg["feat"])
     return "p" if f & {"MP", "FP"} else "d" if f & {"MD", "FD"} else "s"
+
+
+def person(seg, word):
+    """'1S', '3MP' and so on for one of al-Ājurrūmiyya's twelve pronouns (p. 13): a pronoun
+    standing as its own word. Not one after a particle (la-kum), which is attached, and not
+    iyyā-, the detached pronoun of naṣb, which those twelve do not include."""
+    if seg["tag"] != "PRON" or seg["part"] != "stem" or seg["bw"].startswith("<iy~"):
+        return None
+    if any(s["tag"] == "P" for s in word):
+        return None
+    return next((f for f in seg["feat"] if f[:1] in "123"), None)
 
 
 # --------------------------------------------------------------------------- definiteness
@@ -760,7 +781,7 @@ def check_lessons():
 # what each practice mode asks of a kalima, as aya_data() put it in the page
 PRACTICE = {"kind": lambda d: d["k"], "state": lambda d: d.get("st"), "gender": lambda d: d.get("g"),
             "number": lambda d: d.get("n"), "definite": lambda d: (d.get("df") or "")[:1] or None,
-            "compound": lambda d: d.get("cp")}
+            "compound": lambda d: d.get("cp"), "person": lambda d: (d.get("pp") or "")[:1] or None}
 
 
 def practice_items(L):

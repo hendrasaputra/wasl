@@ -224,6 +224,10 @@ LEXICON = [
      [("kata sambung", r"$^"), ("kata majmuk", r"$^"), ("kata gabung", r"$^")]),
     # Codex (lesson 10): three Malay names in one lesson - ayat nominal, ayat namaan, ayat isim
     (r"nominal sentence", {"id": ("jumlah ismiyyah",), "ms": ("jumlah ismiyyah",)}, []),
+    # Codex (lesson 11): the pronoun came back as "pronomina" and "isim pengganti" in one lesson
+    (r"(?<!relative )\bpronouns?\b", {"id": ("kata ganti", "dhamir", "isim istifham"),
+                             "ms": ("kata ganti", "damir", "isim istifham")},
+     [("pronomina", r"$^"), ("isim pengganti", r"$^")]),
     (r"Day of (Judgement|Judgment|Recompense)", {"id": ("Hari Pembalasan",), "ms": ("Hari Pembalasan",)}, []),
 ]
 

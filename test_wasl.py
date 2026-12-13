@@ -579,6 +579,27 @@ check("every joined word and adjective is in the state of the word before it", n
       "; ".join(follow_bad[:4]))
 check("every kalima with a state has a sign",
       all(g.get("sg") for ayas in L["suras"].values() for _, ws in ayas for w in ws for g in w if g.get("st")))
+# lesson 11: whose pronoun, re-read from the letters against al-Ājurrūmiyya's list of twelve
+# (p. 13), not from the corpus's person tag the builder uses. Hiyah (101:10) carries the hāʾ of
+# pause. A pronoun after a particle (la-kum) and iyyā- are not among the twelve.
+TWELVE = {"انا": "1S", "نحن": "1P", "انت": "2MS 2FS", "انتما": "2D", "انتم": "2MP", "انتن": "2FP",
+          "هو": "3MS", "هي": "3FS", "هيه": "3FS", "هما": "3D", "هم": "3MP", "هن": "3FP"}
+_letters = lambda ar: "".join(c for c in ar.replace("أ", "ا").replace("ى", "ي") if "\u0621" <= c <= "\u064a")
+pp_bad, pp_n = [], 0
+for sura, ayas in list(L["suras"].items()) + list(L["extra"].items()):
+    for a_, ws in ayas:
+        for w_, segs in enumerate(ws):
+            for g in segs:
+                if g.get("pp"):
+                    pp_n += 1
+                    if g["pp"] not in TWELVE.get(_letters(g["ar"]), "").split():
+                        pp_bad.append(f"{sura}:{a_}:{w_ + 1} {g['ar']} {g['pp']}")
+check(f"every detached pronoun ({pp_n}) is one of the twelve, and the person its letters say",
+      pp_n > 20 and not pp_bad, "; ".join(pp_bad[:4]))
+_pp = lambda ref: [g.get("pp") for g in _any(ref) if g.get("pp")] or [None]
+PPKEY = {"109:4:2": "1S", "112:1:2": "3MS", "109:3:2": "2MP", "109:6:1": None, "1:5:1": None}
+bad_pp = [f"{r} {_pp(r)}" for r, k in PPKEY.items() if _pp(r) != [k]]
+check(f"the person is right on all {len(PPKEY)} words of the key", not bad_pp, "; ".join(bad_pp))
 # the curriculum follows IQL's fifty topics in order, and every written lesson sits in one
 check("the curriculum has 50 topics, each with its book's words or a written lesson",
       len(L["curriculum"]) == 50 and all(t["matn"] or t["lessons"] for t in L["curriculum"]))

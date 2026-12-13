@@ -3,7 +3,7 @@
 
 # PLAN — learning Arabic in Wasl
 
-Status: lessons 1-10 built 2026-12-12 (topics 1-9 of 50; lesson 10 is the nominal sentence). The curriculum follows IQL's fifty
+Status: lessons 1-11 built 2026-12-13 (topics 1-10 of 50; lesson 11 is the detached pronouns). The curriculum follows IQL's fifty
 topics; every one of the 47 still to write has its matn and checked Qurʾān examples on the page.
 
 A fifth decision, taken while building: **a Terms part** for the vocabulary of a nahw and
@@ -117,7 +117,7 @@ treatment of the cases (the seven nouns in rafʿ, the fifteen in naṣb), not th
 | 7 | Conjunctival Compound | المركب العطفي | lesson 8 | Ajrumiyya p. 15: فإن عطفت بها على مرفوع رفعت | 55:5:2 is joined by wa- to the word before, in the same state |
 | 8 | Adjectival Compound | المركب التوصيفي | lesson 9 | Ajrumiyya p. 14: النعت: تابع للمنعوت في رفعه، ونصبه، وخفضه، وتعريفه، وتنكيره | 1:6:3 is an adjective, following its noun's state |
 | 9 | Nominal Sentence | الجملة الاسمية | lesson 10 | Ajrumiyya p. 12: المبتدأ: هو الاسم المرفوع العاري عن العوامل اللفظية | 112:2 is a nominal sentence: it opens with a noun in rafʿ, and has no verb; 1:2:1 is in rafʿ (the nominative) |
-| 10 | Detached Nominal Pronouns | الضمائر المنفصلة المرفوعة | being written | Ajrumiyya p. 13: أنا، ونحن، وأنت، وأنت، وأنتما، وأنتم، وأنتن، وهو، وهي، وهما، وهم، وهن | 109:4:2 is a pronoun standing on its own; 109:3:2 is a pronoun standing on its own |
+| 10 | Detached Nominal Pronouns | الضمائر المنفصلة المرفوعة | lesson 11 | Ajrumiyya p. 13: أنا، ونحن، وأنت، وأنت، وأنتما، وأنتم، وأنتن، وهو، وهي، وهما، وهم، وهن | 109:4:2 is a pronoun standing on its own; 109:3:2 is a pronoun standing on its own |
 | 11 | Additive Compound | المركب الإضافي | being written | Ajrumiyya p. 23: وأما ما يخفض بالإضافة , فنحو قولك: "غلام زيد" | 1:4:2 is the second term of an annexation, in khafḍ |
 | 12 | Attached Genitive Pronouns | الضمائر المتصلة المجرورة | being written | QatrNada p. 8: أو بارز وهو إما متصل ك"تاء" "قمت" وكاف "أكرمك" وهاء "غلامه" | 109:6:2 carries a pronoun joined to it |
 | 13 | Interjections | حروف النداء | being written | Ajrumiyya p. 21: المنادى خمسة أنواع: المفرد العلم، والنكرة المقصودة | 109:1:2 is called with yā |

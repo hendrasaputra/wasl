@@ -1007,7 +1007,7 @@ TR = {
     "Qul huwa llāhu aḥad":
         "Qul huwa llāhu aḥad",
     "When the khabar is a whole sentence, it usually holds a pronoun that points back to the mubtadaʾ: zaydun abūhu qāʾimun, “Zayd, his father is standing”. Ibn Hishām names one exception from the Qurʾān: qul huwa llāhu aḥad. Huwa is the mubtadaʾ, the sentence Allāhu aḥad is its khabar, and the khabar needs no pronoun, because it is itself what huwa stands for.":
-        "Ketika khabar berupa kalimat utuh, biasanya kalimat itu memuat pronomina yang merujuk kembali kepada mubtadaʾ: zaydun abūhu qāʾimun, “Zayd, ayahnya sedang berdiri”. Ibn Hishām menyebutkan satu pengecualian dari Al-Qurʾān: qul huwa llāhu aḥad. Huwa adalah mubtadaʾ, kalimat Allāhu aḥad adalah khabar-nya, dan khabar itu tidak memerlukan pronomina karena kalimat itu sendiri adalah yang diwakili oleh huwa.",
+        "Ketika khabar berupa kalimat utuh, biasanya kalimat itu memuat kata ganti yang merujuk kembali kepada mubtadaʾ: zaydun abūhu qāʾimun, “Zayd, ayahnya sedang berdiri”. Ibn Hishām menyebutkan satu pengecualian dari Al-Qurʾān: qul huwa llāhu aḥad. Huwa adalah mubtadaʾ, kalimat Allāhu aḥad adalah khabar-nya, dan khabar itu tidak memerlukan kata ganti karena kalimat itu sendiri adalah yang diwakili oleh huwa.",
     "Huwa: the mubtadaʾ.":
         "Huwa: mubtadaʾ.",
     "Aḥadun: in rafʿ, in the sentence that is the khabar.":
@@ -1028,6 +1028,80 @@ TR = {
         "khabar",
     "What is said about the mubtadaʾ, also in rafʿ when it is a single noun: al-ṣamadu in Allāhu l-ṣamadu. It may also be a phrase or a sentence.":
         "Apa yang dikatakan tentang mubtadaʾ, juga dalam keadaan rafʿ ketika berupa satu isim: al-ṣamadu dalam Allāhu l-ṣamadu. Khabar juga dapat berupa frasa atau kalimat.",
+    "The detached pronouns":
+        "Kata ganti terpisah",
+    "Name the twelve pronouns that stand on their own, and say whether each is the speaker, the one spoken to, or someone absent.":
+        "Sebutkan dua belas kata ganti yang berdiri sendiri, dan nyatakan apakah masing-masing adalah pembicara, orang yang diajak bicara, atau orang yang tidak hadir.",
+    "Who does each highlighted pronoun point to: the speaker, the one spoken to, or someone absent?":
+        "Setiap kata ganti yang disorot merujuk kepada siapa: pembicara, orang yang diajak bicara, atau seseorang yang tidak hadir?",
+    "Three persons":
+        "Tiga pihak",
+    "A [[damir]], a pronoun, is in Ibn Hishām's words what points to a [[mutakallim]], the speaker; a [[mukhatab]], the one spoken to; or a [[ghaib]], someone absent: the one spoken about. Every pronoun is one of the three.":
+        "[[damir]], kata ganti, menurut Ibn Hishām adalah sesuatu yang merujuk pada [[mutakallim]], pembicara; [[mukhatab]], lawan bicara; atau [[ghaib]], orang yang tidak hadir, yaitu orang yang dibicarakan. Setiap kata ganti termasuk salah satu dari tiga jenis tersebut.",
+    "Anā, “I”: the speaker.":
+        "Anā, “Saya”: orang yang berbicara.",
+    "Antum, “you”: those spoken to.":
+        "Antum, “kalian”: orang-orang yang diajak bicara.",
+    "Huwa, “He”: the one spoken about.":
+        "Huwa, “Dia”: orang yang dibicarakan.",
+    "The twelve":
+        "Dua belas",
+    "Ibn Ājurrūm counts twelve. Two belong to the speaker: anā, “I”, and naḥnu, “we”. Five to the one spoken to: anta to a man, anti to a woman, antumā to two, antum to men, antunna to women. Five to the absent: huwa, “he”; hiya, “she”; humā, “they two”; hum and hunna, “they”, men and women. His list writes anta and anti alike: only the vowel, unwritten, tells them apart.":
+        "Ibn Ājurrūm menghitung ada dua belas. Dua digunakan oleh orang yang berbicara: anā, “saya”, dan naḥnu, “kami”. Lima digunakan untuk orang yang diajak bicara: anta untuk laki-laki, anti untuk perempuan, antumā untuk dua orang, antum untuk laki-laki, antunna untuk perempuan. Lima digunakan untuk orang yang tidak hadir: huwa, “dia” (laki-laki); hiya, “dia” (perempuan); humā, “mereka berdua”; hum dan hunna, “mereka”, laki-laki dan perempuan. Dalam daftarnya, anta dan anti ditulis sama: hanya vokalnya yang tidak ditulis yang membedakan keduanya.",
+    "Naḥnu aʿlamu, “We know best”: naḥnu, the speaker, more than one.":
+        "Naḥnu aʿlamu, “Kami paling tahu”: naḥnu, pembicara, lebih dari satu orang.",
+    "Fa-idhā hiya thuʿbānun, “and there it was, a serpent”: hiya, the absent and feminine.":
+        "Fa-idhā hiya thuʿbānun, “maka tiba-tiba ia seekor ular”: hiya, yang tidak hadir dan muannats.",
+    "A pronoun as the mubtadaʾ":
+        "Kata ganti sebagai mubtadaʾ",
+    "These twelve are the pronouns that begin a nominal sentence: anā qāʾimun, “I am standing”, naḥnu qāʾimūna, “we are standing”. The pronoun is the mubtadaʾ, and the khabar after it is in rafʿ. The pronoun is mabnī, as lesson 2 said, so it shows no sign: the rafʿ is seen on the khabar.":
+        "Kedua belas ini adalah kata ganti yang mengawali jumlah ismiyyah: anā qāʾimun, “saya sedang berdiri”, naḥnu qāʾimūna, “kami sedang berdiri”. Kata ganti itu adalah mubtadaʾ, dan khabar setelahnya berstatus rafʿ. Kata ganti itu mabnī, seperti dijelaskan pada pelajaran 2, sehingga tidak menunjukkan tanda apa pun: rafʿ tampak pada khabar.",
+    "Innamā anta mudhakkirun, “you are only a reminder”: anta, the mubtadaʾ.":
+        "Innamā anta mudhakkirun, “engkau hanyalah pemberi peringatan”: anta adalah mubtadaʾ.",
+    "Mudhakkirun: the khabar, in rafʿ.":
+        "Mudhakkirun: khabar, dalam keadaan rafʿ.",
+    "Wa-anta khayru l-rāḥimīna, “and You are the best of those who have mercy”: anta keeps its -a.":
+        "Wa-anta khayru l-rāḥimīna, “dan Engkau sebaik-baik pemberi rahmat”: anta mempertahankan akhiran -a.",
+    "Joined or standing alone":
+        "Bersambung atau berdiri sendiri",
+    "A pronoun that is heard is either [[muttasil]], joined to the word before it, like the -tu of qumtu, “I stood”, the -ka of akramaka, “he honoured you”, and the -hu of ghulāmuhu, “his boy”; or [[munfasil]], standing as a word of its own, like anā and anta. The twelve are all of this second kind. Iyyāya, Ibn Hishām's third example, stands alone too, but it is not among Ibn Ājurrūm's twelve: it is not a pronoun of rafʿ.":
+        "Kata ganti yang terdengar ada dua: [[muttasil]], yang bersambung dengan kata sebelumnya, seperti -tu pada qumtu, “aku berdiri”, -ka pada akramaka, “dia memuliakanmu”, dan -hu pada ghulāmuhu, “anak lelakinya”; atau [[munfasil]], yang berdiri sebagai kata tersendiri, seperti anā dan anta. Kedua belas kata ganti itu semuanya termasuk jenis kedua ini. Iyyāya, contoh ketiga Ibn Hishām, juga berdiri sendiri, tetapi tidak termasuk dalam dua belas kata ganti Ibn Ājurrūm: ia bukan kata ganti rafʿ.",
+    "Dīnukum, “your religion”: the “you” is -kum, joined to the noun.":
+        "Dīnukum, “agama kalian”: “kalian” adalah -kum, yang bersambung dengan isim.",
+    "Antum, the same “you”, standing alone.":
+        "Antum, “kamu” yang sama, berdiri sendiri.",
+    "Iyyāka, “You”: alone, but not one of the twelve.":
+        "Iyyāka, “Engkau”: berdiri sendiri, tetapi bukan salah satu dari dua belas.",
+    "The pronoun not heard":
+        "Kata ganti yang tidak terdengar",
+    "Some pronouns are not heard at all. Ibn Hishām calls them [[mustatir]], hidden: the doer of aqūmu, “I stand”, and taqūmu, “you stand”, is understood in the verb and must stay hidden. In zaydun yaqūmu, “Zayd stands”, the “he” of yaqūmu is hidden too, but Ibn Hishām calls that hidden by choice, not of necessity.":
+        "Sebagian kata ganti sama sekali tidak terdengar. Ibn Hishām menyebutnya [[mustatir]], tersembunyi: pelaku aqūmu, “saya berdiri”, dan taqūmu, “kamu berdiri”, dipahami dari fiil dan harus tetap tersembunyi. Dalam zaydun yaqūmu, “Zayd berdiri”, kata “dia” pada yaqūmu juga tersembunyi, tetapi Ibn Hishām menyebutnya tersembunyi karena pilihan, bukan karena keharusan.",
+    "Lā aʿbudu, “I do not worship”: the “I” is hidden in the verb.":
+        "Lā aʿbudu, “saya tidak menyembah”: “saya” tersembunyi dalam fiil.",
+    "the speaker":
+        "pembicara",
+    "The one speaking: anā, “I”, and naḥnu, “we”.":
+        "Orang yang berbicara: anā, “saya”, dan naḥnu, “kami”.",
+    "the one spoken to":
+        "orang yang diajak bicara",
+    "The one addressed: anta, anti, antumā, antum, antunna.":
+        "Orang yang diajak bicara: anta, anti, antumā, antum, antunna.",
+    "the absent":
+        "yang tidak hadir",
+    "The one spoken about, not present in the talk: huwa, hiya, humā, hum, hunna.":
+        "Yang dibicarakan, tetapi tidak hadir dalam pembicaraan: huwa, hiya, humā, hum, hunna.",
+    "detached":
+        "terpisah",
+    "A pronoun that stands as a word of its own: anā, anta, huwa.":
+        "Kata ganti yang berdiri sebagai kata tersendiri: anā, anta, huwa.",
+    "joined":
+        "bersambung",
+    "A pronoun joined to the word before it: the -kum of dīnukum.":
+        "Kata ganti yang bersambung dengan kata sebelumnya: -kum pada dīnukum.",
+    "hidden":
+        "tersembunyi",
+    "A pronoun understood but not heard: the “I” in aʿbudu, “I worship”.":
+        "Kata ganti yang dipahami tetapi tidak terdengar: “saya” dalam aʿbudu, “saya menyembah”.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -2042,5 +2116,79 @@ TR = {
         "khabar",
     "What is said about the mubtadaʾ, also in rafʿ when it is a single noun: al-ṣamadu in Allāhu l-ṣamadu. It may also be a phrase or a sentence.":
         "Perkara yang dikatakan tentang mubtadaʾ, juga dalam keadaan rafʿ apabila berupa satu isim: al-ṣamadu dalam Allāhu l-ṣamadu. Ia juga boleh berupa frasa atau ayat.",
+    "The detached pronouns":
+        "Kata ganti nama terpisah",
+    "Name the twelve pronouns that stand on their own, and say whether each is the speaker, the one spoken to, or someone absent.":
+        "Namakan dua belas kata ganti nama yang berdiri sendiri, dan nyatakan sama ada setiap satunya merujuk kepada orang yang bercakap, orang yang diajak bercakap atau orang yang tidak hadir.",
+    "Who does each highlighted pronoun point to: the speaker, the one spoken to, or someone absent?":
+        "Kepada siapakah setiap kata ganti nama yang diserlahkan merujuk: orang yang bercakap, orang yang diajak bercakap, atau orang yang tidak hadir?",
+    "Three persons":
+        "Tiga pihak",
+    "A [[damir]], a pronoun, is in Ibn Hishām's words what points to a [[mutakallim]], the speaker; a [[mukhatab]], the one spoken to; or a [[ghaib]], someone absent: the one spoken about. Every pronoun is one of the three.":
+        "[[damir]], kata ganti nama, ialah, menurut kata-kata Ibn Hishām, sesuatu yang merujuk kepada [[mutakallim]], iaitu orang yang bercakap; [[mukhatab]], iaitu orang yang diajak bercakap; atau [[ghaib]], iaitu orang yang tidak hadir: orang yang diperkatakan. Setiap kata ganti nama tergolong dalam salah satu daripada tiga kategori ini.",
+    "Anā, “I”: the speaker.":
+        "Anā, “saya”: orang yang bercakap.",
+    "Antum, “you”: those spoken to.":
+        "Antum, “kamu”: orang yang diajak bercakap.",
+    "Huwa, “He”: the one spoken about.":
+        "Huwa, “Dia”: orang yang diperkatakan.",
+    "The twelve":
+        "Dua belas",
+    "Ibn Ājurrūm counts twelve. Two belong to the speaker: anā, “I”, and naḥnu, “we”. Five to the one spoken to: anta to a man, anti to a woman, antumā to two, antum to men, antunna to women. Five to the absent: huwa, “he”; hiya, “she”; humā, “they two”; hum and hunna, “they”, men and women. His list writes anta and anti alike: only the vowel, unwritten, tells them apart.":
+        "Ibn Ājurrūm mengira ada dua belas. Dua untuk orang yang bercakap: anā, “saya”, dan naḥnu, “kami”. Lima untuk orang yang diajak bercakap: anta untuk lelaki, anti untuk perempuan, antumā untuk dua orang, antum untuk lelaki, antunna untuk perempuan. Lima untuk orang yang tidak hadir: huwa, “dia” (lelaki); hiya, “dia” (perempuan); humā, “mereka berdua”; hum dan hunna, “mereka”, lelaki dan perempuan. Dalam senarainya, anta dan anti ditulis dengan cara yang sama: hanya baris, yang tidak ditulis, membezakan kedua-duanya.",
+    "Naḥnu aʿlamu, “We know best”: naḥnu, the speaker, more than one.":
+        "Naḥnu aʿlamu, “Kami paling mengetahui”: naḥnu, orang yang bercakap, lebih daripada seorang.",
+    "Fa-idhā hiya thuʿbānun, “and there it was, a serpent”: hiya, the absent and feminine.":
+        "Fa-idhā hiya thuʿbānun, “dan tiba-tiba ia seekor ular”: hiya, yang tidak hadir dan muannas.",
+    "A pronoun as the mubtadaʾ":
+        "Kata ganti nama sebagai mubtadaʾ",
+    "These twelve are the pronouns that begin a nominal sentence: anā qāʾimun, “I am standing”, naḥnu qāʾimūna, “we are standing”. The pronoun is the mubtadaʾ, and the khabar after it is in rafʿ. The pronoun is mabnī, as lesson 2 said, so it shows no sign: the rafʿ is seen on the khabar.":
+        "Dua belas ini ialah kata ganti nama yang memulakan jumlah ismiyyah: anā qāʾimun, “saya sedang berdiri”, naḥnu qāʾimūna, “kami sedang berdiri”. Kata ganti nama itu ialah mubtadaʾ, dan khabar selepasnya berada dalam keadaan rafʿ. Kata ganti nama itu mabnī, seperti yang dinyatakan dalam pelajaran 2, jadi ia tidak menunjukkan sebarang tanda: rafʿ dapat dilihat pada khabar.",
+    "Innamā anta mudhakkirun, “you are only a reminder”: anta, the mubtadaʾ.":
+        "Innamā anta mudhakkirun, “engkau hanyalah pemberi peringatan”: anta ialah mubtadaʾ.",
+    "Mudhakkirun: the khabar, in rafʿ.":
+        "Mudhakkirun: khabar itu dalam keadaan rafʿ.",
+    "Wa-anta khayru l-rāḥimīna, “and You are the best of those who have mercy”: anta keeps its -a.":
+        "Wa-anta khayru l-rāḥimīna, “dan Engkau sebaik-baik yang mengasihani”: anta mengekalkan akhiran -a.",
+    "Joined or standing alone":
+        "Bersambung atau berdiri sendiri",
+    "A pronoun that is heard is either [[muttasil]], joined to the word before it, like the -tu of qumtu, “I stood”, the -ka of akramaka, “he honoured you”, and the -hu of ghulāmuhu, “his boy”; or [[munfasil]], standing as a word of its own, like anā and anta. The twelve are all of this second kind. Iyyāya, Ibn Hishām's third example, stands alone too, but it is not among Ibn Ājurrūm's twelve: it is not a pronoun of rafʿ.":
+        "Kata ganti nama yang didengar sama ada [[muttasil]], bersambung pada perkataan sebelumnya, seperti -tu dalam qumtu, “saya berdiri”, -ka dalam akramaka, “dia menghormati kamu”, dan -hu dalam ghulāmuhu, “anak lelakinya”; atau [[munfasil]], berdiri sebagai perkataan tersendiri, seperti anā dan anta. Dua belas kata ganti nama itu semuanya daripada jenis yang kedua ini. Iyyāya, contoh ketiga Ibn Hishām, juga berdiri sendiri, tetapi bukan dalam kalangan dua belas kata ganti nama Ibn Ājurrūm: ia bukan kata ganti nama rafʿ.",
+    "Dīnukum, “your religion”: the “you” is -kum, joined to the noun.":
+        "Dīnukum, “agama kamu”: “kamu” ialah -kum, yang bersambung dengan isim.",
+    "Antum, the same “you”, standing alone.":
+        "Antum, “kamu” yang sama, berdiri sendiri.",
+    "Iyyāka, “You”: alone, but not one of the twelve.":
+        "Iyyāka, “Engkau”: berdiri sendiri, tetapi bukan salah satu daripada dua belas.",
+    "The pronoun not heard":
+        "Kata ganti nama yang tidak didengar",
+    "Some pronouns are not heard at all. Ibn Hishām calls them [[mustatir]], hidden: the doer of aqūmu, “I stand”, and taqūmu, “you stand”, is understood in the verb and must stay hidden. In zaydun yaqūmu, “Zayd stands”, the “he” of yaqūmu is hidden too, but Ibn Hishām calls that hidden by choice, not of necessity.":
+        "Sesetengah kata ganti nama langsung tidak dilafazkan. Ibn Hishām menamakannya [[mustatir]], tersembunyi: pelaku bagi aqūmu, “saya berdiri”, dan taqūmu, “kamu berdiri”, difahami daripada fiil dan mesti kekal tersembunyi. Dalam zaydun yaqūmu, “Zayd berdiri”, kata ganti nama “dia” dalam yaqūmu juga tersembunyi, tetapi Ibn Hishām menganggapnya tersembunyi atas pilihan, bukan kerana terpaksa.",
+    "Lā aʿbudu, “I do not worship”: the “I” is hidden in the verb.":
+        "Lā aʿbudu, “saya tidak menyembah”: “saya” tersembunyi dalam fiil.",
+    "the speaker":
+        "orang yang bercakap",
+    "The one speaking: anā, “I”, and naḥnu, “we”.":
+        "Orang yang bercakap: anā, “saya”, dan naḥnu, “kami”.",
+    "the one spoken to":
+        "orang yang diajak bercakap",
+    "The one addressed: anta, anti, antumā, antum, antunna.":
+        "Orang yang diajak bercakap: anta, anti, antumā, antum, antunna.",
+    "the absent":
+        "yang tidak hadir",
+    "The one spoken about, not present in the talk: huwa, hiya, humā, hum, hunna.":
+        "Orang yang diperkatakan, tetapi tidak hadir dalam perbualan: huwa, hiya, humā, hum, hunna.",
+    "detached":
+        "terpisah",
+    "A pronoun that stands as a word of its own: anā, anta, huwa.":
+        "Kata ganti nama yang berdiri sebagai perkataan tersendiri: anā, anta, huwa.",
+    "joined":
+        "bersambung",
+    "A pronoun joined to the word before it: the -kum of dīnukum.":
+        "Kata ganti nama yang bersambung dengan perkataan sebelumnya: -kum dalam dīnukum.",
+    "hidden":
+        "tersembunyi",
+    "A pronoun understood but not heard: the “I” in aʿbudu, “I worship”.":
+        "Kata ganti nama yang difahami tetapi tidak didengar: “saya” dalam aʿbudu, “saya menyembah”.",
 },
 }

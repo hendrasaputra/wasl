@@ -152,6 +152,9 @@ check("a broken plural made 'mudaf' is rejected",
       assist.terms_ok("The broken plural", "Jamak mudaf", "id"))
 check("a sound masculine plural made 'muannats' is rejected",
       assist.terms_ok("The sound masculine plural", "Jamak muannats", "id"))
+check("a pronoun made 'pronomina' is rejected, a relative pronoun left to its own name",
+      assist.terms_ok("It holds a pronoun", "Ia memuat pronomina", "id")
+      and not assist.terms_ok("Relative Pronouns", "Isim maushul", "id"))
 check("a verse of the Qurʾān made a 'bait' is rejected",
       assist.terms_ok("Ibn Hishām's example is a verse", "Contoh Ibn Hishām ialah bait", "ms"))
 check("the right renderings pass",
