@@ -308,8 +308,6 @@ TR = {
         "Dhamir muttashil majrur",
     "carries a pronoun joined to it":
         "membawa kata ganti yang bersambung dengannya",
-    "Interjections":
-        "Huruf nida",
     "is called with yā":
         "dipanggil dengan yā",
     "Genitive Compound":
@@ -1374,8 +1372,6 @@ TR = {
         "Ayy menerima akhiran",
     "Ayy, “which?”, shows it is a noun in the plainest way lesson 1 taught: it takes khafḍ after a particle, and rafʿ or naṣb elsewhere, as its place requires.":
         "Ayy, “yang mana?”, menunjukkan bahwa kata tersebut adalah isim dengan cara paling sederhana seperti yang diajarkan pada pelajaran 1: kata itu menerima khafḍ setelah huruf, dan rafʿ atau naṣb di tempat lain, sesuai dengan posisinya.",
-    "Kayfa, ayna, matā, annā and ayyāna also ask, but neither book here says which kind of word they are, so the practice leaves them out.":
-        "Kayfa, ayna, matā, annā dan ayyāna juga digunakan untuk bertanya, tetapi kedua buku di sini tidak menyebutkan jenis kata apa mereka, jadi latihan tidak menyertakannya.",
     "Min ayyi shayʾin khalaqahu, “from what thing did He create him?”: ayyi, a noun.":
         "Min ayyi shayʾin khalaqahu, “dari benda apa Dia menciptakannya?”: ayyi adalah isim.",
     "Ayyi: after the particle min, so in khafḍ.":
@@ -1430,6 +1426,244 @@ TR = {
         "kata ganti yang kembali",
     "The pronoun in the ṣila that points back to the relative noun: the -him of ʿalayhim. It may be left unsaid.":
         "Kata ganti dalam ṣila yang merujuk kembali pada isim maushul: -him pada ʿalayhim. Kata ganti ini boleh tidak disebutkan.",
+    "It comes after a particle of khafḍ.":
+        "Isim ini datang setelah huruf khafḍ.",
+    "Lam, before it, is a particle of jazm.":
+        "Lam yang datang sebelumnya adalah huruf jazm.",
+    "In {name}, but its sign cannot be heard: it is there by assumption.":
+        "Dalam {name}, tetapi tandanya tidak dapat didengar: tanda itu ada secara perkiraan.",
+    "In {name}: its sign is the wāw, a letter, not a vowel.":
+        "Dalam {name}: tandanya adalah wāw, sebuah huruf, bukan harakat.",
+    "In {name}: a dual, whose sign is the alif.":
+        "Dalam {name}: mutsanna, dengan tandanya berupa alif.",
+    "In {name}: its sign is the yāʾ, a letter, not a vowel.":
+        "Dalam {name}: tandanya adalah yāʾ, sebuah huruf, bukan harakat.",
+    "In {name}: its sign is the nūn after its subject pronoun.":
+        "Dalam {name}: tandanya adalah nūn setelah kata ganti pelakunya.",
+    "In {name}: its sign is a letter dropped from its end.":
+        "Dalam {name}: tandanya adalah satu huruf yang dihilangkan dari akhir kata tersebut.",
+    "In {name}: its sign is sukūn, no vowel at all.":
+        "Dalam {name}: tandanya adalah sukūn, tanpa harakat sama sekali.",
+    "Its ending is kasra, yet it is in naṣb: a sound feminine plural shows naṣb by kasra.":
+        "Akhirannya kasrah, tetapi ia dalam keadaan naṣb: jamak muannats salim menunjukkan naṣb dengan kasrah.",
+    "Its ending is fatḥa, yet it is in khafḍ: a noun that takes no tanwīn shows khafḍ by fatḥa.":
+        "Akhir katanya berharakat fatḥah, tetapi dalam keadaan khafḍ: isim yang tidak menerima tanwīn menunjukkan khafḍ dengan fatḥah.",
+    "Its ending is {sign}: {name}.":
+        "Akhirannya adalah {sign}: {name}.",
+    "Masculine: no sign of the feminine, and the masculine needs none.":
+        "Mudzakkar: tidak ada tanda muannats, dan mudzakkar tidak memerlukannya.",
+    "Feminine, with the tāʾ at its end.":
+        "Muannats, dengan tāʾ di akhirnya.",
+    "Feminine: a plural in -āt.":
+        "Muannats: bentuk jamak berakhiran -āt.",
+    "Feminine: a dual of a feminine word.":
+        "Muannats: bentuk mutsanna dari kata yang muannats.",
+    "Feminine, with no sign at all: a feminine learned with the word.":
+        "Muannats, tanpa tanda sama sekali: muannats yang dihafal bersama katanya.",
+    "Singular: one.":
+        "Mufrad: satu.",
+    "Dual: two. Its sign is the alif in rafʿ and the yāʾ in naṣb and khafḍ.":
+        "Mutsanna: dua. Tandanya adalah alif pada rafʿ dan yāʾ pada naṣb dan khafḍ.",
+    "Plural: a sound masculine plural, -ūna in rafʿ and -īna in naṣb and khafḍ.":
+        "Jamak: mudzakkar salim, -ūna dalam rafʿ dan -īna dalam naṣb dan khafḍ.",
+    "Plural: a sound feminine plural in -āt.":
+        "Jamak: muannats salim dengan akhiran -āt.",
+    "Plural: a broken plural, its inside changed rather than an ending added.":
+        "Jamak: jamak taksir, bagian dalamnya berubah, bukan dengan menambahkan akhiran.",
+    "Definite: a pronoun, the first of the five kinds of definite.":
+        "Makrifat: kata ganti, jenis pertama dari lima jenis makrifat.",
+    "Definite: a proper name.":
+        "Makrifat: nama diri.",
+    "Definite: a demonstrative.":
+        "Makrifat: kata tunjuk.",
+    "Definite: a relative noun, which Ibn Hishām counts among the definite.":
+        "Makrifat: isim maushul, yang dihitung oleh Ibn Hishām sebagai bagian dari isim makrifat.",
+    "Definite: it has al-.":
+        "Makrifat: isim ini memiliki al-.",
+    "Definite: it is annexed to a definite word, a pronoun joined to it or the word after it, and takes its definiteness.":
+        "Makrifat: ia disandarkan kepada kata yang makrifat, yaitu kata ganti yang bersambung dengannya atau kata setelahnya, dan mengambil kemakrifatannya.",
+    "Indefinite: it is annexed to an indefinite word, and stays indefinite.":
+        "Nakirah: kata ini diidhafahkan kepada kata nakirah dan tetap nakirah.",
+    "Indefinite: it has tanwīn, and no al-.":
+        "Nakirah: memiliki tanwīn dan tidak memiliki al-.",
+    "Indefinite: it has no al-, and its nūn shows it is not annexed.":
+        "Nakirah: tidak memiliki al-, dan nūn-nya menunjukkan bahwa isim tersebut tidak diidhafahkan.",
+    "An adjective takes the state of the noun it describes.":
+        "Naʿt mengikuti keadaan isim yang diterangkannya.",
+    "Joined by a particle of ʿaṭf, it takes the state of the word it is joined to.":
+        "Dihubungkan oleh huruf ʿaṭf, kata itu mengikuti keadaan kata yang dihubungkannya.",
+    "The second term of an iḍāfa is always in khafḍ.":
+        "Unsur kedua dari sebuah iḍāfa selalu dalam keadaan khafḍ.",
+    "The first term of an iḍāfa: its state comes from its place in the sentence.":
+        "Unsur pertama dalam iḍāfa: keadaannya ditentukan oleh posisinya dalam kalimat.",
+    "The speaker":
+        "Pembicara",
+    "The one spoken to":
+        "Orang yang diajak bicara",
+    "Someone absent":
+        "Orang yang tidak hadir",
+    "I":
+        "saya",
+    "we":
+        "kami",
+    "you, one man":
+        "kamu, seorang laki-laki",
+    "you, one woman":
+        "kamu, seorang perempuan",
+    "you two":
+        "kalian berdua",
+    "you, men":
+        "kalian, laki-laki",
+    "you, women":
+        "kalian, perempuan",
+    "he":
+        "dia, laki-laki",
+    "she":
+        "dia, perempuan",
+    "they two":
+        "mereka berdua",
+    "they, men":
+        "mereka, laki-laki",
+    "they, women":
+        "mereka, perempuan",
+    "my, me":
+        "milikku, aku",
+    "our, us":
+        "milik kami, kami",
+    "your, one man":
+        "milikmu, seorang laki-laki",
+    "your, one woman":
+        "milikmu, seorang perempuan",
+    "your, two":
+        "milik kalian berdua",
+    "your, men":
+        "milik kalian, laki-laki",
+    "your, women":
+        "milik kalian, perempuan",
+    "his, him":
+        "miliknya, dia, laki-laki",
+    "her":
+        "miliknya, dia, perempuan",
+    "their, two":
+        "milik mereka berdua",
+    "their, them, men":
+        "milik mereka, mereka, laki-laki",
+    "their, them, women":
+        "milik mereka, mereka, perempuan",
+    "In khafḍ: the noun before it is annexed to it.":
+        "Dalam khafḍ: isim sebelumnya disandarkan kepadanya.",
+    "In khafḍ: a particle of khafḍ governs it.":
+        "Dalam khafḍ: ia diatur oleh huruf khafḍ.",
+    "Built on ḍamma: a proper name, called on its own.":
+        "Mabnī atas ḍamma: nama diri, dipanggil secara tersendiri.",
+    "Built on ḍamma: one particular thing called, with no tanwīn.":
+        "Mabnī atas ḍamma: satu hal tertentu yang dipanggil, tanpa tanwīn.",
+    "Naṣb: it is annexed, to the word after it or to a pronoun.":
+        "Naṣb: disandarkan pada kata setelahnya atau pada kata ganti.",
+    "Naṣb, with tanwīn: not annexed, but not one particular thing either.":
+        "Naṣb, dengan tanwīn: tidak diidhafahkan, tetapi juga bukan sesuatu yang tertentu.",
+    "By a particle: a particle of khafḍ comes before it.":
+        "Karena huruf: huruf khafḍ mendahuluinya.",
+    "By iḍāfa: the noun before it is annexed to it.":
+        "Karena iḍāfa: isim sebelumnya disandarkan kepadanya.",
+    "Following: it takes the khafḍ of the word it follows, as an adjective or joined by wa-.":
+        "Mengikuti: ia mengambil khafḍ kata yang diikutinya, sebagai naʿt atau disambung dengan wa-.",
+    "Pointing at one, feminine.":
+        "Menunjuk pada satu, muannats.",
+    "Pointing at two.":
+        "Menunjuk pada dua.",
+    "Pointing at many.":
+        "Menunjuk pada banyak.",
+    "Pointing at one, masculine.":
+        "Menunjuk pada satu, mudzakkar.",
+    "Far: it has the kāf.":
+        "Jauh: ia memiliki kāf.",
+    "Near: no kāf.":
+        "Dekat: tidak ada kāf.",
+    "A particle: hal is Ibn Hishām’s own example of one, taking no sign of the noun or the verb.":
+        "Huruf: hal adalah contoh huruf dari Ibn Hishām sendiri, yang tidak menerima tanda isim maupun fiil.",
+    "A particle: the a- of asking, joined to the front of the word.":
+        "Huruf: a- untuk bertanya, yang digabungkan di depan kata.",
+    "A noun: man, “who?”, mabnī, keeping its sukūn.":
+        "Isim: man, “siapa?”, mabnī, tetap dengan sukūn.",
+    "A noun: kam, “how many?”, mabnī, keeping its sukūn.":
+        "Isim: kam, “berapa?”, mabnī, tetap dengan sukūn.",
+    "A noun: mā, “what?”, the partner of man in asking.":
+        "Isim: mā, “apa?”, pasangan dari man dalam pertanyaan.",
+    "A noun: mā, “what?”, with dhā after it.":
+        "Isim: mā, “apa?”, yang diikuti dhā.",
+    "A noun: ayy, “which?”: it takes the noun’s endings.":
+        "Isim: ayy, “yang mana?”: kata ini menerima akhiran isim.",
+    "Shared: the same word for one or many, masculine or feminine.":
+        "Dipakai bersama: kata yang sama untuk satu atau banyak, mudzakkar atau muannats.",
+    "Its own form: this one is for one feminine.":
+        "Bentuknya sendiri: yang ini untuk satu isim muannats.",
+    "Its own form: this one is for one masculine.":
+        "Bentuknya sendiri: yang ini untuk satu mudzakkar.",
+    "Its own form: this one is for women.":
+        "Bentuknya sendiri: yang ini untuk perempuan.",
+    "Its own form: this one is for men.":
+        "Bentuknya sendiri: yang ini untuk laki-laki.",
+    "Its own form: this one is for two.":
+        "Bentuknya sendiri: yang ini untuk dua.",
+    "Iḍāfa: a noun in khafḍ after a noun with neither al- nor tanwīn, “the … of …”.":
+        "Iḍāfa: isim dalam keadaan khafḍ setelah isim tanpa al- maupun tanwīn, “... milik ...”.",
+    "Naʿt: an adjective after its noun, in the same state.":
+        "Naʿt: sifat setelah isimnya, dalam keadaan yang sama.",
+    "ʿAṭf: joined to the word before by a particle, in the same state.":
+        "ʿAṭf: dihubungkan dengan kata sebelumnya melalui huruf, dalam keadaan yang sama.",
+    "The article al-: itself a particle. It marks the word it joins as a noun.":
+        "Artikel al-: merupakan huruf. Artikel ini menandai kata yang disertainya sebagai isim.",
+    "A particle of khafḍ: the noun after it is in khafḍ.":
+        "Huruf khafḍ: isim setelahnya dalam keadaan khafḍ.",
+    "Wa-, “and”: a particle. It joins words and takes no sign of its own.":
+        "Wa-, “dan”: huruf. Wa- menghubungkan kata-kata dan tidak memiliki tanda sendiri.",
+    "Lā, “not”: a particle of negation.":
+        "Lā, “tidak”: huruf nafi.",
+    "A particle: it takes neither the noun’s signs nor the verb’s.":
+        "Huruf: tidak menerima tanda-tanda isim maupun fiil.",
+    "A command. Ibn Ājurrūm’s four signs do not cover the command; it is a verb by its meaning.":
+        "Sebuah perintah. Empat tanda Ibn Ājurrūm tidak mencakup perintah; perintah adalah fiil berdasarkan maknanya.",
+    "A past verb: it would take qad, as in qad anʿama.":
+        "Fiil lampau: dapat menerima qad, seperti dalam qad anʿama.",
+    "A present verb: it would take sa- or qad.":
+        "Fiil mudhari: fiil ini dapat diberi sa- atau qad.",
+    "A pronoun, and pronouns are nouns.":
+        "Kata ganti, dan kata ganti adalah isim.",
+    "A relative noun, “those who”: a noun.":
+        "Isim maushul, “orang-orang yang”: isim.",
+    "A noun: it has taken the article al-.":
+        "Isim: ia telah menerima artikel al-.",
+    "A noun: it comes after a particle of khafḍ.":
+        "Isim: ia datang setelah huruf khafḍ.",
+    "A noun: its ending is khafḍ, the genitive -i.":
+        "Isim: akhirnya adalah khafḍ, genitif -i.",
+    "A noun: none of the four signs shows here, but it would take al-.":
+        "Isim: tidak satu pun dari empat tanda terlihat di sini, tetapi isim ini bisa menerima al-.",
+    "Kayfa, matā, ayna, ayyāna: nouns as well":
+        "Kayfa, matā, ayna, ayyāna: isim juga",
+    "Qaṭr al-Nadā does not say what kayfa, “how?”, is. Ibn Hishām's longer book, Mughnī al-Labīb, does: a noun, because a particle of khafḍ can come before it, as in ʿalā kayfa tabīʿu. In the same book he calls matā, “when?”, a noun of asking, and counts ayna, “where?”, and ayyāna, “when?”, among the nouns of asking.":
+        "Qaṭr al-Nadā tidak menjelaskan apa itu kayfa, “bagaimana?”. Buku Ibn Hishām yang lebih panjang, Mughnī al-Labīb, menjelaskannya: sebuah isim, karena huruf khafḍ dapat mendahuluinya, seperti dalam ʿalā kayfa tabīʿu. Dalam buku yang sama, ia menyebut matā, “kapan?”, sebagai isim istifham, dan memasukkan ayna, “di mana?”, serta ayyāna, “kapan?”, ke dalam isim istifham.",
+    "Annā, “how?, from where?”, also asks; Mughnī names it only in another scholar's view, so the practice still leaves it out.":
+        "Annā, “bagaimana?, dari mana?”, juga digunakan untuk bertanya; Mughnī menyebutnya hanya dalam pandangan ulama lain, jadi latihan ini tetap tidak memasukkannya.",
+    "Kayfa takfurūna bi-llāhi, “how can you disbelieve in God?”: kayfa, a noun.":
+        "Kayfa takfurūna bi-llāhi, “bagaimana kalian bisa tidak beriman kepada Allah?”: kayfa, isim.",
+    "Matā naṣru llāhi, “when is God's help?”: matā, a noun.":
+        "Matā naṣru llāhi, “kapan pertolongan Allah?”: matā, isim.",
+    "Fa-ayna tadhhabūna, “so where are you going?”: ayna, a noun.":
+        "Fa-ayna tadhhabūna, “maka ke mana kalian pergi?”: ayna, isim.",
+    "Yasʾalūna ayyāna yawmu l-dīni, “they ask, when is the Day of Judgement?”: ayyāna, a noun.":
+        "Yasʾalūna ayyāna yawmu l-dīni, “mereka bertanya, kapankah Hari Pembalasan?”: ayyāna, isim.",
+    "The Vocative":
+        "Nida (panggilan)",
+    "A noun: kayfa, “how?”. Mughnī al-Labīb: a particle of khafḍ can come before it.":
+        "Isim: kayfa, “bagaimana?”. Mughnī al-Labīb: huruf khafḍ dapat mendahuluinya.",
+    "A noun: matā, “when?”. Mughnī al-Labīb calls it a noun of asking.":
+        "Isim: matā, “kapan?”. Mughnī al-Labīb menyebutnya isim istifham.",
+    "A noun: ayna, “where?”. Mughnī al-Labīb counts it among the nouns of asking.":
+        "Isim: ayna, “di mana?”. Mughnī al-Labīb menggolongkannya sebagai salah satu isim istifham.",
+    "A noun: ayyāna, “when?”. Mughnī al-Labīb counts it among the nouns of asking.":
+        "Isim: ayyāna, “kapan?”. Mughnī al-Labīb menggolongkannya sebagai salah satu isim istifham.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -1724,8 +1958,6 @@ TR = {
         "Damir muttasil majrur",
     "carries a pronoun joined to it":
         "membawa kata ganti yang bersambung dengannya",
-    "Interjections":
-        "Huruf nida",
     "is called with yā":
         "diseru dengan yā",
     "Genitive Compound":
@@ -2790,8 +3022,6 @@ TR = {
         "Ayy menerima akhiran",
     "Ayy, “which?”, shows it is a noun in the plainest way lesson 1 taught: it takes khafḍ after a particle, and rafʿ or naṣb elsewhere, as its place requires.":
         "Ayy, “yang mana?”, menunjukkan dengan cara paling jelas seperti yang diajar dalam pelajaran 1 bahawa ia ialah isim: ia menerima khafḍ selepas huruf, dan rafʿ atau naṣb pada keadaan lain, mengikut kedudukannya.",
-    "Kayfa, ayna, matā, annā and ayyāna also ask, but neither book here says which kind of word they are, so the practice leaves them out.":
-        "Kayfa, ayna, matā, annā dan ayyāna juga digunakan untuk bertanya, tetapi kedua-dua kitab di sini tidak menyatakan jenis perkataan bagi kata-kata ini, jadi latihan ini tidak memasukkannya.",
     "Min ayyi shayʾin khalaqahu, “from what thing did He create him?”: ayyi, a noun.":
         "Min ayyi shayʾin khalaqahu, “daripada benda apakah Dia menciptakannya?”: ayyi, isim.",
     "Ayyi: after the particle min, so in khafḍ.":
@@ -2846,5 +3076,243 @@ TR = {
         "kata ganti nama yang kembali",
     "The pronoun in the ṣila that points back to the relative noun: the -him of ʿalayhim. It may be left unsaid.":
         "Kata ganti nama dalam ṣila yang merujuk kembali kepada isim mawsul: akhiran -him dalam ʿalayhim. Kata ganti nama ini boleh tidak disebut.",
+    "It comes after a particle of khafḍ.":
+        "Ia datang selepas huruf khafḍ.",
+    "Lam, before it, is a particle of jazm.":
+        "Lam yang datang sebelumnya ialah huruf jazm.",
+    "In {name}, but its sign cannot be heard: it is there by assumption.":
+        "Dalam {name}, tetapi tandanya tidak dapat didengar: ia ada secara andaian.",
+    "In {name}: its sign is the wāw, a letter, not a vowel.":
+        "Dalam {name}: tandanya ialah wāw, iaitu huruf, bukan baris.",
+    "In {name}: a dual, whose sign is the alif.":
+        "Dalam {name}: isim muthanna, tandanya ialah alif.",
+    "In {name}: its sign is the yāʾ, a letter, not a vowel.":
+        "Dalam {name}: tandanya ialah yāʾ, iaitu huruf, bukan baris.",
+    "In {name}: its sign is the nūn after its subject pronoun.":
+        "Dalam {name}: tandanya ialah nūn selepas kata ganti nama pelakunya.",
+    "In {name}: its sign is a letter dropped from its end.":
+        "Dalam {name}: tandanya ialah satu huruf yang digugurkan daripada hujungnya.",
+    "In {name}: its sign is sukūn, no vowel at all.":
+        "Dalam {name}: tandanya ialah sukūn, tanpa sebarang baris.",
+    "Its ending is kasra, yet it is in naṣb: a sound feminine plural shows naṣb by kasra.":
+        "Baris akhirnya ialah kasrah, namun ia dalam keadaan naṣb: jamak muannas salim menunjukkan naṣb dengan kasrah.",
+    "Its ending is fatḥa, yet it is in khafḍ: a noun that takes no tanwīn shows khafḍ by fatḥa.":
+        "Baris akhirnya ialah fatḥa, namun ia dalam keadaan khafḍ: isim yang tidak menerima tanwīn menunjukkan khafḍ dengan fatḥa.",
+    "Its ending is {sign}: {name}.":
+        "Baris akhirnya ialah {sign}: {name}.",
+    "Masculine: no sign of the feminine, and the masculine needs none.":
+        "Muzakkar: tiada tanda muannas, dan muzakkar tidak memerlukan apa-apa.",
+    "Feminine, with the tāʾ at its end.":
+        "Muannas, dengan tāʾ di hujungnya.",
+    "Feminine: a plural in -āt.":
+        "Muannas: kata jamak berakhiran -āt.",
+    "Feminine: a dual of a feminine word.":
+        "Muannas: muthanna bagi perkataan muannas.",
+    "Feminine, with no sign at all: a feminine learned with the word.":
+        "Muannas tanpa sebarang tanda: muannas yang dipelajari bersama perkataannya.",
+    "Singular: one.":
+        "Mufrad: satu.",
+    "Dual: two. Its sign is the alif in rafʿ and the yāʾ in naṣb and khafḍ.":
+        "Muthanna: dua. Tandanya ialah alif dalam rafʿ dan yāʾ dalam naṣb dan khafḍ.",
+    "Plural: a sound masculine plural, -ūna in rafʿ and -īna in naṣb and khafḍ.":
+        "Jamak: muzakkar salim, -ūna dalam rafʿ dan -īna dalam naṣb dan khafḍ.",
+    "Plural: a sound feminine plural in -āt.":
+        "Jamak: muannas salim dengan akhiran -āt.",
+    "Plural: a broken plural, its inside changed rather than an ending added.":
+        "Jamak: jamak taksir, bentuk dalamannya berubah dan bukannya ditambah akhiran.",
+    "Definite: a pronoun, the first of the five kinds of definite.":
+        "Makrifah: kata ganti nama, jenis pertama daripada lima jenis makrifah.",
+    "Definite: a proper name.":
+        "Makrifah: nama khas.",
+    "Definite: a demonstrative.":
+        "Makrifah: kata tunjuk.",
+    "Definite: a relative noun, which Ibn Hishām counts among the definite.":
+        "Makrifah: isim mawsul, yang Ibn Hishām mengira sebagai salah satu isim makrifah.",
+    "Definite: it has al-.":
+        "Makrifah: ia mempunyai al-.",
+    "Definite: it is annexed to a definite word, a pronoun joined to it or the word after it, and takes its definiteness.":
+        "Makrifah: ia disandarkan kepada perkataan makrifah, iaitu kata ganti nama yang bersambung dengannya atau perkataan selepasnya, lalu mengambil sifat makrifahnya.",
+    "Indefinite: it is annexed to an indefinite word, and stays indefinite.":
+        "Nakirah: ia disandarkan kepada perkataan nakirah, dan kekal nakirah.",
+    "Indefinite: it has tanwīn, and no al-.":
+        "Nakirah: ia mempunyai tanwīn dan tiada al-.",
+    "Indefinite: it has no al-, and its nūn shows it is not annexed.":
+        "Nakirah: ia tidak mempunyai al-, dan nūn-nya menunjukkan bahawa ia tidak disandarkan.",
+    "An adjective takes the state of the noun it describes.":
+        "Naʿt mengambil keadaan isim yang diterangkannya.",
+    "Joined by a particle of ʿaṭf, it takes the state of the word it is joined to.":
+        "Disambungkan dengan huruf ʿaṭf, ia mengambil keadaan perkataan yang disambungkannya.",
+    "The second term of an iḍāfa is always in khafḍ.":
+        "Unsur kedua dalam iḍāfa sentiasa dalam keadaan khafḍ.",
+    "The first term of an iḍāfa: its state comes from its place in the sentence.":
+        "Unsur pertama dalam iḍāfa: keadaannya ditentukan oleh kedudukannya dalam ayat.",
+    "The speaker":
+        "Penutur",
+    "The one spoken to":
+        "Orang yang diajak bercakap",
+    "Someone absent":
+        "Orang yang tidak hadir",
+    "I":
+        "saya",
+    "we":
+        "kami",
+    "you, one man":
+        "kamu, seorang lelaki",
+    "you, one woman":
+        "kamu, seorang perempuan",
+    "you two":
+        "kamu berdua",
+    "you, men":
+        "kamu semua, lelaki",
+    "you, women":
+        "kamu semua, perempuan",
+    "he":
+        "dia, lelaki",
+    "she":
+        "dia, perempuan",
+    "they two":
+        "mereka berdua",
+    "they, men":
+        "mereka, lelaki",
+    "they, women":
+        "mereka, perempuan",
+    "my, me":
+        "milikku, aku",
+    "our, us":
+        "milik kami, kami",
+    "your, one man":
+        "milikmu, seorang lelaki",
+    "your, one woman":
+        "milikmu, seorang perempuan",
+    "your, two":
+        "milik kamu berdua",
+    "your, men":
+        "milik kamu semua, lelaki",
+    "your, women":
+        "milik kamu semua, perempuan",
+    "his, him":
+        "miliknya, dia, lelaki",
+    "her":
+        "miliknya, dia, perempuan",
+    "their, two":
+        "milik mereka berdua",
+    "their, them, men":
+        "milik mereka, mereka, lelaki",
+    "their, them, women":
+        "milik mereka, mereka, perempuan",
+    "In khafḍ: the noun before it is annexed to it.":
+        "Dalam khafḍ: isim sebelumnya disandarkan kepadanya.",
+    "In khafḍ: a particle of khafḍ governs it.":
+        "Dalam khafḍ: ia dikuasai oleh huruf khafḍ.",
+    "Built on ḍamma: a proper name, called on its own.":
+        "Mabnī atas ḍamma: nama khas yang dipanggil secara tersendiri.",
+    "Built on ḍamma: one particular thing called, with no tanwīn.":
+        "Mabnī atas ḍamma: satu benda tertentu yang dipanggil, tanpa tanwīn.",
+    "Naṣb: it is annexed, to the word after it or to a pronoun.":
+        "Naṣb: ia disandarkan pada perkataan selepasnya atau pada kata ganti nama.",
+    "Naṣb, with tanwīn: not annexed, but not one particular thing either.":
+        "Naṣb, dengan tanwīn: tidak disandarkan, tetapi juga bukan sesuatu yang tertentu.",
+    "By a particle: a particle of khafḍ comes before it.":
+        "Kerana huruf: huruf khafḍ datang sebelumnya.",
+    "By iḍāfa: the noun before it is annexed to it.":
+        "Kerana iḍāfa: isim sebelumnya disandarkan kepadanya.",
+    "Following: it takes the khafḍ of the word it follows, as an adjective or joined by wa-.":
+        "Mengikut: ia mengambil khafḍ perkataan yang diikutinya, sama ada sebagai naʿt atau disambung dengan wa-.",
+    "Pointing at one, feminine.":
+        "Menunjuk kepada satu, muannas.",
+    "Pointing at two.":
+        "Menunjuk kepada dua.",
+    "Pointing at many.":
+        "Menunjuk kepada banyak.",
+    "Pointing at one, masculine.":
+        "Menunjuk kepada satu, muzakkar.",
+    "Far: it has the kāf.":
+        "Jauh: ia mempunyai kāf.",
+    "Near: no kāf.":
+        "Dekat: tiada kāf.",
+    "A particle: hal is Ibn Hishām’s own example of one, taking no sign of the noun or the verb.":
+        "Huruf: hal ialah contoh huruf daripada Ibn Hishām sendiri, yang tidak menerima sebarang tanda isim atau fiil.",
+    "A particle: the a- of asking, joined to the front of the word.":
+        "Huruf: a- pertanyaan, yang dicantumkan pada awal perkataan.",
+    "A noun: man, “who?”, mabnī, keeping its sukūn.":
+        "Isim: man, “siapa?”, mabnī, mengekalkan sukūn.",
+    "A noun: kam, “how many?”, mabnī, keeping its sukūn.":
+        "Isim: kam, “berapa?”, mabnī, mengekalkan sukūn.",
+    "A noun: mā, “what?”, the partner of man in asking.":
+        "Isim: mā, “apa?”, pasangan man dalam pertanyaan.",
+    "A noun: mā, “what?”, with dhā after it.":
+        "Isim: mā, “apa?”, diikuti dengan dhā.",
+    "A noun: ayy, “which?”: it takes the noun’s endings.":
+        "Isim: ayy, “yang mana?”: ia menerima akhiran isim.",
+    "Shared: the same word for one or many, masculine or feminine.":
+        "Dikongsi: perkataan yang sama untuk satu atau banyak, muzakkar atau muannas.",
+    "Its own form: this one is for one feminine.":
+        "Bentuknya sendiri: yang ini adalah untuk satu muannas.",
+    "Its own form: this one is for one masculine.":
+        "Bentuknya sendiri: yang ini untuk satu muzakkar.",
+    "Its own form: this one is for women.":
+        "Bentuknya sendiri: yang ini untuk perempuan.",
+    "Its own form: this one is for men.":
+        "Bentuknya sendiri: yang ini untuk lelaki.",
+    "Its own form: this one is for two.":
+        "Bentuknya sendiri: yang ini untuk dua.",
+    "Iḍāfa: a noun in khafḍ after a noun with neither al- nor tanwīn, “the … of …”.":
+        "Iḍāfa: isim dalam khafḍ selepas isim tanpa al- dan tanwīn, “... milik ...”.",
+    "Naʿt: an adjective after its noun, in the same state.":
+        "Naʿt: sifat yang datang selepas isimnya, dalam keadaan yang sama.",
+    "ʿAṭf: joined to the word before by a particle, in the same state.":
+        "ʿAṭf: disambungkan kepada perkataan sebelumnya dengan huruf, dalam keadaan yang sama.",
+    "The article al-: itself a particle. It marks the word it joins as a noun.":
+        "Artikel al-: ia sendiri ialah huruf. Ia menandakan perkataan yang disambungkannya sebagai isim.",
+    "A particle of khafḍ: the noun after it is in khafḍ.":
+        "Huruf khafḍ: isim selepasnya berada dalam keadaan khafḍ.",
+    "Wa-, “and”: a particle. It joins words and takes no sign of its own.":
+        "Wa-, “dan”: huruf. Ia menghubungkan perkataan dan tidak mempunyai tanda tersendiri.",
+    "Lā, “not”: a particle of negation.":
+        "Lā, “tidak”: huruf nafi.",
+    "A particle: it takes neither the noun’s signs nor the verb’s.":
+        "Huruf: ia tidak menerima tanda isim mahupun tanda fiil.",
+    "A command. Ibn Ājurrūm’s four signs do not cover the command; it is a verb by its meaning.":
+        "Satu perintah. Empat tanda Ibn Ājurrūm tidak merangkumi perintah; dari segi maknanya, ia ialah fiil.",
+    "A past verb: it would take qad, as in qad anʿama.":
+        "Fiil lampau: ia boleh menerima qad, seperti dalam qad anʿama.",
+    "A present verb: it would take sa- or qad.":
+        "Fiil kini: ia boleh menerima sa- atau qad.",
+    "A pronoun, and pronouns are nouns.":
+        "Kata ganti, dan kata ganti ialah isim.",
+    "A relative noun, “those who”: a noun.":
+        "Isim mawsul, “mereka yang”: isim.",
+    "A noun: it has taken the article al-.":
+        "Isim: ia telah menerima kata sandang al-.",
+    "A noun: it comes after a particle of khafḍ.":
+        "Isim: ia datang selepas huruf khafḍ.",
+    "A noun: its ending is khafḍ, the genitive -i.":
+        "Isim: baris akhirnya khafḍ, genitif -i.",
+    "A noun: none of the four signs shows here, but it would take al-.":
+        "Isim: tiada satu pun daripada empat tanda itu kelihatan di sini, tetapi isim ini boleh menerima al-.",
+    "Kayfa, matā, ayna, ayyāna: nouns as well":
+        "Kayfa, matā, ayna, ayyāna: isim juga",
+    "Qaṭr al-Nadā does not say what kayfa, “how?”, is. Ibn Hishām's longer book, Mughnī al-Labīb, does: a noun, because a particle of khafḍ can come before it, as in ʿalā kayfa tabīʿu. In the same book he calls matā, “when?”, a noun of asking, and counts ayna, “where?”, and ayyāna, “when?”, among the nouns of asking.":
+        "Qaṭr al-Nadā tidak menyatakan apakah kayfa, “bagaimana?”, itu. Buku Ibn Hishām yang lebih panjang, Mughnī al-Labīb, menyatakannya: ia ialah isim, kerana huruf khafḍ boleh hadir sebelumnya, seperti dalam ʿalā kayfa tabīʿu. Dalam buku yang sama, beliau menyebut matā, “bila?”, sebagai isim istifham, dan menggolongkan ayna, “di mana?”, serta ayyāna, “bila?”, sebagai isim istifham.",
+    "Annā, “how?, from where?”, also asks; Mughnī names it only in another scholar's view, so the practice still leaves it out.":
+        "Annā, “bagaimana?, dari mana?”, juga digunakan untuk bertanya; Mughnī hanya menyebutnya dalam pandangan seorang ulama lain, maka latihan ini tetap tidak memasukkannya.",
+    "Kayfa takfurūna bi-llāhi, “how can you disbelieve in God?”: kayfa, a noun.":
+        "Kayfa takfurūna bi-llāhi, “bagaimana kamu boleh kufur kepada Allah?”: kayfa ialah isim.",
+    "Matā naṣru llāhi, “when is God's help?”: matā, a noun.":
+        "Matā naṣru llāhi, “bilakah pertolongan Allah?”: matā ialah isim.",
+    "Fa-ayna tadhhabūna, “so where are you going?”: ayna, a noun.":
+        "Fa-ayna tadhhabūna, “maka ke manakah kamu semua pergi?”: ayna ialah isim.",
+    "Yasʾalūna ayyāna yawmu l-dīni, “they ask, when is the Day of Judgement?”: ayyāna, a noun.":
+        "Yasʾalūna ayyāna yawmu l-dīni, “mereka bertanya, bilakah Hari Pembalasan?”: ayyāna ialah isim.",
+    "The Vocative":
+        "Nida (seruan)",
+    "A noun: kayfa, “how?”. Mughnī al-Labīb: a particle of khafḍ can come before it.":
+        "Isim: kayfa, “bagaimana?”. Mughnī al-Labīb: huruf khafḍ boleh datang sebelumnya.",
+    "A noun: matā, “when?”. Mughnī al-Labīb calls it a noun of asking.":
+        "Isim: matā, “bila?”. Mughnī al-Labīb menyebutnya isim istifham.",
+    "A noun: ayna, “where?”. Mughnī al-Labīb counts it among the nouns of asking.":
+        "Isim: ayna, “di mana?”. Mughnī al-Labīb menggolongkannya sebagai salah satu isim istifham.",
+    "A noun: ayyāna, “when?”. Mughnī al-Labīb counts it among the nouns of asking.":
+        "Isim: ayyāna, “bila?”. Mughnī al-Labīb menggolongkannya sebagai salah satu isim istifham.",
 },
 }

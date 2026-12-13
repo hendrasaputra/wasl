@@ -614,6 +614,10 @@ def learn_strings():
     for k, t in lessons.TERMS.items():
         out.setdefault(t.en, f"term {k} english")
         out.setdefault(t.definition, f"term {k} definition")
+    # the practice explanations: every R("...") in the page's script
+    with open(os.path.join(HERE, "learn_template.html"), encoding="utf-8") as f:
+        for m in re.finditer(r'\bR\("([^"]*)"', f.read()):
+            out.setdefault(m.group(1), "practice explanation")
     return out
 
 

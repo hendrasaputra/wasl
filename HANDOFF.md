@@ -273,8 +273,11 @@ adding it to LESSONS and naming it in that topic's `lessons`; check() fails on a
 topic. Lesson 4 (Gender) added the `gender` practice: `build_learn.gender()` and
 `gender_sign()` give each noun `g` and how its feminine shows (`gs`: tāʾ, -āt, dual, or no sign,
 as nār). An example outside the practice sūras - Ibn Hishām's own 10:57 and 49:14 - is an extra
-āya, so the reader and the roots library stay the practice sūras'. Practice explanations are
-still English in every language. Lesson 5 (Number) added the `number` practice and three
+āya, so the reader and the roots library stay the practice sūras'. Practice explanations go
+through `R("...")` in the template; `assist.learn_strings()` collects every R() string, so they
+are drafted, checked and reviewed like lesson lines, and check_i18n fails a translation that
+drops a `{slot}`. A new reason must be an R() string literal in double quotes, or it stays
+English. Lesson 5 (Number) added the `number` practice and three
 answers decided per āya by `build_learn.aya_data()`: `n` (singular, dual, plural), `pk` (the
 kind of plural), and - for the lessons after it - `df` (definite, and why) and `cp` (iḍāfa, naʿt
 or ʿaṭf with the word before). A practice may now add single āyāt from other sūras (`ayas`) and
@@ -305,9 +308,11 @@ lesson 17, where after mā or man it is a relative.
 Lesson 17 changes `quran.kind()`: man, mā, mādhā, kam and ayy are nouns (`NOUN_INTG`), not
 the corpus's INTG particle, site-wide; and `state()` gives no word of asking a state, because
 the corpus calls ayyi in min ayyi shayʾin (80:18) rafʿ. test_wasl's raw-tag re-derivation
-knows the same lemmas.
+knows the same lemmas. Kayfa, matā, ayna and ayyāna joined them from Mughnī al-Labīb (added
+to sources.tsv for it, the JK copy: the Shamela copy of the same edition has 548 page markers
+at P000); annā stays unclassed, since Mughnī names it only in Ibn ʿAṭiyya's view.
 Lesson 18 adds `relative()`: `rl` specific (the alladhī family) or shared (man, mā), Qaṭr p. 9.
-Open questions for the owner are in DECISIONS.md. Drafts are
+Open questions for the owner are in DECISIONS.md, with the settled ones logged at its end. Drafts are
 now written by the Codex CLI, not qwen, with `assist.LEXICON` in the prompt. Lesson 3 added the SIGN of iʿrāb, `build_learn.sign()`, put in the page as `sg`: the
 lens and the practice say it rather than read the last vowel, because dīni ('my religion')
 is rafʿ ending in -i and sa-yaṣlā is rafʿ ending in an alif. test_wasl.py holds it to a

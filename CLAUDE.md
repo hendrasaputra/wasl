@@ -291,6 +291,13 @@ like the summaries, and `tools/build_learn.py check()` (run by validate.py) hold
 - **A count in prose is a placeholder** (`{kalimat}`), filled from the corpus, so it cannot
   drift. Al-Fātiḥa has no tanwīn; the lesson says so because the count says so.
 - **The corpus file is committed verbatim** and must never be edited (LICENSING.md §3a).
+- **A practice explanation is an `R("...")` literal** in `learn_template.html`; the builder
+  collects them for translation. A reason built by concatenating English outside R() is shown
+  in English to every language.
+- **The corpus's classing yields to a cited book.** Where a grammar book in `sources.tsv` says
+  what a word is (Qaṭr: man and kam are nouns; Mughnī: kayfa, matā, ayna, ayyāna), the site
+  follows it with the page in a comment; where none does (annā), the corpus's tag stays and the
+  practice leaves the word out.
 
 Gotchas found building it, each of which looked right until checked:
 

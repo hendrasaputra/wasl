@@ -450,6 +450,11 @@ function describe(s){
   return {text: out.filter(Boolean).join(', '), terms: [...new Set(terms)]};
 }
 const STATE = {raf: 'rafʿ', nasb: 'naṣb', khafd: 'khafḍ', jazm: 'jazm'};
+/* Every practice explanation goes through R(), English first: the builder collects every R() string
+   string from this file, so it is translated, checked and reviewed like a lesson line
+   (tools/learn_i18n.py). {name} slots are filled after the line is swapped. */
+const R = (s, o = {}) => { const t = LANG === 'en' ? null : own(D.tr, LANG);
+  return Object.entries(o).reduce((a, [k, v]) => a.replaceAll('{' + k + '}', v), (t && own(t, s)) || s); };
 /* Why a kalima is in its state: the reason given after a lesson 2 answer. It names the sign
    the learner can see, and what came before where that is the cause. */
 // the sign of iʿrāb, as the builder decided it (build_learn.sign)
@@ -457,131 +462,137 @@ const SIGN = {damma: 'ḍamma', fatha: 'fatḥa', kasra: 'kasra', sukun: 'sukūn
   alif: 'the alif', ya: 'the yāʾ', nun: 'the nūn', hadhf: 'a dropped letter', assumed: 'assumed, not heard'};
 function reasonState(u){
   const s = u.seg, name = STATE[s.st], sg = s.sg;
-  const after = u.prev && u.prev.t === 'P' ? ' It comes after a particle of khafḍ.'
-    : s.k === 'fil' && u.prev && u.prev.t === 'NEG' && s.st === 'jazm' ? ' Lam, before it, is a particle of jazm.' : '';
+  const after = u.prev && u.prev.t === 'P' ? ' ' + R("It comes after a particle of khafḍ.")
+    : s.k === 'fil' && u.prev && u.prev.t === 'NEG' && s.st === 'jazm' ? ' ' + R("Lam, before it, is a particle of jazm.") : '';
   const line = {
-    assumed: `In ${name}, but its sign cannot be heard: it is there by assumption.`,
-    waw: `In ${name}: its sign is the wāw, a letter, not a vowel.`,
-    alif: `In ${name}: a dual, whose sign is the alif.`,
-    ya: `In ${name}: its sign is the yāʾ, a letter, not a vowel.`,
-    nun: `In ${name}: its sign is the nūn after its subject pronoun.`,
-    hadhf: `In ${name}: its sign is a letter dropped from its end.`,
-    sukun: `In ${name}: its sign is sukūn, no vowel at all.`,
-  }[sg] || (sg === 'kasra' && s.st === 'nasb' ? `Its ending is kasra, yet it is in naṣb: a sound feminine plural shows naṣb by kasra.`
-    : sg === 'fatha' && s.st === 'khafd' ? `Its ending is fatḥa, yet it is in khafḍ: a noun that takes no tanwīn shows khafḍ by fatḥa.`
-    : `Its ending is ${SIGN[sg]}: ${name}.`);
+    assumed: () => R("In {name}, but its sign cannot be heard: it is there by assumption.", {name}),
+    waw: () => R("In {name}: its sign is the wāw, a letter, not a vowel.", {name}),
+    alif: () => R("In {name}: a dual, whose sign is the alif.", {name}),
+    ya: () => R("In {name}: its sign is the yāʾ, a letter, not a vowel.", {name}),
+    nun: () => R("In {name}: its sign is the nūn after its subject pronoun.", {name}),
+    hadhf: () => R("In {name}: its sign is a letter dropped from its end.", {name}),
+    sukun: () => R("In {name}: its sign is sukūn, no vowel at all.", {name}),
+  }[sg]?.() || (sg === 'kasra' && s.st === 'nasb' ? R("Its ending is kasra, yet it is in naṣb: a sound feminine plural shows naṣb by kasra.")
+    : sg === 'fatha' && s.st === 'khafd' ? R("Its ending is fatḥa, yet it is in khafḍ: a noun that takes no tanwīn shows khafḍ by fatḥa.")
+    : R("Its ending is {sign}: {name}.", {sign: SIGN[sg] || sg, name}));
   return line + after;
 }
 /* Why a noun is masculine or feminine: the reason after a lesson 4 answer, from the builder's
    `gs` - how the feminine shows, or that it does not. */
 function reasonGender(u){
-  return {m: 'Masculine: no sign of the feminine, and the masculine needs none.',
-    taa: 'Feminine, with the tāʾ at its end.',
-    fp: 'Feminine: a plural in -āt.',
-    fd: 'Feminine: a dual of a feminine word.',
-    none: 'Feminine, with no sign at all: a feminine learned with the word.'}[u.seg.gs];
+  return {m: () => R("Masculine: no sign of the feminine, and the masculine needs none."),
+    taa: () => R("Feminine, with the tāʾ at its end."),
+    fp: () => R("Feminine: a plural in -āt."),
+    fd: () => R("Feminine: a dual of a feminine word."),
+    none: () => R("Feminine, with no sign at all: a feminine learned with the word.")}[u.seg.gs]();
 }
 /* Why a noun is single, dual or plural (lesson 5), from the builder's `n` and `pk`. */
 function reasonNumber(u){
   const s = u.seg;
-  return s.n === 's' ? 'Singular: one.' : s.n === 'd' ? 'Dual: two. Its sign is the alif in rafʿ and the yāʾ in naṣb and khafḍ.'
-    : {m: 'Plural: a sound masculine plural, -ūna in rafʿ and -īna in naṣb and khafḍ.',
-       f: 'Plural: a sound feminine plural in -āt.',
-       b: 'Plural: a broken plural, its inside changed rather than an ending added.'}[s.pk];
+  return s.n === 's' ? R("Singular: one.") : s.n === 'd' ? R("Dual: two. Its sign is the alif in rafʿ and the yāʾ in naṣb and khafḍ.")
+    : {m: () => R("Plural: a sound masculine plural, -ūna in rafʿ and -īna in naṣb and khafḍ."),
+       f: () => R("Plural: a sound feminine plural in -āt."),
+       b: () => R("Plural: a broken plural, its inside changed rather than an ending added.")}[s.pk]();
 }
 /* Why a noun is definite or indefinite (lesson 6): the builder's `df` names which kind. */
 function reasonDefinite(u){
   const [dn, why] = u.seg.df.split(':');
-  return {pron: 'Definite: a pronoun, the first of the five kinds of definite.',
-    name: 'Definite: a proper name.', dem: 'Definite: a demonstrative.',
-    rel: 'Definite: a relative noun, which Ibn Hishām counts among the definite.',
-    al: 'Definite: it has al-.',
-    annexed: dn === 'd' ? 'Definite: it is annexed to a definite word, a pronoun joined to it or the word after it, and takes its definiteness.'
-                        : 'Indefinite: it is annexed to an indefinite word, and stays indefinite.',
-    tanwin: 'Indefinite: it has tanwīn, and no al-.',
-    nun: 'Indefinite: it has no al-, and its nūn shows it is not annexed.'}[why];
+  return {pron: () => R("Definite: a pronoun, the first of the five kinds of definite."),
+    name: () => R("Definite: a proper name."), dem: () => R("Definite: a demonstrative."),
+    rel: () => R("Definite: a relative noun, which Ibn Hishām counts among the definite."),
+    al: () => R("Definite: it has al-."),
+    annexed: () => dn === 'd' ? R("Definite: it is annexed to a definite word, a pronoun joined to it or the word after it, and takes its definiteness.")
+                              : R("Indefinite: it is annexed to an indefinite word, and stays indefinite."),
+    tanwin: () => R("Indefinite: it has tanwīn, and no al-."),
+    nun: () => R("Indefinite: it has no al-, and its nūn shows it is not annexed.")}[why]();
 }
 /* What joins a word to the one before it (lesson 7). */
-const FOLLOWS = {naat: 'An adjective takes the state of the noun it describes.',
-  atf: 'Joined by a particle of ʿaṭf, it takes the state of the word it is joined to.',
-  idafa: 'The second term of an iḍāfa is always in khafḍ.'};
-const FIRST = 'The first term of an iḍāfa: its state comes from its place in the sentence.';
+const FOLLOWS = {naat: () => R("An adjective takes the state of the noun it describes."),
+  atf: () => R("Joined by a particle of ʿaṭf, it takes the state of the word it is joined to."),
+  idafa: () => R("The second term of an iḍāfa is always in khafḍ.")};
+const FIRST = () => R("The first term of an iḍāfa: its state comes from its place in the sentence.");
+/* Who a pronoun stands for: the opening of every lesson 11 and 13 reason. */
+const WHO = p => ({1: () => R("The speaker"), 2: () => R("The one spoken to"), 3: () => R("Someone absent")})[p[0]]();
 /* Whose pronoun it is (lesson 11): the builder's `pp`, read as al-Ājurrūmiyya's twelve. */
-const TWELVE = {'1S': ['anā', 'I'], '1P': ['naḥnu', 'we'], '2MS': ['anta', 'you, one man'],
-  '2FS': ['anti', 'you, one woman'], '2D': ['antumā', 'you two'], '2MP': ['antum', 'you, men'],
-  '2FP': ['antunna', 'you, women'], '3MS': ['huwa', 'he'], '3FS': ['hiya', 'she'],
-  '3D': ['humā', 'they two'], '3MP': ['hum', 'they, men'], '3FP': ['hunna', 'they, women']};
+const TWELVE = {'1S': ['anā', () => R("I")], '1P': ['naḥnu', () => R("we")], '2MS': ['anta', () => R("you, one man")],
+  '2FS': ['anti', () => R("you, one woman")], '2D': ['antumā', () => R("you two")], '2MP': ['antum', () => R("you, men")],
+  '2FP': ['antunna', () => R("you, women")], '3MS': ['huwa', () => R("he")], '3FS': ['hiya', () => R("she")],
+  '3D': ['humā', () => R("they two")], '3MP': ['hum', () => R("they, men")], '3FP': ['hunna', () => R("they, women")]};
 function reasonPerson(u){
   const [w, en] = TWELVE[u.seg.pp];
-  return {1: 'The speaker', 2: 'The one spoken to', 3: 'Someone absent'}[u.seg.pp[0]] + `: ${w}, “${en}”.`;
+  return `${WHO(u.seg.pp)}: ${w}, “${en()}”.`;
 }
 /* Whose joined pronoun, and why it is in khafḍ (lesson 13): the builder's `pa`. */
-const JOINED = {'1S': ['-ī', 'my, me'], '1P': ['-nā', 'our, us'], '2MS': ['-ka', 'your, one man'],
-  '2FS': ['-ki', 'your, one woman'], '2D': ['-kumā', 'your, two'], '2MP': ['-kum', 'your, men'],
-  '2FP': ['-kunna', 'your, women'], '3MS': ['-hu', 'his, him'], '3FS': ['-hā', 'her'],
-  '3D': ['-humā', 'their, two'], '3MP': ['-hum', 'their, them, men'], '3FP': ['-hunna', 'their, them, women']};
+const JOINED = {'1S': ['-ī', () => R("my, me")], '1P': ['-nā', () => R("our, us")], '2MS': ['-ka', () => R("your, one man")],
+  '2FS': ['-ki', () => R("your, one woman")], '2D': ['-kumā', () => R("your, two")], '2MP': ['-kum', () => R("your, men")],
+  '2FP': ['-kunna', () => R("your, women")], '3MS': ['-hu', () => R("his, him")], '3FS': ['-hā', () => R("her")],
+  '3D': ['-humā', () => R("their, two")], '3MP': ['-hum', () => R("their, them, men")], '3FP': ['-hunna', () => R("their, them, women")]};
 function reasonAttached(u){
   const [pers, why] = u.seg.pa.split(':'), [w, en] = JOINED[pers];
-  return {1: 'The speaker', 2: 'The one spoken to', 3: 'Someone absent'}[pers[0]] + `: ${w}, “${en}”. `
-    + (why === 'i' ? 'In khafḍ: the noun before it is annexed to it.' : 'In khafḍ: a particle of khafḍ governs it.');
+  return `${WHO(pers)}: ${w}, “${en()}”. `
+    + (why === 'i' ? R("In khafḍ: the noun before it is annexed to it.") : R("In khafḍ: a particle of khafḍ governs it."));
 }
 /* Why the called noun is built on ḍamma or in naṣb (lesson 14): the builder's `vc`. */
 function reasonVocative(u){
-  return {alam: 'Built on ḍamma: a proper name, called on its own.',
-    maqsuda: 'Built on ḍamma: one particular thing called, with no tanwīn.',
-    mudaf: 'Naṣb: it is annexed, to the word after it or to a pronoun.',
-    tanwin: 'Naṣb, with tanwīn: not annexed, but not one particular thing either.'}[u.seg.vc.split(':')[1]];
+  return {alam: () => R("Built on ḍamma: a proper name, called on its own."),
+    maqsuda: () => R("Built on ḍamma: one particular thing called, with no tanwīn."),
+    mudaf: () => R("Naṣb: it is annexed, to the word after it or to a pronoun."),
+    tanwin: () => R("Naṣb, with tanwīn: not annexed, but not one particular thing either.")}[u.seg.vc.split(':')[1]]();
 }
 /* Why a noun is in khafḍ (lesson 15): the builder's `kh`, al-Ājurrūmiyya's three. */
 function reasonKhafd(u){
-  return {harf: 'By a particle: a particle of khafḍ comes before it.',
-    idafa: 'By iḍāfa: the noun before it is annexed to it.',
-    tabi: 'Following: it takes the khafḍ of the word it follows, as an adjective or joined by wa-.'}[u.seg.kh];
+  return {harf: () => R("By a particle: a particle of khafḍ comes before it."),
+    idafa: () => R("By iḍāfa: the noun before it is annexed to it."),
+    tabi: () => R("Following: it takes the khafḍ of the word it follows, as an adjective or joined by wa-.")}[u.seg.kh]();
 }
 /* Near or far (lesson 16): the builder's `dm`, glossed from the word's own letters. */
 function reasonPointing(u){
   const s = u.seg, f = s.f || [], far = s.dm === 'far';
-  const what = f.includes('FS') ? 'feminine' : f.includes('MD') || f.includes('FD') ? 'two'
-    : f.includes('P') || f.includes('MP') ? 'many' : 'masculine';
-  return (far ? 'Far: it has the kāf.' : 'Near: no kāf.') + ` Pointing at ${what === 'two' ? 'two' : what === 'many' ? 'many' : 'one, ' + what}.`;
+  const at = f.includes('FS') ? R("Pointing at one, feminine.") : f.includes('MD') || f.includes('FD') ? R("Pointing at two.")
+    : f.includes('P') || f.includes('MP') ? R("Pointing at many.") : R("Pointing at one, masculine.");
+  return (far ? R("Far: it has the kāf.") : R("Near: no kāf.")) + ' ' + at;
 }
 /* Noun or particle, for a word of asking (lesson 17): the builder's `qa`. */
 function reasonAsking(u){
-  return {hal: 'A particle: hal is Ibn Hishām’s own example of one, taking no sign of the noun or the verb.',
-    a: 'A particle: the a- of asking, joined to the front of the word.',
-    man: 'A noun: man, “who?”, mabnī, keeping its sukūn.', kam: 'A noun: kam, “how many?”, mabnī, keeping its sukūn.',
-    ma: 'A noun: mā, “what?”, the partner of man in asking.', madha: 'A noun: mā, “what?”, with dhā after it.',
-    ayy: 'A noun: ayy, “which?”: it takes the noun’s endings.'}[u.seg.qa.split(':')[1]];
+  return {hal: () => R("A particle: hal is Ibn Hishām’s own example of one, taking no sign of the noun or the verb."),
+    a: () => R("A particle: the a- of asking, joined to the front of the word."),
+    man: () => R("A noun: man, “who?”, mabnī, keeping its sukūn."), kam: () => R("A noun: kam, “how many?”, mabnī, keeping its sukūn."),
+    ma: () => R("A noun: mā, “what?”, the partner of man in asking."), madha: () => R("A noun: mā, “what?”, with dhā after it."),
+    ayy: () => R("A noun: ayy, “which?”: it takes the noun’s endings."),
+    kayfa: () => R("A noun: kayfa, “how?”. Mughnī al-Labīb: a particle of khafḍ can come before it."),
+    mata: () => R("A noun: matā, “when?”. Mughnī al-Labīb calls it a noun of asking."),
+    ayna: () => R("A noun: ayna, “where?”. Mughnī al-Labīb counts it among the nouns of asking."),
+    ayyana: () => R("A noun: ayyāna, “when?”. Mughnī al-Labīb counts it among the nouns of asking.")}[u.seg.qa.split(':')[1]]();
 }
 /* Its own form, or shared (lesson 18): the builder's `rl`; the form named from its features. */
 function reasonRelative(u){
   const f = u.seg.f || [];
-  if (u.seg.rl === 'shared') return 'Shared: the same word for one or many, masculine or feminine.';
-  const who = f.includes('FS') ? 'one feminine' : f.includes('MS') ? 'one masculine' : f.includes('FP') ? 'women'
-    : f.includes('MP') ? 'men' : 'two';
-  return `Its own form: this one is for ${who}.`;
+  if (u.seg.rl === 'shared') return R("Shared: the same word for one or many, masculine or feminine.");
+  return f.includes('FS') ? R("Its own form: this one is for one feminine.") : f.includes('MS') ? R("Its own form: this one is for one masculine.")
+    : f.includes('FP') ? R("Its own form: this one is for women.") : f.includes('MP') ? R("Its own form: this one is for men.")
+    : R("Its own form: this one is for two.");
 }
 function reasonCompound(u){
-  return {idafa: 'Iḍāfa: a noun in khafḍ after a noun with neither al- nor tanwīn, “the … of …”.',
-    naat: 'Naʿt: an adjective after its noun, in the same state.',
-    atf: 'ʿAṭf: joined to the word before by a particle, in the same state.'}[u.seg.cp];
+  return {idafa: () => R("Iḍāfa: a noun in khafḍ after a noun with neither al- nor tanwīn, “the … of …”."),
+    naat: () => R("Naʿt: an adjective after its noun, in the same state."),
+    atf: () => R("ʿAṭf: joined to the word before by a particle, in the same state.")}[u.seg.cp]();
 }
 /* Why a kalima is what it is: the reason given after a practice answer. Built from the same
    analysis, pointed at the signs this lesson teaches. */
 function reason(u){
   const s = u.seg, k = s.k;
-  if (k === 'harf') return s.t === 'DET' ? 'The article al-: itself a particle. It marks the word it joins as a noun.'
-    : s.t === 'P' ? 'A particle of khafḍ: the noun after it is in khafḍ.'
-    : s.t === 'CONJ' ? 'Wa-, “and”: a particle. It joins words and takes no sign of its own.'
-    : s.t === 'NEG' ? 'Lā, “not”: a particle of negation.' : 'A particle: it takes neither the noun’s signs nor the verb’s.';
-  if (k === 'fil') return s.f.includes('IMPV') ? 'A command. Ibn Ājurrūm’s four signs do not cover the command; it is a verb by its meaning.'
-    : s.f.includes('PERF') ? 'A past verb: it would take qad, as in qad anʿama.' : 'A present verb: it would take sa- or qad.';
-  if (s.t === 'PRON') return 'A pronoun, and pronouns are nouns.';
-  if (s.t === 'REL') return 'A relative noun, “those who”: a noun.';
-  if (u.prev && u.prev.t === 'DET') return 'A noun: it has taken the article al-.';
-  if (u.prev && u.prev.t === 'P') return 'A noun: it comes after a particle of khafḍ.';
-  if (s.case === 'GEN') return 'A noun: its ending is khafḍ, the genitive -i.';
-  return 'A noun: none of the four signs shows here, but it would take al-.';
+  if (k === 'harf') return s.t === 'DET' ? R("The article al-: itself a particle. It marks the word it joins as a noun.")
+    : s.t === 'P' ? R("A particle of khafḍ: the noun after it is in khafḍ.")
+    : s.t === 'CONJ' ? R("Wa-, “and”: a particle. It joins words and takes no sign of its own.")
+    : s.t === 'NEG' ? R("Lā, “not”: a particle of negation.") : R("A particle: it takes neither the noun’s signs nor the verb’s.");
+  if (k === 'fil') return s.f.includes('IMPV') ? R("A command. Ibn Ājurrūm’s four signs do not cover the command; it is a verb by its meaning.")
+    : s.f.includes('PERF') ? R("A past verb: it would take qad, as in qad anʿama.") : R("A present verb: it would take sa- or qad.");
+  if (s.t === 'PRON') return R("A pronoun, and pronouns are nouns.");
+  if (s.t === 'REL') return R("A relative noun, “those who”: a noun.");
+  if (u.prev && u.prev.t === 'DET') return R("A noun: it has taken the article al-.");
+  if (u.prev && u.prev.t === 'P') return R("A noun: it comes after a particle of khafḍ.");
+  if (s.case === 'GEN') return R("A noun: its ending is khafḍ, the genitive -i.");
+  return R("A noun: none of the four signs shows here, but it would take al-.");
 }
 
 /* ---------- drawing a word: root letters dark, additions light, the case ending gold ---------- */
@@ -797,8 +808,8 @@ const MODES = {
   relative: {keys: ['specific', 'shared'], ar: {specific: 'مختص', shared: 'مشترك'}, label: {specific: 'spec_c', shared: 'shared_c'},
            answer: s => s.rl, wrong: 'wrong_p', why: u => reasonRelative(u)}};
 MODES.kind.why = u => reason(u);
-MODES.state.why = u => reasonState(u) + (!P.L.practice.only ? '' : FOLLOWS[u.seg.cp] ? ' ' + FOLLOWS[u.seg.cp]
-  : u.seg.c1 ? ' ' + FIRST : '');
+MODES.state.why = u => reasonState(u) + (!P.L.practice.only ? '' : FOLLOWS[u.seg.cp] ? ' ' + FOLLOWS[u.seg.cp]()
+  : u.seg.c1 ? ' ' + FIRST() : '');
 const label = (M, k) => tr(M.label?.[k] || k);
 const modeOf = L => MODES[L.practice.mode] || MODES.kind;
 function practiceStart(L){
@@ -956,7 +967,7 @@ addEventListener('resize', closeTip);
 
 /* ---------- routing ---------- */
 /* Draw the part the hash names. `keep` holds on to a half-done practice when only the
-   language changed, so switching language mid-practice does not throw the answers away. */
+   language changed: it is redrawn in the new language, keeping its place and score. */
 function route(keep = false){
   closeTip();
   const h = location.hash.replace(/^#\/?/, ''), [part, arg] = h.split('/');
@@ -977,7 +988,8 @@ function route(keep = false){
     Word analysis: <a href="https://corpus.quran.com">Quranic Arabic Corpus</a> 0.4, Kais Dukes, GNU GPL.
     Grammars and dictionaries: <a href="https://github.com/OpenITI">OpenITI</a>. <a href="index.html">${esc(tr('home'))}</a>.</footer>`;
   if (lensed) closeLens();
-  if (L) { if (kept) { P = kept; drawPractice(); } else practiceStart(L); }
+  // the kept practice takes the lesson in its new language: same place and score, new words
+  if (L) { if (kept) { P = {...kept, L}; drawPractice(); } else practiceStart(L); }
   // bring the named term or book into view, now that it is on the page
   if (part === 'term' && arg) {
     const el = document.getElementById('t-' + arg);

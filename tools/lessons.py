@@ -1636,12 +1636,33 @@ LESSONS = [
                                             "create him?”: ayyi, a noun."),
                     ("80:18:2", "after_p", "Ayyi: after the particle min, so in khafḍ."),
                 ],
-                "note": "Kayfa, ayna, matā, annā and ayyāna also ask, but neither book here says "
-                        "which kind of word they are, so the practice leaves them out.",
+            },
+            {
+                "title": "Kayfa, matā, ayna, ayyāna: nouns as well",
+                "matn": ("Mughni", "وهو اسم لدخول الجار عليه بلا تأويل في قولهم على كيف تبيع الأحمرين"),
+                "en": "Qaṭr al-Nadā does not say what kayfa, “how?”, is. Ibn Hishām's longer book, "
+                      "Mughnī al-Labīb, does: a noun, because a particle of khafḍ can come before "
+                      "it, as in ʿalā kayfa tabīʿu. In the same book he calls matā, “when?”, a noun "
+                      "of asking, and counts ayna, “where?”, and ayyāna, “when?”, among the nouns "
+                      "of asking.",
+                "examples": [
+                    ("2:28:1", "ask_noun", "Kayfa takfurūna bi-llāhi, “how can you disbelieve in "
+                                           "God?”: kayfa, a noun."),
+                    ("2:214:23", "ask_noun", "Matā naṣru llāhi, “when is God's help?”: matā, a noun.",
+                     ("Mughni", "اسم استفهام نحو متى نصر الله")),
+                    ("81:26:1:2", "ask_noun", "Fa-ayna tadhhabūna, “so where are you going?”: ayna, "
+                                              "a noun.",
+                     ("Mughni", "فإن وقعت على زمان نحو أيان يبعثون أو مكان نحو فأين تذهبون")),
+                    ("51:12:2", "ask_noun", "Yasʾalūna ayyāna yawmu l-dīni, “they ask, when is the "
+                                            "Day of Judgement?”: ayyāna, a noun."),
+                ],
+                "note": "Annā, “how?, from where?”, also asks; Mughnī names it only in another "
+                        "scholar's view, so the practice still leaves it out.",
             },
         ],
         "practice": {"suras": [], "ayas": ["88:1", "76:1", "51:24", "94:1", "95:8", "88:17", "105:1", "23:112",
-                                              "20:17", "101:2", "101:3", "82:17", "69:2", "80:18"],
+                                              "20:17", "101:2", "101:3", "82:17", "69:2", "80:18",
+                                              "81:26", "51:12", "75:6"],
                      "mode": "asking",
                      "ask": "Is each highlighted word of asking a noun or a particle?"},
     },
@@ -1748,7 +1769,7 @@ CURRICULUM = [
     Topic("Detached Nominal Pronouns", "الضمائر المنفصلة المرفوعة", ("Ajrumiyya", "أنا، ونحن، وأنت، وأنت، وأنتما، وأنتم، وأنتن، وهو، وهي، وهما، وهم، وهن"), [("109:4:2", "pron_free"), ("109:3:2", "pron_free")], (11,)),
     Topic("Additive Compound", "المركب الإضافي", ("Ajrumiyya", "وأما ما يخفض بالإضافة , فنحو قولك: \"غلام زيد\""), [("1:4:2", "idafa")], (12,)),
     Topic("Attached Genitive Pronouns", "الضمائر المتصلة المجرورة", ("QatrNada", "أو بارز وهو إما متصل ك\"تاء\" \"قمت\" وكاف \"أكرمك\" وهاء \"غلامه\""), [("109:6:2", "pron_suffix")], (13,)),
-    Topic("Interjections", "حروف النداء", ("Ajrumiyya", "المنادى خمسة أنواع: المفرد العلم، والنكرة المقصودة"), [("109:1:2", "voc")], (14,)),
+    Topic("The Vocative", "حروف النداء", ("Ajrumiyya", "المنادى خمسة أنواع: المفرد العلم، والنكرة المقصودة"), [("109:1:2", "voc")], (14,)),
     Topic("Genitive Compound", "شبه الجملة: الجار والمجرور", ("Ajrumiyya", "فأما المخفوض بالحرف فهو: ما يخفض بمن، وإلى، وعن، وعلى"), [("103:2:4", "after_p")], (15,)),
     Topic("Demonstrative Compound", "المركب الإشاري", ("QatrNada", "ثم الإشارة وهي ذا للمذكر، وذي وذه وتي وته وتا للمؤنث"), [("2:2:1", "dem")], (16,)),
     Topic("Interrogative Pronouns", "أسماء الاستفهام", ("QatrNada", "وذا بعد ما أو من الاستفهاميتين"), [("105:1:3", "intg")], (17,)),

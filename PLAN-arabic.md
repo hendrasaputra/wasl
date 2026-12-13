@@ -106,6 +106,10 @@ weak root). On the page every topic has its own view with the quotation and its 
 The three written lessons sit in topics 1 and 2. "Noun Case", IQL's last topic, is the full
 treatment of the cases (the seven nouns in rafʿ, the fifteen in naṣb), not the signs.
 
+One topic name is changed from IQL's: topic 13, IQL's "Interjections", is called "The Vocative"
+here. Its Arabic, حروف النداء, is the particles of calling, and the matn it rests on is
+al-Ājurrūmiyya's chapter on the munādā; an interjection is something else.
+
 | # | Topic (IQL) | Arabic term | Lesson | The book's words | Qurʾān examples |
 |---|---|---|---|---|---|
 | 1 | Word | الكلمة | lesson 1 | — | — |
@@ -120,7 +124,7 @@ treatment of the cases (the seven nouns in rafʿ, the fifteen in naṣb), not th
 | 10 | Detached Nominal Pronouns | الضمائر المنفصلة المرفوعة | lesson 11 | Ajrumiyya p. 13: أنا، ونحن، وأنت، وأنت، وأنتما، وأنتم، وأنتن، وهو، وهي، وهما، وهم، وهن | 109:4:2 is a pronoun standing on its own; 109:3:2 is a pronoun standing on its own |
 | 11 | Additive Compound | المركب الإضافي | lesson 12 | Ajrumiyya p. 23: وأما ما يخفض بالإضافة , فنحو قولك: "غلام زيد" | 1:4:2 is the second term of an annexation, in khafḍ |
 | 12 | Attached Genitive Pronouns | الضمائر المتصلة المجرورة | lesson 13 | QatrNada p. 8: أو بارز وهو إما متصل ك"تاء" "قمت" وكاف "أكرمك" وهاء "غلامه" | 109:6:2 carries a pronoun joined to it |
-| 13 | Interjections | حروف النداء | lesson 14 | Ajrumiyya p. 21: المنادى خمسة أنواع: المفرد العلم، والنكرة المقصودة | 109:1:2 is called with yā |
+| 13 | The Vocative | حروف النداء | lesson 14 | Ajrumiyya p. 21: المنادى خمسة أنواع: المفرد العلم، والنكرة المقصودة | 109:1:2 is called with yā |
 | 14 | Genitive Compound | شبه الجملة: الجار والمجرور | lesson 15 | Ajrumiyya p. 23: فأما المخفوض بالحرف فهو: ما يخفض بمن، وإلى، وعن، وعلى | 103:2:4 follows a particle of khafḍ |
 | 15 | Demonstrative Compound | المركب الإشاري | lesson 16 | QatrNada p. 8: ثم الإشارة وهي ذا للمذكر، وذي وذه وتي وته وتا للمؤنث | 2:2:1 is a demonstrative |
 | 16 | Interrogative Pronouns | أسماء الاستفهام | lesson 17 | QatrNada p. 9: وذا بعد ما أو من الاستفهاميتين | 105:1:3 is a word of asking |

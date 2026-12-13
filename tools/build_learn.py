@@ -219,7 +219,7 @@ UI = {
 
 # The name each sūra is shown by. The corpus carries numbers only; a lesson that draws on a
 # new sūra must name it here, and check() fails until it does.
-SURA_NAMES = {1: "al-Fātiḥa", 2: "al-Baqara", 7: "al-Aʿrāf", 10: "Yūnus", 17: "al-Isrāʾ",
+SURA_NAMES = {1: "al-Fātiḥa", 2: "al-Baqara", 75: "al-Qiyāma", 81: "al-Takwīr", 7: "al-Aʿrāf", 10: "Yūnus", 17: "al-Isrāʾ",
               23: "al-Muʾminūn", 49: "al-Ḥujurāt", 88: "al-Ghāshiya", 3: "Āl ʿImrān",
               12: "Yūsuf", 80: "ʿAbasa", 85: "al-Burūj", 91: "al-Shams", 97: "al-Qadr",
               99: "al-Zalzala", 102: "al-Takāthur", 104: "al-Humaza", 110: "al-Naṣr", 114: "al-Nās",
@@ -742,16 +742,17 @@ def relative(seg):
     return "specific" if lem in ("{l~a*iY", "{l~a`^_#iY") else "shared" if lem in ("man", "maA") else None
 
 
-UNCLASSED_INTG = {"kayof", ">ayon", "mataY`", ">an~aY`", ">ay~aAn"}   # see quran.NOUN_INTG
+UNCLASSED_INTG = {">an~aY`"}   # annā; see quran.NOUN_INTG
 
 
 def asking(seg):
-    """'ism' or 'harf' for a word of asking (lesson 17): man, mā, mādhā, kam and ayy are nouns,
-    hal and the a- of asking particles (quran.NOUN_INTG says why). None for kayfa, ayna, matā,
-    annā and ayyāna, which the books in the corpus do not class."""
+    """'ism' or 'harf' for a word of asking (lesson 17): man, mā, mādhā, kam, ayy, kayfa, matā,
+    ayna and ayyāna are nouns, hal and the a- of asking particles (quran.NOUN_INTG says why).
+    None for annā, which the books in the corpus do not class."""
     if seg["tag"] != "INTG" or seg.get("lemma_id") in UNCLASSED_INTG:
         return None
-    which = {"hal": "hal", "man": "man", "kam": "kam", "maA": "ma", "maA*aA": "madha", ">aY~": "ayy"}
+    which = {"hal": "hal", "man": "man", "kam": "kam", "maA": "ma", "maA*aA": "madha", ">aY~": "ayy",
+             "kayof": "kayfa", "mataY`": "mata", ">ayon": "ayna", ">ay~aAn": "ayyana"}
     return seg["kind"] + ":" + which.get(seg.get("lemma_id"), "a")
 
 
@@ -1065,6 +1066,9 @@ def check_i18n():
                 err.append(f"{lang}: no longer in the lessons, re-translate: {en[:60]!r}")
             for e in assist.check_translation(en, out, lang, draft=False):
                 err.append(f"{lang}: {e}: {en[:60]!r}")
+            # a practice explanation's {slots} are filled in the page: a lost one shows as "{name}"
+            if sorted(re.findall(r"{\w+}", en)) != sorted(re.findall(r"{\w+}", out)):
+                err.append(f"{lang}: slots differ from the English: {en[:60]!r}")
     return err
 
 

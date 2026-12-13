@@ -92,9 +92,11 @@ def buckwalter(ar):
 # Qaṭr p. 4 names man and kam among the mabnī nouns, "keeping sukūn"; mā goes with man as "the
 # two of asking" (p. 9), and mādhā is that mā with the relative dhā after it; ayy takes the
 # noun's endings, khafḍ among them (fī ayyi ṣūratin, 82:8). Hal and the a- of asking stay
-# particles: Qaṭr's own example of a particle is hal. Kayfa, ayna, matā, annā and ayyāna keep
-# the corpus's tag - the books in the corpus do not class them; see DECISIONS.md.
-NOUN_INTG = {"man", "maA", "kam", ">aY~", "maA*aA"}
+# particles: Qaṭr's own example of a particle is hal. Mughnī al-Labīb classes four more: kayfa
+# is a noun "because a particle of khafḍ comes before it" (p. 270), matā is "a noun of asking"
+# (p. 440), and ayna and ayyāna stand under "the iʿrāb of the nouns of condition and asking"
+# (p. 607). Annā keeps the corpus's tag: Mughnī names it only in another scholar's view.
+NOUN_INTG = {"man", "maA", "kam", ">aY~", "maA*aA", "kayof", "mataY`", ">ayon", ">ay~aAn"}
 
 
 def kind(tag, lemma=None):
