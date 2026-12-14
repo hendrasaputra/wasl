@@ -1664,6 +1664,60 @@ TR = {
         "Isim: ayna, “di mana?”. Mughnī al-Labīb menggolongkannya sebagai salah satu isim istifham.",
     "A noun: ayyāna, “when?”. Mughnī al-Labīb counts it among the nouns of asking.":
         "Isim: ayyāna, “kapan?”. Mughnī al-Labīb menggolongkannya sebagai salah satu isim istifham.",
+    "Roots and patterns":
+        "Akar dan wazan",
+    "Weigh a word against f-ʿ-l, and tell the three patterns of the bare three-letter past verb apart: faʿala, faʿila and faʿula.":
+        "Timbanglah sebuah kata dengan f-ʿ-l, lalu bedakan tiga wazan fiil lampau tiga huruf tanpa tambahan: faʿala, faʿila, dan faʿula.",
+    "Is each highlighted past verb on faʿala, faʿila or faʿula?":
+        "Apakah setiap fiil lampau yang disorot berwazan faʿala, faʿila, atau faʿula?",
+    "One word, many words":
+        "Satu kata, banyak kata",
+    "Al-Jurjānī opens his book on [[sarf]] by defining it: you turn a single word so that different words, with different meanings, are born from it. What stays through all of them is the [[asl|root]], usually three letters. ʿ-l-m runs through al-ʿālamīna, “the worlds”, ʿallama, “He taught”, and yaʿlam, “he knows”.":
+        "Al-Jurjānī membuka bukunya tentang [[sarf]] dengan mendefinisikannya: satu kata diubah sehingga lahir kata-kata berbeda dengan makna yang berbeda pula. Yang tetap ada dalam semuanya adalah [[asl|akar]], biasanya terdiri dari tiga huruf. ʿ-l-m terdapat dalam al-ʿālamīna, “alam-alam”, ʿallama, “Dia mengajar”, dan yaʿlam, “dia mengetahui”.",
+    "Al-ʿālamīna, “the worlds”: ʿ-l-m.":
+        "Al-ʿālamīna, “alam-alam”: ʿ-l-m.",
+    "ʿAllama bi-l-qalami, “He taught by the pen”: ʿ-l-m.":
+        "ʿAllama bi-l-qalami, “Dia mengajar dengan pena”: ʿ-l-m.",
+    "Mā lam yaʿlam, “what he did not know”: ʿ-l-m.":
+        "Mā lam yaʿlam, “apa yang tidak dia ketahui”: ʿ-l-m.",
+    "The scale: fāʾ, ʿayn, lām":
+        "Timbangan: fāʾ, ʿayn, lām",
+    "A word is weighed on a [[wazn|scale]] made of the letters of faʿala, “he did”. Its first root letter is set against the fāʾ, the second against the ʿayn, the third against the lām. Mālik is on the pattern fāʿil: m stands where f stands, l where ʿ stands, k where l stands. A four-letter root repeats the lām: daḥraja, “he rolled”, is faʿlala.":
+        "Sebuah kata ditimbang pada [[wazn|timbangan]] yang tersusun dari huruf-huruf faʿala, “dia melakukan”. Huruf akar pertamanya dipadankan dengan fāʾ, yang kedua dengan ʿayn, dan yang ketiga dengan lām. Mālik mengikuti wazan fāʿil: m menempati posisi f, l posisi ʿ, dan k posisi l. Akar yang terdiri dari empat huruf mengulang lām: daḥraja, “dia menggelindingkan”, berwazan faʿlala.",
+    "Māliki yawmi l-dīni, “Master of the Day of Judgement”: mālik, on fāʿil.":
+        "Māliki yawmi l-dīni, “Penguasa Hari Pembalasan”: mālik, mengikuti wazan fāʿil.",
+    "Kayfa faʿala rabbuka, “how your Lord dealt”: faʿala, the scale itself.":
+        "Kayfa faʿala rabbuka, “bagaimana Tuhanmu bertindak”: faʿala, timbangan itu sendiri.",
+    "Added letters weigh themselves":
+        "Huruf tambahan ditimbang dengan dirinya sendiri",
+    "Al-Jurjānī weighs ḍaraba as faʿala and daḥraja as faʿlala, and akhraja, “he brought out”, as afʿala: a letter that is not of the root goes into the pattern as it is. So al-akram, “the most generous”, is afʿal, its alif added; and maghḍūb, “angered”, is mafʿūl, its m and its ū added.":
+        "Al-Jurjānī menimbang ḍaraba sebagai faʿala dan daḥraja sebagai faʿlala, serta akhraja, “dia mengeluarkan”, sebagai afʿala: huruf yang bukan bagian dari akar dimasukkan ke dalam wazan apa adanya. Jadi, al-akram, “yang paling murah hati”, adalah afʿal, dengan alif tambahan; dan maghḍūb, “yang dimurkai”, adalah mafʿūl, dengan tambahan m dan ū.",
+    "Wa-rabbuka l-akramu, “and your Lord is the Most Generous”: akram, on afʿal.":
+        "Wa-rabbuka l-akramu, “dan Tuhanmu adalah Yang Maha Pemurah”: akram, mengikuti wazan afʿal.",
+    "Ghayri l-maghḍūbi ʿalayhim, “not of those who are angered against”: maghḍūb, on mafʿūl.":
+        "Ghayri l-maghḍūbi ʿalayhim, “bukan termasuk orang-orang yang dimurkai”: maghḍūb, berwazan mafʿūl.",
+    "Three patterns for the three-letter past":
+        "Tiga wazan untuk fiil lampau tiga huruf",
+    "The bare three-letter past verb, the [[mujarrad]], has three patterns. Written without vowels they look alike, فعل; al-Jurjānī tells them apart by the vowel on the ʿayn, the middle root letter: faʿala with fatḥa, faʿila with kasra, faʿula with ḍamma. Look at that vowel only: an ending for the doer (-at, -tu, -ū) comes after the pattern and does not change it.":
+        "Fiil lampau tiga huruf tanpa tambahan, [[mujarrad]], memiliki tiga wazan. Jika ditulis tanpa harakat, bentuknya tampak sama, فعل; al-Jurjānī membedakannya berdasarkan harakat pada ʿayn, huruf tengah akar kata: faʿala dengan fatḥa, faʿila dengan kasra, faʿula dengan ḍamma. Perhatikan harakat itu saja: akhiran pelaku (-at, -tu, -ū) ditambahkan setelah wazan dan tidak mengubahnya.",
+    "A verb whose root has a weak or a doubled letter, like qāla, ramā or radda, does not show the vowel on its ʿayn. Those come in their own lessons, so the practice leaves them out, along with the passive.":
+        "Fiil yang akarnya memiliki huruf lemah atau huruf rangkap, seperti qāla, ramā atau radda, tidak menampakkan harakat pada ʿayn-nya. Fiil-fiil tersebut dibahas dalam pelajaran tersendiri, jadi latihan ini tidak menyertakannya, begitu pula bentuk pasif.",
+    "Faʿala, “he did”: fatḥa on the ʿayn.":
+        "Faʿala, “dia melakukan”: fatḥa pada ʿayn.",
+    "Fa-idhā bariqa l-baṣaru, “when the sight is dazzled”: bariqa, kasra on the r.":
+        "Fa-idhā bariqa l-baṣaru, “ketika penglihatan silau”: bariqa, kasra pada huruf r.",
+    "Kabura maqtan ʿinda llāhi, “it is greatly hateful to God”: kabura, ḍamma on the b.":
+        "Kabura maqtan ʿinda llāhi, “sangat dibenci oleh Allah”: kabura, ḍamma pada huruf b.",
+    "bare form":
+        "mujarrad, bentuk tanpa tambahan",
+    "A verb made of its root letters alone, with nothing added: faʿala, faʿila, faʿula. A verb with letters added is mazīd.":
+        "Fiil yang hanya terdiri dari huruf-huruf akar katanya, tanpa tambahan apa pun: faʿala, faʿila, faʿula. Fiil yang memiliki huruf tambahan disebut mazīd.",
+    "Faʿala: fatḥa on the middle root letter.":
+        "Faʿala: fatḥa pada huruf akar tengah.",
+    "Faʿila: kasra on the middle root letter.":
+        "Faʿila: kasrah pada huruf akar tengah.",
+    "Faʿula: ḍamma on the middle root letter.":
+        "Faʿula: ḍamma pada huruf akar tengah.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -3314,5 +3368,59 @@ TR = {
         "Isim: ayna, “di mana?”. Mughnī al-Labīb menggolongkannya sebagai salah satu isim istifham.",
     "A noun: ayyāna, “when?”. Mughnī al-Labīb counts it among the nouns of asking.":
         "Isim: ayyāna, “bila?”. Mughnī al-Labīb menggolongkannya sebagai salah satu isim istifham.",
+    "Roots and patterns":
+        "Akar dan wazan",
+    "Weigh a word against f-ʿ-l, and tell the three patterns of the bare three-letter past verb apart: faʿala, faʿila and faʿula.":
+        "Timbang sesuatu perkataan dengan f-ʿ-l, dan bezakan tiga wazan fiil lampau tiga huruf tanpa imbuhan: faʿala, faʿila dan faʿula.",
+    "Is each highlighted past verb on faʿala, faʿila or faʿula?":
+        "Adakah setiap fiil lampau yang diserlahkan berwazan faʿala, faʿila atau faʿula?",
+    "One word, many words":
+        "Satu perkataan, banyak perkataan",
+    "Al-Jurjānī opens his book on [[sarf]] by defining it: you turn a single word so that different words, with different meanings, are born from it. What stays through all of them is the [[asl|root]], usually three letters. ʿ-l-m runs through al-ʿālamīna, “the worlds”, ʿallama, “He taught”, and yaʿlam, “he knows”.":
+        "Al-Jurjānī memulakan bukunya tentang [[sarf]] dengan memberikan takrifnya: satu perkataan diubah supaya terhasil perkataan-perkataan berbeza dengan makna yang berbeza daripadanya. Unsur yang kekal dalam semua perkataan itu ialah [[asl|akar]], biasanya terdiri daripada tiga huruf. ʿ-l-m terdapat dalam al-ʿālamīna, “alam-alam”, ʿallama, “Dia mengajar”, dan yaʿlam, “dia tahu”.",
+    "Al-ʿālamīna, “the worlds”: ʿ-l-m.":
+        "Al-ʿālamīna, “alam-alam”: ʿ-l-m.",
+    "ʿAllama bi-l-qalami, “He taught by the pen”: ʿ-l-m.":
+        "ʿAllama bi-l-qalami, “Dia mengajar dengan pena”: ʿ-l-m.",
+    "Mā lam yaʿlam, “what he did not know”: ʿ-l-m.":
+        "Mā lam yaʿlam, “apa yang dia tidak tahu”: ʿ-l-m.",
+    "The scale: fāʾ, ʿayn, lām":
+        "Timbangan: fāʾ, ʿayn, lām",
+    "A word is weighed on a [[wazn|scale]] made of the letters of faʿala, “he did”. Its first root letter is set against the fāʾ, the second against the ʿayn, the third against the lām. Mālik is on the pattern fāʿil: m stands where f stands, l where ʿ stands, k where l stands. A four-letter root repeats the lām: daḥraja, “he rolled”, is faʿlala.":
+        "Sesuatu perkataan ditimbang pada [[wazn|timbangan]] yang dibentuk daripada huruf faʿala, “dia melakukan”. Huruf akar pertamanya dipadankan dengan fāʾ, yang kedua dengan ʿayn, dan yang ketiga dengan lām. Mālik mengikut wazan fāʿil: m menggantikan f, l menggantikan ʿ, dan k menggantikan l. Akar yang terdiri daripada empat huruf mengulang lām: daḥraja, “dia menggolekkan”, mengikut wazan faʿlala.",
+    "Māliki yawmi l-dīni, “Master of the Day of Judgement”: mālik, on fāʿil.":
+        "Māliki yawmi l-dīni, “Penguasa Hari Pembalasan”: mālik, mengikut wazan fāʿil.",
+    "Kayfa faʿala rabbuka, “how your Lord dealt”: faʿala, the scale itself.":
+        "Kayfa faʿala rabbuka, “bagaimana Tuhanmu bertindak”: faʿala, timbangan itu sendiri.",
+    "Added letters weigh themselves":
+        "Huruf tambahan ditimbang dengan dirinya sendiri",
+    "Al-Jurjānī weighs ḍaraba as faʿala and daḥraja as faʿlala, and akhraja, “he brought out”, as afʿala: a letter that is not of the root goes into the pattern as it is. So al-akram, “the most generous”, is afʿal, its alif added; and maghḍūb, “angered”, is mafʿūl, its m and its ū added.":
+        "Al-Jurjānī menimbang ḍaraba sebagai faʿala dan daḥraja sebagai faʿlala, serta akhraja, “dia mengeluarkan”, sebagai afʿala: huruf yang bukan daripada akar dimasukkan ke dalam wazan sebagaimana adanya. Maka al-akram, “yang paling pemurah”, ialah afʿal, dengan alifnya sebagai tambahan; dan maghḍūb, “yang dimurkai”, ialah mafʿūl, dengan m dan ū sebagai tambahan.",
+    "Wa-rabbuka l-akramu, “and your Lord is the Most Generous”: akram, on afʿal.":
+        "Wa-rabbuka l-akramu, “dan Tuhanmu Maha Pemurah”: akram, mengikut wazan afʿal.",
+    "Ghayri l-maghḍūbi ʿalayhim, “not of those who are angered against”: maghḍūb, on mafʿūl.":
+        "Ghayri l-maghḍūbi ʿalayhim, “bukan daripada mereka yang dimurkai”: maghḍūb, pada wazan mafʿūl.",
+    "Three patterns for the three-letter past":
+        "Tiga wazan bagi fiil lampau tiga huruf",
+    "The bare three-letter past verb, the [[mujarrad]], has three patterns. Written without vowels they look alike, فعل; al-Jurjānī tells them apart by the vowel on the ʿayn, the middle root letter: faʿala with fatḥa, faʿila with kasra, faʿula with ḍamma. Look at that vowel only: an ending for the doer (-at, -tu, -ū) comes after the pattern and does not change it.":
+        "Fiil lampau tiga huruf tanpa tambahan, [[mujarrad]], mempunyai tiga wazan. Apabila ditulis tanpa baris, semuanya kelihatan sama, فعل; al-Jurjānī membezakannya melalui baris pada ʿayn, huruf tengah akar kata: faʿala dengan fatḥa, faʿila dengan kasra, faʿula dengan ḍamma. Perhatikan baris itu sahaja: akhiran pelaku (-at, -tu, -ū) hadir selepas wazan tersebut dan tidak mengubahnya.",
+    "A verb whose root has a weak or a doubled letter, like qāla, ramā or radda, does not show the vowel on its ʿayn. Those come in their own lessons, so the practice leaves them out, along with the passive.":
+        "Fiil yang akarnya mempunyai huruf lemah atau huruf berganda, seperti qāla, ramā atau radda, tidak menzahirkan baris pada ʿayn. Fiil-fiil tersebut dipelajari dalam pelajaran tersendiri, jadi latihan ini tidak memasukkannya, begitu juga bentuk pasif.",
+    "Faʿala, “he did”: fatḥa on the ʿayn.":
+        "Faʿala, “dia melakukan”: fatḥah pada ʿayn.",
+    "Fa-idhā bariqa l-baṣaru, “when the sight is dazzled”: bariqa, kasra on the r.":
+        "Fa-idhā bariqa l-baṣaru, “apabila penglihatan menjadi silau”: bariqa, baris kasrah pada huruf r.",
+    "Kabura maqtan ʿinda llāhi, “it is greatly hateful to God”: kabura, ḍamma on the b.":
+        "Kabura maqtan ʿinda llāhi, “amat dibenci oleh Allah”: kabura, ḍamma pada huruf b.",
+    "bare form":
+        "mujarrad, bentuk tanpa tambahan",
+    "A verb made of its root letters alone, with nothing added: faʿala, faʿila, faʿula. A verb with letters added is mazīd.":
+        "Fiil yang terdiri daripada huruf asalnya sahaja, tanpa sebarang tambahan: faʿala, faʿila, faʿula. Fiil yang ditambah huruf padanya disebut mazīd.",
+    "Faʿala: fatḥa on the middle root letter.":
+        "Faʿala: baris fatḥah pada huruf akar tengah.",
+    "Faʿila: kasra on the middle root letter.":
+        "Faʿila: baris kasrah pada huruf akar tengah.",
+    "Faʿula: ḍamma on the middle root letter.":
+        "Faʿula: baris ḍamma pada huruf akar tengah.",
 },
 }

@@ -742,6 +742,40 @@ _rl = lambda ref: [g.get("rl") for g in _any(ref) if g.get("rl")] or [None]
 RLKEY = {"1:7:2": "specific", "89:8:1": "specific", "2:8:3": "shared", "109:2:3": "shared", "1:7:1": None}
 bad_rl = [f"{r} {_rl(r)}" for r, k in RLKEY.items() if _rl(r) != [k]]
 check(f"specific or shared is right on all {len(RLKEY)} words of the key", not bad_rl, "; ".join(bad_rl))
+# lesson 19: faʿala, faʿila or faʿula, re-read from the ARABIC script - the vowel written on the
+# second letter (al-Miftāḥ p. 36) - not from the corpus's Buckwalter that the builder reads
+VOWEL19 = {"\u064e": "a", "\u0650": "i", "\u064f": "u"}
+def _middle_vowel(ar):
+    n = 0
+    for c in ar:
+        if "\u0621" <= c <= "\u064a":
+            n += 1
+        elif n == 2 and c in VOWEL19:
+            return VOWEL19[c]
+    return None
+bb_bad, bb_n, bb_missing = [], 0, []
+for sura, ayas in list(L["suras"].items()) + list(L["extra"].items()):
+    for a_, ws in ayas:
+        for w_, segs in enumerate(ws):
+            for g in segs:
+                fs, r = set(g.get("f") or []), g.get("root") or ""
+                bare = (g.get("t") == "V" and "PERF" in fs and "PASS" not in fs
+                        and not any(x.startswith("(") and x != "(I)" for x in fs)
+                        and len(r) == 3 and not set(r) & set("wyA") and r[1] != r[2])
+                if g.get("bb"):
+                    bb_n += 1
+                    if not bare or _middle_vowel(g["ar"]) != g["bb"]:
+                        bb_bad.append(f"{sura}:{a_}:{w_ + 1} {g['ar']} {g['bb']}")
+                elif bare and _middle_vowel(g["ar"]) and g["ar"][1:2] != "\u0651":
+                    bb_missing.append(f"{sura}:{a_}:{w_ + 1} {g['ar']}")
+check(f"every bare past verb's pattern ({bb_n}) is the vowel written on its second letter",
+      bb_n >= 16 and not bb_bad, "; ".join(bb_bad[:4]))
+check("no bare sound past verb on the page is left without its pattern", not bb_missing,
+      "; ".join(bb_missing[:4]))
+_bb = lambda ref: [g.get("bb") for g in _any(ref) if g.get("bb")] or [None]
+BBKEY = {"105:1:4": "a", "75:7:2": "i", "61:3:1": "u", "101:6:3": "u", "26:80:2": "i", "96:4:2": None}
+bad_bb = [f"{r} {_bb(r)}" for r, k in BBKEY.items() if _bb(r) != [k]]
+check(f"faʿala, faʿila or faʿula is right on all {len(BBKEY)} verbs of the key", not bad_bb, "; ".join(bad_bb))
 # the curriculum follows IQL's fifty topics in order, and every written lesson sits in one
 check("the curriculum has 50 topics, each with its book's words or a written lesson",
       len(L["curriculum"]) == 50 and all(t["matn"] or t["lessons"] for t in L["curriculum"]))

@@ -117,6 +117,9 @@ UI = {
  "far_c":      {"en": "Far", "id": "Jauh", "ms": "Jauh"},
  "spec_c":     {"en": "Its own form", "id": "Bentuk khusus", "ms": "Bentuk khusus"},
  "shared_c":   {"en": "Shared", "id": "Musytarak", "ms": "Musytarak"},
+ "faala_c":    {"en": "faʿala", "id": "faʿala", "ms": "faʿala"},
+ "faila_c":    {"en": "faʿila", "id": "faʿila", "ms": "faʿila"},
+ "faula_c":    {"en": "faʿula", "id": "faʿula", "ms": "faʿula"},
  "p1_c":       {"en": "Speaker", "id": "Mutakallim", "ms": "Mutakallim"},
  "p2_c":       {"en": "Spoken to", "id": "Mukhāṭab", "ms": "Mukhāṭab"},
  "p3_c":       {"en": "Absent", "id": "Ghāʾib", "ms": "Ghāʾib"},
@@ -219,7 +222,7 @@ UI = {
 
 # The name each sūra is shown by. The corpus carries numbers only; a lesson that draws on a
 # new sūra must name it here, and check() fails until it does.
-SURA_NAMES = {1: "al-Fātiḥa", 2: "al-Baqara", 75: "al-Qiyāma", 81: "al-Takwīr", 7: "al-Aʿrāf", 10: "Yūnus", 17: "al-Isrāʾ",
+SURA_NAMES = {1: "al-Fātiḥa", 2: "al-Baqara", 25: "al-Furqān", 26: "al-Shuʿarāʾ", 37: "al-Ṣāffāt", 61: "al-Ṣaff", 92: "al-Layl", 75: "al-Qiyāma", 81: "al-Takwīr", 7: "al-Aʿrāf", 10: "Yūnus", 17: "al-Isrāʾ",
               23: "al-Muʾminūn", 49: "al-Ḥujurāt", 88: "al-Ghāshiya", 3: "Āl ʿImrān",
               12: "Yūsuf", 80: "ʿAbasa", 85: "al-Burūj", 91: "al-Shams", 97: "al-Qadr",
               99: "al-Zalzala", 102: "al-Takāthur", 104: "al-Humaza", 110: "al-Naṣr", 114: "al-Nās",
@@ -301,6 +304,8 @@ def seg_data(seg, word, df=None, cp=None):
         d["qa"] = asking(seg)          # a word of asking, noun or particle (lesson 17)
     if relative(seg):
         d["rl"] = relative(seg)        # a relative noun, its own form or shared (lesson 18)
+    if bab(seg):
+        d["bb"] = bab(seg)             # a bare past verb's pattern by its middle vowel (lesson 19)
     if attached(seg, word):
         d["pa"] = attached(seg, word)  # a joined pronoun in khafḍ, whose, and why (lesson 13)
     if state(seg, word):
@@ -430,7 +435,8 @@ def unit(ref):
 
 # A pattern (wazn) as a template on the corpus's own spelling: 1, 2, 3 are the root letters.
 WAZN = {"faʿala": "1a2a3", "fāʿil": "1aA2i3", "mafʿūl": "ma1o2uw3", "faʿīl": "1a2iy3",
-        "afʿal": ">a1o2a3", "faʿʿāl": "1a2~aA3", "mafʿil": "ma1o2i3", "mifʿāl": "mi1o2aA3"}
+        "afʿal": ">a1o2a3", "faʿʿāl": "1a2~aA3", "mafʿil": "ma1o2i3", "mifʿāl": "mi1o2aA3",
+        "faʿila": "1a2i3", "faʿula": "1a2u3"}
 FORMS = ("II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X")
 
 
@@ -445,6 +451,23 @@ def wazn(seg, name):
         bw = bw[0] + bw[2:]
     t = "".join(re.escape(r[int(c) - 1]) if c.isdigit() else re.escape(c) for c in WAZN[name])
     return bool(re.fullmatch(t + r"(FA|[uaiNKF])?", bw))
+
+
+def bab(seg):
+    """'a', 'i' or 'u' for a bare three-letter past verb (lesson 19): the vowel on its ʿayn, the
+    middle root letter, which al-Miftāḥ p. 36 uses to tell faʿala, faʿila and faʿula apart. None
+    for a passive, a derived form, or a root that is weak, hamzated or doubled - their ʿayn does
+    not show its vowel (qāla, ramā, radda) - and for a stem whose letters do not line up."""
+    f = seg.get("feat") or []
+    if seg["tag"] != "V" or "PERF" not in f or "PASS" in f or any(x in f for x in (f"({v})" for v in FORMS)):
+        return None
+    if weak_class(seg.get("root")) != "sahih":
+        return None
+    r, bw = seg["root"], seg["bw"]
+    if bw[1:2] == "~":                       # a sun letter doubled after la- or fa-
+        bw = bw[0] + bw[2:]
+    m = re.match(re.escape(r[0]) + "a" + re.escape(r[1]) + "([aiu])" + re.escape(r[2]), bw)
+    return m.group(1) if m else None
 
 
 def weak_class(root):
@@ -514,6 +537,8 @@ def shows(kind, word, segs, prev, ref):
         return kind[5:] in WAZN and wazn(stem, kind[5:])
     if kind.startswith("form_"):
         return stem["kind"] == "fil" and f"({kind[5:]})" in f if kind[5:] in FORMS else False
+    if kind.startswith("root:"):
+        return stem.get("root") == kind[5:]
     if kind.startswith("root_"):
         return weak_class(stem.get("root")) == kind[5:]
     if kind in ("kh_harf", "kh_idafa", "kh_tabi"):     # also a branch: compound() calls shows()
@@ -949,7 +974,7 @@ PRACTICE = {"kind": lambda d: d["k"], "state": lambda d: d.get("st"), "gender": 
             "vocative": lambda d: (d.get("vc") or ":").split(":")[0] or None,
             "khafd": lambda d: d.get("kh"), "pointing": lambda d: d.get("dm"),
             "asking": lambda d: (d.get("qa") or ":").split(":")[0] or None,
-            "relative": lambda d: d.get("rl")}
+            "relative": lambda d: d.get("rl"), "bab": lambda d: d.get("bb")}
 
 
 def practice_items(L):

@@ -572,6 +572,12 @@ function reasonRelative(u){
     : f.includes('FP') ? R("Its own form: this one is for women.") : f.includes('MP') ? R("Its own form: this one is for men.")
     : R("Its own form: this one is for two.");
 }
+/* Which pattern a bare past verb is on (lesson 19): the builder's `bb`, the vowel on the ʿayn. */
+function reasonBab(u){
+  return {a: () => R("Faʿala: fatḥa on the middle root letter."),
+    i: () => R("Faʿila: kasra on the middle root letter."),
+    u: () => R("Faʿula: ḍamma on the middle root letter.")}[u.seg.bb]();
+}
 function reasonCompound(u){
   return {idafa: () => R("Iḍāfa: a noun in khafḍ after a noun with neither al- nor tanwīn, “the … of …”."),
     naat: () => R("Naʿt: an adjective after its noun, in the same state."),
@@ -806,7 +812,9 @@ const MODES = {
   asking: {keys: ['ism', 'harf'], ar: {ism: 'اسم', harf: 'حرف'}, answer: s => s.qa?.split(':')[0], wrong: 'wrong',
            why: u => reasonAsking(u)},
   relative: {keys: ['specific', 'shared'], ar: {specific: 'مختص', shared: 'مشترك'}, label: {specific: 'spec_c', shared: 'shared_c'},
-           answer: s => s.rl, wrong: 'wrong_p', why: u => reasonRelative(u)}};
+           answer: s => s.rl, wrong: 'wrong_p', why: u => reasonRelative(u)},
+  bab: {keys: ['a', 'i', 'u'], ar: {a: 'فَعَلَ', i: 'فَعِلَ', u: 'فَعُلَ'}, label: {a: 'faala_c', i: 'faila_c', u: 'faula_c'},
+           answer: s => s.bb, wrong: 'wrong_p', why: u => reasonBab(u)}};
 MODES.kind.why = u => reason(u);
 MODES.state.why = u => reasonState(u) + (!P.L.practice.only ? '' : FOLLOWS[u.seg.cp] ? ' ' + FOLLOWS[u.seg.cp]()
   : u.seg.c1 ? ' ' + FIRST() : '');

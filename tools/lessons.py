@@ -81,6 +81,8 @@ SHOWS = {
     "wazn:mafʿūl": "is on the pattern mafʿūl", "wazn:faʿīl": "is on the pattern faʿīl",
     "wazn:afʿal": "is on the pattern afʿal", "wazn:faʿʿāl": "is on the pattern faʿʿāl",
     "wazn:mafʿil": "is on the pattern mafʿil", "wazn:mifʿāl": "is on the pattern mifʿāl",
+    "wazn:faʿila": "is on the pattern faʿila", "wazn:faʿula": "is on the pattern faʿula",
+    "root:Elm": "has the root ʿ-l-m",
     "root_mahmuz": "has a hamza in its root", "root_mudaaf": "has a doubled root",
     "root_mithal": "has a root whose first letter is weak",
     "root_ajwaf": "has a root whose middle letter is weak",
@@ -1744,6 +1746,83 @@ LESSONS = [
                      "ask": "Does each highlighted relative noun have a form of its own, or is it "
                             "shared by every gender and number?"},
     },
+    {
+        "n": 19,
+        "slug": "wazn",
+        "title_ar": "المَادَّةُ وَالوَزْنُ",
+        "title_en": "Roots and patterns",
+        "book": "Miftah",
+        "pages": (1, 26, 36),
+        "goal": "Weigh a word against f-ʿ-l, and tell the three patterns of the bare three-letter past verb apart: faʿala, faʿila and faʿula.",
+        "steps": [
+            {
+                "title": "One word, many words",
+                "matn": ("Miftah", "وهو أن تصرف الكلمة المفردة فتتولد منها ألفاظ مختلفة"),
+                "en": "Al-Jurjānī opens his book on [[sarf]] by defining it: you turn a single word "
+                      "so that different words, with different meanings, are born from it. What "
+                      "stays through all of them is the [[asl|root]], usually three letters. "
+                      "ʿ-l-m runs through al-ʿālamīna, “the worlds”, ʿallama, “He taught”, and "
+                      "yaʿlam, “he knows”.",
+                "examples": [
+                    ("1:2:4:2", "root:Elm", "Al-ʿālamīna, “the worlds”: ʿ-l-m."),
+                    ("96:4:2", "root:Elm", "ʿAllama bi-l-qalami, “He taught by the pen”: ʿ-l-m."),
+                    ("96:5:5", "root:Elm", "Mā lam yaʿlam, “what he did not know”: ʿ-l-m."),
+                ],
+            },
+            {
+                "title": "The scale: fāʾ, ʿayn, lām",
+                "matn": ("Miftah", "وهو أن تقابل حروف الكلمة الثلاثية"),
+                "en": "A word is weighed on a [[wazn|scale]] made of the letters of faʿala, “he "
+                      "did”. Its first root letter is set against the fāʾ, the second against the "
+                      "ʿayn, the third against the lām. Mālik is on the pattern fāʿil: m stands "
+                      "where f stands, l where ʿ stands, k where l stands. A four-letter root "
+                      "repeats the lām: daḥraja, “he rolled”, is faʿlala.",
+                "examples": [
+                    ("1:4:1", "wazn:fāʿil", "Māliki yawmi l-dīni, “Master of the Day of "
+                                            "Judgement”: mālik, on fāʿil."),
+                    ("105:1:4", "wazn:faʿala", "Kayfa faʿala rabbuka, “how your Lord dealt”: "
+                                               "faʿala, the scale itself."),
+                ],
+            },
+            {
+                "title": "Added letters weigh themselves",
+                "matn": ("Miftah", "فنقول: ضرب على وزن \"فعل \" وبنائه ووزانه، ودحرج مثال"),
+                "en": "Al-Jurjānī weighs ḍaraba as faʿala and daḥraja as faʿlala, and akhraja, "
+                      "“he brought out”, as afʿala: a letter that is not of the root goes into the "
+                      "pattern as it is. So al-akram, “the most generous”, is afʿal, its alif "
+                      "added; and maghḍūb, “angered”, is mafʿūl, its m and its ū added.",
+                "examples": [
+                    ("96:3:3", "wazn:afʿal", "Wa-rabbuka l-akramu, “and your Lord is the Most "
+                                             "Generous”: akram, on afʿal."),
+                    ("1:7:6", "wazn:mafʿūl", "Ghayri l-maghḍūbi ʿalayhim, “not of those who are "
+                                             "angered against”: maghḍūb, on mafʿūl."),
+                ],
+            },
+            {
+                "title": "Three patterns for the three-letter past",
+                "matn": ("Miftah", "فالثلاثي ثلاثة أبنية: فعل، وفعل، وفعل"),
+                "en": "The bare three-letter past verb, the [[mujarrad]], has three patterns. "
+                      "Written without vowels they look alike, فعل; al-Jurjānī tells them apart "
+                      "by the vowel on the ʿayn, the middle root letter: faʿala with fatḥa, faʿila "
+                      "with kasra, faʿula with ḍamma. Look at that vowel only: an ending for the "
+                      "doer (-at, -tu, -ū) comes after the pattern and does not change it.",
+                "examples": [
+                    ("105:1:4", "wazn:faʿala", "Faʿala, “he did”: fatḥa on the ʿayn."),
+                    ("75:7:2", "wazn:faʿila", "Fa-idhā bariqa l-baṣaru, “when the sight is "
+                                              "dazzled”: bariqa, kasra on the r."),
+                    ("61:3:1", "wazn:faʿula", "Kabura maqtan ʿinda llāhi, “it is greatly hateful "
+                                              "to God”: kabura, ḍamma on the b."),
+                ],
+                "note": "A verb whose root has a weak or a doubled letter, like qāla, ramā or "
+                        "radda, does not show the vowel on its ʿayn. Those come in their own "
+                        "lessons, so the practice leaves them out, along with the passive.",
+            },
+        ],
+        "practice": {"suras": [], "ayas": ["105:1", "96:1", "96:2", "111:2", "95:4", "87:2", "75:7", "92:8", "81:14",
+                                          "82:5", "26:80", "37:12", "101:6", "25:76", "23:102", "61:3"],
+                     "mode": "bab",
+                     "ask": "Is each highlighted past verb on faʿala, faʿila or faʿula?"},
+    },
 ]
 
 # ----------------------------------------------------------------------------- curriculum
@@ -1774,7 +1853,7 @@ CURRICULUM = [
     Topic("Demonstrative Compound", "المركب الإشاري", ("QatrNada", "ثم الإشارة وهي ذا للمذكر، وذي وذه وتي وته وتا للمؤنث"), [("2:2:1", "dem")], (16,)),
     Topic("Interrogative Pronouns", "أسماء الاستفهام", ("QatrNada", "وذا بعد ما أو من الاستفهاميتين"), [("105:1:3", "intg")], (17,)),
     Topic("Relative Pronouns", "الأسماء الموصولة", ("QatrNada", "ثم الموصول، وهو الذي والتي، واللذان واللتان"), [("1:7:2", "rel")], (18,)),
-    Topic("Root Words and Patterns", "المادة والوزن", ("Miftah", "فالثلاثي ثلاثة أبنية: فعل، وفعل، وفعل"), [("1:4:1", "wazn:fāʿil"), ("105:1:4", "wazn:faʿala")], ()),
+    Topic("Root Words and Patterns", "المادة والوزن", ("Miftah", "فالثلاثي ثلاثة أبنية: فعل، وفعل، وفعل"), [("1:4:1", "wazn:fāʿil"), ("105:1:4", "wazn:faʿala")], (19,)),
     Topic("Past Tense, Active Voice", "الفعل الماضي المعروف", ("Miftah", "فالماضي:ما دل على زمان قبل زمان إخبارك"), [("105:1:4", "perf")], ()),
     Topic("The Subject with the Past Tense, and Negation", "الفاعل مع الماضي والنفي", ("Ajrumiyya", "الفاعل هو: الاسم المرفوع المذكور قبله فعله"), [("111:2:1", "neg"), ("111:2:4", "nom")], ()),
     Topic("Verbal Sentence", "الجملة الفعلية", ("Ajrumiyya", "وهو على قسمين: ظاهر , ومضمر. فالظاهر نحو قولك: قام زيد"), [("111:1", "verbal"), ("105:1:5", "doer")], ()),
@@ -2070,6 +2149,9 @@ TERMS = {
     "aid":     Term("Definite and indefinite", "العَائِد", "al-ʿāʾid", "the returning pronoun",
                 "The pronoun in the ṣila that points back to the relative noun: the -him of "
                 "ʿalayhim. It may be left unsaid.", None),
+    "mujarrad": Term("Roots and patterns", "المُجَرَّد", "mujarrad", "bare form",
+                "A verb made of its root letters alone, with nothing added: faʿala, faʿila, "
+                "faʿula. A verb with letters added is mazīd.", None),
     "damir":   Term("Roots and patterns", "الضَّمِير", "ḍamīr", "pronoun",
                 "A word standing for a person or thing: anā, -nā, -ka, -him. Grammatically a "
                 "noun.", None),
