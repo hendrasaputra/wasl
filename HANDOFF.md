@@ -317,9 +317,16 @@ the vowel on the ʿayn of a bare sound past verb, faʿala, faʿila or faʿula. W
 doubled roots, the passive and derived forms get none, since their ʿayn does not show the vowel.
 test_wasl re-reads `bb` from the vowel WRITTEN on the second Arabic letter, not the corpus's
 Buckwalter. It also adds the `root:` claim kind (root:Elm) and the faʿila and faʿula WAZN rows.
+Lesson 20, the past verb, from al-Miftāḥ pp. 53-56 with Qaṭr p. 4 beside it. It adds `madi()`:
+`md` (a, u, o), what an active past verb is built on, decided by its doer's person tag - ḍamma
+before the -ū of 3MP, sukūn before a doer's pronoun with a vowel, fatḥa otherwise. A root whose
+last letter is wāw or yāʾ (hadā, aʿṭā) and the passive get none. Ibn Ājurrūm's 'always open at
+the end' is shown beside the two exceptions, each cited. test_wasl re-reads `md` from the mark
+WRITTEN on the verb's last letter, setting aside a woman's -t; a doubled letter after it
+(ʿabadtum, kunnā) means the verb's last letter was swallowed and is silent.
 Lessons 1 and 19 pilot the teaching frame (DECISIONS.md 8-9): `why`, `how`, `recap` per lesson,
 held by `build_learn.frame_errors()`; the matn now renders under its step's English. All nineteen lessons now have it,
-and `frame_errors()` now requires it: lesson 20 cannot ship without why, how and recap.
+and `frame_errors()` now requires it: no lesson ships without why, how and recap.
 Open questions for the owner are in DECISIONS.md, with the settled ones logged at its end. Drafts are
 now written by the Codex CLI, not qwen, with `assist.LEXICON` in the prompt. Lesson 3 added the SIGN of iʿrāb, `build_learn.sign()`, put in the page as `sg`: the
 lens and the practice say it rather than read the last vowel, because dīni ('my religion')

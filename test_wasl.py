@@ -776,6 +776,40 @@ _bb = lambda ref: [g.get("bb") for g in _any(ref) if g.get("bb")] or [None]
 BBKEY = {"105:1:4": "a", "75:7:2": "i", "61:3:1": "u", "101:6:3": "u", "26:80:2": "i", "96:4:2": None}
 bad_bb = [f"{r} {_bb(r)}" for r, k in BBKEY.items() if _bb(r) != [k]]
 check(f"faʿala, faʿila or faʿula is right on all {len(BBKEY)} verbs of the key", not bad_bb, "; ".join(bad_bb))
+# lesson 20: what an active past verb is built on, re-read from the ARABIC script - the mark
+# written on its last letter (al-Miftāḥ p. 53) - not from the person tag the builder reads.
+# A woman's silent -t is a sign, not the verb's letter, so it is set aside; a doubled first
+# letter in what follows (kunnā, ʿabadtum) has swallowed the verb's last letter, which is silent.
+def _end_mark(stem_ar, after_ar, fem):
+    if "\u0651" in after_ar[:3]:
+        return "o"
+    lt = [i for i, c in enumerate(stem_ar) if "\u0621" <= c <= "\u064a"]
+    end = lt[-2] if fem and stem_ar[lt[-1]] == "\u062a" else lt[-1]
+    marks = stem_ar[end + 1:next((i for i in lt if i > end), len(stem_ar))]
+    return "a" if "\u064e" in marks else "u" if "\u064f" in marks else "o"
+md_bad, md_n, md_missing = [], 0, []
+for sura, ayas in list(L["suras"].items()) + list(L["extra"].items()):
+    for a_, ws in ayas:
+        for w_, segs in enumerate(ws):
+            for i, g in enumerate(segs):
+                fs, r = set(g.get("f") or []), g.get("root") or ""
+                active = g.get("t") == "V" and "PERF" in fs and "PASS" not in fs and r and r[-1] not in "wy"
+                after = "".join(x["ar"] for x in segs[i + 1:])
+                if g.get("md"):
+                    md_n += 1
+                    if not active or _end_mark(g["ar"], after, bool(fs & {"3FS", "3FD"})) != g["md"]:
+                        md_bad.append(f"{sura}:{a_}:{w_ + 1} {g['ar']} {g['md']}")
+                elif active:
+                    md_missing.append(f"{sura}:{a_}:{w_ + 1} {g['ar']}")
+check(f"every active past verb's ending ({md_n}) is the mark written on its last letter",
+      md_n >= 16 and not md_bad, "; ".join(md_bad[:4]))
+check("no active past verb on the page is left without its ending", not md_missing,
+      "; ".join(md_missing[:4]))
+_md = lambda ref: [g.get("md") for g in _any(ref) if g.get("md")] or [None]
+MDKEY = {"96:2:1": "a", "111:1:1": "a", "106:4:2": "a", "103:3:3": "u", "1:7:3": "o", "109:4:5": "o",
+         "97:1:2": "o", "2:183:4": None, "111:2:2": None}
+bad_md = [f"{r} {_md(r)}" for r, k in MDKEY.items() if _md(r) != [k]]
+check(f"fatḥa, ḍamma or sukūn is right on all {len(MDKEY)} verbs of the key", not bad_md, "; ".join(bad_md))
 # the curriculum follows IQL's fifty topics in order, and every written lesson sits in one
 check("the curriculum has 50 topics, each with its book's words or a written lesson",
       len(L["curriculum"]) == 50 and all(t["matn"] or t["lessons"] for t in L["curriculum"]))

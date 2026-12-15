@@ -125,6 +125,9 @@ UI = {
  "faala_c":    {"en": "faʿala", "id": "faʿala", "ms": "faʿala"},
  "faila_c":    {"en": "faʿila", "id": "faʿila", "ms": "faʿila"},
  "faula_c":    {"en": "faʿula", "id": "faʿula", "ms": "faʿula"},
+ "fath_c":     {"en": "Fatḥa", "id": "Fathah", "ms": "Fathah"},
+ "damm_c":     {"en": "Ḍamma", "id": "Dammah", "ms": "Dammah"},
+ "sukun_c":    {"en": "Sukūn", "id": "Sukun", "ms": "Sukun"},
  "p1_c":       {"en": "Speaker", "id": "Mutakallim", "ms": "Mutakallim"},
  "p2_c":       {"en": "Spoken to", "id": "Mukhāṭab", "ms": "Mukhāṭab"},
  "p3_c":       {"en": "Absent", "id": "Ghāʾib", "ms": "Ghāʾib"},
@@ -311,6 +314,8 @@ def seg_data(seg, word, df=None, cp=None):
         d["rl"] = relative(seg)        # a relative noun, its own form or shared (lesson 18)
     if bab(seg):
         d["bb"] = bab(seg)             # a bare past verb's pattern by its middle vowel (lesson 19)
+    if madi(seg):
+        d["md"] = madi(seg)            # what a past verb is built on: a, u or o (lesson 20)
     if attached(seg, word):
         d["pa"] = attached(seg, word)  # a joined pronoun in khafḍ, whose, and why (lesson 13)
     if state(seg, word):
@@ -475,6 +480,18 @@ def bab(seg):
     return m.group(1) if m else None
 
 
+def madi(seg):
+    """What an active past verb is built on (lesson 20), by who its doer is: 'u' (ḍamma) before
+    the -ū of a group of men, 'o' (sukūn) before a doer's pronoun that carries a vowel (-tu,
+    -ta, -nā, -tum, -na), and 'a' (fatḥa) otherwise (al-Miftāḥ p. 53, Qaṭr p. 4). None for a
+    passive, and for a root whose last letter is wāw or yāʾ: hadā and aʿṭā hide their fatḥa."""
+    f, r = seg["feat"], seg.get("root") or ""
+    if seg["tag"] != "V" or "PERF" not in f or "PASS" in f or not r or r[-1] in "wy":
+        return None
+    p = next((x for x in f if x[:1] in "123"), None)
+    return None if p is None else "u" if p == "3MP" else "a" if p[0] == "3" and p != "3FP" else "o"
+
+
 def weak_class(root):
     """The class of a triliteral root by its letters (al-Miftah pp. 35-42): hamzated, doubled,
     mithal (weak first), ajwaf (weak middle), naqis (weak last), lafif (two weak), or sound."""
@@ -581,6 +598,8 @@ def shows(kind, word, segs, prev, ref):
         "voc": any(s["tag"] == "VOC" for s in word),
         "neg": stem["tag"] == "NEG", "fut": any(s["tag"] == "FUT" for s in word),
         "perf": stem["kind"] == "fil" and "PERF" in f,
+        "active": stem["kind"] == "fil" and "PERF" in f and "PASS" not in f,
+        "madi_fatha": madi(stem) == "a", "madi_damma": madi(stem) == "u", "madi_sukun": madi(stem) == "o",
         "impf": stem["kind"] == "fil" and "IMPF" in f,
         "passive": stem["kind"] == "fil" and "PASS" in f,
         "subj": stem["kind"] == "fil" and stem.get("mood") == "MOOD:SUBJ",
@@ -1002,7 +1021,8 @@ PRACTICE = {"kind": lambda d: d["k"], "state": lambda d: d.get("st"), "gender": 
             "vocative": lambda d: (d.get("vc") or ":").split(":")[0] or None,
             "khafd": lambda d: d.get("kh"), "pointing": lambda d: d.get("dm"),
             "asking": lambda d: (d.get("qa") or ":").split(":")[0] or None,
-            "relative": lambda d: d.get("rl"), "bab": lambda d: d.get("bb")}
+            "relative": lambda d: d.get("rl"), "bab": lambda d: d.get("bb"),
+            "madi": lambda d: d.get("md")}
 
 
 def practice_items(L):

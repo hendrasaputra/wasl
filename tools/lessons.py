@@ -89,6 +89,11 @@ SHOWS = {
     "wazn:mafʿil": "is on the pattern mafʿil", "wazn:mifʿāl": "is on the pattern mifʿāl",
     "wazn:faʿila": "is on the pattern faʿila", "wazn:faʿula": "is on the pattern faʿula",
     "root:Elm": "has the root ʿ-l-m",
+    # what a past verb is built on (lesson 20), by build_learn.madi()
+    "active": "is a past verb built for its doer, not passive",
+    "madi_fatha": "is a past verb built on fatḥa",
+    "madi_damma": "is a past verb built on ḍamma, before the -ū of a group of men",
+    "madi_sukun": "is a past verb built on sukūn, before a doer's pronoun with a vowel",
     "root_mahmuz": "has a hamza in its root", "root_mudaaf": "has a doubled root",
     "root_mithal": "has a root whose first letter is weak",
     "root_ajwaf": "has a root whose middle letter is weak",
@@ -2216,6 +2221,144 @@ LESSONS = [
                      "mode": "bab",
                      "ask": "Is each highlighted past verb on faʿala, faʿila or faʿula?"},
     },
+    {
+        "n": 20,
+        "slug": "madi",
+        "title_ar": "الفِعْلُ المَاضِي",
+        "title_en": "The past verb",
+        "book": "Miftah",
+        "pages": (1, 53, 56),
+        "goal": "Know a past verb by its meaning and its sign, and read what its end is built on: "
+                "fatḥa, ḍamma before -ū, or sukūn before a doer's -tu, -ta or -nā.",
+        "why": "Much of the Qurʾān tells what was done, and it tells it with the past verb: khalaqa, "
+               "“He created”, in the first āyāt revealed, and āmanū wa-ʿamilū l-ṣāliḥāti, “those "
+               "who believed and did good deeds”, in al-ʿAṣr and many times after. Once you can see "
+               "a past verb and the doer joined to its end, you can tell who did what in āyāt you "
+               "already recite.",
+        "steps": [
+            {
+                "title": "A verb for a time before now",
+                "matn": ("Miftah", "فالماضي:ما دل على زمان قبل زمان إخبارك"),
+                "en": "A [[fil|verb]] tells of an event and a time. Al-Jurjānī defines the [[madi|past "
+                      "verb]] by its time: it points to a time before the time you tell of it. "
+                      "Khalaqa, “He created”, and faʿala, “He did”, are past. Naʿbudu, “we "
+                      "worship”, is not: it is the present verb, for now and what is to come, and "
+                      "it has its own lesson.",
+                "examples": [
+                    ("96:2:1", "perf", "Khalaqa l-insāna min ʿalaqin, “He created man from a "
+                                       "clinging clot”: khalaqa, past.",
+                     ("Miftah", "الفعل ما دل على الحدث مع أحد الأزمنة")),
+                    ("105:1:4", "perf", "A-lam tara kayfa faʿala rabbuka, “have you not seen how "
+                                        "your Lord dealt”: faʿala, past."),
+                    ("1:5:2", "impf", "Iyyāka naʿbudu, “You alone we worship”: naʿbudu, present, "
+                                      "not past."),
+                ],
+            },
+            {
+                "title": "Its sign: a silent -t",
+                "matn": ("QatrNada", "ماض: ويعرف بتاء التأنيث الساكنة"),
+                "en": "Ibn Hishām gives the past verb a sign you met in lesson 1: it takes the -t of "
+                      "the feminine, with no vowel on it, when its doer is female. Tabbat yadā abī "
+                      "lahabin, “perish the hands of Abū Lahab”: yad, “hand”, is feminine, so the "
+                      "verb takes -t. This -t is a sign, not a pronoun; the doer still comes after "
+                      "it.",
+                "examples": [
+                    ("111:1:1", "fem_verb", "Tabbat, “perish”: its doer, yadā, “the two hands”, is "
+                                            "feminine."),
+                    ("101:6:3", "fem_verb", "Fa-ammā man thaqulat mawāzīnuhu, “as for him whose "
+                                            "scales are heavy”: thaqulat, its doer mawāzīn, "
+                                            "“scales”."),
+                ],
+            },
+            {
+                "title": "Built on fatḥa",
+                "matn": ("Miftah", "وهو مبني على الفتح، كفعل، ما لم يتصل به ضمير جماعة الرجال"),
+                "en": "The past verb is [[mabni]]: its end does not change with the words around "
+                      "it. Al-Jurjānī says it is built on fatḥa, like faʿala, unless the pronoun of "
+                      "a group of men is joined to it. So khalaqa ends in -a, and keeps it when "
+                      "something else is joined after: the -t of a woman in tabbat, or a pronoun "
+                      "for the one it was done to, as in aṭʿamahum, “He fed them”.",
+                "examples": [
+                    ("96:2:1", "madi_fatha", "Khalaqa, “He created”: fatḥa on the qāf."),
+                    ("111:1:1", "madi_fatha", "Tabbat: fatḥa on the bāʾ, then the silent -t."),
+                    ("106:4:2", "madi_fatha", "Alladhī aṭʿamahum min jūʿin, “who fed them against "
+                                              "hunger”: -hum is who was fed, and the fatḥa "
+                                              "stays."),
+                ],
+            },
+            {
+                "title": "Ḍamma before -ū, sukūn before -tu",
+                "matn": ("Miftah", "فإن اتصل يضم الآخر، نحو: ضربوا، كما يسكن ذلك بالضمائر التي في "
+                                   "نحو: ضربن وضربت"),
+                "en": "Joined to -ū, the wāw of a group of men, the end takes ḍamma: ḍarabū, "
+                      "“they struck”. Joined to a doer's pronoun that carries a vowel, -tu, -ta, "
+                      "-nā, -tum or -na, it falls silent, with sukūn: ḍarabtu, “I struck”, "
+                      "ḍarabna, “they (women) struck”. Ibn Hishām says the same, and names the "
+                      "second kind the moving pronoun of rafʿ, because the doer is in rafʿ.",
+                "examples": [
+                    ("103:3:3", "madi_damma", "Illā lladhīna āmanū, “except those who believed”: "
+                                              "ḍamma on the nūn, before -ū."),
+                    ("1:7:3", "madi_sukun", "Anʿamta ʿalayhim, “You have blessed”: sukūn on the "
+                                            "mīm, before -ta, “You”.",
+                     ("QatrNada", "إلا مع واو الجماعة فيضم ك\"ضربوا\"، والضمير المرفوع المتحرك "
+                                  "فيسكن ك\"ضربت\"")),
+                    ("97:1:2", "madi_sukun", "Innā anzalnāhu, “We sent it down”: sukūn on the lām "
+                                             "before -nā, “We”; -hu after it is what was sent "
+                                             "down."),
+                    ("95:4:2", "madi_sukun",
+                     "Laqad khalaqnā l-insāna, “We created man”: khalaqnā. Here the books differ. "
+                     "Ibn Ājurrūm says only that the past verb always ends in -a; al-Jurjānī and "
+                     "Ibn Hishām name these two exceptions. The practice follows them, because "
+                     "the Qurʾān's spelling shows the ḍamma and the sukūn.",
+                     ("Ajrumiyya", "فالماضي: مفتوح الآخر أبدا. والأمر: مجزوم أبدا")),
+                ],
+                "note": "A verb whose last root letter is wāw or yāʾ, like hadā, “He guided”, ends in "
+                        "a long ā, and its fatḥa cannot be seen. Those verbs have their own lesson, "
+                        "so the practice leaves them out.",
+            },
+            {
+                "title": "Built for its doer",
+                "matn": ("Miftah", "والمبني للفاعل: ما فتح أوله، كخرج"),
+                "en": "Every verb in this lesson is active: built for its doer, the one who did "
+                      "it. Al-Jurjānī's mark for this is the first letter, open with fatḥa, as "
+                      "in kharaja, “he went out”, and khalaqa. Ibn Ājurrūm describes the other "
+                      "kind, whose doer is not named: its first letter takes ḍamma, as in "
+                      "kutiba, “it was prescribed”. That is the passive, and it has its own "
+                      "lesson.",
+                "examples": [
+                    ("96:2:1", "active", "Khalaqa: fatḥa on the khāʾ. Who created is known: "
+                                         "rabbika, “your Lord”, in the āya before."),
+                    ("2:183:4", "passive", "Kutiba ʿalaykumu l-ṣiyāmu, “fasting is prescribed for "
+                                           "you”: ḍamma on the kāf, and who prescribed it is not "
+                                           "said.",
+                     ("Ajrumiyya", "فإن كان الفعل ماضيا: ضم أوله وكسر ما قبل آخره")),
+                ],
+            },
+        ],
+        "how": {"title": "How to read a past verb's end",
+                "steps": [
+                    "Is it a past verb? It tells of something already done, and it would take a "
+                    "silent -t for a woman.",
+                    "Take off a fa- or wa- in front. Find the verb's last root letter, before "
+                    "anything joined after it.",
+                    "Look at what is joined after it. -ū: that letter takes ḍamma. A doer's -tu, "
+                    "-ta, -nā, -tum or -na: sukūn. Anything else, or nothing: fatḥa.",
+                    "A pronoun for the one it was done to, like -hu or -hum, does not change it: "
+                    "aṭʿamahum keeps its fatḥa.",
+                ]},
+        "recap": [
+            "The past verb tells of an event in a time before you speak of it, and it takes a "
+            "silent -t when its doer is female.",
+            "It is mabnī, built on fatḥa; before -ū it takes ḍamma, and before a doer's -tu, -ta "
+            "or -nā it takes sukūn.",
+            "Built for its doer, it opens with fatḥa; when the doer is not named, it opens with "
+            "ḍamma.",
+        ],
+        "practice": {"suras": [], "ayas": ["105:1", "111:1", "106:4", "101:6", "103:3", "85:10", "83:29",
+                                          "1:7", "97:1", "94:4", "95:4", "109:4", "102:2"],
+                     "mode": "madi",
+                     "ask": "What is each highlighted past verb built on: fatḥa, ḍamma or sukūn?"},
+    },
 ]
 
 # ----------------------------------------------------------------------------- curriculum
@@ -2247,7 +2390,7 @@ CURRICULUM = [
     Topic("Interrogative Pronouns", "أسماء الاستفهام", ("QatrNada", "وذا بعد ما أو من الاستفهاميتين"), [("105:1:3", "intg")], (17,)),
     Topic("Relative Pronouns", "الأسماء الموصولة", ("QatrNada", "ثم الموصول، وهو الذي والتي، واللذان واللتان"), [("1:7:2", "rel")], (18,)),
     Topic("Root Words and Patterns", "المادة والوزن", ("Miftah", "فالثلاثي ثلاثة أبنية: فعل، وفعل، وفعل"), [("1:4:1", "wazn:fāʿil"), ("105:1:4", "wazn:faʿala")], (19,)),
-    Topic("Past Tense, Active Voice", "الفعل الماضي المعروف", ("Miftah", "فالماضي:ما دل على زمان قبل زمان إخبارك"), [("105:1:4", "perf")], ()),
+    Topic("Past Tense, Active Voice", "الفعل الماضي المعروف", ("Miftah", "فالماضي:ما دل على زمان قبل زمان إخبارك"), [("105:1:4", "perf")], (20,)),
     Topic("The Subject with the Past Tense, and Negation", "الفاعل مع الماضي والنفي", ("Ajrumiyya", "الفاعل هو: الاسم المرفوع المذكور قبله فعله"), [("111:2:1", "neg"), ("111:2:4", "nom")], ()),
     Topic("Verbal Sentence", "الجملة الفعلية", ("Ajrumiyya", "وهو على قسمين: ظاهر , ومضمر. فالظاهر نحو قولك: قام زيد"), [("111:1", "verbal"), ("105:1:5", "doer")], ()),
     Topic("Intransitive and Transitive Verbs", "الفعل اللازم والمتعدي", ("Miftah", "ما جاوز الفاعل، كنصرته، وضربته، ويسمى واقعا ومجاوزا"), [("1:6:2", "acc")], ()),

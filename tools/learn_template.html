@@ -596,6 +596,12 @@ function reasonBab(u){
     i: () => R("Faʿila: kasra on the middle root letter."),
     u: () => R("Faʿula: ḍamma on the middle root letter.")}[u.seg.bb]();
 }
+/* What a past verb is built on (lesson 20): the builder's `md`, decided by who its doer is. */
+function reasonMadi(u){
+  return {a: () => R("Fatḥa: nothing joined to it changes its end."),
+    u: () => R("Ḍamma: the -ū of a group of men is joined to it."),
+    o: () => R("Sukūn: a doer's pronoun with a vowel, like -tu, -ta or -nā, is joined to it.")}[u.seg.md]();
+}
 function reasonCompound(u){
   return {idafa: () => R("Iḍāfa: a noun in khafḍ after a noun with neither al- nor tanwīn, “the … of …”."),
     naat: () => R("Naʿt: an adjective after its noun, in the same state."),
@@ -845,7 +851,9 @@ const MODES = {
   relative: {keys: ['specific', 'shared'], ar: {specific: 'مختص', shared: 'مشترك'}, label: {specific: 'spec_c', shared: 'shared_c'},
            answer: s => s.rl, wrong: 'wrong_p', why: u => reasonRelative(u)},
   bab: {keys: ['a', 'i', 'u'], ar: {a: 'فَعَلَ', i: 'فَعِلَ', u: 'فَعُلَ'}, label: {a: 'faala_c', i: 'faila_c', u: 'faula_c'},
-           answer: s => s.bb, wrong: 'wrong_p', why: u => reasonBab(u)}};
+           answer: s => s.bb, wrong: 'wrong_p', why: u => reasonBab(u)},
+  madi: {keys: ['a', 'u', 'o'], ar: {a: 'فَتْح', u: 'ضَمّ', o: 'سُكُون'}, label: {a: 'fath_c', u: 'damm_c', o: 'sukun_c'},
+           answer: s => s.md, wrong: 'wrong_p', why: u => reasonMadi(u)}};
 MODES.kind.why = u => reason(u);
 MODES.state.why = u => reasonState(u) + (!P.L.practice.only ? '' : FOLLOWS[u.seg.cp] ? ' ' + FOLLOWS[u.seg.cp]()
   : u.seg.c1 ? ' ' + FIRST() : '');

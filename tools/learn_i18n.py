@@ -2070,6 +2070,86 @@ TR = {
         "Tiga isim maushul berlaku untuk semuanya: man, mā, dan ayy, “dengan makna mencakup semuanya”, sebagaimana dikatakan Ibn Hishām. Kata yang sama digunakan untuk tunggal maupun jamak, mudzakkar maupun muannats. Dalam Pelajaran 17 kita telah menjumpai mā dan man untuk bertanya; di sini keduanya menghubungkan sebuah kalimat.",
     "Anʿamta: the ṣila begins, a verb and its doer telling something about alladhīna.":
         "Anʿamta: ṣila dimulai, berupa fiil dan pelakunya yang menyampaikan sesuatu tentang alladhīna.",
+    "The past verb":
+        "Fiil lampau",
+    "Know a past verb by its meaning and its sign, and read what its end is built on: fatḥa, ḍamma before -ū, or sukūn before a doer's -tu, -ta or -nā.":
+        "Kenali fiil lampau dari makna dan tandanya, lalu baca akhirnya mabnī atas apa: fatḥa, ḍamma sebelum -ū, atau sukūn sebelum -tu, -ta, atau -nā pelaku.",
+    "What is each highlighted past verb built on: fatḥa, ḍamma or sukūn?":
+        "Setiap fiil lampau yang disorot mabnī atas apa: fatḥa, ḍamma, atau sukūn?",
+    "Much of the Qurʾān tells what was done, and it tells it with the past verb: khalaqa, “He created”, in the first āyāt revealed, and āmanū wa-ʿamilū l-ṣāliḥāti, “those who believed and did good deeds”, in al-ʿAṣr and many times after. Once you can see a past verb and the doer joined to its end, you can tell who did what in āyāt you already recite.":
+        "Banyak bagian Al-Qurʾān menceritakan apa yang telah terjadi, dan menceritakannya dengan fiil lampau: khalaqa, “Dia telah menciptakan”, dalam āyāt yang pertama turun, dan āmanū wa-ʿamilū l-ṣāliḥāti, “orang-orang yang beriman dan beramal saleh”, dalam al-ʿAṣr dan berkali-kali sesudahnya. Begitu Anda bisa melihat fiil lampau dan pelaku yang tersambung di ujungnya, Anda bisa tahu siapa melakukan apa dalam āyāt yang sudah biasa Anda baca.",
+    "How to read a past verb's end":
+        "Cara membaca akhir fiil lampau",
+    "Is it a past verb? It tells of something already done, and it would take a silent -t for a woman.":
+        "Apakah ini fiil lampau? Ia menceritakan sesuatu yang sudah dilakukan, dan bisa menerima -t tanpa harakat untuk perempuan.",
+    "Take off a fa- or wa- in front. Find the verb's last root letter, before anything joined after it.":
+        "Lepaskan fa- atau wa- di depannya. Temukan huruf akar terakhir fiil itu, sebelum apa pun yang tersambung sesudahnya.",
+    "Look at what is joined after it. -ū: that letter takes ḍamma. A doer's -tu, -ta, -nā, -tum or -na: sukūn. Anything else, or nothing: fatḥa.":
+        "Lihat apa yang tersambung sesudahnya. -ū: huruf itu berharakat ḍamma. -tu, -ta, -nā, -tum, atau -na pelaku: sukūn. Selain itu, atau tidak ada apa-apa: fatḥa.",
+    "A pronoun for the one it was done to, like -hu or -hum, does not change it: aṭʿamahum keeps its fatḥa.":
+        "Kata ganti untuk yang dikenai perbuatan, seperti -hu atau -hum, tidak mengubahnya: aṭʿamahum tetap dengan fatḥa-nya.",
+    "The past verb tells of an event in a time before you speak of it, and it takes a silent -t when its doer is female.":
+        "Fiil lampau menceritakan peristiwa pada waktu sebelum Anda menyebutnya, dan ia menerima -t tanpa harakat bila pelakunya perempuan.",
+    "It is mabnī, built on fatḥa; before -ū it takes ḍamma, and before a doer's -tu, -ta or -nā it takes sukūn.":
+        "Ia mabnī atas fatḥa; sebelum -ū ia berharakat ḍamma, dan sebelum -tu, -ta, atau -nā pelaku ia berharakat sukūn.",
+    "Built for its doer, it opens with fatḥa; when the doer is not named, it opens with ḍamma.":
+        "Bila dibentuk untuk pelakunya, huruf pertamanya berharakat fatḥa; bila pelakunya tidak disebut, huruf pertamanya berharakat ḍamma.",
+    "A verb for a time before now":
+        "Fiil untuk waktu sebelum sekarang",
+    "A [[fil|verb]] tells of an event and a time. Al-Jurjānī defines the [[madi|past verb]] by its time: it points to a time before the time you tell of it. Khalaqa, “He created”, and faʿala, “He did”, are past. Naʿbudu, “we worship”, is not: it is the present verb, for now and what is to come, and it has its own lesson.":
+        "[[fil|Fiil]] menceritakan suatu peristiwa beserta waktunya. Al-Jurjānī mendefinisikan [[madi|fiil lampau]] dari waktunya: ia menunjuk waktu sebelum saat Anda menceritakannya. Khalaqa, “Dia telah menciptakan”, dan faʿala, “Dia telah berbuat”, adalah fiil lampau. Naʿbudu, “kami menyembah”, bukan: itu fiil kini, untuk sekarang dan yang akan datang, dan punya pelajaran sendiri.",
+    "Khalaqa l-insāna min ʿalaqin, “He created man from a clinging clot”: khalaqa, past.":
+        "Khalaqa l-insāna min ʿalaqin, “Dia telah menciptakan manusia dari segumpal darah yang melekat”: khalaqa, fiil lampau.",
+    "A-lam tara kayfa faʿala rabbuka, “have you not seen how your Lord dealt”: faʿala, past.":
+        "A-lam tara kayfa faʿala rabbuka, “tidakkah engkau melihat bagaimana Tuhanmu telah bertindak”: faʿala, fiil lampau.",
+    "Iyyāka naʿbudu, “You alone we worship”: naʿbudu, present, not past.":
+        "Iyyāka naʿbudu, “hanya kepada-Mu kami menyembah”: naʿbudu, fiil kini, bukan fiil lampau.",
+    "Its sign: a silent -t":
+        "Tandanya: -t tanpa harakat",
+    "Ibn Hishām gives the past verb a sign you met in lesson 1: it takes the -t of the feminine, with no vowel on it, when its doer is female. Tabbat yadā abī lahabin, “perish the hands of Abū Lahab”: yad, “hand”, is feminine, so the verb takes -t. This -t is a sign, not a pronoun; the doer still comes after it.":
+        "Ibn Hishām memberi fiil lampau sebuah tanda yang sudah Anda temui di pelajaran 1: ia menerima -t muannats tanpa harakat bila pelakunya perempuan. Tabbat yadā abī lahabin, “binasalah kedua tangan Abū Lahab”: yad, “tangan”, adalah muannats, maka fiilnya menerima -t. -t ini hanya tanda, bukan kata ganti; pelakunya tetap datang sesudahnya.",
+    "Tabbat, “perish”: its doer, yadā, “the two hands”, is feminine.":
+        "Tabbat, “binasalah”: pelakunya, yadā, “kedua tangan”, adalah muannats.",
+    "Fa-ammā man thaqulat mawāzīnuhu, “as for him whose scales are heavy”: thaqulat, its doer mawāzīn, “scales”.":
+        "Fa-ammā man thaqulat mawāzīnuhu, “adapun orang yang berat timbangannya”: thaqulat, pelakunya mawāzīn, “timbangan”.",
+    "Built on fatḥa":
+        "Mabnī atas fatḥa",
+    "The past verb is [[mabni]]: its end does not change with the words around it. Al-Jurjānī says it is built on fatḥa, like faʿala, unless the pronoun of a group of men is joined to it. So khalaqa ends in -a, and keeps it when something else is joined after: the -t of a woman in tabbat, or a pronoun for the one it was done to, as in aṭʿamahum, “He fed them”.":
+        "Fiil lampau itu [[mabni]]: akhirnya tidak berubah karena kata-kata di sekitarnya. Al-Jurjānī berkata ia mabnī atas fatḥa, seperti faʿala, kecuali bila kata ganti untuk sekelompok laki-laki tersambung padanya. Jadi khalaqa berakhir dengan -a, dan tetap begitu bila ada yang lain tersambung sesudahnya: -t perempuan pada tabbat, atau kata ganti untuk yang dikenai perbuatan, seperti pada aṭʿamahum, “Dia memberi mereka makan”.",
+    "Khalaqa, “He created”: fatḥa on the qāf.":
+        "Khalaqa, “Dia telah menciptakan”: fatḥa pada qāf.",
+    "Tabbat: fatḥa on the bāʾ, then the silent -t.":
+        "Tabbat: fatḥa pada bāʾ, lalu -t tanpa harakat.",
+    "Alladhī aṭʿamahum min jūʿin, “who fed them against hunger”: -hum is who was fed, and the fatḥa stays.":
+        "Alladhī aṭʿamahum min jūʿin, “yang memberi mereka makan saat lapar”: -hum adalah yang diberi makan, dan fatḥa-nya tetap.",
+    "Ḍamma before -ū, sukūn before -tu":
+        "Ḍamma sebelum -ū, sukūn sebelum -tu",
+    "Joined to -ū, the wāw of a group of men, the end takes ḍamma: ḍarabū, “they struck”. Joined to a doer's pronoun that carries a vowel, -tu, -ta, -nā, -tum or -na, it falls silent, with sukūn: ḍarabtu, “I struck”, ḍarabna, “they (women) struck”. Ibn Hishām says the same, and names the second kind the moving pronoun of rafʿ, because the doer is in rafʿ.":
+        "Bila tersambung dengan -ū, yaitu wāw sekelompok laki-laki, akhirnya berharakat ḍamma: ḍarabū, “mereka telah memukul”. Bila tersambung dengan kata ganti pelaku yang berharakat, -tu, -ta, -nā, -tum, atau -na, akhirnya mati, dengan sukūn: ḍarabtu, “saya telah memukul”, ḍarabna, “mereka (perempuan) telah memukul”. Ibn Hishām berkata sama, dan menamai jenis kedua itu kata ganti rafʿ yang berharakat, karena pelaku berada dalam keadaan rafʿ.",
+    "A verb whose last root letter is wāw or yāʾ, like hadā, “He guided”, ends in a long ā, and its fatḥa cannot be seen. Those verbs have their own lesson, so the practice leaves them out.":
+        "Fiil yang huruf akar terakhirnya wāw atau yāʾ, seperti hadā, “Dia telah memberi petunjuk”, berakhir dengan ā panjang, dan fatḥa-nya tidak terlihat. Fiil seperti itu punya pelajaran sendiri, jadi latihan ini tidak memasukkannya.",
+    "Illā lladhīna āmanū, “except those who believed”: ḍamma on the nūn, before -ū.":
+        "Illā lladhīna āmanū, “kecuali orang-orang yang beriman”: ḍamma pada nūn, sebelum -ū.",
+    "Anʿamta ʿalayhim, “You have blessed”: sukūn on the mīm, before -ta, “You”.":
+        "Anʿamta ʿalayhim, “Engkau telah beri nikmat”: sukūn pada mīm, sebelum -ta, “Engkau”.",
+    "Innā anzalnāhu, “We sent it down”: sukūn on the lām before -nā, “We”; -hu after it is what was sent down.":
+        "Innā anzalnāhu, “Kami telah menurunkannya”: sukūn pada lām sebelum -nā, “Kami”; -hu sesudahnya adalah yang diturunkan.",
+    "Laqad khalaqnā l-insāna, “We created man”: khalaqnā. Here the books differ. Ibn Ājurrūm says only that the past verb always ends in -a; al-Jurjānī and Ibn Hishām name these two exceptions. The practice follows them, because the Qurʾān's spelling shows the ḍamma and the sukūn.":
+        "Laqad khalaqnā l-insāna, “Kami telah menciptakan manusia”: khalaqnā. Di sini kitab-kitab berbeda. Ibn Ājurrūm hanya berkata fiil lampau selalu berakhir dengan -a; al-Jurjānī dan Ibn Hishām menyebut dua pengecualian ini. Latihan ini mengikuti mereka, karena ejaan Al-Qurʾān memperlihatkan ḍamma dan sukūn itu.",
+    "Built for its doer":
+        "Dibentuk untuk pelakunya",
+    "Every verb in this lesson is active: built for its doer, the one who did it. Al-Jurjānī's mark for this is the first letter, open with fatḥa, as in kharaja, “he went out”, and khalaqa. Ibn Ājurrūm describes the other kind, whose doer is not named: its first letter takes ḍamma, as in kutiba, “it was prescribed”. That is the passive, and it has its own lesson.":
+        "Setiap fiil dalam pelajaran ini aktif: dibentuk untuk pelakunya, yaitu yang melakukannya. Tandanya menurut al-Jurjānī adalah huruf pertama yang berharakat fatḥa, seperti kharaja, “dia telah keluar”, dan khalaqa. Ibn Ājurrūm menjelaskan jenis yang lain, yang pelakunya tidak disebut: huruf pertamanya berharakat ḍamma, seperti kutiba, “telah diwajibkan”. Itulah fiil pasif, dan ia punya pelajaran sendiri.",
+    "Khalaqa: fatḥa on the khāʾ. Who created is known: rabbika, “your Lord”, in the āya before.":
+        "Khalaqa: fatḥa pada khāʾ. Yang menciptakan sudah diketahui: rabbika, “Tuhanmu”, pada āya sebelumnya.",
+    "Kutiba ʿalaykumu l-ṣiyāmu, “fasting is prescribed for you”: ḍamma on the kāf, and who prescribed it is not said.":
+        "Kutiba ʿalaykumu l-ṣiyāmu, “diwajibkan atas kalian berpuasa”: ḍamma pada kāf, dan siapa yang mewajibkannya tidak disebut.",
+    "Fatḥa: nothing joined to it changes its end.":
+        "Fatḥa: tidak ada yang tersambung padanya yang mengubah akhirnya.",
+    "Ḍamma: the -ū of a group of men is joined to it.":
+        "Ḍamma: -ū sekelompok laki-laki tersambung padanya.",
+    "Sukūn: a doer's pronoun with a vowel, like -tu, -ta or -nā, is joined to it.":
+        "Sukūn: kata ganti pelaku yang berharakat, seperti -tu, -ta, atau -nā, tersambung padanya.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -4126,5 +4206,85 @@ TR = {
         "Tiga isim mawsul digunakan untuk semuanya: man, mā dan ayy, “dengan maksud kesemuanya”, seperti kata Ibn Hishām. Perkataan yang sama digunakan untuk satu atau ramai, muzakkar atau muannas. Dalam Pelajaran 17, kita telah menemui mā dan man untuk bertanya; di sini kedua-duanya menghubungkan ayat.",
     "Anʿamta: the ṣila begins, a verb and its doer telling something about alladhīna.":
         "Anʿamta: ṣila bermula, iaitu fiil dan pelakunya yang menerangkan sesuatu tentang alladhīna.",
+    "The past verb":
+        "Fiil lampau",
+    "Know a past verb by its meaning and its sign, and read what its end is built on: fatḥa, ḍamma before -ū, or sukūn before a doer's -tu, -ta or -nā.":
+        "Kenal fiil lampau melalui makna dan tandanya, dan baca akhirnya mabnī atas apa: fatḥa, ḍamma sebelum -ū, atau sukūn sebelum -tu, -ta atau -nā pelaku.",
+    "What is each highlighted past verb built on: fatḥa, ḍamma or sukūn?":
+        "Setiap fiil lampau yang diserlahkan mabnī atas apa: fatḥa, ḍamma atau sukūn?",
+    "Much of the Qurʾān tells what was done, and it tells it with the past verb: khalaqa, “He created”, in the first āyāt revealed, and āmanū wa-ʿamilū l-ṣāliḥāti, “those who believed and did good deeds”, in al-ʿAṣr and many times after. Once you can see a past verb and the doer joined to its end, you can tell who did what in āyāt you already recite.":
+        "Banyak bahagian al-Qurʾān menceritakan apa yang telah berlaku, dan ia diceritakan dengan fiil lampau: khalaqa, “Dia telah mencipta”, dalam āyāt yang mula-mula diturunkan, dan āmanū wa-ʿamilū l-ṣāliḥāti, “orang yang beriman dan beramal soleh”, dalam al-ʿAṣr dan berkali-kali selepasnya. Apabila anda dapat melihat fiil lampau dan pelaku yang bersambung di hujungnya, anda dapat tahu siapa melakukan apa dalam āyāt yang sudah biasa anda baca.",
+    "How to read a past verb's end":
+        "Cara membaca akhir fiil lampau",
+    "Is it a past verb? It tells of something already done, and it would take a silent -t for a woman.":
+        "Adakah ia fiil lampau? Ia menceritakan sesuatu yang sudah dilakukan, dan boleh menerima -t yang tidak berbaris untuk perempuan.",
+    "Take off a fa- or wa- in front. Find the verb's last root letter, before anything joined after it.":
+        "Tanggalkan fa- atau wa- di hadapan. Cari huruf akar terakhir fiil itu, sebelum apa-apa yang bersambung selepasnya.",
+    "Look at what is joined after it. -ū: that letter takes ḍamma. A doer's -tu, -ta, -nā, -tum or -na: sukūn. Anything else, or nothing: fatḥa.":
+        "Lihat apa yang bersambung selepasnya. -ū: huruf itu berbaris ḍamma. -tu, -ta, -nā, -tum atau -na pelaku: sukūn. Selain itu, atau tiada apa-apa: fatḥa.",
+    "A pronoun for the one it was done to, like -hu or -hum, does not change it: aṭʿamahum keeps its fatḥa.":
+        "Kata ganti nama bagi yang dikenakan perbuatan, seperti -hu atau -hum, tidak mengubahnya: aṭʿamahum kekal dengan fatḥanya.",
+    "The past verb tells of an event in a time before you speak of it, and it takes a silent -t when its doer is female.":
+        "Fiil lampau menceritakan peristiwa pada masa sebelum anda menyebutnya, dan ia menerima -t yang tidak berbaris apabila pelakunya perempuan.",
+    "It is mabnī, built on fatḥa; before -ū it takes ḍamma, and before a doer's -tu, -ta or -nā it takes sukūn.":
+        "Ia mabnī atas fatḥa; sebelum -ū ia berbaris ḍamma, dan sebelum -tu, -ta atau -nā pelaku ia berbaris sukūn.",
+    "Built for its doer, it opens with fatḥa; when the doer is not named, it opens with ḍamma.":
+        "Apabila dibina untuk pelakunya, huruf pertamanya berbaris fatḥa; apabila pelakunya tidak disebut, huruf pertamanya berbaris ḍamma.",
+    "A verb for a time before now":
+        "Fiil untuk masa sebelum sekarang",
+    "A [[fil|verb]] tells of an event and a time. Al-Jurjānī defines the [[madi|past verb]] by its time: it points to a time before the time you tell of it. Khalaqa, “He created”, and faʿala, “He did”, are past. Naʿbudu, “we worship”, is not: it is the present verb, for now and what is to come, and it has its own lesson.":
+        "[[fil|Fiil]] menceritakan suatu peristiwa beserta masanya. Al-Jurjānī mentakrifkan [[madi|fiil lampau]] melalui masanya: ia menunjukkan masa sebelum masa anda menceritakannya. Khalaqa, “Dia telah mencipta”, dan faʿala, “Dia telah melakukan”, ialah fiil lampau. Naʿbudu, “kami menyembah”, bukan: ia fiil kini, untuk masa sekarang dan akan datang, dan ada pelajarannya sendiri.",
+    "Khalaqa l-insāna min ʿalaqin, “He created man from a clinging clot”: khalaqa, past.":
+        "Khalaqa l-insāna min ʿalaqin, “Dia telah mencipta manusia daripada segumpal darah yang melekat”: khalaqa, fiil lampau.",
+    "A-lam tara kayfa faʿala rabbuka, “have you not seen how your Lord dealt”: faʿala, past.":
+        "A-lam tara kayfa faʿala rabbuka, “tidakkah engkau melihat bagaimana Tuhanmu telah bertindak”: faʿala, fiil lampau.",
+    "Iyyāka naʿbudu, “You alone we worship”: naʿbudu, present, not past.":
+        "Iyyāka naʿbudu, “hanya Engkau yang kami sembah”: naʿbudu, fiil kini, bukan fiil lampau.",
+    "Its sign: a silent -t":
+        "Tandanya: -t yang tidak berbaris",
+    "Ibn Hishām gives the past verb a sign you met in lesson 1: it takes the -t of the feminine, with no vowel on it, when its doer is female. Tabbat yadā abī lahabin, “perish the hands of Abū Lahab”: yad, “hand”, is feminine, so the verb takes -t. This -t is a sign, not a pronoun; the doer still comes after it.":
+        "Ibn Hishām memberi fiil lampau satu tanda yang anda temui dalam pelajaran 1: ia menerima -t muannas yang tidak berbaris apabila pelakunya perempuan. Tabbat yadā abī lahabin, “binasalah kedua-dua tangan Abū Lahab”: yad, “tangan”, ialah muannas, maka fiil itu menerima -t. -t ini hanya tanda, bukan kata ganti nama; pelakunya tetap datang selepasnya.",
+    "Tabbat, “perish”: its doer, yadā, “the two hands”, is feminine.":
+        "Tabbat, “binasalah”: pelakunya, yadā, “kedua-dua tangan”, ialah muannas.",
+    "Fa-ammā man thaqulat mawāzīnuhu, “as for him whose scales are heavy”: thaqulat, its doer mawāzīn, “scales”.":
+        "Fa-ammā man thaqulat mawāzīnuhu, “adapun orang yang berat timbangannya”: thaqulat, pelakunya mawāzīn, “timbangan”.",
+    "Built on fatḥa":
+        "Mabnī atas fatḥa",
+    "The past verb is [[mabni]]: its end does not change with the words around it. Al-Jurjānī says it is built on fatḥa, like faʿala, unless the pronoun of a group of men is joined to it. So khalaqa ends in -a, and keeps it when something else is joined after: the -t of a woman in tabbat, or a pronoun for the one it was done to, as in aṭʿamahum, “He fed them”.":
+        "Fiil lampau ialah [[mabni]]: akhirnya tidak berubah mengikut perkataan di sekelilingnya. Al-Jurjānī berkata ia mabnī atas fatḥa, seperti faʿala, kecuali apabila kata ganti nama bagi sekumpulan lelaki bersambung dengannya. Maka khalaqa berakhir dengan -a, dan mengekalkannya apabila sesuatu yang lain bersambung selepasnya: -t perempuan dalam tabbat, atau kata ganti nama bagi yang dikenakan perbuatan, seperti dalam aṭʿamahum, “Dia memberi mereka makan”.",
+    "Khalaqa, “He created”: fatḥa on the qāf.":
+        "Khalaqa, “Dia telah mencipta”: fatḥa pada qāf.",
+    "Tabbat: fatḥa on the bāʾ, then the silent -t.":
+        "Tabbat: fatḥa pada bāʾ, kemudian -t yang tidak berbaris.",
+    "Alladhī aṭʿamahum min jūʿin, “who fed them against hunger”: -hum is who was fed, and the fatḥa stays.":
+        "Alladhī aṭʿamahum min jūʿin, “yang memberi mereka makan ketika lapar”: -hum ialah yang diberi makan, dan fatḥa itu kekal.",
+    "Ḍamma before -ū, sukūn before -tu":
+        "Ḍamma sebelum -ū, sukūn sebelum -tu",
+    "Joined to -ū, the wāw of a group of men, the end takes ḍamma: ḍarabū, “they struck”. Joined to a doer's pronoun that carries a vowel, -tu, -ta, -nā, -tum or -na, it falls silent, with sukūn: ḍarabtu, “I struck”, ḍarabna, “they (women) struck”. Ibn Hishām says the same, and names the second kind the moving pronoun of rafʿ, because the doer is in rafʿ.":
+        "Apabila bersambung dengan -ū, iaitu wāw sekumpulan lelaki, akhirnya berbaris ḍamma: ḍarabū, “mereka telah memukul”. Apabila bersambung dengan kata ganti nama pelaku yang berbaris, -tu, -ta, -nā, -tum atau -na, akhirnya mati, dengan sukūn: ḍarabtu, “saya telah memukul”, ḍarabna, “mereka (perempuan) telah memukul”. Ibn Hishām berkata perkara yang sama, dan menamakan jenis kedua itu kata ganti nama rafʿ yang berbaris, kerana pelaku berada dalam keadaan rafʿ.",
+    "A verb whose last root letter is wāw or yāʾ, like hadā, “He guided”, ends in a long ā, and its fatḥa cannot be seen. Those verbs have their own lesson, so the practice leaves them out.":
+        "Fiil yang huruf akar terakhirnya wāw atau yāʾ, seperti hadā, “Dia telah memberi petunjuk”, berakhir dengan ā panjang, dan fatḥanya tidak kelihatan. Fiil seperti itu ada pelajarannya sendiri, jadi latihan ini tidak memasukkannya.",
+    "Illā lladhīna āmanū, “except those who believed”: ḍamma on the nūn, before -ū.":
+        "Illā lladhīna āmanū, “kecuali orang yang beriman”: ḍamma pada nūn, sebelum -ū.",
+    "Anʿamta ʿalayhim, “You have blessed”: sukūn on the mīm, before -ta, “You”.":
+        "Anʿamta ʿalayhim, “Engkau telah beri nikmat”: sukūn pada mīm, sebelum -ta, “Engkau”.",
+    "Innā anzalnāhu, “We sent it down”: sukūn on the lām before -nā, “We”; -hu after it is what was sent down.":
+        "Innā anzalnāhu, “Kami telah menurunkannya”: sukūn pada lām sebelum -nā, “Kami”; -hu selepasnya ialah yang diturunkan.",
+    "Laqad khalaqnā l-insāna, “We created man”: khalaqnā. Here the books differ. Ibn Ājurrūm says only that the past verb always ends in -a; al-Jurjānī and Ibn Hishām name these two exceptions. The practice follows them, because the Qurʾān's spelling shows the ḍamma and the sukūn.":
+        "Laqad khalaqnā l-insāna, “Kami telah mencipta manusia”: khalaqnā. Di sini kitab-kitab berbeza. Ibn Ājurrūm hanya berkata fiil lampau sentiasa berakhir dengan -a; al-Jurjānī dan Ibn Hishām menyebut dua pengecualian ini. Latihan ini mengikut mereka, kerana ejaan al-Qurʾān menunjukkan ḍamma dan sukūn itu.",
+    "Built for its doer":
+        "Dibina untuk pelakunya",
+    "Every verb in this lesson is active: built for its doer, the one who did it. Al-Jurjānī's mark for this is the first letter, open with fatḥa, as in kharaja, “he went out”, and khalaqa. Ibn Ājurrūm describes the other kind, whose doer is not named: its first letter takes ḍamma, as in kutiba, “it was prescribed”. That is the passive, and it has its own lesson.":
+        "Setiap fiil dalam pelajaran ini aktif: dibina untuk pelakunya, iaitu yang melakukannya. Tandanya menurut al-Jurjānī ialah huruf pertama yang berbaris fatḥa, seperti kharaja, “dia telah keluar”, dan khalaqa. Ibn Ājurrūm menghuraikan jenis yang satu lagi, yang pelakunya tidak disebut: huruf pertamanya berbaris ḍamma, seperti kutiba, “telah diwajibkan”. Itulah fiil pasif, dan ia ada pelajarannya sendiri.",
+    "Khalaqa: fatḥa on the khāʾ. Who created is known: rabbika, “your Lord”, in the āya before.":
+        "Khalaqa: fatḥa pada khāʾ. Yang mencipta diketahui: rabbika, “Tuhanmu”, dalam āya sebelumnya.",
+    "Kutiba ʿalaykumu l-ṣiyāmu, “fasting is prescribed for you”: ḍamma on the kāf, and who prescribed it is not said.":
+        "Kutiba ʿalaykumu l-ṣiyāmu, “diwajibkan ke atas kamu berpuasa”: ḍamma pada kāf, dan siapa yang mewajibkannya tidak disebut.",
+    "Fatḥa: nothing joined to it changes its end.":
+        "Fatḥa: tiada apa-apa yang bersambung dengannya mengubah akhirnya.",
+    "Ḍamma: the -ū of a group of men is joined to it.":
+        "Ḍamma: -ū sekumpulan lelaki bersambung dengannya.",
+    "Sukūn: a doer's pronoun with a vowel, like -tu, -ta or -nā, is joined to it.":
+        "Sukūn: kata ganti nama pelaku yang berbaris, seperti -tu, -ta atau -nā, bersambung dengannya.",
 },
 }
