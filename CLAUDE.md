@@ -311,6 +311,9 @@ Gotchas found building it, each of which looked right until checked:
 - **Padding, margin or border on a span inside an Arabic word breaks the joining** - bi- and
   ism stopped joining into بسم. Background, shadow and colour are safe. So is no change of
   font weight inside a word: some engines break joining across it too.
+- **A vowel sign is shown on bāʾ, not on the dotted circle.** `mk()` in the template follows each
+  sign or letter name in our prose with its Arabic (ḍamma بُ, wāw و); Amiri draws ◌ as a bare
+  stroke and a mark on tatweel is too small to read. tāʾ is left out: it is ت in one lesson, ة in another.
 - **Al-Rāghib's digital text sets some headings a few lines BEFORE their entry**, inside the
   previous one; the real entry opens on a bare `# ضل` line. Both shapes are openers, pinned
   with `#n`. `about_root()` catches a quotation about another root, not every misplaced one.

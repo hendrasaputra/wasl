@@ -191,6 +191,7 @@ a.term:hover{color:var(--act)}
 .how li,.recap li{margin:6px 0}
 .recap{margin:22px 0 0;padding:14px 16px;border-radius:12px;background:var(--card);border:1px solid var(--rule)}
 .recap h2{margin-top:2px}
+.mk{font-size:1.3em;color:var(--gold-ink);margin:0 .1em 0 .2em;line-height:1;vertical-align:-.08em}
 .stepnote{font-size:15px;color:var(--ink-2);border-left:2px solid var(--rule-2);padding-left:12px}
 
 /* ---------- Qurʾān words: each one is a button that opens the lens ---------- */
@@ -404,11 +405,20 @@ function unitsOf(n){
 }
 
 /* ---------- prose markup: [[term]], [[term|words]] and {counts} ---------- */
+/* The name of a vowel sign or of a letter used as a sign, followed by the sign itself, so the
+   shape is learned with the name: "ḍamma بُ", "wāw و". A vowel is shown on bāʾ, as primers do: Amiri draws the dotted circle as a bare stroke. It runs on escaped HTML; the lookarounds
+   keep it out of hrefs (#term/alif_tanith), [[markup]] keys, and longer words (kāfirūna, ʿAynāni).
+   tāʾ is left out: it is ت in one lesson and ة in another. */
+const MK = {'ḍamma': 'بُ', 'fatḥa': 'بَ', 'kasra': 'بِ', 'sukūn': 'بْ', 'tanwīn': 'بٌ بً بٍ', 'shadda': 'بّ',
+  'alif': 'ا', 'wāw': 'و', 'yāʾ': 'ي', 'nūn': 'ن', 'kāf': 'ك', 'lām': 'ل', 'fāʾ': 'ف', 'ʿayn': 'ع'};
+const mk = html => html.normalize('NFC').replace(
+  /(?<![\p{L}\p{M}\/#_\-ʿ\[|])(ḍamma|fatḥa|kasra|sukūn|tanwīn|shadda|alif|wāw|yāʾ|nūn|kāf|lām|fāʾ|ʿayn)h?(?![\p{L}\p{M}_ʾ\]|])/giu,
+  (m, w) => `${m}<span class="mk ar" lang="ar">${MK[w.toLowerCase()]}</span>`);
 function md(text, sura){
-  return esc(text)
+  return mk(esc(text)
     .replace(/\[\[([a-z_]+)(?:\|([^\]]+))?\]\]/g, (_, k, w) =>
       `<a class="term" href="#term/${k}" aria-haspopup="dialog" aria-expanded="false">${w || esc(own(D.terms, k)?.lat || k)}</a>`)
-    .replace(/\{([a-z]+)\}/g, (_, k) => D.counts[sura]?.[k] ?? k);
+    .replace(/\{([a-z]+)\}/g, (_, k) => D.counts[sura]?.[k] ?? k));
 }
 const work = k => own(D.works, k) || {};
 /* A citation: author, title, then the volume where the work has more than one, and the page. */
@@ -671,7 +681,7 @@ function lensHTML(ref){
   const stem = word.find(x => x.p === 'stem') || word[0];
   const r = stem.root && own(D.roots, stem.root);
   const parts = word.map(x => { const d = describe(x);
-    return `<li><span class="ar" lang="ar">${esc(x.ar)}</span><span class="what"><b>${esc(tr(x.k))}</b>${d.text ? ', ' + esc(d.text) : ''}.
+    return `<li><span class="ar" lang="ar">${esc(x.ar)}</span><span class="what"><b>${esc(tr(x.k))}</b>${d.text ? ', ' + mk(esc(d.text)) : ''}.
       ${d.terms.map(t => `<a class="term small" href="#term/${t}">${esc(D.terms[t].lat)}</a>`).join(' ')}</span></li>`; }).join('');
   return `<div class="lens" role="region" aria-label="${esc(tr('lens_parts'))}">
     <button class="x" type="button" data-close="1">${esc(tr('lens_close'))}</button>
@@ -732,7 +742,7 @@ function after(n){
 const stopOf = L => `<li class="${prog.done[L.n] ? 'done' : ''}">
       <a class="stop" href="#lesson/${L.n}"><span class="n">${esc(tr('lesson_of', {n: L.n, m: TOTAL}))}${prog.done[L.n] ? `<span class="tag">${esc(tr('done'))}</span>` : ''}</span>
       <span class="t"><span class="ar" lang="ar">${esc(L.title_ar)}</span>${esc(L.title_en)}</span>
-      <span class="d">${esc(L.goal)}</span></a></li>`;
+      <span class="d">${mk(esc(L.goal))}</span></a></li>`;
 
 function home(){
   const next = D.lessons.find(L => !prog.done[L.n]) || D.lessons[0];
@@ -756,7 +766,7 @@ function home(){
 
 function exampleHTML([ref, , note, anchor]){
   const [s, a, w] = parseRef(ref);
-  const tail = `<div class="note">${esc(note)}</div>${anchor ? `<div class="exq">${quote(anchor)}</div>` : ''}`;
+  const tail = `<div class="note">${mk(esc(note))}</div>${anchor ? `<div class="exq">${quote(anchor)}</div>` : ''}`;
   if (w === undefined) {
     return `<div class="ex aya"><div class="words aya-line" lang="ar">${AYAS[s][a].map((wd, i) => wordBtn(`${s}:${a}:${i + 1}`, wd)).join(' ')}<span class="aya-n">﴿${AR_DIGITS(a)}﴾</span></div>
       ${tail}<div class="where">${esc(suraName(s))} ${a}</div></div>`;
@@ -790,7 +800,7 @@ function lesson(L){
       <h1><span class="ar" lang="ar">${esc(L.title_ar)}</span>${esc(L.title_en)}</h1>
       <p class="src small">${esc(tr('from_book'))} ${cite(L.book, L.pages[0], L.pages[1])}. <a href="#source/${L.book}">${esc(tr('the_matn'))}</a></p>
       ${L.why ? `<p class="why">${md(L.why, sura)}</p>` : ''}
-      <div class="goal"><b>${esc(tr('goal'))}</b>${esc(L.goal)}</div>
+      <div class="goal"><b>${esc(tr('goal'))}</b>${mk(esc(L.goal))}</div>
       <p class="small gap">${esc(tr('read_min', {n: Math.max(1, Math.ceil(words / 150))}))}.
         <button class="linkbtn" type="button" data-begin="1">${esc(tr('try_first'))}</button></p>
       <p class="small">${esc(tr('tap_hint'))}</p></header>
@@ -886,7 +896,7 @@ function drawPractice(){
     <div class="pv pv-host" lang="ar">${line} <span class="aya-n">﴿${AR_DIGITS(u.a)}﴾</span></div>
     ${P.multi ? `<div class="small">${esc(suraName(u.s))} ${u.a}</div>` : ''}
     <div class="choices${M.keys.length > 3 ? ' four' : ''}" role="group" aria-label="${esc(L.practice.ask)}">${M.keys.map(btn).join('')}</div>
-    ${ans ? `<div class="fb ${ans === key ? 'ok' : 'no'}" role="status"><b>${esc(ans === key ? tr('right') : tr(M.wrong, {k: label(M, key).toLowerCase()}))}</b>${esc(M.why(u))}</div>
+    ${ans ? `<div class="fb ${ans === key ? 'ok' : 'no'}" role="status"><b>${esc(ans === key ? tr('right') : tr(M.wrong, {k: label(M, key).toLowerCase()}))}</b>${mk(esc(M.why(u)))}</div>
              <button class="btn" type="button" data-next="1">${esc(tr('next'))}</button>` : ''}`;
   if (ans) box.querySelector('[data-next]').focus();
 }
@@ -897,7 +907,7 @@ function terms(){
   return `<h1>${esc(tr('terms_h'))}</h1><p class="lede">${esc(tr('terms_p'))}</p><p class="small">${esc(tr('terms_vowels'))}</p>`
     + Object.entries(groups).map(([g, ts]) => `<section class="tgroup"><h2>${esc(g)}</h2>` + ts.map(([k, t]) =>
       `<div class="tm" id="t-${k}"><span class="lat">${esc(t.lat)}</span><span class="ar" lang="ar">${esc(t.ar)}</span>
-        <span class="en">${esc(t.en)}</span><p class="def">${esc(t.def)}</p>
+        <span class="en">${esc(t.en)}</span><p class="def">${mk(esc(t.def))}</p>
         ${t.book ? `<div class="bk"><span class="small">${esc(tr('in_book'))}</span><span class="ar" lang="ar">${esc(t.book.q)}</span>
            <span class="small">${cite(t.book.work, t.book.vol, t.book.page)}</span></div>` : ''}
         ${termFirst[k] ? `<a class="met small" href="#lesson/${termFirst[k]}">${esc(tr('first_met', {n: termFirst[k]}))}</a>` : ''}</div>`).join('') + '</section>').join('');
@@ -977,7 +987,7 @@ function openTip(a){
   const box = document.createElement('div');
   box.id = 'tip'; box.tabIndex = -1; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', t.lat);
   box.innerHTML = `<div class="tip-h"><b>${esc(t.lat)}</b><span class="ar" lang="ar">${esc(t.ar)}</span></div>
-    <div class="tip-en">${esc(t.en)}</div><p>${esc(t.def)}</p>
+    <div class="tip-en">${esc(t.en)}</div><p>${mk(esc(t.def))}</p>
     ${t.book ? `<div class="tip-q"><span class="ar" lang="ar">${esc(t.book.q)}</span><span class="small">${cite(t.book.work, t.book.vol, t.book.page)}</span></div>` : ''}
     <a class="tip-all" href="#term/${k}">${esc(tr('all_terms'))}</a>`;
   document.body.appendChild(box);
