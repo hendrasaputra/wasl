@@ -2017,14 +2017,19 @@ LESSONS = [
         "book": "QatrNada",
         "pages": (1, 9, 9),
         "goal": "Find a relative noun and its ṣila, and say whether it has a form of its own for one gender and number, or is shared by all.",
+        "why": "Alladhīna anʿamta ʿalayhim, “those whom You have blessed”: al-Fātiḥa asks for "
+               "the path of people named only by a relative noun and the sentence after it. "
+               "Relatives are how the Qurʾān describes people by what they do, and each one "
+               "leans on a sentence to finish it.",
         "steps": [
             {
                 "title": "A form for each",
                 "matn": ("QatrNada", "ثم الموصول، وهو الذي والتي، واللذان واللتان"),
-                "en": "Ibn Hishām lists the [[mawsul]], the relative noun, among the definite: "
-                      "alladhī for one masculine, allatī for one feminine, alladhāni and allatāni "
-                      "for two, with an alif in rafʿ and a yāʾ in khafḍ and naṣb; alladhīna for "
-                      "men, with the yāʾ always, and al-ulā; allāʾī and allātī for women.",
+                "en": "The [[mawsul]], the relative noun, has a form for each gender and "
+                      "number: alladhī for one masculine, allatī for one feminine, alladhāni "
+                      "and allatāni for two, with an alif in rafʿ and a yāʾ in khafḍ and naṣb; "
+                      "alladhīna for men, with the yāʾ always, and al-ulā; allāʾī and allātī "
+                      "for women. Ibn Hishām lists them among the definite.",
                 "examples": [
                     ("1:7:2", "rel_specific", "Ṣirāṭa lladhīna, “the path of those who”: "
                                               "alladhīna, for men.",
@@ -2036,9 +2041,10 @@ LESSONS = [
             {
                 "title": "Man and mā, shared by all",
                 "matn": ("QatrNada", "واللاتي، وبمعنى الجميع من وما وأي"),
-                "en": "Then, Ibn Hishām says, “with the sense of all of them”: man, mā and ayy. "
-                      "The same word serves for one or many, masculine or feminine. Lesson 17 met "
-                      "mā and man asking; here they join a sentence instead.",
+                "en": "Three relatives serve for all of them: man, mā and ayy, “with the sense "
+                      "of all of them”, as Ibn Hishām says. The same word serves for one or "
+                      "many, masculine or feminine. Lesson 17 met mā and man asking; here they "
+                      "join a sentence instead.",
                 "examples": [
                     ("2:8:3", "rel_shared", "Wa-mina l-nāsi man yaqūlu, “and among the people is "
                                             "one who says”: man."),
@@ -2055,7 +2061,8 @@ LESSONS = [
                       "You blessed”, anʿamta ʿalayhim is the ṣila, and the -him returns to "
                       "alladhīna.",
                 "examples": [
-                    ("1:7:3", "verb", "Anʿamta: the ṣila begins."),
+                    ("1:7:3", "verb", "Anʿamta: the ṣila begins, a verb and its doer telling "
+                                      "something about alladhīna."),
                     ("1:7:4:2", "pron_after_p", "ʿAlayhim: -him, the ʿāʾid."),
                 ],
             },
@@ -2080,6 +2087,22 @@ LESSONS = [
                                               "fī l-samāwāti."),
                 ],
             },
+        ],
+        "how": {"title": "How to read a relative noun",
+                "steps": [
+                    "Find the relative: alladhī and its family, or man and mā.",
+                    "Read the sentence after it, the ṣila: the relative is not complete without"
+                    " it.",
+                    "Look in the ṣila for the pronoun that points back, the ʿāʾid; it may be "
+                    "left unsaid.",
+                    "Ask whether the relative has a form for one gender and number, or serves "
+                    "them all.",
+                ]},
+        "recap": [
+            "A relative noun is definite, and needs a ṣila to complete it.",
+            "Alladhī and its family have a form for each gender and number; man and mā serve "
+            "for all.",
+            "The ṣila holds a pronoun pointing back to the relative, though it may be unsaid.",
         ],
         "practice": {"suras": [], "ayas": ["1:7", "96:1", "96:4", "96:5", "87:2", "104:2", "107:5", "106:4", "89:8",
                                               "2:8", "109:2", "109:3", "111:2", "19:93", "2:3"],

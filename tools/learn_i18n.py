@@ -1278,16 +1278,12 @@ TR = {
         "Apakah setiap isim maushul yang disorot memiliki bentuk tersendiri, ataukah bentuknya sama untuk semua gender dan jumlah?",
     "A form for each":
         "Satu bentuk untuk masing-masing",
-    "Ibn Hishām lists the [[mawsul]], the relative noun, among the definite: alladhī for one masculine, allatī for one feminine, alladhāni and allatāni for two, with an alif in rafʿ and a yāʾ in khafḍ and naṣb; alladhīna for men, with the yāʾ always, and al-ulā; allāʾī and allātī for women.":
-        "Ibn Hishām memasukkan [[mawsul]], isim maushul, ke dalam isim makrifat: alladhī untuk satu mudzakkar, allatī untuk satu muannats, alladhāni dan allatāni untuk dua, dengan alif pada rafʿ serta yāʾ pada khafḍ dan naṣb; alladhīna untuk laki-laki, selalu dengan yāʾ, dan al-ulā; allāʾī dan allātī untuk perempuan.",
     "Ṣirāṭa lladhīna, “the path of those who”: alladhīna, for men.":
         "Ṣirāṭa lladhīna, “jalan orang-orang yang”: alladhīna, untuk laki-laki.",
     "Allatī lam yukhlaq mithluhā, “the like of which was never created”: allatī, for one feminine.":
         "Allatī lam yukhlaq mithluhā, “yang sepertinya tidak pernah diciptakan”: allatī, untuk satu muannats.",
     "Man and mā, shared by all":
         "Man dan mā, musytarak untuk semuanya",
-    "Then, Ibn Hishām says, “with the sense of all of them”: man, mā and ayy. The same word serves for one or many, masculine or feminine. Lesson 17 met mā and man asking; here they join a sentence instead.":
-        "Kemudian, Ibn Hishām berkata, “dengan makna semuanya”: man, mā, dan ayy. Kata yang sama digunakan untuk satu atau banyak, mudzakkar atau muannats. Pada Pelajaran 17 kita telah membahas mā dan man sebagai kata tanya; di sini keduanya menghubungkan sebuah kalimat.",
     "Wa-mina l-nāsi man yaqūlu, “and among the people is one who says”: man.":
         "Wa-mina l-nāsi man yaqūlu, “dan di antara manusia ada yang berkata”: man.",
     "Lā aʿbudu mā taʿbudūna, “I do not worship what you worship”: mā.":
@@ -1296,8 +1292,6 @@ TR = {
         "Ṣila dan kata gantinya",
     "A relative noun is not complete alone. A [[sila]] follows it: a sentence that tells something and holds a pronoun matching the relative, called the [[aid]], “the one that returns”. In alladhīna anʿamta ʿalayhim, “those whom You blessed”, anʿamta ʿalayhim is the ṣila, and the -him returns to alladhīna.":
         "Isim maushul tidak sempurna jika berdiri sendiri. Setelahnya ada [[sila]]: kalimat yang menyampaikan informasi dan mengandung kata ganti yang sesuai dengan isim maushul, disebut [[aid]], “yang kembali”. Dalam alladhīna anʿamta ʿalayhim, “orang-orang yang Engkau beri nikmat”, anʿamta ʿalayhim adalah ṣila, dan -him merujuk kembali kepada alladhīna.",
-    "Anʿamta: the ṣila begins.":
-        "Anʿamta: ṣila dimulai.",
     "ʿAlayhim: -him, the ʿāʾid.":
         "ʿAlayhim: -him, ʿāʾid.",
     "When the pronoun is dropped":
@@ -2052,6 +2046,30 @@ TR = {
         "Mā, “apa?”, adalah pasangan man: Ibn Hishām memasangkan keduanya sebagai “dua kata tanya”, dan mencatat bahwa dhā setelah salah satunya dapat menjadi isim maushul: mādhā, “apa yang…?”. Pelajaran 18 membahas isim maushul.",
     "Kayfa, “how?”, is a noun too, because a particle of khafḍ can come before it, as in ʿalā kayfa tabīʿu. Qaṭr al-Nadā does not say so; Ibn Hishām's longer book, Mughnī al-Labīb, does. In the same book he calls matā, “when?”, a noun of asking, and counts ayna, “where?”, and ayyāna, “when?”, among the nouns of asking.":
         "Kayfa, “bagaimana?”, juga isim, karena huruf khafḍ dapat mendahuluinya, seperti dalam ʿalā kayfa tabīʿu. Qaṭr al-Nadā tidak menyebutkannya; kitab Ibn Hishām yang lebih panjang, Mughnī al-Labīb, menyebutkannya. Dalam kitab yang sama, ia menyebut matā, “kapan?”, sebagai isim istifham, dan memasukkan ayna, “di mana?”, serta ayyāna, “kapan?”, ke dalam isim istifham.",
+    "Alladhīna anʿamta ʿalayhim, “those whom You have blessed”: al-Fātiḥa asks for the path of people named only by a relative noun and the sentence after it. Relatives are how the Qurʾān describes people by what they do, and each one leans on a sentence to finish it.":
+        "Alladhīna anʿamta ʿalayhim, “orang-orang yang telah Engkau beri nikmat”: al-Fātiḥa memohon jalan orang-orang yang disebut hanya dengan isim maushul dan kalimat sesudahnya. Isim maushul adalah cara Al-Qurʾān menggambarkan orang melalui perbuatan mereka, dan masing-masing bergantung pada sebuah kalimat untuk melengkapinya.",
+    "How to read a relative noun":
+        "Cara membaca isim maushul",
+    "Find the relative: alladhī and its family, or man and mā.":
+        "Temukan isim maushul: alladhī dan kelompoknya, atau man dan mā.",
+    "Read the sentence after it, the ṣila: the relative is not complete without it.":
+        "Bacalah kalimat setelahnya, yaitu ṣila: isim maushul tidak lengkap tanpanya.",
+    "Look in the ṣila for the pronoun that points back, the ʿāʾid; it may be left unsaid.":
+        "Carilah di dalam ṣila kata ganti yang merujuk kembali, yaitu ʿāʾid; kata ganti itu bisa tidak disebutkan.",
+    "Ask whether the relative has a form for one gender and number, or serves them all.":
+        "Tanyakan apakah isim maushul memiliki bentuk untuk satu gender dan jumlah tertentu, atau digunakan untuk semuanya.",
+    "A relative noun is definite, and needs a ṣila to complete it.":
+        "Isim maushul bersifat makrifat dan memerlukan ṣila untuk melengkapinya.",
+    "Alladhī and its family have a form for each gender and number; man and mā serve for all.":
+        "Alladhī dan kelompoknya memiliki bentuk untuk setiap gender dan jumlah; man dan mā berlaku untuk semuanya.",
+    "The ṣila holds a pronoun pointing back to the relative, though it may be unsaid.":
+        "Ṣila mengandung kata ganti yang merujuk kembali kepada isim maushul, meskipun kata ganti itu bisa tidak disebutkan.",
+    "The [[mawsul]], the relative noun, has a form for each gender and number: alladhī for one masculine, allatī for one feminine, alladhāni and allatāni for two, with an alif in rafʿ and a yāʾ in khafḍ and naṣb; alladhīna for men, with the yāʾ always, and al-ulā; allāʾī and allātī for women. Ibn Hishām lists them among the definite.":
+        "[[mawsul]], isim maushul, memiliki bentuk untuk setiap gender dan jumlah: alladhī untuk satu mudzakkar, allatī untuk satu muannats, alladhāni dan allatāni untuk dua, dengan alif pada rafʿ serta yāʾ pada khafḍ dan naṣb; alladhīna untuk laki-laki, selalu dengan yāʾ, dan al-ulā; allāʾī dan allātī untuk perempuan. Ibn Hishām memasukkannya ke dalam isim makrifat.",
+    "Three relatives serve for all of them: man, mā and ayy, “with the sense of all of them”, as Ibn Hishām says. The same word serves for one or many, masculine or feminine. Lesson 17 met mā and man asking; here they join a sentence instead.":
+        "Tiga isim maushul berlaku untuk semuanya: man, mā, dan ayy, “dengan makna mencakup semuanya”, sebagaimana dikatakan Ibn Hishām. Kata yang sama digunakan untuk tunggal maupun jamak, mudzakkar maupun muannats. Dalam Pelajaran 17 kita telah menjumpai mā dan man untuk bertanya; di sini keduanya menghubungkan sebuah kalimat.",
+    "Anʿamta: the ṣila begins, a verb and its doer telling something about alladhīna.":
+        "Anʿamta: ṣila dimulai, berupa fiil dan pelakunya yang menyampaikan sesuatu tentang alladhīna.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -3316,16 +3334,12 @@ TR = {
         "Adakah setiap isim mawsul yang diserlahkan mempunyai bentuknya yang tersendiri, atau bentuk itu dikongsi oleh semua jantina dan bilangan?",
     "A form for each":
         "Satu bentuk bagi setiap satu",
-    "Ibn Hishām lists the [[mawsul]], the relative noun, among the definite: alladhī for one masculine, allatī for one feminine, alladhāni and allatāni for two, with an alif in rafʿ and a yāʾ in khafḍ and naṣb; alladhīna for men, with the yāʾ always, and al-ulā; allāʾī and allātī for women.":
-        "Ibn Hishām menyenaraikan [[mawsul]], isim mawsul, sebagai makrifah: alladhī untuk seorang muzakkar, allatī untuk seorang muannas, alladhāni dan allatāni untuk dua orang, dengan alif dalam rafʿ dan yāʾ dalam khafḍ dan naṣb; alladhīna untuk lelaki, dengan yāʾ sentiasa, dan al-ulā; allāʾī dan allātī untuk perempuan.",
     "Ṣirāṭa lladhīna, “the path of those who”: alladhīna, for men.":
         "Ṣirāṭa lladhīna, “jalan mereka yang”: alladhīna, untuk lelaki.",
     "Allatī lam yukhlaq mithluhā, “the like of which was never created”: allatī, for one feminine.":
         "Allatī lam yukhlaq mithluhā, “yang seumpamanya tidak pernah dicipta”: allatī, untuk satu muannas.",
     "Man and mā, shared by all":
         "Man dan mā, dikongsi oleh semua",
-    "Then, Ibn Hishām says, “with the sense of all of them”: man, mā and ayy. The same word serves for one or many, masculine or feminine. Lesson 17 met mā and man asking; here they join a sentence instead.":
-        "Kemudian, Ibn Hishām berkata, “dengan maksud kesemuanya”: man, mā dan ayy. Perkataan yang sama digunakan untuk satu atau ramai, muzakkar atau muannas. Dalam Pelajaran 17, kita telah menemui mā dan man yang digunakan untuk bertanya; di sini, kedua-duanya menghubungkan ayat.",
     "Wa-mina l-nāsi man yaqūlu, “and among the people is one who says”: man.":
         "Wa-mina l-nāsi man yaqūlu, “dan dalam kalangan manusia ada orang yang berkata”: man.",
     "Lā aʿbudu mā taʿbudūna, “I do not worship what you worship”: mā.":
@@ -3334,8 +3348,6 @@ TR = {
         "Ṣila dan kata ganti namanya",
     "A relative noun is not complete alone. A [[sila]] follows it: a sentence that tells something and holds a pronoun matching the relative, called the [[aid]], “the one that returns”. In alladhīna anʿamta ʿalayhim, “those whom You blessed”, anʿamta ʿalayhim is the ṣila, and the -him returns to alladhīna.":
         "Isim mawsul tidak lengkap jika berdiri sendiri. Selepasnya terdapat [[sila]]: ayat yang menyampaikan sesuatu dan mengandungi kata ganti nama yang sepadan dengan isim mawsul itu, yang dipanggil [[aid]], “yang kembali”. Dalam alladhīna anʿamta ʿalayhim, “mereka yang Engkau kurniakan nikmat”, anʿamta ʿalayhim ialah ṣila, dan -him kembali kepada alladhīna.",
-    "Anʿamta: the ṣila begins.":
-        "Anʿamta: ṣila bermula.",
     "ʿAlayhim: -him, the ʿāʾid.":
         "ʿAlayhim: -him, ʿāʾid.",
     "When the pronoun is dropped":
@@ -4090,5 +4102,29 @@ TR = {
         "Mā, “apa?”, ialah pasangan man: Ibn Hishām menggandingkan kedua-duanya sebagai “dua kata tanya”, dan menyatakan bahawa dhā selepas salah satu daripadanya boleh menjadi isim mawsul: mādhā, “apakah yang…?”. Pelajaran 18 membincangkan isim mawsul.",
     "Kayfa, “how?”, is a noun too, because a particle of khafḍ can come before it, as in ʿalā kayfa tabīʿu. Qaṭr al-Nadā does not say so; Ibn Hishām's longer book, Mughnī al-Labīb, does. In the same book he calls matā, “when?”, a noun of asking, and counts ayna, “where?”, and ayyāna, “when?”, among the nouns of asking.":
         "Kayfa, “bagaimana?”, juga isim, kerana huruf khafḍ boleh hadir sebelumnya, seperti dalam ʿalā kayfa tabīʿu. Qaṭr al-Nadā tidak menyatakannya; buku Ibn Hishām yang lebih panjang, Mughnī al-Labīb, menyatakannya. Dalam buku yang sama, beliau menyebut matā, “bila?”, sebagai isim istifham, dan menggolongkan ayna, “di mana?”, serta ayyāna, “bila?”, sebagai isim istifham.",
+    "Alladhīna anʿamta ʿalayhim, “those whom You have blessed”: al-Fātiḥa asks for the path of people named only by a relative noun and the sentence after it. Relatives are how the Qurʾān describes people by what they do, and each one leans on a sentence to finish it.":
+        "Alladhīna anʿamta ʿalayhim, “mereka yang telah Engkau kurniakan nikmat”: al-Fātiḥa memohon jalan orang yang disebut hanya dengan isim mawsul dan ayat selepasnya. Isim mawsul ialah cara al-Qurʾān menggambarkan orang berdasarkan perbuatan mereka, dan setiap satunya bergantung pada ayat untuk melengkapkan maknanya.",
+    "How to read a relative noun":
+        "Cara membaca isim mawsul",
+    "Find the relative: alladhī and its family, or man and mā.":
+        "Cari isim mawsul: alladhī dan kelompoknya, atau man dan mā.",
+    "Read the sentence after it, the ṣila: the relative is not complete without it.":
+        "Baca ayat selepasnya, iaitu ṣila: isim mawsul tidak lengkap tanpanya.",
+    "Look in the ṣila for the pronoun that points back, the ʿāʾid; it may be left unsaid.":
+        "Cari dalam ṣila kata ganti nama yang merujuk kembali, iaitu ʿāʾid; ia mungkin tidak disebut.",
+    "Ask whether the relative has a form for one gender and number, or serves them all.":
+        "Tanya sama ada isim mawsul itu mempunyai bentuk untuk satu jantina dan bilangan, atau digunakan untuk semuanya.",
+    "A relative noun is definite, and needs a ṣila to complete it.":
+        "Isim mawsul ialah makrifah dan memerlukan ṣila untuk melengkapkannya.",
+    "Alladhī and its family have a form for each gender and number; man and mā serve for all.":
+        "Alladhī dan kelompoknya mempunyai bentuk bagi setiap jantina dan bilangan; man dan mā digunakan untuk semua.",
+    "The ṣila holds a pronoun pointing back to the relative, though it may be unsaid.":
+        "Ṣila mengandungi kata ganti nama yang merujuk kembali kepada isim mawsul, walaupun ia mungkin tidak disebut.",
+    "The [[mawsul]], the relative noun, has a form for each gender and number: alladhī for one masculine, allatī for one feminine, alladhāni and allatāni for two, with an alif in rafʿ and a yāʾ in khafḍ and naṣb; alladhīna for men, with the yāʾ always, and al-ulā; allāʾī and allātī for women. Ibn Hishām lists them among the definite.":
+        "[[mawsul]], isim mawsul, mempunyai bentuk bagi setiap jantina dan bilangan: alladhī untuk seorang muzakkar, allatī untuk seorang muannas, alladhāni dan allatāni untuk dua, dengan alif dalam rafʿ dan yāʾ dalam khafḍ dan naṣb; alladhīna untuk lelaki, dengan yāʾ sentiasa, dan al-ulā; allāʾī dan allātī untuk perempuan. Ibn Hishām menyenaraikannya dalam kalangan makrifah.",
+    "Three relatives serve for all of them: man, mā and ayy, “with the sense of all of them”, as Ibn Hishām says. The same word serves for one or many, masculine or feminine. Lesson 17 met mā and man asking; here they join a sentence instead.":
+        "Tiga isim mawsul digunakan untuk semuanya: man, mā dan ayy, “dengan maksud kesemuanya”, seperti kata Ibn Hishām. Perkataan yang sama digunakan untuk satu atau ramai, muzakkar atau muannas. Dalam Pelajaran 17, kita telah menemui mā dan man untuk bertanya; di sini kedua-duanya menghubungkan ayat.",
+    "Anʿamta: the ṣila begins, a verb and its doer telling something about alladhīna.":
+        "Anʿamta: ṣila bermula, iaitu fiil dan pelakunya yang menerangkan sesuatu tentang alladhīna.",
 },
 }
