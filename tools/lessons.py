@@ -1817,6 +1817,9 @@ LESSONS = [
         "book": "QatrNada",
         "pages": (1, 8, 8),
         "goal": "Find a demonstrative, say what it points at, and say whether it is for something near or far.",
+        "why": "Dhālika l-kitābu, “that Book”, opens al-Baqara; wa-hādhā l-baladi l-amīni, “and"
+               " this safe land”, is sworn by in al-Tīn. Near and far are built into the word "
+               "itself, and a small kāf at its end is all that tells them apart.",
         "steps": [
             {
                 "title": "A word that points",
@@ -1825,7 +1828,8 @@ LESSONS = [
                       "hādhā, hādhihi, hāʾulāʾi, “this, these”. It is definite because it points "
                       "at one thing in front of the speaker, and like the pronoun it is mabnī.",
                 "examples": [
-                    ("2:2:1", "dem", "Dhālika l-kitābu, “that Book”."),
+                    ("2:2:1", "dem", "Dhālika l-kitābu, “that Book”: a pointing word, definite,"
+                                     " before a noun with al-."),
                     ("106:3:3", "mabni", "Rabba hādhā l-bayti, “the Lord of this House”: hādhā, "
                                          "mabnī."),
                 ],
@@ -1833,10 +1837,11 @@ LESSONS = [
             {
                 "title": "One, two, many",
                 "matn": ("QatrNada", "ثم الإشارة وهي ذا للمذكر، وذي وذه وتي وته وتا للمؤنث"),
-                "en": "Ibn Hishām lists them: dhā for one masculine; dhī, dhih, tī, tih and tā for "
-                      "one feminine; dhāni and tāni for two, with an alif in rafʿ and a yāʾ in "
-                      "khafḍ and naṣb, as the dual of lesson 5; and ulāʾi for many, masculine or "
-                      "feminine.",
+                "en": "The pointing word changes with what it points at. For one masculine "
+                      "thing it is dhā. For one feminine, Ibn Hishām lists five forms, dhī, "
+                      "dhih, tī, tih and tā; hādhihi in 2:35 is built on dhih. For two it is "
+                      "dhāni and tāni, with an alif in rafʿ and a yāʾ in khafḍ and naṣb, as the"
+                      " dual of lesson 5. For many, masculine or feminine, it is ulāʾi.",
                 "examples": [
                     ("2:35:14", "fem", "Hādhihi l-shajarata, “this tree”: hādhihi, for one "
                                        "feminine."),
@@ -1871,6 +1876,19 @@ LESSONS = [
                     ("95:3:1", "dem_near", "Wa-hādhā l-baladi l-amīni, “and this safe land”."),
                 ],
             },
+        ],
+        "how": {"title": "How to read a pointing word",
+                "steps": [
+                    "Set aside a hā- at the front: it only calls attention.",
+                    "Look at the end: a kāf, often with a lām before it, points far; no kāf "
+                    "points near.",
+                    "Read the middle for what it points at: dhā one masculine, dhih or tī one "
+                    "feminine, -āni or -ayni two, ulāʾ many.",
+                ]},
+        "recap": [
+            "A pointing word is definite and mabnī.",
+            "Its form changes for one, two or many, and for masculine and feminine.",
+            "A kāf at the end points far; without it, near.",
         ],
         "practice": {"suras": [], "ayas": ["2:2", "2:5", "2:35", "106:3", "95:3", "20:17", "2:252", "87:18", "83:17",
                                               "76:22", "98:7", "98:8", "2:16"],

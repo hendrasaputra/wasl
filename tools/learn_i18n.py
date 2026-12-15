@@ -1206,12 +1206,8 @@ TR = {
         "Kata yang menunjukkan",
     "Among the definite, lesson 6 met the [[mubham]], the word that points: hādhā, hādhihi, hāʾulāʾi, “this, these”. It is definite because it points at one thing in front of the speaker, and like the pronoun it is mabnī.":
         "Di antara isim makrifat, pelajaran 6 membahas [[mubham]], kata yang menunjuk: hādhā, hādhihi, hāʾulāʾi, “ini, mereka ini”. Isim ini makrifat karena menunjuk pada sesuatu yang berada di hadapan pembicara, dan seperti kata ganti, isim ini mabnī.",
-    "Dhālika l-kitābu, “that Book”.":
-        "Dhālika l-kitābu, “Kitab itu”.",
     "Rabba hādhā l-bayti, “the Lord of this House”: hādhā, mabnī.":
         "Rabba hādhā l-bayti, “Tuhan rumah ini”: hādhā, mabnī.",
-    "Ibn Hishām lists them: dhā for one masculine; dhī, dhih, tī, tih and tā for one feminine; dhāni and tāni for two, with an alif in rafʿ and a yāʾ in khafḍ and naṣb, as the dual of lesson 5; and ulāʾi for many, masculine or feminine.":
-        "Ibn Hishām menyebutkan bentuk-bentuknya: dhā untuk satu mudzakkar; dhī, dhih, tī, tih, dan tā untuk satu muannats; dhāni dan tāni untuk dua, dengan alif pada rafʿ dan yāʾ pada khafḍ dan naṣb, seperti mutsanna pada pelajaran 5; serta ulāʾi untuk banyak, baik mudzakkar maupun muannats.",
     "Hādhihi l-shajarata, “this tree”: hādhihi, for one feminine.":
         "Hādhihi l-shajarata, “pohon ini”: hādhihi, untuk satu muannats.",
     "Ibnatayya hātayni, “these two daughters of mine”: hātayni, for two, with the yāʾ.":
@@ -2020,6 +2016,26 @@ TR = {
         "Huruf khafḍ adalah huruf yang ditemui pada pelajaran 1, ditambah beberapa lagi: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- dan li-; huruf sumpah wa-, bi- dan ta-; wāw yang mewakili rubba; serta mudh dan mundhu, “sejak”. Ibn Ājurrūm menyebutkan semuanya di sini. Huruf beserta isimnya disebut al-jārr wa-l-majrūr, “yang menyebabkan khafḍ dan yang dikenai khafḍ”.",
     "Most particles of khafḍ take a noun or a pronoun alike, so min gives minhu and ʿalā gives ʿalayhim. A few take only a noun that is seen, never a pronoun: rubba, mudh, mundhu, ka-, ḥattā, and the wāw and tāʾ of oath. That is how Ibn Hishām sorts them.":
         "Sebagian besar huruf khafḍ masuk pada isim maupun kata ganti, sehingga min menjadi minhu dan ʿalā menjadi ʿalayhim. Beberapa hanya masuk pada isim yang tampak, tidak pernah pada kata ganti: rubba, mudh, mundhu, ka-, ḥattā, serta wāw dan tāʾ sumpah. Begitulah Ibn Hishām mengelompokkannya.",
+    "Dhālika l-kitābu, “that Book”, opens al-Baqara; wa-hādhā l-baladi l-amīni, “and this safe land”, is sworn by in al-Tīn. Near and far are built into the word itself, and a small kāf at its end is all that tells them apart.":
+        "Dhālika l-kitābu, “Kitab itu”, membuka surah al-Baqara; wa-hādhā l-baladi l-amīni, “dan negeri yang aman ini”, dijadikan sumpah dalam surah al-Tīn. Dekat dan jauh sudah ada dalam kata itu sendiri, dan satu kāf kecil di akhirnya itulah yang membedakan keduanya.",
+    "How to read a pointing word":
+        "Cara membaca kata tunjuk",
+    "Set aside a hā- at the front: it only calls attention.":
+        "Abaikan hā- di bagian depan: itu hanya untuk menarik perhatian.",
+    "Look at the end: a kāf, often with a lām before it, points far; no kāf points near.":
+        "Perhatikan bagian akhirnya: kāf, yang sering didahului lām, menunjukkan jarak jauh; tanpa kāf menunjukkan jarak dekat.",
+    "Read the middle for what it points at: dhā one masculine, dhih or tī one feminine, -āni or -ayni two, ulāʾ many.":
+        "Bacalah bagian tengah untuk mengetahui apa yang dirujuknya: dhā untuk satu mudzakkar, dhih atau tī untuk satu muannats, -āni atau -ayni untuk dua, ulāʾ untuk banyak.",
+    "A pointing word is definite and mabnī.":
+        "Kata tunjuk adalah makrifat dan mabnī.",
+    "Its form changes for one, two or many, and for masculine and feminine.":
+        "Bentuknya berubah untuk satu, dua, atau banyak, serta untuk mudzakkar dan muannats.",
+    "A kāf at the end points far; without it, near.":
+        "Kāf di akhir menunjukkan jarak jauh; tanpanya, jarak dekat.",
+    "Dhālika l-kitābu, “that Book”: a pointing word, definite, before a noun with al-.":
+        "Dhālika l-kitābu, “Kitab itu”: kata tunjuk, makrifat, sebelum isim yang memakai al-.",
+    "The pointing word changes with what it points at. For one masculine thing it is dhā. For one feminine, Ibn Hishām lists five forms, dhī, dhih, tī, tih and tā; hādhihi in 2:35 is built on dhih. For two it is dhāni and tāni, with an alif in rafʿ and a yāʾ in khafḍ and naṣb, as the dual of lesson 5. For many, masculine or feminine, it is ulāʾi.":
+        "Kata tunjuk berubah sesuai dengan yang ditunjuknya. Untuk satu benda mudzakkar, bentuknya adalah dhā. Untuk satu benda muannats, Ibn Hishām mencatat lima bentuk: dhī, dhih, tī, tih, dan tā; hādhihi dalam 2:35 dibentuk dari dhih. Untuk dua benda, bentuknya adalah dhāni dan tāni, dengan alif pada rafʿ dan yāʾ pada khafḍ dan naṣb, seperti bentuk mutsanna pada pelajaran 5. Untuk banyak benda, baik mudzakkar maupun muannats, bentuknya adalah ulāʾi.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -3212,12 +3228,8 @@ TR = {
         "Perkataan yang menunjukkan",
     "Among the definite, lesson 6 met the [[mubham]], the word that points: hādhā, hādhihi, hāʾulāʾi, “this, these”. It is definite because it points at one thing in front of the speaker, and like the pronoun it is mabnī.":
         "Antara isim makrifah, dalam pelajaran 6 kita bertemu dengan [[mubham]], iaitu perkataan yang menunjuk: hādhā, hādhihi, hāʾulāʾi, “ini, ini semua”. Ia makrifah kerana menunjuk kepada satu benda di hadapan orang yang bercakap, dan seperti kata ganti nama, ia mabnī.",
-    "Dhālika l-kitābu, “that Book”.":
-        "Dhālika l-kitābu, “Kitab itu”.",
     "Rabba hādhā l-bayti, “the Lord of this House”: hādhā, mabnī.":
         "Rabba hādhā l-bayti, “Tuhan Rumah ini”: hādhā, mabnī.",
-    "Ibn Hishām lists them: dhā for one masculine; dhī, dhih, tī, tih and tā for one feminine; dhāni and tāni for two, with an alif in rafʿ and a yāʾ in khafḍ and naṣb, as the dual of lesson 5; and ulāʾi for many, masculine or feminine.":
-        "Ibn Hishām menyenaraikannya: dhā untuk satu muzakkar; dhī, dhih, tī, tih dan tā untuk satu muannas; dhāni dan tāni untuk dua, dengan alif dalam rafʿ dan yāʾ dalam khafḍ dan naṣb, seperti muthanna dalam pelajaran 5; dan ulāʾi untuk ramai, sama ada muzakkar atau muannas.",
     "Hādhihi l-shajarata, “this tree”: hādhihi, for one feminine.":
         "Hādhihi l-shajarata, “pokok ini”: hādhihi, untuk satu muannas.",
     "Ibnatayya hātayni, “these two daughters of mine”: hātayni, for two, with the yāʾ.":
@@ -4026,5 +4038,25 @@ TR = {
         "Huruf khafḍ ialah huruf yang ditemui dalam pelajaran 1, dengan beberapa lagi: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- dan li-; huruf sumpah wa-, bi- dan ta-; wāw yang menggantikan rubba; serta mudh dan mundhu, “sejak”. Ibn Ājurrūm menyenaraikan semuanya di sini. Huruf bersama isimnya disebut al-jārr wa-l-majrūr, “yang menyebabkan khafḍ dan yang dikenakan khafḍ”.",
     "Most particles of khafḍ take a noun or a pronoun alike, so min gives minhu and ʿalā gives ʿalayhim. A few take only a noun that is seen, never a pronoun: rubba, mudh, mundhu, ka-, ḥattā, and the wāw and tāʾ of oath. That is how Ibn Hishām sorts them.":
         "Kebanyakan huruf khafḍ masuk pada isim atau kata ganti nama, maka min menjadi minhu dan ʿalā menjadi ʿalayhim. Beberapa hanya masuk pada isim yang jelas, tidak pernah pada kata ganti nama: rubba, mudh, mundhu, ka-, ḥattā, serta wāw dan tāʾ sumpah. Begitulah Ibn Hishām mengelaskannya.",
+    "Dhālika l-kitābu, “that Book”, opens al-Baqara; wa-hādhā l-baladi l-amīni, “and this safe land”, is sworn by in al-Tīn. Near and far are built into the word itself, and a small kāf at its end is all that tells them apart.":
+        "Dhālika l-kitābu, “Kitab itu”, membuka surah al-Baqara; wa-hādhā l-baladi l-amīni, “dan negeri yang aman ini”, dijadikan sumpah dalam surah al-Tīn. Dekat dan jauh sudah ada dalam perkataan itu sendiri, dan hanya kāf kecil di hujungnya yang membezakan kedua-duanya.",
+    "How to read a pointing word":
+        "Cara membaca kata tunjuk",
+    "Set aside a hā- at the front: it only calls attention.":
+        "Ketepikan hā- di bahagian hadapan: ia hanya untuk menarik perhatian.",
+    "Look at the end: a kāf, often with a lām before it, points far; no kāf points near.":
+        "Lihat pada hujungnya: kāf, selalunya didahului lām, menunjukkan yang jauh; tanpa kāf menunjukkan yang dekat.",
+    "Read the middle for what it points at: dhā one masculine, dhih or tī one feminine, -āni or -ayni two, ulāʾ many.":
+        "Baca bahagian tengah untuk mengetahui apa yang dirujuknya: dhā untuk satu muzakkar, dhih atau tī untuk satu muannas, -āni atau -ayni untuk dua, ulāʾ untuk ramai.",
+    "A pointing word is definite and mabnī.":
+        "Kata tunjuk ialah makrifah dan mabnī.",
+    "Its form changes for one, two or many, and for masculine and feminine.":
+        "Bentuknya berubah mengikut bilangan satu, dua atau ramai, serta mengikut muzakkar dan muannas.",
+    "A kāf at the end points far; without it, near.":
+        "Huruf kāf di hujung menunjukkan jauh; tanpanya, dekat.",
+    "Dhālika l-kitābu, “that Book”: a pointing word, definite, before a noun with al-.":
+        "Dhālika l-kitābu, “Kitab itu”: kata tunjuk, makrifah, sebelum isim yang mempunyai al-.",
+    "The pointing word changes with what it points at. For one masculine thing it is dhā. For one feminine, Ibn Hishām lists five forms, dhī, dhih, tī, tih and tā; hādhihi in 2:35 is built on dhih. For two it is dhāni and tāni, with an alif in rafʿ and a yāʾ in khafḍ and naṣb, as the dual of lesson 5. For many, masculine or feminine, it is ulāʾi.":
+        "Kata tunjuk berubah mengikut perkara yang ditunjukkannya. Untuk satu benda muzakkar, bentuknya ialah dhā. Untuk satu benda muannas, Ibn Hishām menyenaraikan lima bentuk: dhī, dhih, tī, tih dan tā; hādhihi dalam 2:35 dibina daripada dhih. Untuk dua, bentuknya ialah dhāni dan tāni, dengan alif dalam rafʿ dan yāʾ dalam khafḍ dan naṣb, seperti muthanna dalam pelajaran 5. Untuk banyak, sama ada muzakkar atau muannas, bentuknya ialah ulāʾi.",
 },
 }
