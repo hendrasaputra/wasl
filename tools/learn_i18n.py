@@ -1252,8 +1252,6 @@ TR = {
         "Kam labithtum fī l-arḍi ʿadada sinīna, “berapa tahun kalian tinggal di bumi?”: kam, isim.",
     "Mā, and mādhā":
         "Mā dan mādhā",
-    "Ibn Hishām pairs mā, “what?”, with man as “the two of asking”, and notes that dhā after either of them can be a relative noun: mādhā, “what is it that…?”. Lesson 18 takes up the relatives.":
-        "Ibn Hishām memasangkan mā, “apa?”, dengan man sebagai “dua kata tanya”, dan mencatat bahwa dhā setelah salah satunya dapat menjadi isim maushul: mādhā, “apa yang…?”. Pelajaran 18 membahas isim maushul.",
     "Mā l-qāriʿatu, “what is the Striking?”: mā, a noun.":
         "Mā l-qāriʿatu, “apakah yang Menghentak?”: mā, sebuah isim.",
     "Mādhā arāda llāhu, “what did God mean?”: mā with dhā after it.":
@@ -1538,8 +1536,6 @@ TR = {
         "Isim: tidak satu pun dari empat tanda terlihat di sini, tetapi isim ini bisa menerima al-.",
     "Kayfa, matā, ayna, ayyāna: nouns as well":
         "Kayfa, matā, ayna, ayyāna: isim juga",
-    "Qaṭr al-Nadā does not say what kayfa, “how?”, is. Ibn Hishām's longer book, Mughnī al-Labīb, does: a noun, because a particle of khafḍ can come before it, as in ʿalā kayfa tabīʿu. In the same book he calls matā, “when?”, a noun of asking, and counts ayna, “where?”, and ayyāna, “when?”, among the nouns of asking.":
-        "Qaṭr al-Nadā tidak menjelaskan apa itu kayfa, “bagaimana?”. Buku Ibn Hishām yang lebih panjang, Mughnī al-Labīb, menjelaskannya: sebuah isim, karena huruf khafḍ dapat mendahuluinya, seperti dalam ʿalā kayfa tabīʿu. Dalam buku yang sama, ia menyebut matā, “kapan?”, sebagai isim istifham, dan memasukkan ayna, “di mana?”, serta ayyāna, “kapan?”, ke dalam isim istifham.",
     "Annā, “how?, from where?”, also asks; Mughnī names it only in another scholar's view, so the practice still leaves it out.":
         "Annā, “bagaimana?, dari mana?”, juga digunakan untuk bertanya; Mughnī menyebutnya hanya dalam pandangan ulama lain, jadi latihan ini tetap tidak memasukkannya.",
     "Kayfa takfurūna bi-llāhi, “how can you disbelieve in God?”: kayfa, a noun.":
@@ -2036,6 +2032,26 @@ TR = {
         "Dhālika l-kitābu, “Kitab itu”: kata tunjuk, makrifat, sebelum isim yang memakai al-.",
     "The pointing word changes with what it points at. For one masculine thing it is dhā. For one feminine, Ibn Hishām lists five forms, dhī, dhih, tī, tih and tā; hādhihi in 2:35 is built on dhih. For two it is dhāni and tāni, with an alif in rafʿ and a yāʾ in khafḍ and naṣb, as the dual of lesson 5. For many, masculine or feminine, it is ulāʾi.":
         "Kata tunjuk berubah sesuai dengan yang ditunjuknya. Untuk satu benda mudzakkar, bentuknya adalah dhā. Untuk satu benda muannats, Ibn Hishām mencatat lima bentuk: dhī, dhih, tī, tih, dan tā; hādhihi dalam 2:35 dibentuk dari dhih. Untuk dua benda, bentuknya adalah dhāni dan tāni, dengan alif pada rafʿ dan yāʾ pada khafḍ dan naṣb, seperti bentuk mutsanna pada pelajaran 5. Untuk banyak benda, baik mudzakkar maupun muannats, bentuknya adalah ulāʾi.",
+    "Hal atāka ḥadīthu l-ghāshiyati, “Has the story of the Overwhelming come to you?” The Qurʾān often asks, and the question word decides what follows: a particle like hal only asks, while a noun like man or kam also takes a place in the sentence.":
+        "Hal atāka ḥadīthu l-ghāshiyati, “Sudahkah sampai kepadamu berita tentang al-Ghāshiya?” Al-Qurʾān sering bertanya, dan kata tanya menentukan apa yang mengikutinya: huruf seperti hal hanya bertanya, sedangkan isim seperti man atau kam juga menempati suatu kedudukan dalam kalimat.",
+    "How to class a question word":
+        "Cara menggolongkan kata tanya",
+    "Hal, or an a- joined to the front? A particle: it only asks.":
+        "Hal, atau a- yang menyatu di depan? Huruf: hanya bertanya.",
+    "Man, mā, mādhā, kam, ayy, kayfa, matā, ayna or ayyāna? A noun.":
+        "Man, mā, mādhā, kam, ayy, kayfa, matā, ayna atau ayyāna? Isim.",
+    "To check a noun, look for the noun's signs: ayy takes khafḍ after min, and kayfa can follow ʿalā.":
+        "Untuk memeriksa isim, carilah tanda-tandanya: ayy menerima khafḍ setelah min, dan kayfa dapat mengikuti ʿalā.",
+    "A question opens with a particle, hal or a-, or with a noun.":
+        "Sebuah pertanyaan diawali dengan huruf, hal atau a-, atau dengan isim.",
+    "Man, mā, kam and ayy are nouns, and so, in Mughnī, are kayfa, matā, ayna and ayyāna.":
+        "Man, mā, kam, dan ayy adalah isim; demikian pula kayfa, matā, ayna, dan ayyāna dalam Mughnī.",
+    "After kam, the thing counted comes in naṣb.":
+        "Setelah kam, sesuatu yang dihitung datang dalam keadaan naṣb.",
+    "Mā, “what?”, is the partner of man: Ibn Hishām pairs them as “the two of asking”, and notes that dhā after either of them can be a relative noun: mādhā, “what is it that…?”. Lesson 18 takes up the relatives.":
+        "Mā, “apa?”, adalah pasangan man: Ibn Hishām memasangkan keduanya sebagai “dua kata tanya”, dan mencatat bahwa dhā setelah salah satunya dapat menjadi isim maushul: mādhā, “apa yang…?”. Pelajaran 18 membahas isim maushul.",
+    "Kayfa, “how?”, is a noun too, because a particle of khafḍ can come before it, as in ʿalā kayfa tabīʿu. Qaṭr al-Nadā does not say so; Ibn Hishām's longer book, Mughnī al-Labīb, does. In the same book he calls matā, “when?”, a noun of asking, and counts ayna, “where?”, and ayyāna, “when?”, among the nouns of asking.":
+        "Kayfa, “bagaimana?”, juga isim, karena huruf khafḍ dapat mendahuluinya, seperti dalam ʿalā kayfa tabīʿu. Qaṭr al-Nadā tidak menyebutkannya; kitab Ibn Hishām yang lebih panjang, Mughnī al-Labīb, menyebutkannya. Dalam kitab yang sama, ia menyebut matā, “kapan?”, sebagai isim istifham, dan memasukkan ayna, “di mana?”, serta ayyāna, “kapan?”, ke dalam isim istifham.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -3274,8 +3290,6 @@ TR = {
         "Kam labithtum fī l-arḍi ʿadada sinīna, “berapa tahun kamu tinggal di bumi?”: kam, isim.",
     "Mā, and mādhā":
         "Mā dan mādhā",
-    "Ibn Hishām pairs mā, “what?”, with man as “the two of asking”, and notes that dhā after either of them can be a relative noun: mādhā, “what is it that…?”. Lesson 18 takes up the relatives.":
-        "Ibn Hishām menggandingkan mā, “apa?”, dengan man sebagai “dua kata tanya”, dan menyatakan bahawa dhā selepas salah satu daripadanya boleh menjadi isim mawṣūl: mādhā, “apakah yang…?”. Pelajaran 18 membincangkan isim mawṣūl.",
     "Mā l-qāriʿatu, “what is the Striking?”: mā, a noun.":
         "Mā l-qāriʿatu, “apakah yang Menghentak itu?”: mā ialah isim.",
     "Mādhā arāda llāhu, “what did God mean?”: mā with dhā after it.":
@@ -3560,8 +3574,6 @@ TR = {
         "Isim: tiada satu pun daripada empat tanda itu kelihatan di sini, tetapi isim ini boleh menerima al-.",
     "Kayfa, matā, ayna, ayyāna: nouns as well":
         "Kayfa, matā, ayna, ayyāna: isim juga",
-    "Qaṭr al-Nadā does not say what kayfa, “how?”, is. Ibn Hishām's longer book, Mughnī al-Labīb, does: a noun, because a particle of khafḍ can come before it, as in ʿalā kayfa tabīʿu. In the same book he calls matā, “when?”, a noun of asking, and counts ayna, “where?”, and ayyāna, “when?”, among the nouns of asking.":
-        "Qaṭr al-Nadā tidak menyatakan apakah kayfa, “bagaimana?”, itu. Buku Ibn Hishām yang lebih panjang, Mughnī al-Labīb, menyatakannya: ia ialah isim, kerana huruf khafḍ boleh hadir sebelumnya, seperti dalam ʿalā kayfa tabīʿu. Dalam buku yang sama, beliau menyebut matā, “bila?”, sebagai isim istifham, dan menggolongkan ayna, “di mana?”, serta ayyāna, “bila?”, sebagai isim istifham.",
     "Annā, “how?, from where?”, also asks; Mughnī names it only in another scholar's view, so the practice still leaves it out.":
         "Annā, “bagaimana?, dari mana?”, juga digunakan untuk bertanya; Mughnī hanya menyebutnya dalam pandangan seorang ulama lain, maka latihan ini tetap tidak memasukkannya.",
     "Kayfa takfurūna bi-llāhi, “how can you disbelieve in God?”: kayfa, a noun.":
@@ -4058,5 +4070,25 @@ TR = {
         "Dhālika l-kitābu, “Kitab itu”: kata tunjuk, makrifah, sebelum isim yang mempunyai al-.",
     "The pointing word changes with what it points at. For one masculine thing it is dhā. For one feminine, Ibn Hishām lists five forms, dhī, dhih, tī, tih and tā; hādhihi in 2:35 is built on dhih. For two it is dhāni and tāni, with an alif in rafʿ and a yāʾ in khafḍ and naṣb, as the dual of lesson 5. For many, masculine or feminine, it is ulāʾi.":
         "Kata tunjuk berubah mengikut perkara yang ditunjukkannya. Untuk satu benda muzakkar, bentuknya ialah dhā. Untuk satu benda muannas, Ibn Hishām menyenaraikan lima bentuk: dhī, dhih, tī, tih dan tā; hādhihi dalam 2:35 dibina daripada dhih. Untuk dua, bentuknya ialah dhāni dan tāni, dengan alif dalam rafʿ dan yāʾ dalam khafḍ dan naṣb, seperti muthanna dalam pelajaran 5. Untuk banyak, sama ada muzakkar atau muannas, bentuknya ialah ulāʾi.",
+    "Hal atāka ḥadīthu l-ghāshiyati, “Has the story of the Overwhelming come to you?” The Qurʾān often asks, and the question word decides what follows: a particle like hal only asks, while a noun like man or kam also takes a place in the sentence.":
+        "Hal atāka ḥadīthu l-ghāshiyati, “Sudahkah sampai kepadamu berita tentang al-Ghāshiya?” Al-Qurʾān kerap bertanya, dan kata tanya menentukan apa yang menyusul: huruf seperti hal hanya bertanya, manakala isim seperti man atau kam turut mengambil kedudukan dalam ayat.",
+    "How to class a question word":
+        "Cara mengelaskan kata tanya",
+    "Hal, or an a- joined to the front? A particle: it only asks.":
+        "Hal, atau a- yang bersambung di hadapan? Huruf: ia hanya bertanya.",
+    "Man, mā, mādhā, kam, ayy, kayfa, matā, ayna or ayyāna? A noun.":
+        "Man, mā, mādhā, kam, ayy, kayfa, matā, ayna atau ayyāna? Isim.",
+    "To check a noun, look for the noun's signs: ayy takes khafḍ after min, and kayfa can follow ʿalā.":
+        "Untuk mengenal pasti isim, lihat tanda-tandanya: ayy menerima khafḍ selepas min, dan kayfa boleh mengikuti ʿalā.",
+    "A question opens with a particle, hal or a-, or with a noun.":
+        "Soalan dimulakan dengan huruf, hal atau a-, atau dengan isim.",
+    "Man, mā, kam and ayy are nouns, and so, in Mughnī, are kayfa, matā, ayna and ayyāna.":
+        "Man, mā, kam dan ayy ialah isim, begitu juga kayfa, matā, ayna dan ayyāna dalam Mughnī.",
+    "After kam, the thing counted comes in naṣb.":
+        "Selepas kam, benda yang dihitung datang dalam keadaan naṣb.",
+    "Mā, “what?”, is the partner of man: Ibn Hishām pairs them as “the two of asking”, and notes that dhā after either of them can be a relative noun: mādhā, “what is it that…?”. Lesson 18 takes up the relatives.":
+        "Mā, “apa?”, ialah pasangan man: Ibn Hishām menggandingkan kedua-duanya sebagai “dua kata tanya”, dan menyatakan bahawa dhā selepas salah satu daripadanya boleh menjadi isim mawsul: mādhā, “apakah yang…?”. Pelajaran 18 membincangkan isim mawsul.",
+    "Kayfa, “how?”, is a noun too, because a particle of khafḍ can come before it, as in ʿalā kayfa tabīʿu. Qaṭr al-Nadā does not say so; Ibn Hishām's longer book, Mughnī al-Labīb, does. In the same book he calls matā, “when?”, a noun of asking, and counts ayna, “where?”, and ayyāna, “when?”, among the nouns of asking.":
+        "Kayfa, “bagaimana?”, juga isim, kerana huruf khafḍ boleh hadir sebelumnya, seperti dalam ʿalā kayfa tabīʿu. Qaṭr al-Nadā tidak menyatakannya; buku Ibn Hishām yang lebih panjang, Mughnī al-Labīb, menyatakannya. Dalam buku yang sama, beliau menyebut matā, “bila?”, sebagai isim istifham, dan menggolongkan ayna, “di mana?”, serta ayyāna, “bila?”, sebagai isim istifham.",
 },
 }

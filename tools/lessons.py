@@ -1903,6 +1903,10 @@ LESSONS = [
         "book": "QatrNada",
         "pages": (1, 4, 18),
         "goal": "Find the word that asks, and say whether it is a particle, like hal, or a noun, like man and kam.",
+        "why": "Hal atāka ḥadīthu l-ghāshiyati, “Has the story of the Overwhelming come to "
+               "you?” The Qurʾān often asks, and the question word decides what follows: a "
+               "particle like hal only asks, while a noun like man or kam also takes a place in"
+               " the sentence.",
         "steps": [
             {
                 "title": "Asking with a particle",
@@ -1931,9 +1935,9 @@ LESSONS = [
             {
                 "title": "Mā, and mādhā",
                 "matn": ("QatrNada", "وذا بعد ما أو من الاستفهاميتين"),
-                "en": "Ibn Hishām pairs mā, “what?”, with man as “the two of asking”, and notes "
-                      "that dhā after either of them can be a relative noun: mādhā, “what is it "
-                      "that…?”. Lesson 18 takes up the relatives.",
+                "en": "Mā, “what?”, is the partner of man: Ibn Hishām pairs them as “the two of"
+                      " asking”, and notes that dhā after either of them can be a relative "
+                      "noun: mādhā, “what is it that…?”. Lesson 18 takes up the relatives.",
                 "examples": [
                     ("101:2:1", "ask_noun", "Mā l-qāriʿatu, “what is the Striking?”: mā, a noun."),
                     ("2:26:24", "ask_noun", "Mādhā arāda llāhu, “what did God mean?”: mā with dhā "
@@ -1966,11 +1970,11 @@ LESSONS = [
             {
                 "title": "Kayfa, matā, ayna, ayyāna: nouns as well",
                 "matn": ("Mughni", "وهو اسم لدخول الجار عليه بلا تأويل في قولهم على كيف تبيع الأحمرين"),
-                "en": "Qaṭr al-Nadā does not say what kayfa, “how?”, is. Ibn Hishām's longer book, "
-                      "Mughnī al-Labīb, does: a noun, because a particle of khafḍ can come before "
-                      "it, as in ʿalā kayfa tabīʿu. In the same book he calls matā, “when?”, a noun "
-                      "of asking, and counts ayna, “where?”, and ayyāna, “when?”, among the nouns "
-                      "of asking.",
+                "en": "Kayfa, “how?”, is a noun too, because a particle of khafḍ can come "
+                      "before it, as in ʿalā kayfa tabīʿu. Qaṭr al-Nadā does not say so; Ibn "
+                      "Hishām's longer book, Mughnī al-Labīb, does. In the same book he calls "
+                      "matā, “when?”, a noun of asking, and counts ayna, “where?”, and ayyāna, "
+                      "“when?”, among the nouns of asking.",
                 "examples": [
                     ("2:28:1", "ask_noun", "Kayfa takfurūna bi-llāhi, “how can you disbelieve in "
                                            "God?”: kayfa, a noun."),
@@ -1985,6 +1989,19 @@ LESSONS = [
                 "note": "Annā, “how?, from where?”, also asks; Mughnī names it only in another "
                         "scholar's view, so the practice still leaves it out.",
             },
+        ],
+        "how": {"title": "How to class a question word",
+                "steps": [
+                    "Hal, or an a- joined to the front? A particle: it only asks.",
+                    "Man, mā, mādhā, kam, ayy, kayfa, matā, ayna or ayyāna? A noun.",
+                    "To check a noun, look for the noun's signs: ayy takes khafḍ after min, and"
+                    " kayfa can follow ʿalā.",
+                ]},
+        "recap": [
+            "A question opens with a particle, hal or a-, or with a noun.",
+            "Man, mā, kam and ayy are nouns, and so, in Mughnī, are kayfa, matā, ayna and "
+            "ayyāna.",
+            "After kam, the thing counted comes in naṣb.",
         ],
         "practice": {"suras": [], "ayas": ["88:1", "76:1", "51:24", "94:1", "95:8", "88:17", "105:1", "23:112",
                                               "20:17", "101:2", "101:3", "82:17", "69:2", "80:18",
