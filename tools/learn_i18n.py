@@ -770,12 +770,8 @@ TR = {
         "Dalam [[idafa|idhafah]], sebuah isim diikuti isim dalam keadaan khafḍ yang melengkapinya: ghulāmu zaydin, “anak laki-laki Zayd”. Ibn Hishām menjelaskan makna yang dikandungnya: li-, “milik”, seperti pada anak laki-laki Zayd; min, “terbuat dari”, seperti pada khātamu ḥadīdin, “cincin dari besi”; dan fī, “di”, seperti pada makru l-layli, “bersekongkol pada malam hari”.",
     "Yawmi l-dīni, “the Day of Judgement”: al-dīni completes yawmi, and is in khafḍ.":
         "Yawmi l-dīni, “Hari Pembalasan”: al-dīni melengkapi yawmi, dan dalam keadaan khafḍ.",
-    "Aṣḥābi l-fīli, “the people of the elephant”.":
-        "Aṣḥābi l-fīli, “pasukan bergajah”.",
     "The first noun loses al- and tanwīn":
         "Isim pertama kehilangan al- dan tanwīn",
-    "Ibn Hishām says that annexation never comes together with tanwīn, with a nūn after the sign of iʿrāb, or with al-, except in a few phrases. So the first noun of an annexation has neither: rabbi, not al-rabbi and not rabbun. That bare first noun is how you know what follows is annexed.":
-        "Ibn Hishām mengatakan bahwa idhafah tidak pernah bersamaan dengan tanwīn, dengan nūn setelah tanda iʿrāb, atau dengan al-, kecuali dalam beberapa ungkapan. Jadi, isim pertama dalam idhafah tidak memiliki semua itu: rabbi, bukan al-rabbi dan bukan rabbun. Isim pertama tanpa tambahan itulah yang menunjukkan bahwa kata sesudahnya disandarkan.",
     "Rabbi l-ʿālamīna: rabbi is bare, and al-ʿālamīna after it is in khafḍ.":
         "Rabbi l-ʿālamīna: rabbi tanpa al- dan tanwīn, dan al-ʿālamīna sesudahnya dalam keadaan khafḍ.",
     "Abī lahabin: abī has no tanwīn, lahabin does. Only the last noun of an annexation can take it.":
@@ -794,10 +790,6 @@ TR = {
         "Dalam susunan [[atf|ʿaṭf]], sebuah huruf, paling sering wa-, “dan”, menghubungkan sebuah kata dengan kata sebelumnya, dan kata itu mengambil keadaan yang sama. Pelajaran 8 membahasnya.",
     "Al-shamsu wa-l-qamaru, “the sun and the moon”: both in rafʿ.":
         "Al-shamsu wa-l-qamaru, “matahari dan bulan”: keduanya dalam keadaan rafʿ.",
-    "Telling the three apart":
-        "Membedakan ketiganya",
-    "Look at the two words together. A particle between them, wa- or fa-, makes ʿaṭf. A second noun in khafḍ after a bare first noun makes iḍāfa. A describing word that matches its noun in state and in al- makes naʿt. So al-raḥmāni l-raḥīmi is naʿt, because both have al-; and yawmi l-dīni is iḍāfa, because yawmi has none. Sort them in the practice.":
-        "Perhatikan kedua kata itu bersama-sama. Huruf di antara keduanya, wa- atau fa-, menjadikannya ʿaṭf. Isim kedua dalam keadaan khafḍ sesudah isim pertama yang tanpa al- dan tanwīn menjadikannya iḍāfa. Kata yang menyifati dan sama dengan isimnya dalam keadaan dan dalam al- menjadikannya naʿt. Jadi al-raḥmāni l-raḥīmi adalah naʿt, karena keduanya ber-al-; dan yawmi l-dīni adalah iḍāfa, karena yawmi tidak. Pilahlah semuanya dalam latihan.",
     "Al-raḥīmi after al-raḥmāni: both have al-, so naʿt.":
         "Al-raḥīmi setelah al-raḥmāni: keduanya memakai al-, jadi naʿt.",
     "Al-dīni after the bare yawmi: iḍāfa.":
@@ -1860,6 +1852,30 @@ TR = {
         "Tidak setiap idhafah menjadikan makrifat. Jenis yang biasa, kata Ibn Hishām, memberi makrifat atau mempersempit makna. Tetapi ketika kata sifat, seperti isim fāʿil, disandarkan kepada kata yang diamalkannya, idhafah itu hanya pada lafaz: ia meringankan ungkapan dan tidak menjadikan apa pun makrifat. Latihan ini tidak memasukkan kata-kata seperti itu.",
     "A [[muannath_haqiqi|real feminine]] is a female being; a [[muannath_majazi|figurative feminine]] is feminine only in the language, as al-shams, “the sun”, is. With a figurative feminine the verb may take the -t or leave it; Ibn Hishām's example is the first āya below. A broken plural may take it too, even a plural of men.":
         "[[muannath_haqiqi|Muannats hakiki]] adalah makhluk betina; [[muannath_majazi|muannats majazi]] muannats hanya dalam bahasa, seperti al-shams, “matahari”. Pada muannats majazi, fiil boleh menerima -t atau meninggalkannya; contoh Ibn Hishām adalah āya pertama di bawah. Jamak taksir juga boleh menerimanya, meskipun jamak laki-laki.",
+    "Yawmi l-dīni and al-raḥmāni l-raḥīmi look alike: two nouns side by side, the second in khafḍ. Yet one is “the Day of Judgement” and the other “the Merciful, the Compassionate”. How two words are joined tells you which one owns, which one describes, and which is simply added.":
+        "Yawmi l-dīni dan al-raḥmāni l-raḥīmi tampak serupa: dua isim berdampingan, isim kedua dalam keadaan khafḍ. Namun, yang satu berarti “Hari Pembalasan”, sedangkan yang lain berarti “Yang Maha Pengasih, Yang Maha Penyayang”. Cara dua kata dirangkai menunjukkan mana yang memiliki, mana yang menerangkan, dan mana yang sekadar ditambahkan.",
+    "How to tell the three apart":
+        "Cara membedakan ketiganya",
+    "Look between the two words: a particle such as wa- or fa-? Then it is ʿaṭf, and the second takes the state of the first.":
+        "Lihat di antara kedua kata: apakah ada huruf seperti wa- atau fa-? Jika demikian, itu adalah ʿaṭf, dan isim kedua mengikuti keadaan isim pertama.",
+    "Is the first noun bare, with no al- and no tanwīn, and the second in khafḍ? Then it is iḍāfa: “the … of …”.":
+        "Apakah isim pertama tanpa al- dan tanpa tanwīn, sedangkan isim kedua dalam keadaan khafḍ? Jika demikian, itu adalah iḍāfa: “... dari ...”.",
+    "Does the second describe the first, matching it in state and in al-? Then it is naʿt.":
+        "Apakah yang kedua menerangkan yang pertama, sesuai dengannya dalam hal keadaan dan al-? Maka itu adalah naʿt.",
+    "Words that give a complete sense make speech; words that leave it open make a phrase.":
+        "Kata-kata yang memberikan makna lengkap membentuk kalam; kata-kata yang maknanya belum lengkap membentuk frasa.",
+    "Iḍāfa is a bare first noun, then a noun in khafḍ that completes it.":
+        "Iḍāfa adalah isim pertama tanpa al- dan tanpa tanwīn, lalu isim dalam khafḍ yang melengkapinya.",
+    "Naʿt is a describing word that matches its noun; ʿaṭf has a particle between and the same state.":
+        "Naʿt adalah kata yang menjelaskan dan sesuai dengan isimnya; ʿaṭf memiliki huruf di antaranya dan keadaan yang sama.",
+    "Aṣḥābi l-fīli, “the people of the elephant”: aṣḥābi is bare, and al-fīli, in khafḍ, completes it.":
+        "Aṣḥābi l-fīli, “pasukan bergajah”: aṣḥābi tanpa al- dan tanpa tanwīn, dan al-fīli, dalam khafḍ, melengkapinya.",
+    "The first noun of an annexation has neither al- nor tanwīn: rabbi, not al-rabbi and not rabbun. That bare first noun is how you know what follows is annexed. Ibn Hishām gives the rule: annexation never comes together with tanwīn, with a nūn after the sign of iʿrāb, or with al-, except in a few phrases.":
+        "Isim pertama dalam idhafah tidak memakai al- maupun tanwīn: rabbi, bukan al-rabbi dan bukan rabbun. Isim pertama yang tanpa itu menandakan bahwa kata sesudahnya disandarkan kepadanya. Ibn Hishām menjelaskan kaidahnya: idhafah tidak pernah bersamaan dengan tanwīn, dengan nūn setelah tanda iʿrāb, atau dengan al-, kecuali dalam beberapa frasa.",
+    "Trying it on al-Fātiḥa":
+        "Mencobanya pada al-Fātiḥa",
+    "Run the test on al-Fātiḥa. Al-raḥmāni l-raḥīmi: both have al-, nothing stands between them, and the second describes the first, so it is naʿt. Yawmi l-dīni: yawmi has neither al- nor tanwīn, and al-dīni after it is in khafḍ, so it is iḍāfa. Sort the rest in the practice.":
+        "Terapkan pengujian pada al-Fātiḥa. Al-raḥmāni l-raḥīmi: keduanya memiliki al-, tidak ada apa pun di antara keduanya, dan yang kedua menerangkan yang pertama, jadi ini adalah naʿt. Yawmi l-dīni: yawmi tidak memiliki al- maupun tanwīn, dan al-dīni setelahnya berstatus khafḍ, jadi ini adalah iḍāfa. Kelompokkan sisanya dalam latihan.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -2616,12 +2632,8 @@ TR = {
         "Dalam [[idafa|penyandaran]], isim diikuti oleh isim dalam keadaan khafḍ yang melengkapkannya: ghulāmu zaydin, “anak lelaki Zayd”. Ibn Hishām menerangkan makna yang dibawa oleh idafah ini: li-, “milik”, seperti dalam anak lelaki Zayd; min, “diperbuat daripada”, seperti dalam khātamu ḥadīdin, “cincin besi”; dan fī, “pada”, seperti dalam makru l-layli, “bermuslihat pada waktu malam”.",
     "Yawmi l-dīni, “the Day of Judgement”: al-dīni completes yawmi, and is in khafḍ.":
         "Yawmi l-dīni, “Hari Pembalasan”: al-dīni melengkapkan yawmi, dan dalam keadaan khafḍ.",
-    "Aṣḥābi l-fīli, “the people of the elephant”.":
-        "Aṣḥābi l-fīli, “tentera bergajah”.",
     "The first noun loses al- and tanwīn":
         "Isim pertama kehilangan al- dan tanwīn",
-    "Ibn Hishām says that annexation never comes together with tanwīn, with a nūn after the sign of iʿrāb, or with al-, except in a few phrases. So the first noun of an annexation has neither: rabbi, not al-rabbi and not rabbun. That bare first noun is how you know what follows is annexed.":
-        "Ibn Hishām berkata bahawa idafah tidak boleh hadir bersama tanwīn, dengan nūn selepas tanda iʿrāb, atau dengan al-, kecuali dalam beberapa frasa. Oleh itu, isim pertama dalam idafah tidak mempunyai mana-mana ciri tersebut: rabbi, bukan al-rabbi dan bukan rabbun. Isim pertama tanpa ciri-ciri itu menunjukkan bahawa isim selepasnya disandarkan kepadanya.",
     "Rabbi l-ʿālamīna: rabbi is bare, and al-ʿālamīna after it is in khafḍ.":
         "Rabbi l-ʿālamīna: rabbi tanpa al- dan tanwīn, dan al-ʿālamīna selepasnya dalam keadaan khafḍ.",
     "Abī lahabin: abī has no tanwīn, lahabin does. Only the last noun of an annexation can take it.":
@@ -2640,10 +2652,6 @@ TR = {
         "Dalam gabungan [[atf|ʿaṭf]], satu huruf, biasanya wa-, “dan”, menyambungkan satu perkataan dengan perkataan sebelumnya, dan perkataan itu mengambil keadaan yang sama. Pelajaran 8 membincangkannya.",
     "Al-shamsu wa-l-qamaru, “the sun and the moon”: both in rafʿ.":
         "Al-shamsu wa-l-qamaru, “matahari dan bulan”: kedua-duanya dalam rafʿ.",
-    "Telling the three apart":
-        "Membezakan ketiga-tiganya",
-    "Look at the two words together. A particle between them, wa- or fa-, makes ʿaṭf. A second noun in khafḍ after a bare first noun makes iḍāfa. A describing word that matches its noun in state and in al- makes naʿt. So al-raḥmāni l-raḥīmi is naʿt, because both have al-; and yawmi l-dīni is iḍāfa, because yawmi has none. Sort them in the practice.":
-        "Lihat kedua-dua perkataan itu bersama-sama. Huruf di antara kedua-duanya, wa- atau fa-, menjadikan ʿaṭf. Isim kedua dalam khafḍ selepas isim pertama yang tanpa al- dan tanwīn menjadikan iḍāfa. Perkataan yang menerangkan isim dan sepadan dengannya dari segi keadaan serta penggunaan al- menjadikan naʿt. Maka al-raḥmāni l-raḥīmi ialah naʿt kerana kedua-duanya mempunyai al-; dan yawmi l-dīni ialah iḍāfa kerana yawmi tidak mempunyai al-. Kelaskan semuanya dalam latihan.",
     "Al-raḥīmi after al-raḥmāni: both have al-, so naʿt.":
         "Al-raḥīmi selepas al-raḥmāni: kedua-duanya mempunyai al-, jadi naʿt.",
     "Al-dīni after the bare yawmi: iḍāfa.":
@@ -3706,5 +3714,29 @@ TR = {
         "Bukan setiap idafah menjadikan makrifah. Jenis biasa, kata Ibn Hishām, memberikan makrifah atau menyempitkan makna. Tetapi apabila kata sifat, seperti isim fāʿil, disandarkan kepada perkataan yang diamalkannya, idafah itu hanya pada lafaz: ia meringankan ungkapan dan tidak menjadikan apa-apa makrifah. Latihan ini tidak memasukkan perkataan seperti itu.",
     "A [[muannath_haqiqi|real feminine]] is a female being; a [[muannath_majazi|figurative feminine]] is feminine only in the language, as al-shams, “the sun”, is. With a figurative feminine the verb may take the -t or leave it; Ibn Hishām's example is the first āya below. A broken plural may take it too, even a plural of men.":
         "[[muannath_haqiqi|Muannas hakiki]] ialah makhluk betina; [[muannath_majazi|muannas majazi]] muannas hanya dalam bahasa, seperti al-shams, “matahari”. Bagi muannas majazi, fiil boleh menerima -t atau meninggalkannya; contoh Ibn Hishām ialah āya pertama di bawah. Jamak taksir juga boleh menerimanya, walaupun jamak bagi lelaki.",
+    "Yawmi l-dīni and al-raḥmāni l-raḥīmi look alike: two nouns side by side, the second in khafḍ. Yet one is “the Day of Judgement” and the other “the Merciful, the Compassionate”. How two words are joined tells you which one owns, which one describes, and which is simply added.":
+        "Yawmi l-dīni dan al-raḥmāni l-raḥīmi kelihatan serupa: dua isim yang bersebelahan, isim kedua dalam keadaan khafḍ. Namun, satu bermaksud “Hari Pembalasan” dan satu lagi “Yang Maha Pemurah, Yang Maha Penyayang”. Cara dua perkataan disatukan menunjukkan yang mana satu memiliki, yang mana satu menerangkan, dan yang mana satu sekadar ditambahkan.",
+    "How to tell the three apart":
+        "Cara membezakan ketiga-tiganya",
+    "Look between the two words: a particle such as wa- or fa-? Then it is ʿaṭf, and the second takes the state of the first.":
+        "Lihat antara dua perkataan itu: adakah huruf seperti wa- atau fa-? Maka itu ialah ʿaṭf, dan perkataan kedua mengikut keadaan perkataan pertama.",
+    "Is the first noun bare, with no al- and no tanwīn, and the second in khafḍ? Then it is iḍāfa: “the … of …”.":
+        "Adakah isim pertama tanpa al- dan tanpa tanwīn, manakala isim kedua dalam keadaan khafḍ? Maka itu ialah iḍāfa: “... bagi ...”",
+    "Does the second describe the first, matching it in state and in al-? Then it is naʿt.":
+        "Adakah yang kedua menerangkan yang pertama, sepadan dengannya dari segi keadaan dan al-? Maka itu ialah naʿt.",
+    "Words that give a complete sense make speech; words that leave it open make a phrase.":
+        "Perkataan yang memberikan makna lengkap membentuk kalam; perkataan yang membiarkan maknanya tergantung membentuk frasa.",
+    "Iḍāfa is a bare first noun, then a noun in khafḍ that completes it.":
+        "Iḍāfa ialah isim pertama tanpa al- dan tanpa tanwīn, diikuti isim dalam khafḍ yang melengkapkannya.",
+    "Naʿt is a describing word that matches its noun; ʿaṭf has a particle between and the same state.":
+        "Naʿt ialah perkataan yang menerangkan isim dan sepadan dengannya; ʿaṭf mempunyai huruf di antaranya dan keadaan yang sama.",
+    "Aṣḥābi l-fīli, “the people of the elephant”: aṣḥābi is bare, and al-fīli, in khafḍ, completes it.":
+        "Aṣḥābi l-fīli, “tentera bergajah”: aṣḥābi tanpa al- dan tanpa tanwīn, dan al-fīli, dalam khafḍ, melengkapkannya.",
+    "The first noun of an annexation has neither al- nor tanwīn: rabbi, not al-rabbi and not rabbun. That bare first noun is how you know what follows is annexed. Ibn Hishām gives the rule: annexation never comes together with tanwīn, with a nūn after the sign of iʿrāb, or with al-, except in a few phrases.":
+        "Isim pertama dalam idafah tidak mempunyai al- atau tanwīn: rabbi, bukan al-rabbi dan bukan rabbun. Isim pertama tanpa kedua-duanya itulah yang menandakan bahawa perkataan selepasnya disandarkan kepadanya. Ibn Hishām memberikan kaedahnya: idafah tidak pernah hadir bersama tanwīn, bersama nūn selepas tanda iʿrāb, atau bersama al-, kecuali dalam beberapa frasa.",
+    "Trying it on al-Fātiḥa":
+        "Mencubanya pada al-Fātiḥa",
+    "Run the test on al-Fātiḥa. Al-raḥmāni l-raḥīmi: both have al-, nothing stands between them, and the second describes the first, so it is naʿt. Yawmi l-dīni: yawmi has neither al- nor tanwīn, and al-dīni after it is in khafḍ, so it is iḍāfa. Sort the rest in the practice.":
+        "Jalankan ujian pada al-Fātiḥa. Al-raḥmāni l-raḥīmi: kedua-duanya mempunyai al-, tiada apa-apa yang memisahkan kedua-duanya, dan yang kedua menerangkan yang pertama, maka ia ialah naʿt. Yawmi l-dīni: yawmi tidak mempunyai al- mahupun tanwīn, dan al-dīni selepasnya dalam keadaan khafḍ, maka ia ialah iḍāfa. Kelaskan selebihnya dalam latihan.",
 },
 }

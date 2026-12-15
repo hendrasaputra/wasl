@@ -863,6 +863,10 @@ LESSONS = [
         "pages": (1, 5, 19),
         "goal": "Tell a complete sentence from a phrase, and name the three phrases two nouns "
                 "can make.",
+        "why": "Yawmi l-dīni and al-raḥmāni l-raḥīmi look alike: two nouns side by side, the "
+               "second in khafḍ. Yet one is “the Day of Judgement” and the other “the Merciful,"
+               " the Compassionate”. How two words are joined tells you which one owns, which "
+               "one describes, and which is simply added.",
         "steps": [
             {
                 "title": "Complete and incomplete",
@@ -889,16 +893,18 @@ LESSONS = [
                 "examples": [
                     ("1:4:3", "idafa", "Yawmi l-dīni, “the Day of Judgement”: al-dīni completes "
                                        "yawmi, and is in khafḍ."),
-                    ("105:1:7", "idafa", "Aṣḥābi l-fīli, “the people of the elephant”."),
+                    ("105:1:7", "idafa", "Aṣḥābi l-fīli, “the people of the elephant”: aṣḥābi "
+                                         "is bare, and al-fīli, in khafḍ, completes it."),
                 ],
             },
             {
                 "title": "The first noun loses al- and tanwīn",
                 "matn": ("QatrNada", "ولا تجامع الإضافة تنوينا ولا نونا تالية للإعراب مطلقا، ولا أل"),
-                "en": "Ibn Hishām says that annexation never comes together with tanwīn, with a "
-                      "nūn after the sign of iʿrāb, or with al-, except in a few phrases. So the "
-                      "first noun of an annexation has neither: rabbi, not al-rabbi and not "
-                      "rabbun. That bare first noun is how you know what follows is annexed.",
+                "en": "The first noun of an annexation has neither al- nor tanwīn: rabbi, not "
+                      "al-rabbi and not rabbun. That bare first noun is how you know what "
+                      "follows is annexed. Ibn Hishām gives the rule: annexation never comes "
+                      "together with tanwīn, with a nūn after the sign of iʿrāb, or with al-, "
+                      "except in a few phrases.",
                 "examples": [
                     ("1:2:4", "idafa", "Rabbi l-ʿālamīna: rabbi is bare, and al-ʿālamīna "
                                        "after it is in khafḍ."),
@@ -929,18 +935,33 @@ LESSONS = [
                 ],
             },
             {
-                "title": "Telling the three apart",
+                "title": "Trying it on al-Fātiḥa",
                 "matn": None,
-                "en": "Look at the two words together. A particle between them, wa- or fa-, "
-                      "makes ʿaṭf. A second noun in khafḍ after a bare first noun makes iḍāfa. "
-                      "A describing word that matches its noun in state and in al- makes naʿt. "
-                      "So al-raḥmāni l-raḥīmi is naʿt, because both have al-; and yawmi l-dīni "
-                      "is iḍāfa, because yawmi has none. Sort them in the practice.",
+                "en": "Run the test on al-Fātiḥa. Al-raḥmāni l-raḥīmi: both have al-, nothing "
+                      "stands between them, and the second describes the first, so it is naʿt. "
+                      "Yawmi l-dīni: yawmi has neither al- nor tanwīn, and al-dīni after it is "
+                      "in khafḍ, so it is iḍāfa. Sort the rest in the practice.",
                 "examples": [
                     ("1:1:4", "naat", "Al-raḥīmi after al-raḥmāni: both have al-, so naʿt."),
                     ("1:4:3", "idafa", "Al-dīni after the bare yawmi: iḍāfa."),
                 ],
             },
+        ],
+        "how": {"title": "How to tell the three apart",
+                "steps": [
+                    "Look between the two words: a particle such as wa- or fa-? Then it is "
+                    "ʿaṭf, and the second takes the state of the first.",
+                    "Is the first noun bare, with no al- and no tanwīn, and the second in "
+                    "khafḍ? Then it is iḍāfa: “the … of …”.",
+                    "Does the second describe the first, matching it in state and in al-? Then "
+                    "it is naʿt.",
+                ]},
+        "recap": [
+            "Words that give a complete sense make speech; words that leave it open make a "
+            "phrase.",
+            "Iḍāfa is a bare first noun, then a noun in khafḍ that completes it.",
+            "Naʿt is a describing word that matches its noun; ʿaṭf has a particle between and "
+            "the same state.",
         ],
         "practice": {"suras": [1, 111], "ayas": ["105:1", "105:5", "55:5", "55:6", "55:11", "55:22", "55:27",
                                                  "55:58", "55:68", "88:4", "88:10"],
