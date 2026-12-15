@@ -973,15 +973,13 @@ def check_lessons():
 
 
 def frame_errors(L, fills, terms):
-    """The why, how and recap around a lesson are ours, so they may only re-say what the steps
-    teach: all three or none, no term the learner has not met by this lesson, no digit (a
-    number belongs in a {count}), and every {count} one the builder can fill."""
+    """Every lesson carries a why, a how and a recap; they are ours, so they may only re-say what
+    the steps teach: no term the learner has not met by this lesson, no digit (a number belongs
+    in a {count}), and every {count} one the builder can fill."""
     have = [k for k in ("why", "how", "recap") if L.get(k)]
-    if not have:
-        return []
     where = f"lesson {L['n']}"
     if len(have) < 3:
-        return [f"{where}: has {', '.join(have)} but not all of why, how and recap"]
+        return [f"{where}: needs why, how and recap; has {', '.join(have) or 'none'}"]
     met = {k for M in lessons.LESSONS if M["n"] <= L["n"] for st in M["steps"]
            for k in re.findall(r"\[\[([a-z_]+)", st["en"] + st.get("note", ""))}
     err = []

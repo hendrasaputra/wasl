@@ -31,7 +31,7 @@ The teaching frame around the steps is ours, shown as ours, and held by check_le
   why     one line under the goal: what the lesson unlocks in reading
   how     {"title", "steps"}: the procedure the practice asks for, before the practice
   recap   the lesson in two to four lines, after it
-A lesson that has one has all three; they name only terms already taught and carry no digit.
+Every lesson has all three; they name only terms already taught and carry no digit.
 """
 import collections
 

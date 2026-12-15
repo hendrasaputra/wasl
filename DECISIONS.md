@@ -36,7 +36,8 @@ All seven of the first batch were settled on 2026-12-13, each as recommended.
    matters, and only lesson 7 gave the procedure its practice asks for. Each lesson now may carry
    `why`, `how` and `recap`, shown as our note; `check_lessons` holds them to the steps (all three
    or none, no untaught term, no digit). The English of a step now comes before its matn, which
-   follows as the evidence. Lessons 2-6 followed on 2026-12-15; 7-18 next, in batches.
+   follows as the evidence. Lessons 2-6 followed on 2026-12-15, then 7-18 one lesson per commit; the frame is now required
+   of every lesson by `check_lessons`.
 9. **A `why` line may draw on what the reader already knows outside the corpus,** marked as ours:
    lesson 19 opens with ilmu, alim, ulama and maklumat for the root ʿ-l-m. Only `why`, never a
    step: a step still rests on its matn.
