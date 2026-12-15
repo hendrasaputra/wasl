@@ -1084,8 +1084,6 @@ TR = {
         "Kepada siapa setiap kata ganti bersambung yang disorot merujuk: orang yang berbicara, orang yang diajak bicara, atau orang yang tidak hadir?",
     "Three joined pronouns, three states":
         "Tiga kata ganti yang bersambung, tiga keadaan",
-    "Ibn Hishām's three examples of a [[muttasil]] pronoun, one joined to the word before it, stand in three states. The tāʾ of qumtu, “I stood”, is the doer, in rafʿ; the kāf of akramaka, “he honoured you”, is the one honoured, in naṣb; the hāʾ of ghulāmuhu, “his boy”, is what ghulāmu is annexed to, in khafḍ. This lesson is the third.":
-        "Tiga contoh kata ganti [[muttasil]] dari Ibn Hishām, yang bersambung dengan kata sebelumnya, berada dalam tiga keadaan. Tāʾ pada qumtu, “aku berdiri”, adalah pelaku, dalam keadaan rafʿ; kāf pada akramaka, “dia memuliakanmu”, adalah yang dimuliakan, dalam keadaan naṣb; hāʾ pada ghulāmuhu, “anak laki-lakinya”, adalah tempat ghulāmu disandarkan, dalam keadaan khafḍ. Pelajaran ini membahas yang ketiga.",
     "Anʿamta, “You blessed”: the -ta is the doer.":
         "Anʿamta, “Engkau beri nikmat”: -ta adalah pelaku.",
     "Fa-ummuhu, “his mother”: -hu, what ummu is annexed to.":
@@ -1106,10 +1104,6 @@ TR = {
         "Lakum: -kum setelah la-.",
     "ʿAlayhim, “upon them”: -him after ʿalā.":
         "ʿAlayhim, “atas mereka”: -him setelah ʿalā.",
-    "The forms":
-        "Bentuk-bentuk",
-    "The books give the rule, not a table. These are the joined pronouns of khafḍ as the Qurʾān writes them: -ī, “my”; -nā, “our”; -ka and -ki, “your”, to a man and to a woman; -kumā, to two; -kum and -kunna, to men and to women; -hu, “his”; -hā, “her”; -humā, “their”, of two; -hum and -hunna, of men and of women. After i or y, -hu, -hum and -hunna are said -hi, -him and -hinna: bihi, ʿalayhim.":
-        "Buku-buku memberi kaidahnya, bukan tabel. Inilah kata ganti yang bersambung untuk khafḍ sebagaimana ditulis dalam Al-Qurʾān: -ī, “milikku”; -nā, “milik kami”; -ka dan -ki, “milikmu”, untuk laki-laki dan perempuan; -kumā, untuk dua orang; -kum dan -kunna, untuk laki-laki dan perempuan; -hu, “miliknya” (laki-laki); -hā, “miliknya” (perempuan); -humā, “milik mereka berdua”; -hum dan -hunna, “milik mereka”, untuk laki-laki dan perempuan. Setelah i atau y, -hu, -hum dan -hunna dilafalkan -hi, -him dan -hinna: bihi, ʿalayhim.",
     "Rabbihim, “their Lord”: -him after the i of rabbi.":
         "Rabbihim, “Tuhan mereka”: -him setelah i pada rabbi.",
     "Jīdihā, “her neck”: -hā.":
@@ -1968,6 +1962,30 @@ TR = {
         "Mithqāla dharratin, “seberat zarah”: mithqāla tidak memiliki tanwīn, dan dharratin, dalam keadaan khafḍ, melengkapinya.",
     "Everything above is iḍāfa “of meaning”, maʿnawiyya, because it makes the first term definite or specific. When an adjective is annexed to what it governs, as bālighu l-kaʿbati, “reaching the Kaʿba”, Ibn Hishām calls the iḍāfa lafẓiyya, “of form”: it is only for lightness, and does not make the adjective definite, as lesson 6 said.":
         "Semua yang di atas adalah iḍāfa “secara makna”, maʿnawiyya, karena menjadikan unsur pertama makrifat atau khusus. Ketika naʿt disandarkan kepada kata yang diamalkannya, seperti bālighu l-kaʿbati, “sampai ke Kaʿbah”, Ibn Hishām menyebut iḍāfa itu lafẓiyya, “secara lafaz”: hanya untuk meringankan, dan tidak menjadikan naʿt itu makrifat, sebagaimana kata pelajaran 6.",
+    "Dīnukum, rabbihim, ʿalayhim: “your religion”, “their Lord”, “upon them”. Arabic says “my”, “your” and “their” with a small pronoun joined to the end of a word, and that ending says who is meant. Misread it and you change whose Lord, whose religion.":
+        "Dīnukum, rabbihim, ʿalayhim: “agama kalian”, “Tuhan mereka”, “atas mereka”. Bahasa Arab mengatakan “-ku”, “-mu” dan “mereka” dengan kata ganti kecil yang disambung di akhir kata, dan akhiran itulah yang menunjukkan siapa yang dimaksud. Salah membacanya, dan Anda mengubah Tuhan siapa, agama siapa.",
+    "How to read a joined pronoun":
+        "Cara membaca kata ganti yang bersambung",
+    "Split it off the end of the word: -ī, -nā, -ka, -ki, -kum, -hu, -hā, -hum and the rest.":
+        "Pisahkan dari akhir kata: -ī, -nā, -ka, -ki, -kum, -hu, -hā, -hum dan seterusnya.",
+    "Name its person: -ī and -nā the speaker, a k- form the one spoken to, an h- form someone absent.":
+        "Tentukan siapa yang ditunjuknya: -ī dan -nā pembicara, bentuk k- lawan bicara, bentuk h- orang yang tidak hadir.",
+    "After a noun, or a particle of khafḍ, it is in khafḍ; after a verb it is not.":
+        "Setelah isim atau huruf khafḍ, ia berstatus khafḍ; setelah fiil, ia tidak demikian.",
+    "After an i or a y, read -hi for -hu and -him for -hum.":
+        "Setelah i atau y, baca -hi untuk -hu dan -him untuk -hum.",
+    "A joined pronoun on a noun is what the noun is annexed to, so it is in khafḍ.":
+        "Kata ganti yang bersambung pada isim adalah tempat isim itu disandarkan, sehingga kata ganti itu dalam keadaan khafḍ.",
+    "After a particle of khafḍ it stands where a noun in khafḍ would stand.":
+        "Setelah huruf khafḍ, ia menempati posisi yang ditempati isim dalam keadaan khafḍ.",
+    "The speaker's have -ī or -nā, the one spoken to's a k, the absent's an h.":
+        "Kata ganti pembicara berupa -ī atau -nā, kata ganti lawan bicara memakai k, kata ganti orang yang tidak hadir memakai h.",
+    "A [[muttasil]] pronoun, one joined to the word before it, can stand in any of the three states, and Ibn Hishām's three examples show them all. The tāʾ of qumtu, “I stood”, is the doer, in rafʿ; the kāf of akramaka, “he honoured you”, is the one honoured, in naṣb; the hāʾ of ghulāmuhu, “his boy”, is what ghulāmu is annexed to, in khafḍ. This lesson is the third.":
+        "Kata ganti [[muttasil]], yang bersambung dengan kata sebelumnya, dapat menempati salah satu dari tiga keadaan, dan ketiga contoh Ibn Hishām menunjukkan semuanya. Tāʾ pada qumtu, “aku berdiri”, adalah pelaku, dalam keadaan rafʿ; kāf pada akramaka, “dia menghormatimu”, adalah orang yang dihormati, dalam keadaan naṣb; hāʾ pada ghulāmuhu, “anak lelakinya”, adalah kata yang menjadi tempat ghulāmu disandarkan, dalam keadaan khafḍ. Pelajaran ini adalah pelajaran ketiga.",
+    "The forms, by person":
+        "Bentuknya, menurut orangnya",
+    "Here are the joined pronouns of khafḍ as the Qurʾān writes them, by person. The speaker: -ī, “my”, and -nā, “our”. The one spoken to: -ka and -ki, “your”, to a man and to a woman; -kumā, to two; -kum and -kunna, to men and to women. The absent: -hu, “his”; -hā, “her”; -humā, of two; -hum and -hunna, of men and of women. After i or y, -hu, -hum and -hunna are said -hi, -him and -hinna: bihi, ʿalayhim. The books give the rule, not this table; the table is ours.":
+        "Inilah kata ganti bersambung untuk khafḍ sebagaimana ditulis dalam Al-Qurʾān, menurut siapa yang ditunjuk. Pembicara: -ī, “-ku”, dan -nā, “kami”. Lawan bicara: -ka dan -ki, “-mu”, untuk laki-laki dan perempuan; -kumā, untuk dua orang; -kum dan -kunna, untuk laki-laki dan perempuan. Yang tidak hadir: -hu, “-nya” (laki-laki); -hā, “-nya” (perempuan); -humā, untuk dua orang; -hum dan -hunna, untuk laki-laki dan perempuan. Setelah i atau y, -hu, -hum dan -hunna dilafalkan -hi, -him dan -hinna: bihi, ʿalayhim. Kitab-kitab memberi kaidahnya, bukan tabel ini; tabel ini susunan kami.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -3038,8 +3056,6 @@ TR = {
         "Kepada siapakah setiap kata ganti nama bersambung yang diserlahkan merujuk: orang yang bercakap, orang yang diajak bercakap atau orang yang tidak hadir?",
     "Three joined pronouns, three states":
         "Tiga kata ganti nama yang bersambung, tiga keadaan",
-    "Ibn Hishām's three examples of a [[muttasil]] pronoun, one joined to the word before it, stand in three states. The tāʾ of qumtu, “I stood”, is the doer, in rafʿ; the kāf of akramaka, “he honoured you”, is the one honoured, in naṣb; the hāʾ of ghulāmuhu, “his boy”, is what ghulāmu is annexed to, in khafḍ. This lesson is the third.":
-        "Tiga contoh kata ganti nama [[muttasil]] oleh Ibn Hishām, yang bersambung dengan perkataan sebelumnya, menunjukkan tiga keadaan. Tāʾ dalam qumtu, “saya berdiri”, ialah pelaku, dalam keadaan rafʿ; kāf dalam akramaka, “dia memuliakan kamu”, ialah orang yang dimuliakan, dalam keadaan naṣb; hāʾ dalam ghulāmuhu, “budak lelakinya”, ialah sesuatu yang kepadanya ghulāmu disandarkan, dalam keadaan khafḍ. Pelajaran ini tentang yang ketiga.",
     "Anʿamta, “You blessed”: the -ta is the doer.":
         "Anʿamta, “Engkau kurniakan nikmat”: -ta ialah pelaku.",
     "Fa-ummuhu, “his mother”: -hu, what ummu is annexed to.":
@@ -3060,10 +3076,6 @@ TR = {
         "Lakum: -kum selepas la-.",
     "ʿAlayhim, “upon them”: -him after ʿalā.":
         "ʿAlayhim, “ke atas mereka”: -him selepas ʿalā.",
-    "The forms":
-        "Bentuk-bentuk",
-    "The books give the rule, not a table. These are the joined pronouns of khafḍ as the Qurʾān writes them: -ī, “my”; -nā, “our”; -ka and -ki, “your”, to a man and to a woman; -kumā, to two; -kum and -kunna, to men and to women; -hu, “his”; -hā, “her”; -humā, “their”, of two; -hum and -hunna, of men and of women. After i or y, -hu, -hum and -hunna are said -hi, -him and -hinna: bihi, ʿalayhim.":
-        "Buku-buku memberikan kaedah, bukan jadual. Inilah kata ganti nama bersambung bagi khafḍ sebagaimana ditulis dalam al-Qurʾān: -ī, “ku”; -nā, “kami”; -ka dan -ki, “mu”, untuk lelaki dan perempuan; -kumā, untuk dua orang; -kum dan -kunna, untuk lelaki dan perempuan; -hu, “nya” bagi lelaki; -hā, “nya” bagi perempuan; -humā, “mereka” bagi dua orang; -hum dan -hunna, “mereka”, bagi lelaki dan perempuan. Selepas i atau y, -hu, -hum dan -hunna disebut -hi, -him dan -hinna: bihi, ʿalayhim.",
     "Rabbihim, “their Lord”: -him after the i of rabbi.":
         "Rabbihim, “Tuhan mereka”: -him selepas i pada rabbi.",
     "Jīdihā, “her neck”: -hā.":
@@ -3922,5 +3934,29 @@ TR = {
         "Mithqāla dharratin, “berat sebutir zarah”: mithqāla tidak mempunyai tanwīn, dan dharratin, dalam keadaan khafḍ, melengkapkannya.",
     "Everything above is iḍāfa “of meaning”, maʿnawiyya, because it makes the first term definite or specific. When an adjective is annexed to what it governs, as bālighu l-kaʿbati, “reaching the Kaʿba”, Ibn Hishām calls the iḍāfa lafẓiyya, “of form”: it is only for lightness, and does not make the adjective definite, as lesson 6 said.":
         "Semua yang di atas ialah iḍāfa “dari segi makna”, maʿnawiyya, kerana ia menjadikan unsur pertama makrifah atau khusus. Apabila naʿt disandarkan kepada perkataan yang diamalkannya, seperti bālighu l-kaʿbati, “sampai ke Kaʿbah”, Ibn Hishām menamakan iḍāfa itu lafẓiyya, “dari segi lafaz”: ia hanya untuk meringankan, dan tidak menjadikan naʿt itu makrifah, seperti kata pelajaran 6.",
+    "Dīnukum, rabbihim, ʿalayhim: “your religion”, “their Lord”, “upon them”. Arabic says “my”, “your” and “their” with a small pronoun joined to the end of a word, and that ending says who is meant. Misread it and you change whose Lord, whose religion.":
+        "Dīnukum, rabbihim, ʿalayhim: “agama kamu”, “Tuhan mereka”, “ke atas mereka”. Bahasa Arab menyatakan “-ku”, “-mu” dan “mereka” dengan kata ganti nama kecil yang disambung pada hujung perkataan, dan hujung itulah yang menunjukkan siapa yang dimaksudkan. Tersalah membacanya, dan anda mengubah Tuhan siapa, agama siapa.",
+    "How to read a joined pronoun":
+        "Cara membaca kata ganti nama yang bersambung",
+    "Split it off the end of the word: -ī, -nā, -ka, -ki, -kum, -hu, -hā, -hum and the rest.":
+        "Pisahkannya daripada hujung perkataan: -ī, -nā, -ka, -ki, -kum, -hu, -hā, -hum dan selebihnya.",
+    "Name its person: -ī and -nā the speaker, a k- form the one spoken to, an h- form someone absent.":
+        "Tentukan siapa yang dirujuknya: -ī dan -nā orang yang bercakap, bentuk k- orang yang diajak bercakap, bentuk h- orang yang tidak hadir.",
+    "After a noun, or a particle of khafḍ, it is in khafḍ; after a verb it is not.":
+        "Selepas isim atau huruf khafḍ, ia berada dalam keadaan khafḍ; selepas fiil, ia tidak.",
+    "After an i or a y, read -hi for -hu and -him for -hum.":
+        "Selepas i atau y, baca -hi sebagai ganti -hu dan -him sebagai ganti -hum.",
+    "A joined pronoun on a noun is what the noun is annexed to, so it is in khafḍ.":
+        "Kata ganti nama yang bersambung pada isim ialah tempat isim itu disandarkan, maka kata ganti nama itu dalam keadaan khafḍ.",
+    "After a particle of khafḍ it stands where a noun in khafḍ would stand.":
+        "Selepas huruf khafḍ, ia berada pada kedudukan isim dalam khafḍ.",
+    "The speaker's have -ī or -nā, the one spoken to's a k, the absent's an h.":
+        "Kata ganti nama orang yang bercakap ialah -ī atau -nā, orang yang diajak bercakap memakai k, orang yang tidak hadir memakai h.",
+    "A [[muttasil]] pronoun, one joined to the word before it, can stand in any of the three states, and Ibn Hishām's three examples show them all. The tāʾ of qumtu, “I stood”, is the doer, in rafʿ; the kāf of akramaka, “he honoured you”, is the one honoured, in naṣb; the hāʾ of ghulāmuhu, “his boy”, is what ghulāmu is annexed to, in khafḍ. This lesson is the third.":
+        "Kata ganti nama [[muttasil]], yang bersambung dengan perkataan sebelumnya, boleh berada dalam ketiga-tiga keadaan, dan tiga contoh Ibn Hishām menunjukkan semuanya. Tāʾ dalam qumtu, “saya berdiri”, ialah pelaku, dalam rafʿ; kāf dalam akramaka, “dia memuliakan kamu”, ialah orang yang dimuliakan, dalam naṣb; hāʾ dalam ghulāmuhu, “budak lelakinya”, ialah tempat ghulāmu disandarkan, dalam khafḍ. Pelajaran ini tentang yang ketiga.",
+    "The forms, by person":
+        "Bentuknya, mengikut orang",
+    "Here are the joined pronouns of khafḍ as the Qurʾān writes them, by person. The speaker: -ī, “my”, and -nā, “our”. The one spoken to: -ka and -ki, “your”, to a man and to a woman; -kumā, to two; -kum and -kunna, to men and to women. The absent: -hu, “his”; -hā, “her”; -humā, of two; -hum and -hunna, of men and of women. After i or y, -hu, -hum and -hunna are said -hi, -him and -hinna: bihi, ʿalayhim. The books give the rule, not this table; the table is ours.":
+        "Inilah kata ganti nama bersambung bagi khafḍ sebagaimana ditulis dalam al-Qurʾān, mengikut siapa yang dirujuk. Orang yang bercakap: -ī, “-ku”, dan -nā, “kami”. Orang yang diajak bercakap: -ka dan -ki, “-mu”, untuk lelaki dan perempuan; -kumā, untuk dua orang; -kum dan -kunna, untuk lelaki dan perempuan. Orang yang tidak hadir: -hu, “-nya” bagi lelaki; -hā, “-nya” bagi perempuan; -humā, bagi dua orang; -hum dan -hunna, bagi lelaki dan perempuan. Selepas i atau y, -hu, -hum dan -hunna disebut -hi, -him dan -hinna: bihi, ʿalayhim. Kitab-kitab memberikan kaedahnya, bukan jadual ini; jadual ini susunan kami.",
 },
 }

@@ -1521,15 +1521,20 @@ LESSONS = [
         "book": "QatrNada",
         "pages": (1, 8, 9),
         "goal": "Find a pronoun joined to a noun or a particle, say whose it is, and say why it is in khafḍ.",
+        "why": "Dīnukum, rabbihim, ʿalayhim: “your religion”, “their Lord”, “upon them”. Arabic"
+               " says “my”, “your” and “their” with a small pronoun joined to the end of a "
+               "word, and that ending says who is meant. Misread it and you change whose Lord, "
+               "whose religion.",
         "steps": [
             {
                 "title": "Three joined pronouns, three states",
                 "matn": ("QatrNada", "أو بارز وهو إما متصل ك\"تاء\" \"قمت\" وكاف \"أكرمك\" وهاء \"غلامه\""),
-                "en": "Ibn Hishām's three examples of a [[muttasil]] pronoun, one joined to the word "
-                      "before it, stand in three states. The tāʾ of qumtu, “I stood”, is the doer, "
-                      "in rafʿ; the kāf of akramaka, “he honoured you”, is the one honoured, in "
-                      "naṣb; the hāʾ of ghulāmuhu, “his boy”, is what ghulāmu is annexed to, in "
-                      "khafḍ. This lesson is the third.",
+                "en": "A [[muttasil]] pronoun, one joined to the word before it, can stand in "
+                      "any of the three states, and Ibn Hishām's three examples show them all. "
+                      "The tāʾ of qumtu, “I stood”, is the doer, in rafʿ; the kāf of akramaka, "
+                      "“he honoured you”, is the one honoured, in naṣb; the hāʾ of ghulāmuhu, "
+                      "“his boy”, is what ghulāmu is annexed to, in khafḍ. This lesson is the "
+                      "third.",
                 "examples": [
                     ("1:7:3:2", "pron", "Anʿamta, “You blessed”: the -ta is the doer."),
                     ("101:9:1:3", "pron_annexed", "Fa-ummuhu, “his mother”: -hu, what ummu is "
@@ -1560,14 +1565,15 @@ LESSONS = [
                 ],
             },
             {
-                "title": "The forms",
+                "title": "The forms, by person",
                 "matn": None,
-                "en": "The books give the rule, not a table. These are the joined pronouns of khafḍ "
-                      "as the Qurʾān writes them: -ī, “my”; -nā, “our”; -ka and -ki, “your”, to a "
-                      "man and to a woman; -kumā, to two; -kum and -kunna, to men and to women; "
-                      "-hu, “his”; -hā, “her”; -humā, “their”, of two; -hum and -hunna, of men and "
-                      "of women. After i or y, -hu, -hum and -hunna are said -hi, -him and -hinna: "
-                      "bihi, ʿalayhim.",
+                "en": "Here are the joined pronouns of khafḍ as the Qurʾān writes them, by "
+                      "person. The speaker: -ī, “my”, and -nā, “our”. The one spoken to: -ka "
+                      "and -ki, “your”, to a man and to a woman; -kumā, to two; -kum and "
+                      "-kunna, to men and to women. The absent: -hu, “his”; -hā, “her”; -humā, "
+                      "of two; -hum and -hunna, of men and of women. After i or y, -hu, -hum "
+                      "and -hunna are said -hi, -him and -hinna: bihi, ʿalayhim. The books give"
+                      " the rule, not this table; the table is ours.",
                 "examples": [
                     ("97:4:6:2", "pron_annexed", "Rabbihim, “their Lord”: -him after the i of "
                                                  "rabbi."),
@@ -1586,6 +1592,21 @@ LESSONS = [
                     ("1:6:1:2", "pron", "Ihdinā: -nā after a verb."),
                 ],
             },
+        ],
+        "how": {"title": "How to read a joined pronoun",
+                "steps": [
+                    "Split it off the end of the word: -ī, -nā, -ka, -ki, -kum, -hu, -hā, -hum "
+                    "and the rest.",
+                    "Name its person: -ī and -nā the speaker, a k- form the one spoken to, an "
+                    "h- form someone absent.",
+                    "After a noun, or a particle of khafḍ, it is in khafḍ; after a verb it is "
+                    "not.",
+                    "After an i or a y, read -hi for -hu and -him for -hum.",
+                ]},
+        "recap": [
+            "A joined pronoun on a noun is what the noun is annexed to, so it is in khafḍ.",
+            "After a particle of khafḍ it stands where a noun in khafḍ would stand.",
+            "The speaker's have -ī or -nā, the one spoken to's a k, the absent's an h.",
         ],
         "practice": {"suras": [], "ayas": ["109:6", "1:7", "111:2", "111:5", "108:2", "106:2", "112:4", "97:4",
                                               "93:11", "101:9", "88:25", "88:26", "99:4", "94:1", "94:2", "94:4",
