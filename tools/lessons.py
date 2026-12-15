@@ -1623,6 +1623,9 @@ LESSONS = [
         "book": "Ajrumiyya",
         "pages": (1, 21, 21),
         "goal": "Find the noun called with yā, say which of the five kinds it is, and say whether it is built on ḍamma or in naṣb.",
+        "why": "Yā qawmi, yā ādamu, yā banī isrāʾīla: the Qurʾān calls out to its listeners "
+               "again and again. Calling a noun changes its ending in a way no other rule does,"
+               " and just two outcomes cover every case.",
         "steps": [
             {
                 "title": "The one called",
@@ -1637,11 +1640,13 @@ LESSONS = [
             {
                 "title": "Five kinds",
                 "matn": ("Ajrumiyya", "المنادى خمسة أنواع: المفرد العلم، والنكرة المقصودة"),
-                "en": "Ibn Ājurrūm sorts the munādā into five: a proper name on its own, yā zaydu; "
-                      "an indefinite noun meant for one particular thing, yā rajulu said to a man "
-                      "in front of you; an indefinite meant for no one in particular; an annexed "
-                      "noun, yā ʿabda llāhi; and a noun like an annexed one, completed by the word "
-                      "after it, yā ṭāliʿan jabalan, “O you climbing a mountain”.",
+                "en": "Whatever is called comes out one of two ways: built on ḍamma, or in "
+                      "naṣb. Which one depends on its kind, and Ibn Ājurrūm sorts the munādā "
+                      "into five: a proper name on its own, yā zaydu; an indefinite noun meant "
+                      "for one particular thing, yā rajulu said to a man in front of you; an "
+                      "indefinite meant for no one in particular; an annexed noun, yā ʿabda "
+                      "llāhi; and a noun like an annexed one, completed by the word after it, "
+                      "yā ṭāliʿan jabalan, “O you climbing a mountain”.",
                 "examples": [
                     ("20:11:4", "voc_damm", "Nūdiya yā mūsā, “he was called: O Mūsā”: a proper "
                                             "name on its own.",
@@ -1689,10 +1694,26 @@ LESSONS = [
                 "examples": [
                     ("71:2:2", "voc_nasb", "Yā qawmi: annexed to an -ī the text does not write, so "
                                            "naṣb, though it ends in kasra."),
-                    ("12:4:5", "voc_nasb", "Yā abati, “O my father”.",
+                    ("12:4:5", "voc_nasb", "Yā abati, “O my father”: annexed to “my”, so in "
+                                           "naṣb, said here with kasra.",
                      ("QatrNada", "ويا أمت، ويا ابن أم، ويا ابن عم\" بفتح وكسر")),
                 ],
             },
+        ],
+        "how": {"title": "How to read a called noun",
+                "steps": [
+                    "Find the noun right after yā.",
+                    "Is it annexed, completed by the word after it, or an indefinite meant for "
+                    "no one? Then it is in naṣb.",
+                    "Is it a proper name on its own, or an indefinite meant for the one in "
+                    "front of you? Then it is built on ḍamma, with no tanwīn.",
+                    "A kasra at the end, as in yā qawmi, is usually a dropped “my”: annexed, so"
+                    " in naṣb.",
+                ]},
+        "recap": [
+            "The noun called with yā is the munādā.",
+            "A name on its own, or one particular person addressed, is built on ḍamma.",
+            "An annexed noun, a noun like one, or no one in particular is in naṣb.",
         ],
         "practice": {"suras": [], "ayas": ["20:11", "20:49", "19:12", "3:42", "2:35", "11:44", "21:69", "34:10",
                                               "36:30", "2:40", "71:2", "12:4", "19:28", "2:179", "12:11"],
