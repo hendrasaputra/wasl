@@ -26,6 +26,12 @@ Markup inside English text:
   [[key|words]]   link to a term, shown as `words`
   {written} {kalimat} {tanwin}   counts the builder fills in from the corpus, so a number in a
                                  sentence can never drift from the data it describes
+
+The teaching frame around the steps is ours, shown as ours, and held by check_lessons():
+  why     one line under the goal: what the lesson unlocks in reading
+  how     {"title", "steps"}: the procedure the practice asks for, before the practice
+  recap   the lesson in two to four lines, after it
+A lesson that has one has all three; they name only terms already taught and carry no digit.
 """
 import collections
 
@@ -131,15 +137,20 @@ LESSONS = [
         "book": "Ajrumiyya",
         "pages": (1, 5, 5),
         "goal": "Tell a noun, a verb and a particle apart in a verse of the Qurʾān.",
+        "why": "Al-ḥamdu, naʿbudu, ihdinā: which of these is a noun, and which a verb? Every "
+               "later question of grammar, why an ending changes, how a sentence is built, "
+               "starts from sorting each word into one of three kinds, and al-Fātiḥa, which "
+               "you already know by heart, is enough to learn it on.",
         "steps": [
             {
                 "title": "What speech is",
                 "matn": ("Ajrumiyya", "الكلام: هو اللفظ المركب المفيد بالوضع"),
-                "en": "Ibn Ājurrūm opens with [[kalam]], speech, and gives it four conditions. "
-                      "It is an [[lafz|utterance]], made of sounds with letters. It is "
+                "en": "In grammar, [[kalam]], speech, means words that leave the listener with "
+                      "a complete sense. Ibn Ājurrūm sets four conditions on it. It is an "
+                      "[[lafz|utterance]], made of sounds with letters. It is "
                       "[[murakkab|composed]] of more than one word. It is [[mufid]]: it leaves "
-                      "the listener with a complete sense. And it is so [[wad|by convention]], "
-                      "the way the language was set.",
+                      "a complete sense. And it is so [[wad|by convention]], the way the "
+                      "language was set.",
                 "examples": [("1:2", "sentence",
                               "Four written words and a complete sense: praise belongs to God, "
                               "Lord of the worlds.")],
@@ -147,20 +158,25 @@ LESSONS = [
             {
                 "title": "A word is not yet speech",
                 "matn": ("QatrNada", "الكلمة: قول مفرد. وهي اسم وفعل وحرف"),
-                "en": "Ibn Hishām defines the single [[kalima]] as “a single utterance”. Speech "
-                      "is built from words, and one word on its own is usually not yet speech: "
-                      "it does not leave you with a complete sense, unless the rest is "
-                      "understood.",
+                "en": "Speech is built from words, and a single word, a [[kalima]], is usually "
+                      "not yet speech: on its own it leaves no complete sense, unless the rest is "
+                      "understood. Ibn Hishām defines it simply as “a single utterance”.",
                 "examples": [("1:2:1", "al", "Al-ḥamdu, “the praise”, on its own: a word, "
                                               "not yet a sentence.")],
             },
             {
                 "title": "Three kinds, and no fourth",
                 "matn": ("Ajrumiyya", "وأقسامه ثلاثة: اسم، وفعل، وحرف جاء لمعنى"),
-                "en": "Every word is one of three kinds: an [[ism]], a [[fil]], or a [[harf]] "
-                      "“that comes for a meaning”. There is no fourth kind, so every word you "
-                      "meet in the Qurʾān or in al-Shāfiʿī's Risāla is one of these three.",
-                "examples": [],
+                "en": "Every word is one of three kinds: an [[ism]], a noun; a [[fil]], a verb; "
+                      "or a [[harf]], a particle “that comes for a meaning”. There is no fourth "
+                      "kind, so whatever word you meet in the Qurʾān or in al-Shāfiʿī's Risāla, "
+                      "you only ever have three answers to choose from. The next steps show how "
+                      "to tell them apart.",
+                "examples": [
+                    ("1:6:2", "al", "Al-ṣirāṭa, “the path”: a noun."),
+                    ("1:5:4", "verb", "Nastaʿīnu, “we ask for help”: a verb."),
+                    ("1:7:8:2", "harf", "Lā, “not”: a particle."),
+                ],
             },
             {
                 "title": "How to recognise a noun",
@@ -180,9 +196,10 @@ LESSONS = [
             {
                 "title": "The particles of khafḍ",
                 "matn": ("Ajrumiyya", "وهي: من، وإلى، وعن، وعلى، وفي, ورب، والباء، والكاف، واللام"),
-                "en": "Ibn Ājurrūm names them: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- and li-. "
-                      "Three of them, bi-, ka- and li-, are a single letter written onto the "
-                      "front of the next word.",
+                "en": "A particle of khafḍ marks the word after it as a noun. Ibn Ājurrūm "
+                      "names nine: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- and li-. Three of them, "
+                      "bi-, ka- and li-, are a single letter written onto the front of the next "
+                      "word, so look for them inside a written word, not only before it.",
                 "examples": [
                     ("1:2:2:1", "harf", "Li-, “for”, written onto Allāh: li-llāhi."),
                     ("1:7:4:1", "harf", "ʿAlā, “upon”, here with the pronoun -him attached."),
@@ -192,9 +209,12 @@ LESSONS = [
                 "title": "The particles of oath",
                 "matn": ("Ajrumiyya", "وحروف القسم وهي: الواو، والباء، والتاء"),
                 "en": "The particles of oath are wa-, bi- and ta-, as in wa-llāhi, “by God”; "
-                      "ta- comes only before Allāh, as in ta-llāhi. A noun after any of them is "
+                      "ta- comes only before Allāh, as in ta-llāhi. A word after any of them is "
                       "a noun for that reason alone.",
-                "examples": [],
+                "examples": [
+                    ("103:1:1", "kh_harf", "Wa-l-ʿaṣri, “by the time”: after the wa- of oath, so "
+                                           "ʿaṣr is a noun."),
+                ],
             },
             {
                 "title": "How to recognise a verb",
@@ -210,9 +230,8 @@ LESSONS = [
                     ("1:7:3:2", "pron",
                      "A trap: the tāʾ of anʿamta is not the verb's sign. It carries a vowel and "
                      "is the subject, “you”: a pronoun, and a word of its own. The sign is a tāʾ "
-                     "with no vowel, as in qālat, “she said”. Ibn Hishām counts a tāʾ like this "
-                     "one among the signs of the NOUN: a noun is known by something being said "
-                     "about it, like the tāʾ of ḍarabtu, “I struck”.",
+                     "with no vowel, as in qālat, “she said”. Ibn Hishām even counts a tāʾ like "
+                     "anʿamta's, as in ḍarabtu, “I struck”, among the signs of the noun.",
                      ("QatrNada", "فأما الاسم فيعرف بأل ك\"الرجل\" وبالتنوين ك\"رجل\" وبالحديث عنه كتاء")),
                     ("1:6:1:1", "imperative",
                      "Ihdi, “guide”, is a command, and a command takes none of the four. Ibn "
@@ -245,6 +264,22 @@ LESSONS = [
                                      "verb, it gives the sense “You alone”."),
                 ],
             },
+        ],
+        "how": {"title": "How to sort a word",
+                "steps": [
+                    "Split the written word first: a bi-, wa- or li- on the front, a pronoun "
+                    "like -nā or -him on the end. Each piece is a word of its own.",
+                    "Is it a noun? Look for al-, tanwīn, a khafḍ ending, or a particle of khafḍ "
+                    "or of oath just before it. A pronoun is a noun too.",
+                    "Is it a verb? Ask whether it could take qad, sa- or sawfa, or end in a -t "
+                    "with no vowel. A command is a verb, though it takes none of them.",
+                    "Neither? Then it is a particle.",
+                ]},
+        "recap": [
+            "Speech leaves a complete sense; a single word on its own usually does not.",
+            "Every word is a noun, a verb or a particle, and there is no fourth kind.",
+            "The noun and the verb each have signs; a particle is what has neither.",
+            "Count as the grammarians do: one written word can hold two or three words.",
         ],
         "practice": {"suras": [1], "mode": "kind",
                      "ask": "Is each highlighted word a noun, a verb or a particle?"},
@@ -1754,15 +1789,21 @@ LESSONS = [
         "book": "Miftah",
         "pages": (1, 26, 36),
         "goal": "Weigh a word against f-ʿ-l, and tell the three patterns of the bare three-letter past verb apart: faʿala, faʿila and faʿula.",
+        "why": "If you speak Malay or Indonesian, you already know the root ʿ-l-m: ilmu, alim, "
+               "ulama and maklumat all come from it. Arabic builds its words this way, a root "
+               "poured into a pattern. Learn to see the two apart and a new word often arrives "
+               "with its meaning half known; it is also how Arabic dictionaries, and the Roots "
+               "part of this site, are ordered.",
         "steps": [
             {
                 "title": "One word, many words",
                 "matn": ("Miftah", "وهو أن تصرف الكلمة المفردة فتتولد منها ألفاظ مختلفة"),
-                "en": "Al-Jurjānī opens his book on [[sarf]] by defining it: you turn a single word "
-                      "so that different words, with different meanings, are born from it. What "
-                      "stays through all of them is the [[asl|root]], usually three letters. "
-                      "ʿ-l-m runs through al-ʿālamīna, “the worlds”, ʿallama, “He taught”, and "
-                      "yaʿlam, “he knows”.",
+                "en": "[[sarf]] is the study of how one word becomes many. Al-Jurjānī defines it "
+                      "at the opening of his book: you turn a single word so that different "
+                      "words, with different meanings, are born from it. What stays through all "
+                      "of them is the [[asl|root]], usually three letters. ʿ-l-m runs through "
+                      "al-ʿālamīna, “the worlds”, ʿallama, “He taught”, and yaʿlam, “he knows”: "
+                      "the vowels and added letters change, the three letters stay in order.",
                 "examples": [
                     ("1:2:4:2", "root:Elm", "Al-ʿālamīna, “the worlds”: ʿ-l-m."),
                     ("96:4:2", "root:Elm", "ʿAllama bi-l-qalami, “He taught by the pen”: ʿ-l-m."),
@@ -1787,10 +1828,12 @@ LESSONS = [
             {
                 "title": "Added letters weigh themselves",
                 "matn": ("Miftah", "فنقول: ضرب على وزن \"فعل \" وبنائه ووزانه، ودحرج مثال"),
-                "en": "Al-Jurjānī weighs ḍaraba as faʿala and daḥraja as faʿlala, and akhraja, "
-                      "“he brought out”, as afʿala: a letter that is not of the root goes into the "
-                      "pattern as it is. So al-akram, “the most generous”, is afʿal, its alif "
-                      "added; and maghḍūb, “angered”, is mafʿūl, its m and its ū added.",
+                "en": "A letter that is not of the root goes into the pattern just as it is. "
+                      "Al-Jurjānī weighs ḍaraba as faʿala, and akhraja, “he brought out”, as "
+                      "afʿala: the root is kh-r-j, and the alif in front is added, so it stays an "
+                      "alif on the scale. In the same way al-akram, “the most generous”, is "
+                      "afʿal, its alif added; and maghḍūb, “angered”, is mafʿūl, its m and its ū "
+                      "added around gh-ḍ-b.",
                 "examples": [
                     ("96:3:3", "wazn:afʿal", "Wa-rabbuka l-akramu, “and your Lord is the Most "
                                              "Generous”: akram, on afʿal."),
@@ -1801,22 +1844,43 @@ LESSONS = [
             {
                 "title": "Three patterns for the three-letter past",
                 "matn": ("Miftah", "فالثلاثي ثلاثة أبنية: فعل، وفعل، وفعل"),
-                "en": "The bare three-letter past verb, the [[mujarrad]], has three patterns. "
-                      "Written without vowels they look alike, فعل; al-Jurjānī tells them apart "
-                      "by the vowel on the ʿayn, the middle root letter: faʿala with fatḥa, faʿila "
-                      "with kasra, faʿula with ḍamma. Look at that vowel only: an ending for the "
-                      "doer (-at, -tu, -ū) comes after the pattern and does not change it.",
+                "en": "The bare three-letter past verb, the [[mujarrad]], comes on one of three "
+                      "patterns, and a single vowel tells them apart: the vowel on the ʿayn, the "
+                      "middle root letter. Faʿala has fatḥa there, faʿila kasra, faʿula ḍamma. "
+                      "Our unvowelled copy of al-Jurjānī shows why the vowel is everything: his "
+                      "list reads فعل، وفعل، وفعل, three words that look the same. An ending for "
+                      "the doer (-at, -tu, -ū) comes after the pattern and does not change it.",
                 "examples": [
                     ("105:1:4", "wazn:faʿala", "Faʿala, “he did”: fatḥa on the ʿayn."),
                     ("75:7:2", "wazn:faʿila", "Fa-idhā bariqa l-baṣaru, “when the sight is "
-                                              "dazzled”: bariqa, kasra on the r."),
+                                              "dazzled”: the root is b-r-q, and the r, at the "
+                                              "ʿayn, has kasra, so bariqa is faʿila."),
                     ("61:3:1", "wazn:faʿula", "Kabura maqtan ʿinda llāhi, “it is greatly hateful "
-                                              "to God”: kabura, ḍamma on the b."),
+                                              "to God”: the root is k-b-r, and the b, at the "
+                                              "ʿayn, has ḍamma, so kabura is faʿula."),
                 ],
                 "note": "A verb whose root has a weak or a doubled letter, like qāla, ramā or "
                         "radda, does not show the vowel on its ʿayn. Those come in their own "
                         "lessons, so the practice leaves them out, along with the passive.",
             },
+        ],
+        "how": {"title": "How to weigh a past verb",
+                "steps": [
+                    "Take off what is not the verb: a fa- or wa- in front, and an ending for the "
+                    "doer behind, such as -at, -tu, -ū or -nā.",
+                    "Find the three root letters and set them against f, ʿ and l.",
+                    "Read the vowel on the middle one, the letter at the ʿayn: fatḥa is faʿala, "
+                    "kasra is faʿila, ḍamma is faʿula.",
+                    "If the middle letter is a long ā, or the last two are one doubled letter, "
+                    "the vowel cannot be seen: such verbs wait for their own lesson.",
+                ]},
+        "recap": [
+            "Many words grow from one root, usually of three letters, that stays through all "
+            "of them.",
+            "A pattern weighs a word against f-ʿ-l; a letter that is not of the root stands in it "
+            "as it is.",
+            "The bare past verb is faʿala, faʿila or faʿula, and only the vowel on the middle "
+            "root letter tells which.",
         ],
         "practice": {"suras": [], "ayas": ["105:1", "96:1", "96:2", "111:2", "95:4", "87:2", "75:7", "92:8", "81:14",
                                           "82:5", "26:80", "37:12", "101:6", "25:76", "23:102", "61:3"],

@@ -83,6 +83,11 @@ UI = {
  "from_book":  {"en": "From", "id": "Dari", "ms": "Daripada"},
  "goal":       {"en": "By the end you can", "id": "Di akhir pelajaran Anda dapat",
                 "ms": "Di akhir pelajaran anda boleh"},
+ "recap_h":    {"en": "In short", "id": "Ringkasnya", "ms": "Ringkasnya"},
+ "read_min":   {"en": "About {n} minutes to read", "id": "Sekitar {n} menit membaca",
+                "ms": "Kira-kira {n} minit membaca"},
+ "try_first":  {"en": "Try the practice first", "id": "Coba latihannya dulu",
+                "ms": "Cuba latihannya dahulu"},
  "editorial":  {"en": "Our note, not the book's", "id": "Catatan kami, bukan dari kitab",
                 "ms": "Catatan kami, bukan daripada kitab"},
  "practice":   {"en": "Practice", "id": "Latihan", "ms": "Latihan"},
@@ -963,6 +968,31 @@ def check_lessons():
                                f"{lessons.SHOWS[kind]}")
                 if len(ex) > 3:
                     err += anchor_errors(f"{where} example {ref}", *ex[3])
+        err += frame_errors(L, fills, terms)
+    return err
+
+
+def frame_errors(L, fills, terms):
+    """The why, how and recap around a lesson are ours, so they may only re-say what the steps
+    teach: all three or none, no term the learner has not met by this lesson, no digit (a
+    number belongs in a {count}), and every {count} one the builder can fill."""
+    have = [k for k in ("why", "how", "recap") if L.get(k)]
+    if not have:
+        return []
+    where = f"lesson {L['n']}"
+    if len(have) < 3:
+        return [f"{where}: has {', '.join(have)} but not all of why, how and recap"]
+    met = {k for M in lessons.LESSONS if M["n"] <= L["n"] for st in M["steps"]
+           for k in re.findall(r"\[\[([a-z_]+)", st["en"] + st.get("note", ""))}
+    err = []
+    for part, text in [("why", L["why"]), ("how", L["how"]["title"])] + \
+            [("how", t) for t in L["how"]["steps"]] + [("recap", t) for t in L["recap"]]:
+        err += [f"{where} {part}: term [[{k}]] not taught by this lesson"
+                for k in re.findall(r"\[\[([a-z_]+)", text) if k not in terms or k not in met]
+        err += [f"{where} {part}: unknown count {{{k}}}" for k in re.findall(r"\{([a-z]+)\}", text)
+                if k not in fills]
+        if re.search(r"\d", text):
+            err.append(f"{where} {part}: a digit in our own prose: {text[:50]!r}")
     return err
 
 

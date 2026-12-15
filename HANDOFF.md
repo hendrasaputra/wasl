@@ -317,6 +317,9 @@ the vowel on the ʿayn of a bare sound past verb, faʿala, faʿila or faʿula. W
 doubled roots, the passive and derived forms get none, since their ʿayn does not show the vowel.
 test_wasl re-reads `bb` from the vowel WRITTEN on the second Arabic letter, not the corpus's
 Buckwalter. It also adds the `root:` claim kind (root:Elm) and the faʿila and faʿula WAZN rows.
+Lessons 1 and 19 pilot the teaching frame (DECISIONS.md 8-9): `why`, `how`, `recap` per lesson,
+held by `build_learn.frame_errors()`; the matn now renders under its step's English. Lessons 2-18
+still lack the frame and still open many steps with an author's name: roll out in batches.
 Open questions for the owner are in DECISIONS.md, with the settled ones logged at its end. Drafts are
 now written by the Codex CLI, not qwen, with `assist.LEXICON` in the prompt. Lesson 3 added the SIGN of iʿrāb, `build_learn.sign()`, put in the page as `sg`: the
 lens and the practice say it rather than read the last vowel, because dīni ('my religion')

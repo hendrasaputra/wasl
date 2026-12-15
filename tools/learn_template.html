@@ -184,6 +184,13 @@ a.term:hover{color:var(--act)}
 .ex .where{font:13px var(--sans);color:var(--ink-3)}
 .ex.aya{grid-template-columns:1fr}
 .ex.aya .words{grid-row:auto}
+.l-head .why{margin:14px 0 0;font-size:18px;color:var(--ink-2)}
+.linkbtn{border:0;background:none;padding:0;font:inherit;color:var(--ink);cursor:pointer;
+  text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+.how ol,.recap ul{margin:6px 0 0;padding-left:22px}
+.how li,.recap li{margin:6px 0}
+.recap{margin:22px 0 0;padding:14px 16px;border-radius:12px;background:var(--card);border:1px solid var(--rule)}
+.recap h2{margin-top:2px}
 .stepnote{font-size:15px;color:var(--ink-2);border-left:2px solid var(--rule-2);padding-left:12px}
 
 /* ---------- Qurʾān words: each one is a button that opens the lens ---------- */
@@ -358,7 +365,8 @@ const tr = (k, o = {}) => Object.entries(o).reduce((s, [a, b]) => s.replace('{' 
 const EN0 = JSON.parse(JSON.stringify({lessons: D.lessons, curriculum: D.curriculum, terms: D.terms}));
 function localise(){
   const t = LANG === 'en' ? null : own(D.tr, LANG), x = s => (s && own(t, s)) || s;
-  D.lessons = EN0.lessons.map(L => ({...L, title_en: x(L.title_en), goal: x(L.goal),
+  D.lessons = EN0.lessons.map(L => ({...L, title_en: x(L.title_en), goal: x(L.goal), why: x(L.why),
+    how: L.how && {title: x(L.how.title), steps: L.how.steps.map(x)}, recap: L.recap?.map(x),
     practice: {...L.practice, ask: x(L.practice.ask)},
     steps: L.steps.map(st => ({...st, title: x(st.title), en: x(st.en), note: x(st.note),
       examples: st.examples.map(e => [e[0], e[1], x(e[2]), ...e.slice(3)])}))}));
@@ -762,19 +770,32 @@ function lesson(L){
   const sura = L.practice.suras[0];
   const steps = L.steps.map(st => `<section class="step">
       ${st.title ? `<h2>${esc(st.title)}</h2>` : ''}
-      ${st.matn ? quote(st.matn) : `<span class="ed-flag">${esc(tr('editorial'))}</span>`}
+      ${st.matn ? '' : `<span class="ed-flag">${esc(tr('editorial'))}</span>`}
       <p>${md(st.en, sura)}</p>
+      ${st.matn ? quote(st.matn) : ''}
       ${st.examples.map(exampleHTML).join('')}
       ${st.note ? `<p class="stepnote">${md(st.note, sura)}</p>` : ''}
     </section>`).join('');
+  // the frame around the steps is ours: why under the goal, then how and recap before the practice
+  const flag = `<span class="ed-flag">${esc(tr('editorial'))}</span>`;
+  const frame = L.how ? `<section class="step how">${flag}<h2>${esc(L.how.title)}</h2>
+      <ol>${L.how.steps.map(t => `<li>${md(t, sura)}</li>`).join('')}</ol></section>
+    <section class="recap">${flag}<h2>${esc(tr('recap_h'))}</h2>
+      <ul>${L.recap.map(t => `<li>${md(t, sura)}</li>`).join('')}</ul></section>` : '';
+  const words = [...L.steps.flatMap(st => [st.en, st.note || '', ...st.examples.map(e => e[2])]),
+                 L.why || '', ...(L.how?.steps || []), ...(L.recap || [])].join(' ').split(/\s+/).length;
   const nxt = after(L.n);
   return `<a class="back" href="#">${esc(tr('all_lessons'))}</a>
     <header class="l-head"><div class="n">${esc(tr('lesson_of', {n: L.n, m: TOTAL}))} · ${esc(tr('topic_of', {n: topicOf(L.n).n, m: D.curriculum.length}))}: ${esc(topicOf(L.n).en)}</div>
       <h1><span class="ar" lang="ar">${esc(L.title_ar)}</span>${esc(L.title_en)}</h1>
       <p class="src small">${esc(tr('from_book'))} ${cite(L.book, L.pages[0], L.pages[1])}. <a href="#source/${L.book}">${esc(tr('the_matn'))}</a></p>
+      ${L.why ? `<p class="why">${md(L.why, sura)}</p>` : ''}
       <div class="goal"><b>${esc(tr('goal'))}</b>${esc(L.goal)}</div>
-      <p class="small gap">${esc(tr('tap_hint'))}</p></header>
+      <p class="small gap">${esc(tr('read_min', {n: Math.max(1, Math.ceil(words / 150))}))}.
+        <button class="linkbtn" type="button" data-begin="1">${esc(tr('try_first'))}</button></p>
+      <p class="small">${esc(tr('tap_hint'))}</p></header>
     ${steps}
+    ${frame}
     <section class="practice" id="practice"></section>
     ${nxt ? `<div class="upnext"><span class="small">${esc(tr('up_next'))}</span><h3><a href="${nxt.href}">${esc(nxt.title)}</a></h3>
       <p class="small">${esc(nxt.d)}${nxt.soon ? '. ' + esc(tr('coming')) + '.' : ''}</p></div>` : ''}`;

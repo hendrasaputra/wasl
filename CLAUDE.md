@@ -294,6 +294,10 @@ like the summaries, and `tools/build_learn.py check()` (run by validate.py) hold
 - **A practice explanation is an `R("...")` literal** in `learn_template.html`; the builder
   collects them for translation. A reason built by concatenating English outside R() is shown
   in English to every language.
+- **A lesson teaches before it cites.** A step states the idea, then the book backs it: the matn
+  renders under the English. `why` (under the goal), `how` (the procedure the practice asks for)
+  and `recap` are our note, all three or none, and may use only terms the steps have taught and
+  no digit. Only `why` may lean on what the reader knows outside the corpus.
 - **The corpus's classing yields to a cited book.** Where a grammar book in `sources.tsv` says
   what a word is (Qaṭr: man and kam are nouns; Mughnī: kayfa, matā, ayna, ayyāna), the site
   follows it with the page in a comment; where none does (annā), the corpus's tag stays and the

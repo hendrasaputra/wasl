@@ -28,3 +28,15 @@ All seven of the first batch were settled on 2026-12-13, each as recommended.
    sources.tsv): kayfa p. 270, matā p. 440, ayna and ayyāna p. 607. Lesson 17 teaches them in a
    new step and practises them. **Annā stays out:** Mughnī names it only in Ibn ʿAṭiyya's view
    that it is a ẓarf, and inferring Ibn Hishām's own view from his answer would be ours, not his.
+
+### 2026-12-15: the teaching frame
+
+8. **Lessons get a teaching frame, piloted on lessons 1 and 19.** A copy review found the steps
+   read as a tour of the books: a third opened with an author's name, none said why the lesson
+   matters, and only lesson 7 gave the procedure its practice asks for. Each lesson now may carry
+   `why`, `how` and `recap`, shown as our note; `check_lessons` holds them to the steps (all three
+   or none, no untaught term, no digit). The English of a step now comes before its matn, which
+   follows as the evidence. Rolling out to lessons 2-18 in batches.
+9. **A `why` line may draw on what the reader already knows outside the corpus,** marked as ours:
+   lesson 19 opens with ilmu, alim, ulama and maklumat for the root ʿ-l-m. Only `why`, never a
+   step: a step still rests on its matn.

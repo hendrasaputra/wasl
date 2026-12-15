@@ -24,20 +24,14 @@ TR = {
         "Apakah setiap kata yang disorot adalah isim, fiil, atau huruf?",
     "What speech is":
         "Apa itu kalam",
-    "Ibn Ājurrūm opens with [[kalam]], speech, and gives it four conditions. It is an [[lafz|utterance]], made of sounds with letters. It is [[murakkab|composed]] of more than one word. It is [[mufid]]: it leaves the listener with a complete sense. And it is so [[wad|by convention]], the way the language was set.":
-        "Ibn Ājurrūm membuka dengan [[kalam]], yaitu ucapan, dan memberinya empat syarat. Ia berupa [[lafz|lafaz]], yaitu bunyi yang terdiri dari huruf. Ia [[murakkab|tersusun]] dari lebih dari satu kata. Ia [[mufid]]: ia meninggalkan pendengar dengan makna yang utuh. Dan ia demikian [[wad|menurut ketetapan]], yaitu cara bahasa itu ditetapkan.",
     "Four written words and a complete sense: praise belongs to God, Lord of the worlds.":
         "Empat kata tertulis dan satu makna yang lengkap: segala puji bagi Allah, Tuhan seluruh alam.",
     "A word is not yet speech":
         "Satu kata belum menjadi kalam",
-    "Ibn Hishām defines the single [[kalima]] as “a single utterance”. Speech is built from words, and one word on its own is usually not yet speech: it does not leave you with a complete sense, unless the rest is understood.":
-        "Ibn Hishām mendefinisikan [[kalima]] sebagai “satu lafaz”. Kalam tersusun dari kata-kata, dan satu kata saja biasanya belum menjadi kalam: ia tidak meninggalkan Anda dengan makna yang lengkap, kecuali bagian lainnya dipahami.",
     "Al-ḥamdu, “the praise”, on its own: a word, not yet a sentence.":
         "Al-ḥamdu, “pujian”, sendirian: satu kata, belum menjadi kalimat.",
     "Three kinds, and no fourth":
         "Tiga jenis, dan tidak ada yang keempat",
-    "Every word is one of three kinds: an [[ism]], a [[fil]], or a [[harf]] “that comes for a meaning”. There is no fourth kind, so every word you meet in the Qurʾān or in al-Shāfiʿī's Risāla is one of these three.":
-        "Setiap kata adalah salah satu dari tiga jenis: [[ism]], [[fil]], atau [[harf]] “yang datang untuk suatu makna”. Tidak ada jenis keempat, sehingga setiap kata yang Anda temui dalam Al-Qurʾān atau dalam Risāla al-Shāfiʿī adalah salah satu dari ketiganya.",
     "How to recognise a noun":
         "Cara mengenali isim",
     "A noun is known by its signs, and one sign is enough: the [[khafd]] ending; [[tanwin]]; the article [[al|al-]]; and coming after one of the [[huruf_khafd]] or the [[huruf_qasam]].":
@@ -52,24 +46,18 @@ TR = {
         "Rabbi berakhir dengan khafḍ, yaitu -i genitif, sehingga ia isim.",
     "The particles of khafḍ":
         "Huruf-huruf khafḍ",
-    "Ibn Ājurrūm names them: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- and li-. Three of them, bi-, ka- and li-, are a single letter written onto the front of the next word.":
-        "Ibn Ājurrūm menyebutkannya: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- dan li-. Tiga di antaranya, bi-, ka- dan li-, adalah satu huruf yang ditulis menyambung di depan kata berikutnya.",
     "Li-, “for”, written onto Allāh: li-llāhi.":
         "Li-, “bagi”, ditulis menyambung pada Allāh: li-llāhi.",
     "ʿAlā, “upon”, here with the pronoun -him attached.":
         "ʿAlā, “atas”, di sini dengan kata ganti -him yang menyambung.",
     "The particles of oath":
         "Huruf-huruf sumpah",
-    "The particles of oath are wa-, bi- and ta-, as in wa-llāhi, “by God”; ta- comes only before Allāh, as in ta-llāhi. A noun after any of them is a noun for that reason alone.":
-        "Huruf sumpah adalah wa-, bi-, dan ta-, seperti wa-llāhi, “demi Allah”; ta- hanya datang sebelum Allāh, seperti ta-llāhi. Isim setelah salah satunya adalah isim karena alasan itu saja.",
     "How to recognise a verb":
         "Cara mengenali fiil",
     "The verb has four signs of its own: [[qad]]; the [[sin|sa-]] and [[sawfa]] of the future; and the [[ta_tanith]]. A sign shows that a word is a verb, but its absence shows nothing: none of al-Fātiḥa's verbs carries one. The test is whether the word would take one: you can say sa-naʿbudu, “we will worship”, or qad anʿama, “He has blessed”. The command is the exception to this test, as the third example shows.":
         "Fiil memiliki empat tanda khusus: [[qad]]; [[sin|sa-]] dan [[sawfa]] untuk masa depan; serta [[ta_tanith]]. Tanda menunjukkan bahwa sebuah kata adalah fiil, tetapi ketiadaannya tidak menunjukkan apa pun: tidak ada satu pun fiil dalam al-Fātiḥa yang membawanya. Ujiannya adalah apakah kata itu bisa menerimanya: Anda bisa mengatakan sa-naʿbudu, “kami akan menyembah”, atau qad anʿama, “Dia telah memberi nikmat”. Perintah adalah pengecualian dari ujian ini, seperti ditunjukkan oleh contoh ketiga.",
     "Naʿbudu, “we worship”: it would take sa- or qad.":
         "Naʿbudu, “kami menyembah”: ia bisa menerima sa- atau qad.",
-    "A trap: the tāʾ of anʿamta is not the verb's sign. It carries a vowel and is the subject, “you”: a pronoun, and a word of its own. The sign is a tāʾ with no vowel, as in qālat, “she said”. Ibn Hishām counts a tāʾ like this one among the signs of the NOUN: a noun is known by something being said about it, like the tāʾ of ḍarabtu, “I struck”.":
-        "Jebakan: tāʾ pada anʿamta bukan tanda fiil. Ia berharakat dan merupakan pelaku, “Engkau”: kata ganti, dan kata tersendiri. Tandanya adalah tāʾ tanpa harakat, seperti pada qālat, “dia (perempuan) berkata”. Ibn Hishām memasukkan tāʾ seperti ini ke dalam tanda-tanda ISIM: isim dikenali karena ada sesuatu yang diberitakan tentangnya, seperti tāʾ pada ḍarabtu, “aku memukul”.",
     "Ihdi, “guide”, is a command, and a command takes none of the four. Ibn Ājurrūm's list does not cover the imperative; you will meet its sign later.":
         "Ihdi, “tunjukilah”, adalah perintah, dan perintah tidak menerima satu pun dari keempat tanda itu. Daftar Ibn Ājurrūm tidak mencakup perintah; Anda akan menemui tandanya nanti.",
     "The particle":
@@ -1672,8 +1660,6 @@ TR = {
         "Apakah setiap fiil lampau yang disorot berwazan faʿala, faʿila, atau faʿula?",
     "One word, many words":
         "Satu kata, banyak kata",
-    "Al-Jurjānī opens his book on [[sarf]] by defining it: you turn a single word so that different words, with different meanings, are born from it. What stays through all of them is the [[asl|root]], usually three letters. ʿ-l-m runs through al-ʿālamīna, “the worlds”, ʿallama, “He taught”, and yaʿlam, “he knows”.":
-        "Al-Jurjānī membuka bukunya tentang [[sarf]] dengan mendefinisikannya: satu kata diubah sehingga lahir kata-kata berbeda dengan makna yang berbeda pula. Yang tetap ada dalam semuanya adalah [[asl|akar]], biasanya terdiri dari tiga huruf. ʿ-l-m terdapat dalam al-ʿālamīna, “alam-alam”, ʿallama, “Dia mengajar”, dan yaʿlam, “dia mengetahui”.",
     "Al-ʿālamīna, “the worlds”: ʿ-l-m.":
         "Al-ʿālamīna, “alam-alam”: ʿ-l-m.",
     "ʿAllama bi-l-qalami, “He taught by the pen”: ʿ-l-m.":
@@ -1690,24 +1676,16 @@ TR = {
         "Kayfa faʿala rabbuka, “bagaimana Tuhanmu bertindak”: faʿala, timbangan itu sendiri.",
     "Added letters weigh themselves":
         "Huruf tambahan ditimbang dengan dirinya sendiri",
-    "Al-Jurjānī weighs ḍaraba as faʿala and daḥraja as faʿlala, and akhraja, “he brought out”, as afʿala: a letter that is not of the root goes into the pattern as it is. So al-akram, “the most generous”, is afʿal, its alif added; and maghḍūb, “angered”, is mafʿūl, its m and its ū added.":
-        "Al-Jurjānī menimbang ḍaraba sebagai faʿala dan daḥraja sebagai faʿlala, serta akhraja, “dia mengeluarkan”, sebagai afʿala: huruf yang bukan bagian dari akar dimasukkan ke dalam wazan apa adanya. Jadi, al-akram, “yang paling murah hati”, adalah afʿal, dengan alif tambahan; dan maghḍūb, “yang dimurkai”, adalah mafʿūl, dengan tambahan m dan ū.",
     "Wa-rabbuka l-akramu, “and your Lord is the Most Generous”: akram, on afʿal.":
         "Wa-rabbuka l-akramu, “dan Tuhanmu adalah Yang Maha Pemurah”: akram, mengikuti wazan afʿal.",
     "Ghayri l-maghḍūbi ʿalayhim, “not of those who are angered against”: maghḍūb, on mafʿūl.":
         "Ghayri l-maghḍūbi ʿalayhim, “bukan termasuk orang-orang yang dimurkai”: maghḍūb, berwazan mafʿūl.",
     "Three patterns for the three-letter past":
         "Tiga wazan untuk fiil lampau tiga huruf",
-    "The bare three-letter past verb, the [[mujarrad]], has three patterns. Written without vowels they look alike, فعل; al-Jurjānī tells them apart by the vowel on the ʿayn, the middle root letter: faʿala with fatḥa, faʿila with kasra, faʿula with ḍamma. Look at that vowel only: an ending for the doer (-at, -tu, -ū) comes after the pattern and does not change it.":
-        "Fiil lampau tiga huruf tanpa tambahan, [[mujarrad]], memiliki tiga wazan. Jika ditulis tanpa harakat, bentuknya tampak sama, فعل; al-Jurjānī membedakannya berdasarkan harakat pada ʿayn, huruf tengah akar kata: faʿala dengan fatḥa, faʿila dengan kasra, faʿula dengan ḍamma. Perhatikan harakat itu saja: akhiran pelaku (-at, -tu, -ū) ditambahkan setelah wazan dan tidak mengubahnya.",
     "A verb whose root has a weak or a doubled letter, like qāla, ramā or radda, does not show the vowel on its ʿayn. Those come in their own lessons, so the practice leaves them out, along with the passive.":
         "Fiil yang akarnya memiliki huruf lemah atau huruf rangkap, seperti qāla, ramā atau radda, tidak menampakkan harakat pada ʿayn-nya. Fiil-fiil tersebut dibahas dalam pelajaran tersendiri, jadi latihan ini tidak menyertakannya, begitu pula bentuk pasif.",
     "Faʿala, “he did”: fatḥa on the ʿayn.":
         "Faʿala, “dia melakukan”: fatḥa pada ʿayn.",
-    "Fa-idhā bariqa l-baṣaru, “when the sight is dazzled”: bariqa, kasra on the r.":
-        "Fa-idhā bariqa l-baṣaru, “ketika penglihatan silau”: bariqa, kasra pada huruf r.",
-    "Kabura maqtan ʿinda llāhi, “it is greatly hateful to God”: kabura, ḍamma on the b.":
-        "Kabura maqtan ʿinda llāhi, “sangat dibenci oleh Allah”: kabura, ḍamma pada huruf b.",
     "bare form":
         "mujarrad, bentuk tanpa tambahan",
     "A verb made of its root letters alone, with nothing added: faʿala, faʿila, faʿula. A verb with letters added is mazīd.":
@@ -1718,6 +1696,74 @@ TR = {
         "Faʿila: kasrah pada huruf akar tengah.",
     "Faʿula: ḍamma on the middle root letter.":
         "Faʿula: ḍamma pada huruf akar tengah.",
+    "Al-ḥamdu, naʿbudu, ihdinā: which of these is a noun, and which a verb? Every later question of grammar, why an ending changes, how a sentence is built, starts from sorting each word into one of three kinds, and al-Fātiḥa, which you already know by heart, is enough to learn it on.":
+        "Al-ḥamdu, naʿbudu, ihdinā: manakah yang isim, dan manakah yang fiil? Setiap pertanyaan nahwu berikutnya, mengapa akhiran berubah, bagaimana kalimat dibangun, berawal dari memilah setiap kata ke dalam salah satu dari tiga jenis, dan al-Fātiḥa, yang sudah Anda hafal, cukup untuk mempelajarinya.",
+    "How to sort a word":
+        "Cara memilah kata",
+    "Split the written word first: a bi-, wa- or li- on the front, a pronoun like -nā or -him on the end. Each piece is a word of its own.":
+        "Pisahkan kata tertulis terlebih dahulu: bi-, wa- atau li- di awal, kata ganti seperti -nā atau -him di akhir. Setiap bagian adalah kata tersendiri.",
+    "Is it a noun? Look for al-, tanwīn, a khafḍ ending, or a particle of khafḍ or of oath just before it. A pronoun is a noun too.":
+        "Apakah itu isim? Cari al-, tanwīn, akhiran khafḍ, atau huruf khafḍ atau huruf sumpah tepat sebelumnya. Kata ganti juga termasuk isim.",
+    "Is it a verb? Ask whether it could take qad, sa- or sawfa, or end in a -t with no vowel. A command is a verb, though it takes none of them.":
+        "Apakah itu fiil? Tanyakan apakah kata itu dapat menerima qad, sa- atau sawfa, atau berakhiran -t tanpa harakat. Kata perintah adalah fiil, meskipun tidak menerima satu pun dari tanda itu.",
+    "Neither? Then it is a particle.":
+        "Bukan keduanya? Kalau begitu, itu huruf.",
+    "Speech leaves a complete sense; a single word on its own usually does not.":
+        "Ucapan menyampaikan makna yang utuh; satu kata saja biasanya tidak.",
+    "Every word is a noun, a verb or a particle, and there is no fourth kind.":
+        "Setiap kata adalah isim, fiil, atau huruf, dan tidak ada jenis keempat.",
+    "The noun and the verb each have signs; a particle is what has neither.":
+        "Isim dan fiil masing-masing memiliki tanda; huruf adalah yang tidak memiliki keduanya.",
+    "Count as the grammarians do: one written word can hold two or three words.":
+        "Hitunglah seperti para ahli nahwu: satu kata tertulis dapat memuat dua atau tiga kata.",
+    "In grammar, [[kalam]], speech, means words that leave the listener with a complete sense. Ibn Ājurrūm sets four conditions on it. It is an [[lafz|utterance]], made of sounds with letters. It is [[murakkab|composed]] of more than one word. It is [[mufid]]: it leaves a complete sense. And it is so [[wad|by convention]], the way the language was set.":
+        "Dalam nahwu, [[kalam]], yaitu ucapan, berarti kata-kata yang memberi pendengar makna yang utuh. Ibn Ājurrūm menetapkan empat syarat baginya. Ia berupa [[lafz|lafaz]], yaitu bunyi yang terdiri dari huruf. Ia [[murakkab|tersusun]] dari lebih dari satu kata. Ia [[mufid]]: memberikan makna yang utuh. Dan ia demikian [[wad|menurut ketetapan]], yaitu cara bahasa itu ditetapkan.",
+    "Speech is built from words, and a single word, a [[kalima]], is usually not yet speech: on its own it leaves no complete sense, unless the rest is understood. Ibn Hishām defines it simply as “a single utterance”.":
+        "Ucapan tersusun dari kata-kata, dan satu kata, yaitu [[kalima]], biasanya belum menjadi ucapan: jika berdiri sendiri, ia tidak memberikan makna yang utuh, kecuali bagian lainnya dipahami. Ibn Hishām mendefinisikannya secara sederhana sebagai “satu lafaz”.",
+    "Every word is one of three kinds: an [[ism]], a noun; a [[fil]], a verb; or a [[harf]], a particle “that comes for a meaning”. There is no fourth kind, so whatever word you meet in the Qurʾān or in al-Shāfiʿī's Risāla, you only ever have three answers to choose from. The next steps show how to tell them apart.":
+        "Setiap kata termasuk salah satu dari tiga jenis: [[ism]], isim; [[fil]], fiil; atau [[harf]], huruf “yang datang untuk suatu makna”. Tidak ada jenis keempat, jadi kata apa pun yang Anda jumpai dalam Al-Qurʾān atau dalam Risāla al-Shāfiʿī, pilihan jawabannya selalu hanya tiga. Langkah-langkah berikutnya menunjukkan cara membedakan ketiganya.",
+    "Al-ṣirāṭa, “the path”: a noun.":
+        "Al-ṣirāṭa, “jalan”: isim.",
+    "Nastaʿīnu, “we ask for help”: a verb.":
+        "Nastaʿīnu, “kami memohon pertolongan”: fiil.",
+    "Lā, “not”: a particle.":
+        "Lā, “tidak”: huruf.",
+    "A particle of khafḍ marks the word after it as a noun. Ibn Ājurrūm names nine: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- and li-. Three of them, bi-, ka- and li-, are a single letter written onto the front of the next word, so look for them inside a written word, not only before it.":
+        "Huruf khafḍ menandai kata sesudahnya sebagai isim. Ibn Ājurrūm menyebutkan sembilan: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- dan li-. Tiga di antaranya, bi-, ka- dan li-, berupa satu huruf yang ditulis menyatu di depan kata berikutnya, jadi carilah ketiganya di dalam kata tertulis, bukan hanya sebelum kata tersebut.",
+    "The particles of oath are wa-, bi- and ta-, as in wa-llāhi, “by God”; ta- comes only before Allāh, as in ta-llāhi. A word after any of them is a noun for that reason alone.":
+        "Huruf sumpah adalah wa-, bi-, dan ta-, seperti pada wa-llāhi, “demi Allah”; ta- hanya digunakan sebelum Allāh, seperti pada ta-llāhi. Kata yang muncul setelah salah satu dari huruf tersebut adalah isim semata-mata karena alasan itu.",
+    "Wa-l-ʿaṣri, “by the time”: after the wa- of oath, so ʿaṣr is a noun.":
+        "Wa-l-ʿaṣri, “demi masa”: setelah wa- sumpah, jadi ʿaṣr adalah isim.",
+    "A trap: the tāʾ of anʿamta is not the verb's sign. It carries a vowel and is the subject, “you”: a pronoun, and a word of its own. The sign is a tāʾ with no vowel, as in qālat, “she said”. Ibn Hishām even counts a tāʾ like anʿamta's, as in ḍarabtu, “I struck”, among the signs of the noun.":
+        "Jebakan: tāʾ pada anʿamta bukan tanda fiil. Tāʾ itu berharakat dan merupakan subjek, “Engkau”: kata ganti, dan kata tersendiri. Tandanya adalah tāʾ tanpa harakat, seperti pada qālat, “dia (perempuan) berkata”. Ibn Hishām bahkan menghitung tāʾ seperti pada anʿamta, misalnya ḍarabtu, “aku memukul”, di antara tanda-tanda isim.",
+    "If you speak Malay or Indonesian, you already know the root ʿ-l-m: ilmu, alim, ulama and maklumat all come from it. Arabic builds its words this way, a root poured into a pattern. Learn to see the two apart and a new word often arrives with its meaning half known; it is also how Arabic dictionaries, and the Roots part of this site, are ordered.":
+        "Jika Anda berbahasa Indonesia atau Melayu, Anda sudah mengenal akar ʿ-l-m: ilmu, alim, ulama, dan maklumat semuanya berasal darinya. Bahasa Arab membangun kata-katanya dengan cara ini: akar yang dituangkan ke dalam wazan. Begitu Anda bisa membedakan keduanya, kata baru sering datang dengan maknanya sudah setengah diketahui; begitu pula kamus-kamus bahasa Arab, dan bagian Akar kata di situs ini, disusun.",
+    "How to weigh a past verb":
+        "Cara menimbang fiil lampau",
+    "Take off what is not the verb: a fa- or wa- in front, and an ending for the doer behind, such as -at, -tu, -ū or -nā.":
+        "Hilangkan bagian yang bukan fiil: fa- atau wa- di depannya, dan akhiran pelaku di belakangnya, seperti -at, -tu, -ū, atau -nā.",
+    "Find the three root letters and set them against f, ʿ and l.":
+        "Temukan tiga huruf akar dan padankan dengan f, ʿ, dan l.",
+    "Read the vowel on the middle one, the letter at the ʿayn: fatḥa is faʿala, kasra is faʿila, ḍamma is faʿula.":
+        "Baca harakat pada huruf tengah, yaitu huruf di posisi ʿayn: fatḥa berarti faʿala, kasra berarti faʿila, ḍamma berarti faʿula.",
+    "If the middle letter is a long ā, or the last two are one doubled letter, the vowel cannot be seen: such verbs wait for their own lesson.":
+        "Jika huruf tengahnya berupa ā panjang, atau dua huruf terakhirnya merupakan satu huruf bertasydid, harakatnya tidak dapat terlihat: fiil seperti ini menunggu pelajarannya sendiri.",
+    "Many words grow from one root, usually of three letters, that stays through all of them.":
+        "Banyak kata terbentuk dari satu akar, biasanya terdiri dari tiga huruf, yang tetap ada pada semuanya.",
+    "A pattern weighs a word against f-ʿ-l; a letter that is not of the root stands in it as it is.":
+        "Wazan menimbang kata dengan f-ʿ-l; huruf yang bukan bagian dari akar tetap berada di dalamnya apa adanya.",
+    "The bare past verb is faʿala, faʿila or faʿula, and only the vowel on the middle root letter tells which.":
+        "Fiil lampau mujarrad, tanpa tambahan, adalah faʿala, faʿila atau faʿula, dan hanya harakat pada huruf akar tengah yang menentukan yang mana.",
+    "[[sarf]] is the study of how one word becomes many. Al-Jurjānī defines it at the opening of his book: you turn a single word so that different words, with different meanings, are born from it. What stays through all of them is the [[asl|root]], usually three letters. ʿ-l-m runs through al-ʿālamīna, “the worlds”, ʿallama, “He taught”, and yaʿlam, “he knows”: the vowels and added letters change, the three letters stay in order.":
+        "[[sarf]] adalah ilmu tentang bagaimana satu kata menjadi banyak. Al-Jurjānī mendefinisikannya di awal bukunya: satu kata diubah sehingga lahir darinya kata-kata berbeda dengan makna yang berbeda pula. Yang tetap ada dalam semuanya adalah [[asl|akar]], biasanya terdiri dari tiga huruf. ʿ-l-m terdapat dalam al-ʿālamīna, “alam-alam”, ʿallama, “Dia mengajar”, dan yaʿlam, “dia mengetahui”: harakat dan huruf tambahan berubah, tiga huruf itu tetap dan berurutan.",
+    "A letter that is not of the root goes into the pattern just as it is. Al-Jurjānī weighs ḍaraba as faʿala, and akhraja, “he brought out”, as afʿala: the root is kh-r-j, and the alif in front is added, so it stays an alif on the scale. In the same way al-akram, “the most generous”, is afʿal, its alif added; and maghḍūb, “angered”, is mafʿūl, its m and its ū added around gh-ḍ-b.":
+        "Huruf yang bukan bagian dari akar masuk ke dalam wazan apa adanya. Al-Jurjānī menimbang ḍaraba sebagai faʿala, dan akhraja, “dia mengeluarkan”, sebagai afʿala: akarnya kh-r-j, dan alif di depannya adalah tambahan, maka ia tetap alif pada timbangan. Demikian pula al-akram, “yang paling murah hati”, adalah afʿal, dengan alif tambahan; dan maghḍūb, “yang dimurkai”, adalah mafʿūl, dengan m dan ū ditambahkan di sekitar gh-ḍ-b.",
+    "The bare three-letter past verb, the [[mujarrad]], comes on one of three patterns, and a single vowel tells them apart: the vowel on the ʿayn, the middle root letter. Faʿala has fatḥa there, faʿila kasra, faʿula ḍamma. Our unvowelled copy of al-Jurjānī shows why the vowel is everything: his list reads فعل، وفعل، وفعل, three words that look the same. An ending for the doer (-at, -tu, -ū) comes after the pattern and does not change it.":
+        "Fiil lampau tiga huruf tanpa tambahan, [[mujarrad]], datang dalam salah satu dari tiga wazan, dan satu harakat membedakannya: harakat pada ʿayn, huruf tengah akar kata. Faʿala berharakat fatḥa di sana, faʿila kasra, faʿula ḍamma. Salinan al-Jurjānī kami yang tanpa harakat menunjukkan mengapa harakat itu menentukan segalanya: daftarnya berbunyi فعل، وفعل، وفعل, tiga kata yang tampak sama. Akhiran pelaku (-at, -tu, -ū) datang setelah wazan dan tidak mengubahnya.",
+    "Fa-idhā bariqa l-baṣaru, “when the sight is dazzled”: the root is b-r-q, and the r, at the ʿayn, has kasra, so bariqa is faʿila.":
+        "Fa-idhā bariqa l-baṣaru, “ketika penglihatan silau”: akarnya b-r-q, dan huruf r, pada posisi ʿayn, berharakat kasra, maka bariqa berwazan faʿila.",
+    "Kabura maqtan ʿinda llāhi, “it is greatly hateful to God”: the root is k-b-r, and the b, at the ʿayn, has ḍamma, so kabura is faʿula.":
+        "Kabura maqtan ʿinda llāhi, “sangat dibenci oleh Allah”: akarnya k-b-r, dan huruf b, pada posisi ʿayn, berharakat ḍamma, maka kabura berwazan faʿula.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -1728,20 +1774,14 @@ TR = {
         "Adakah setiap perkataan yang ditekankan itu isim, fiil atau huruf?",
     "What speech is":
         "Apakah kalam itu",
-    "Ibn Ājurrūm opens with [[kalam]], speech, and gives it four conditions. It is an [[lafz|utterance]], made of sounds with letters. It is [[murakkab|composed]] of more than one word. It is [[mufid]]: it leaves the listener with a complete sense. And it is so [[wad|by convention]], the way the language was set.":
-        "Ibn Ājurrūm membuka dengan [[kalam]], iaitu ucapan, dan memberinya empat syarat. Ia ialah [[lafz|lafaz]], iaitu bunyi yang terdiri daripada huruf. Ia [[murakkab|tersusun]] daripada lebih daripada satu perkataan. Ia [[mufid]]: ia meninggalkan pendengar dengan makna yang lengkap. Dan ia begitu [[wad|mengikut ketetapan]], iaitu cara bahasa itu ditetapkan.",
     "Four written words and a complete sense: praise belongs to God, Lord of the worlds.":
         "Empat perkataan bertulis dan satu makna yang lengkap: segala puji bagi Allah, Tuhan sekalian alam.",
     "A word is not yet speech":
         "Satu perkataan belum lagi kalam",
-    "Ibn Hishām defines the single [[kalima]] as “a single utterance”. Speech is built from words, and one word on its own is usually not yet speech: it does not leave you with a complete sense, unless the rest is understood.":
-        "Ibn Hishām mentakrifkan [[kalima]] sebagai “satu lafaz”. Kalam dibina daripada perkataan, dan satu perkataan sahaja biasanya belum lagi kalam: ia tidak meninggalkan anda dengan makna yang lengkap, melainkan bahagian selebihnya difahami.",
     "Al-ḥamdu, “the praise”, on its own: a word, not yet a sentence.":
         "Al-ḥamdu, “pujian”, secara bersendirian: satu perkataan, belum lagi ayat.",
     "Three kinds, and no fourth":
         "Tiga jenis, tiada yang keempat",
-    "Every word is one of three kinds: an [[ism]], a [[fil]], or a [[harf]] “that comes for a meaning”. There is no fourth kind, so every word you meet in the Qurʾān or in al-Shāfiʿī's Risāla is one of these three.":
-        "Setiap perkataan ialah salah satu daripada tiga jenis: [[ism]], [[fil]], atau [[harf]] “yang datang untuk sesuatu makna”. Tiada jenis keempat, jadi setiap perkataan yang anda temui dalam al-Qurʾān atau dalam Risāla al-Shāfiʿī ialah salah satu daripada ketiga-tiga ini.",
     "How to recognise a noun":
         "Cara mengenal pasti isim",
     "A noun is known by its signs, and one sign is enough: the [[khafd]] ending; [[tanwin]]; the article [[al|al-]]; and coming after one of the [[huruf_khafd]] or the [[huruf_qasam]].":
@@ -1756,24 +1796,18 @@ TR = {
         "Rabbi berakhir dengan khafḍ, iaitu -i bagi genitif, jadi ia isim.",
     "The particles of khafḍ":
         "Huruf-huruf khafḍ",
-    "Ibn Ājurrūm names them: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- and li-. Three of them, bi-, ka- and li-, are a single letter written onto the front of the next word.":
-        "Ibn Ājurrūm menyebutnya: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- dan li-. Tiga daripadanya, bi-, ka- dan li-, ialah satu huruf yang ditulis bersambung di hadapan perkataan seterusnya.",
     "Li-, “for”, written onto Allāh: li-llāhi.":
         "Li-, “bagi”, ditulis bersambung pada Allāh: li-llāhi.",
     "ʿAlā, “upon”, here with the pronoun -him attached.":
         "ʿAlā, “atas”, di sini dengan kata ganti -him yang bersambung.",
     "The particles of oath":
         "Huruf-huruf sumpah",
-    "The particles of oath are wa-, bi- and ta-, as in wa-llāhi, “by God”; ta- comes only before Allāh, as in ta-llāhi. A noun after any of them is a noun for that reason alone.":
-        "Huruf sumpah ialah wa-, bi- dan ta-, seperti wa-llāhi, “demi Allah”; ta- hanya datang sebelum Allāh, seperti ta-llāhi. Isim selepas mana-mana daripadanya ialah isim kerana sebab itu sahaja.",
     "How to recognise a verb":
         "Cara mengenal pasti fiil",
     "The verb has four signs of its own: [[qad]]; the [[sin|sa-]] and [[sawfa]] of the future; and the [[ta_tanith]]. A sign shows that a word is a verb, but its absence shows nothing: none of al-Fātiḥa's verbs carries one. The test is whether the word would take one: you can say sa-naʿbudu, “we will worship”, or qad anʿama, “He has blessed”. The command is the exception to this test, as the third example shows.":
         "Fiil mempunyai empat tanda khusus: [[qad]]; [[sin|sa-]] dan [[sawfa]] bagi masa hadapan; serta [[ta_tanith]]. Tanda menunjukkan bahawa sesuatu perkataan itu fiil, tetapi ketiadaannya tidak menunjukkan apa-apa: tiada satu pun fiil dalam al-Fātiḥa yang membawanya. Ujiannya ialah sama ada perkataan itu boleh menerimanya: anda boleh berkata sa-naʿbudu, “kami akan menyembah”, atau qad anʿama, “Dia telah memberi nikmat”. Perintah ialah pengecualian bagi ujian ini, seperti yang ditunjukkan oleh contoh ketiga.",
     "Naʿbudu, “we worship”: it would take sa- or qad.":
         "Naʿbudu, “kami menyembah”: ia boleh menerima sa- atau qad.",
-    "A trap: the tāʾ of anʿamta is not the verb's sign. It carries a vowel and is the subject, “you”: a pronoun, and a word of its own. The sign is a tāʾ with no vowel, as in qālat, “she said”. Ibn Hishām counts a tāʾ like this one among the signs of the NOUN: a noun is known by something being said about it, like the tāʾ of ḍarabtu, “I struck”.":
-        "Perangkap: tāʾ pada anʿamta bukan tanda fiil. Ia berbaris dan ialah pelaku, “engkau”: kata ganti, dan satu perkataan tersendiri. Tanda itu ialah tāʾ yang tidak berbaris, seperti pada qālat, “dia (perempuan) berkata”. Ibn Hishām mengira tāʾ seperti ini antara tanda ISIM: isim dikenali dengan sesuatu dikhabarkan tentangnya, seperti tāʾ pada ḍarabtu, “aku memukul”.",
     "Ihdi, “guide”, is a command, and a command takes none of the four. Ibn Ājurrūm's list does not cover the imperative; you will meet its sign later.":
         "Ihdi, “tunjukilah”, ialah perintah, dan perintah tidak menerima satu pun daripada empat tanda itu. Senarai Ibn Ājurrūm tidak merangkumi perintah; anda akan bertemu tandanya kemudian.",
     "The particle":
@@ -3376,8 +3410,6 @@ TR = {
         "Adakah setiap fiil lampau yang diserlahkan berwazan faʿala, faʿila atau faʿula?",
     "One word, many words":
         "Satu perkataan, banyak perkataan",
-    "Al-Jurjānī opens his book on [[sarf]] by defining it: you turn a single word so that different words, with different meanings, are born from it. What stays through all of them is the [[asl|root]], usually three letters. ʿ-l-m runs through al-ʿālamīna, “the worlds”, ʿallama, “He taught”, and yaʿlam, “he knows”.":
-        "Al-Jurjānī memulakan bukunya tentang [[sarf]] dengan memberikan takrifnya: satu perkataan diubah supaya terhasil perkataan-perkataan berbeza dengan makna yang berbeza daripadanya. Unsur yang kekal dalam semua perkataan itu ialah [[asl|akar]], biasanya terdiri daripada tiga huruf. ʿ-l-m terdapat dalam al-ʿālamīna, “alam-alam”, ʿallama, “Dia mengajar”, dan yaʿlam, “dia tahu”.",
     "Al-ʿālamīna, “the worlds”: ʿ-l-m.":
         "Al-ʿālamīna, “alam-alam”: ʿ-l-m.",
     "ʿAllama bi-l-qalami, “He taught by the pen”: ʿ-l-m.":
@@ -3394,24 +3426,16 @@ TR = {
         "Kayfa faʿala rabbuka, “bagaimana Tuhanmu bertindak”: faʿala, timbangan itu sendiri.",
     "Added letters weigh themselves":
         "Huruf tambahan ditimbang dengan dirinya sendiri",
-    "Al-Jurjānī weighs ḍaraba as faʿala and daḥraja as faʿlala, and akhraja, “he brought out”, as afʿala: a letter that is not of the root goes into the pattern as it is. So al-akram, “the most generous”, is afʿal, its alif added; and maghḍūb, “angered”, is mafʿūl, its m and its ū added.":
-        "Al-Jurjānī menimbang ḍaraba sebagai faʿala dan daḥraja sebagai faʿlala, serta akhraja, “dia mengeluarkan”, sebagai afʿala: huruf yang bukan daripada akar dimasukkan ke dalam wazan sebagaimana adanya. Maka al-akram, “yang paling pemurah”, ialah afʿal, dengan alifnya sebagai tambahan; dan maghḍūb, “yang dimurkai”, ialah mafʿūl, dengan m dan ū sebagai tambahan.",
     "Wa-rabbuka l-akramu, “and your Lord is the Most Generous”: akram, on afʿal.":
         "Wa-rabbuka l-akramu, “dan Tuhanmu Maha Pemurah”: akram, mengikut wazan afʿal.",
     "Ghayri l-maghḍūbi ʿalayhim, “not of those who are angered against”: maghḍūb, on mafʿūl.":
         "Ghayri l-maghḍūbi ʿalayhim, “bukan daripada mereka yang dimurkai”: maghḍūb, pada wazan mafʿūl.",
     "Three patterns for the three-letter past":
         "Tiga wazan bagi fiil lampau tiga huruf",
-    "The bare three-letter past verb, the [[mujarrad]], has three patterns. Written without vowels they look alike, فعل; al-Jurjānī tells them apart by the vowel on the ʿayn, the middle root letter: faʿala with fatḥa, faʿila with kasra, faʿula with ḍamma. Look at that vowel only: an ending for the doer (-at, -tu, -ū) comes after the pattern and does not change it.":
-        "Fiil lampau tiga huruf tanpa tambahan, [[mujarrad]], mempunyai tiga wazan. Apabila ditulis tanpa baris, semuanya kelihatan sama, فعل; al-Jurjānī membezakannya melalui baris pada ʿayn, huruf tengah akar kata: faʿala dengan fatḥa, faʿila dengan kasra, faʿula dengan ḍamma. Perhatikan baris itu sahaja: akhiran pelaku (-at, -tu, -ū) hadir selepas wazan tersebut dan tidak mengubahnya.",
     "A verb whose root has a weak or a doubled letter, like qāla, ramā or radda, does not show the vowel on its ʿayn. Those come in their own lessons, so the practice leaves them out, along with the passive.":
         "Fiil yang akarnya mempunyai huruf lemah atau huruf berganda, seperti qāla, ramā atau radda, tidak menzahirkan baris pada ʿayn. Fiil-fiil tersebut dipelajari dalam pelajaran tersendiri, jadi latihan ini tidak memasukkannya, begitu juga bentuk pasif.",
     "Faʿala, “he did”: fatḥa on the ʿayn.":
         "Faʿala, “dia melakukan”: fatḥah pada ʿayn.",
-    "Fa-idhā bariqa l-baṣaru, “when the sight is dazzled”: bariqa, kasra on the r.":
-        "Fa-idhā bariqa l-baṣaru, “apabila penglihatan menjadi silau”: bariqa, baris kasrah pada huruf r.",
-    "Kabura maqtan ʿinda llāhi, “it is greatly hateful to God”: kabura, ḍamma on the b.":
-        "Kabura maqtan ʿinda llāhi, “amat dibenci oleh Allah”: kabura, ḍamma pada huruf b.",
     "bare form":
         "mujarrad, bentuk tanpa tambahan",
     "A verb made of its root letters alone, with nothing added: faʿala, faʿila, faʿula. A verb with letters added is mazīd.":
@@ -3422,5 +3446,73 @@ TR = {
         "Faʿila: baris kasrah pada huruf akar tengah.",
     "Faʿula: ḍamma on the middle root letter.":
         "Faʿula: baris ḍamma pada huruf akar tengah.",
+    "Al-ḥamdu, naʿbudu, ihdinā: which of these is a noun, and which a verb? Every later question of grammar, why an ending changes, how a sentence is built, starts from sorting each word into one of three kinds, and al-Fātiḥa, which you already know by heart, is enough to learn it on.":
+        "Al-ḥamdu, naʿbudu, ihdinā: yang manakah isim, dan yang manakah fiil? Setiap persoalan nahu selepas ini, sebab akhiran berubah, cara ayat dibina, bermula dengan mengelaskan setiap perkataan kepada salah satu daripada tiga jenis, dan al-Fātiḥa, yang sudah anda hafal, memadai untuk mempelajarinya.",
+    "How to sort a word":
+        "Cara mengelaskan sesuatu perkataan",
+    "Split the written word first: a bi-, wa- or li- on the front, a pronoun like -nā or -him on the end. Each piece is a word of its own.":
+        "Asingkan perkataan bertulis itu terlebih dahulu: bi-, wa- atau li- di hadapan, kata ganti nama seperti -nā atau -him di hujung. Setiap bahagian ialah perkataan tersendiri.",
+    "Is it a noun? Look for al-, tanwīn, a khafḍ ending, or a particle of khafḍ or of oath just before it. A pronoun is a noun too.":
+        "Adakah ia isim? Cari al-, tanwīn, akhiran khafḍ, atau huruf khafḍ atau huruf sumpah tepat sebelumnya. Kata ganti nama juga ialah isim.",
+    "Is it a verb? Ask whether it could take qad, sa- or sawfa, or end in a -t with no vowel. A command is a verb, though it takes none of them.":
+        "Adakah ia fiil? Tanyakan sama ada ia boleh menerima qad, sa- atau sawfa, atau berakhir dengan -t tanpa baris. Kata perintah ialah fiil, walaupun tidak menerima satu pun daripadanya.",
+    "Neither? Then it is a particle.":
+        "Bukan kedua-duanya? Maka ia ialah huruf.",
+    "Speech leaves a complete sense; a single word on its own usually does not.":
+        "Ucapan memberikan makna yang lengkap; satu perkataan sahaja biasanya tidak.",
+    "Every word is a noun, a verb or a particle, and there is no fourth kind.":
+        "Setiap perkataan ialah isim, fiil atau huruf, dan tiada jenis yang keempat.",
+    "The noun and the verb each have signs; a particle is what has neither.":
+        "Isim dan fiil masing-masing mempunyai tanda; huruf ialah yang tidak mempunyai tanda kedua-duanya.",
+    "Count as the grammarians do: one written word can hold two or three words.":
+        "Kira seperti yang dilakukan ahli nahu: satu perkataan bertulis boleh mengandungi dua atau tiga perkataan.",
+    "In grammar, [[kalam]], speech, means words that leave the listener with a complete sense. Ibn Ājurrūm sets four conditions on it. It is an [[lafz|utterance]], made of sounds with letters. It is [[murakkab|composed]] of more than one word. It is [[mufid]]: it leaves a complete sense. And it is so [[wad|by convention]], the way the language was set.":
+        "Dalam nahu, [[kalam]], iaitu ucapan, bermaksud kata-kata yang memberikan makna yang lengkap kepada pendengar. Ibn Ājurrūm menetapkan empat syarat baginya. Ia ialah [[lafz|lafaz]], iaitu bunyi yang terdiri daripada huruf. Ia [[murakkab|tersusun]] daripada lebih daripada satu perkataan. Ia [[mufid]]: memberikan makna yang lengkap. Dan ia begitu [[wad|mengikut ketetapan]], iaitu cara bahasa itu ditetapkan.",
+    "Speech is built from words, and a single word, a [[kalima]], is usually not yet speech: on its own it leaves no complete sense, unless the rest is understood. Ibn Hishām defines it simply as “a single utterance”.":
+        "Ucapan dibina daripada perkataan, dan satu perkataan, iaitu [[kalima]], biasanya belum lagi ucapan: dengan sendirinya ia tidak memberikan makna yang lengkap, melainkan bahagian selebihnya difahami. Ibn Hishām mentakrifkannya secara ringkas sebagai “satu lafaz”.",
+    "Every word is one of three kinds: an [[ism]], a noun; a [[fil]], a verb; or a [[harf]], a particle “that comes for a meaning”. There is no fourth kind, so whatever word you meet in the Qurʾān or in al-Shāfiʿī's Risāla, you only ever have three answers to choose from. The next steps show how to tell them apart.":
+        "Setiap perkataan ialah salah satu daripada tiga jenis: [[ism]], isim; [[fil]], fiil; atau [[harf]], huruf “yang datang untuk sesuatu makna”. Tiada jenis keempat, jadi apa jua perkataan yang anda temui dalam al-Qurʾān atau dalam Risāla al-Shāfiʿī, anda hanya mempunyai tiga jawapan untuk dipilih. Langkah seterusnya menunjukkan cara membezakan ketiga-tiganya.",
+    "Al-ṣirāṭa, “the path”: a noun.":
+        "Al-ṣirāṭa, “jalan”: isim.",
+    "Nastaʿīnu, “we ask for help”: a verb.":
+        "Nastaʿīnu, “kami memohon pertolongan”: fiil.",
+    "Lā, “not”: a particle.":
+        "Lā, “tidak”: huruf.",
+    "A particle of khafḍ marks the word after it as a noun. Ibn Ājurrūm names nine: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- and li-. Three of them, bi-, ka- and li-, are a single letter written onto the front of the next word, so look for them inside a written word, not only before it.":
+        "Huruf khafḍ menandakan bahawa perkataan selepasnya ialah isim. Ibn Ājurrūm menyenaraikan sembilan: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- dan li-. Tiga daripadanya, bi-, ka- dan li-, terdiri daripada satu huruf yang ditulis pada awal perkataan seterusnya, jadi carilah huruf-huruf itu di dalam perkataan bertulis, bukan hanya sebelum perkataan itu.",
+    "The particles of oath are wa-, bi- and ta-, as in wa-llāhi, “by God”; ta- comes only before Allāh, as in ta-llāhi. A word after any of them is a noun for that reason alone.":
+        "Huruf sumpah ialah wa-, bi- dan ta-, seperti dalam wa-llāhi, “demi Allah”; ta- hanya hadir sebelum Allāh, seperti dalam ta-llāhi. Perkataan selepas mana-mana huruf tersebut ialah isim semata-mata kerana sebab itu.",
+    "Wa-l-ʿaṣri, “by the time”: after the wa- of oath, so ʿaṣr is a noun.":
+        "Wa-l-ʿaṣri, “demi masa”: selepas wa- sumpah, jadi ʿaṣr ialah isim.",
+    "A trap: the tāʾ of anʿamta is not the verb's sign. It carries a vowel and is the subject, “you”: a pronoun, and a word of its own. The sign is a tāʾ with no vowel, as in qālat, “she said”. Ibn Hishām even counts a tāʾ like anʿamta's, as in ḍarabtu, “I struck”, among the signs of the noun.":
+        "Perangkap: tāʾ pada anʿamta bukan tanda fiil. Tāʾ itu berbaris dan ialah subjek, “Engkau”: kata ganti nama, dan perkataan tersendiri. Tandanya ialah tāʾ tanpa baris, seperti pada qālat, “dia (perempuan) berkata”. Ibn Hishām malah mengira tāʾ seperti pada anʿamta, contohnya ḍarabtu, “aku memukul”, antara tanda-tanda isim.",
+    "If you speak Malay or Indonesian, you already know the root ʿ-l-m: ilmu, alim, ulama and maklumat all come from it. Arabic builds its words this way, a root poured into a pattern. Learn to see the two apart and a new word often arrives with its meaning half known; it is also how Arabic dictionaries, and the Roots part of this site, are ordered.":
+        "Jika anda bertutur dalam bahasa Melayu atau Indonesia, anda sudah mengenali akar ʿ-l-m: ilmu, alim, ulama dan maklumat semuanya berasal daripadanya. Bahasa Arab membina perkataannya dengan cara ini: akar yang dituangkan ke dalam wazan. Apabila anda dapat membezakan kedua-duanya, perkataan baharu sering datang dengan separuh maknanya sudah diketahui; begitu juga kamus bahasa Arab, dan bahagian Akar kata di laman ini, disusun.",
+    "How to weigh a past verb":
+        "Cara menimbang fiil lampau",
+    "Take off what is not the verb: a fa- or wa- in front, and an ending for the doer behind, such as -at, -tu, -ū or -nā.":
+        "Buang apa yang bukan fiil: fa- atau wa- di hadapan, dan akhiran bagi pelaku di belakang, seperti -at, -tu, -ū atau -nā.",
+    "Find the three root letters and set them against f, ʿ and l.":
+        "Cari tiga huruf akar dan padankan dengan f, ʿ dan l.",
+    "Read the vowel on the middle one, the letter at the ʿayn: fatḥa is faʿala, kasra is faʿila, ḍamma is faʿula.":
+        "Baca baris pada huruf tengah, iaitu huruf pada kedudukan ʿayn: fatḥa bermakna faʿala, kasra bermakna faʿila, ḍamma bermakna faʿula.",
+    "If the middle letter is a long ā, or the last two are one doubled letter, the vowel cannot be seen: such verbs wait for their own lesson.":
+        "Jika huruf tengah ialah ā panjang, atau dua huruf terakhir membentuk satu huruf berganda, barisnya tidak dapat dilihat: fiil seperti ini menunggu pelajaran khusus.",
+    "Many words grow from one root, usually of three letters, that stays through all of them.":
+        "Banyak perkataan terbentuk daripada satu akar kata, biasanya terdiri daripada tiga huruf, yang kekal dalam kesemuanya.",
+    "A pattern weighs a word against f-ʿ-l; a letter that is not of the root stands in it as it is.":
+        "Wazan menimbang perkataan dengan f-ʿ-l; huruf yang bukan daripada akar kekal di dalamnya sebagaimana adanya.",
+    "The bare past verb is faʿala, faʿila or faʿula, and only the vowel on the middle root letter tells which.":
+        "Fiil lampau mujarrad, tanpa tambahan, ialah faʿala, faʿila atau faʿula, dan hanya baris pada huruf akar tengah yang menentukan yang mana.",
+    "[[sarf]] is the study of how one word becomes many. Al-Jurjānī defines it at the opening of his book: you turn a single word so that different words, with different meanings, are born from it. What stays through all of them is the [[asl|root]], usually three letters. ʿ-l-m runs through al-ʿālamīna, “the worlds”, ʿallama, “He taught”, and yaʿlam, “he knows”: the vowels and added letters change, the three letters stay in order.":
+        "[[sarf]] ialah ilmu tentang bagaimana satu perkataan menjadi banyak. Al-Jurjānī mentakrifkannya pada awal bukunya: satu perkataan diubah supaya terhasil daripadanya perkataan-perkataan berbeza dengan makna yang berbeza. Unsur yang kekal dalam semuanya ialah [[asl|akar]], biasanya terdiri daripada tiga huruf. ʿ-l-m terdapat dalam al-ʿālamīna, “alam-alam”, ʿallama, “Dia mengajar”, dan yaʿlam, “dia tahu”: baris dan huruf tambahan berubah, tiga huruf itu kekal mengikut susunan.",
+    "A letter that is not of the root goes into the pattern just as it is. Al-Jurjānī weighs ḍaraba as faʿala, and akhraja, “he brought out”, as afʿala: the root is kh-r-j, and the alif in front is added, so it stays an alif on the scale. In the same way al-akram, “the most generous”, is afʿal, its alif added; and maghḍūb, “angered”, is mafʿūl, its m and its ū added around gh-ḍ-b.":
+        "Huruf yang bukan daripada akar masuk ke dalam wazan sebagaimana adanya. Al-Jurjānī menimbang ḍaraba sebagai faʿala, dan akhraja, “dia mengeluarkan”, sebagai afʿala: akarnya kh-r-j, dan alif di hadapan ialah tambahan, maka ia kekal alif pada timbangan. Begitu juga al-akram, “yang paling pemurah”, ialah afʿal, dengan alif tambahan; dan maghḍūb, “yang dimurkai”, ialah mafʿūl, dengan m dan ū ditambah di sekeliling gh-ḍ-b.",
+    "The bare three-letter past verb, the [[mujarrad]], comes on one of three patterns, and a single vowel tells them apart: the vowel on the ʿayn, the middle root letter. Faʿala has fatḥa there, faʿila kasra, faʿula ḍamma. Our unvowelled copy of al-Jurjānī shows why the vowel is everything: his list reads فعل، وفعل، وفعل, three words that look the same. An ending for the doer (-at, -tu, -ū) comes after the pattern and does not change it.":
+        "Fiil lampau tiga huruf tanpa tambahan, [[mujarrad]], datang dalam salah satu daripada tiga wazan, dan satu baris membezakannya: baris pada ʿayn, huruf tengah akar kata. Faʿala berbaris fatḥa di situ, faʿila kasra, faʿula ḍamma. Salinan al-Jurjānī kami yang tanpa baris menunjukkan mengapa baris itu menentukan segalanya: senarainya berbunyi فعل، وفعل، وفعل, tiga perkataan yang kelihatan sama. Akhiran pelaku (-at, -tu, -ū) hadir selepas wazan dan tidak mengubahnya.",
+    "Fa-idhā bariqa l-baṣaru, “when the sight is dazzled”: the root is b-r-q, and the r, at the ʿayn, has kasra, so bariqa is faʿila.":
+        "Fa-idhā bariqa l-baṣaru, “apabila penglihatan menjadi silau”: akarnya b-r-q, dan huruf r, pada kedudukan ʿayn, berbaris kasra, maka bariqa berwazan faʿila.",
+    "Kabura maqtan ʿinda llāhi, “it is greatly hateful to God”: the root is k-b-r, and the b, at the ʿayn, has ḍamma, so kabura is faʿula.":
+        "Kabura maqtan ʿinda llāhi, “amat dibenci oleh Allah”: akarnya k-b-r, dan huruf b, pada kedudukan ʿayn, berbaris ḍamma, maka kabura berwazan faʿula.",
 },
 }

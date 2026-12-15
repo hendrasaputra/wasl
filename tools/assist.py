@@ -601,6 +601,10 @@ def learn_strings():
         for k in ("title_en", "goal"):
             out.setdefault(L[k], f"lesson {L['n']} {k}")
         out.setdefault(L["practice"]["ask"], f"lesson {L['n']} practice")
+        how = L.get("how") or {"title": None, "steps": []}
+        for t in [L.get("why"), how["title"], *how["steps"], *L.get("recap", [])]:
+            if t:
+                out.setdefault(t, f"lesson {L['n']} why, how or recap")
         for i, st in enumerate(L["steps"], 1):
             for k in ("title", "en", "note"):
                 if st.get(k):
