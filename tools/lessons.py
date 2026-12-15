@@ -293,12 +293,13 @@ LESSONS = [
         "pages": (1, 6, 6),
         "goal": "Say which of the four states a word of the Qurʾān is in, and whether its ending "
                 "can change at all.",
+        "why": "Allāh is Allāhi in al-Fātiḥa and Allāhu in al-Ikhlāṣ. The word did not change; what came before it did. Reading Arabic means reading that last vowel as news about the word's place in the sentence, and this lesson names the four things it can say.",
         "steps": [
             {
                 "title": "What iʿrāb is",
                 "matn": ("Ajrumiyya", "الإعراب هو تغيير أواخر الكلم، لاختلاف العوامل الداخلة عليها لفظا أو تقديرا"),
-                "en": "Ibn Ājurrūm defines [[irab]] as the change at the ends of words, caused by "
-                      "the different [[amil|governors]] that come onto them, “audibly or by "
+                "en": "[[irab]] is the change at the ends of words, caused by the different "
+                      "[[amil|governors]] that come onto them; Ibn Ājurrūm adds “audibly or by "
                       "assumption”. So a word's last vowel is not part of its spelling, learned "
                       "once: it answers to what governs the word. By assumption means the change "
                       "is there even where it cannot be heard, as on a word ending in a long -ā.",
@@ -345,7 +346,8 @@ LESSONS = [
             {
                 "title": "Words whose ending never changes",
                 "matn": ("QatrNada", "معرب وهو ما يتغير أواخره بسبب العوامل الداخلة عليه"),
-                "en": "Ibn Hishām divides words in two. A [[murab]] word's ending changes with "
+                "en": "Not every word's ending can change. Ibn Hishām divides words in two: a "
+                      "[[murab]] word's ending changes with "
                       "what governs it. A [[mabni]] word keeps one ending wherever it stands, "
                       "like hāʾulāʾi, “these”, always with -i. Pronouns and relative nouns are "
                       "mabnī, and among verbs only the present verb has iʿrāb.",
@@ -366,6 +368,18 @@ LESSONS = [
                 ],
             },
         ],
+        "how": {"title": "How to name a word's state",
+                "steps": [
+                    "Find the end of the word itself, before any pronoun joined to it.",
+                    "Is that ending fixed, as on a pronoun, a relative noun or a command? Then there is no state to name.",
+                    "Read the last vowel: -u is rafʿ, -a is naṣb, -i is khafḍ, and no vowel on a present verb is jazm.",
+                    "Tanwīn doubles the vowel and reads the same: -un rafʿ, -an naṣb, -in khafḍ.",
+                ]},
+        "recap": [
+            "Iʿrāb is the change at the end of a word, caused by what governs it.",
+            "There are four states: rafʿ, naṣb, khafḍ and jazm. A noun never takes jazm, and a verb never takes khafḍ.",
+            "A mabnī word keeps one ending wherever it stands, so it shows no state.",
+        ],
         "practice": {"suras": [1, 112], "mode": "state",
                      "ask": "Which state is each highlighted word in? Words whose ending cannot "
                             "change are left out."},
@@ -379,6 +393,7 @@ LESSONS = [
         "pages": (1, 6, 8),
         "goal": "Read a word's state from its sign, including the signs that are letters, and "
                 "the signs that cannot be heard.",
+        "why": "Al-ʿālamīna ends in -a, yet it is in khafḍ; al-ṣāliḥāti ends in -i, yet it is in naṣb. Read only the last vowel and you will be wrong about words like these. This lesson gives each state its full set of signs, letters as well as vowels.",
         "steps": [
             {
                 "title": "Rafʿ: ḍamma, and three letters",
@@ -467,7 +482,8 @@ LESSONS = [
                       "and dropping a letter, on one whose last letter is weak, and on the five "
                       "verbs, which lose their nūn.",
                 "examples": [
-                    ("112:3:2", "sign_sukun", "Yalid: sukūn, as in lesson 2."),
+                    ("112:3:2", "sign_sukun", "Lam yalid: lam puts the verb in jazm, and its last "
+                                              "letter, the d, is sound, so the sign is sukūn."),
                 ],
             },
             {
@@ -487,6 +503,19 @@ LESSONS = [
                 ],
             },
         ],
+        "how": {"title": "How to read the sign",
+                "steps": [
+                    "Name how the word is built: singular or broken plural, dual, sound masculine plural, sound feminine plural, one of the five nouns, or one of the five verbs.",
+                    "Singular and broken plural: ḍamma, fatḥa, kasra. A sound feminine plural is the same, except that its naṣb is kasra too.",
+                    "Dual: alif in rafʿ, yāʾ in naṣb and khafḍ. Sound masculine plural: wāw in rafʿ, yāʾ in naṣb and khafḍ. The five nouns: wāw in rafʿ, alif in naṣb, yāʾ in khafḍ.",
+                    "The five verbs: the nūn shows rafʿ, and losing it shows naṣb or jazm.",
+                    "If the ending cannot carry its vowel, as with a final alif or an unwritten “my”, the state is there by assumption.",
+                ]},
+        "recap": [
+            "A state is shown by a vowel or by a letter, depending on how the word is built.",
+            "Wāw, alif and nūn can show rafʿ; yāʾ can show naṣb and khafḍ; kasra shows naṣb on a sound feminine plural.",
+            "Where the ending cannot carry its vowel, the state is still there, by assumption.",
+        ],
         "practice": {"suras": [109, 103, 111], "mode": "state",
                      "ask": "Which state is each highlighted word in? Read the sign, not only the "
                             "last vowel."},
@@ -500,14 +529,15 @@ LESSONS = [
         "pages": (1, 13, 24),
         "goal": "Tell a masculine noun from a feminine one, with or without a sign, and see the "
                 "verb and the adjective follow it.",
+        "why": "Tabbat yadā: why does the verb end in -t when no woman is in the sentence? Because yad, “hand”, is feminine, and a verb and an adjective follow the gender of their noun. Seeing gender is how you see which words in an āya belong together.",
         "steps": [
             {
                 "title": "Two genders, and the signs of the feminine",
                 "matn": ("Miftah", "التاء: تزاد في جمع التأنيث، في نحو: ضاربات وجوزات"),
                 "en": "Every noun is [[mudhakkar|masculine]] or [[muannath|feminine]]. The "
-                      "masculine has no sign of its own. The feminine usually has one: most often "
-                      "a tāʾ at the end, and al-Jurjānī lists it among the letters added to a "
-                      "word, in the feminine plural as in ḍāribāt, and in the singular.",
+                      "masculine has no sign of its own. The feminine usually has one, most often "
+                      "a tāʾ added at the end: al-Jurjānī counts it among the added letters, in "
+                      "the plural, as in ḍāribāt, and in the singular.",
                 "examples": [
                     ("111:4:1", "fem_taa", "Imraʾatu-hu, “his wife”: feminine, with the tāʾ, "
                                            "written open here because a pronoun follows."),
@@ -519,7 +549,8 @@ LESSONS = [
             {
                 "title": "The sign is not the gender",
                 "matn": ("QatrNada", "وفاطمة وطلحة وزينب وسلمى وصحراء فألف التأنيث"),
-                "en": "Ibn Hishām lists names that take no tanwīn. Fāṭima and Ṭalḥa end in tāʾ; "
+                "en": "A sign belongs to the word, not to what it names. Among the names Ibn "
+                      "Hishām lists, Fāṭima and Ṭalḥa end in tāʾ; "
                       "Zaynab has no sign; Salmā and Ṣaḥrāʾ end in the [[alif_tanith|alif of the "
                       "feminine]], short or long. Ṭalḥa is a man's name, and Zaynab a woman's: so "
                       "the sign marks the word, and some feminines carry none. Those are learned "
@@ -528,7 +559,9 @@ LESSONS = [
                     ("111:3:2", "fem_nosign", "Nāran, “a fire”: feminine, with no sign at all."),
                     ("111:5:3", "masc", "Ḥablun, “a rope”: masculine, and no sign either."),
                     ("111:4:2", "fem_taa",
-                     "Al-Jurjānī too gives men's names among the words that take the tāʾ.",
+                     "Ḥammālata has the tāʾ and is feminine. But al-Jurjānī gives Ḥamza and "
+                     "Ṭalḥa, men's names, among the words that take it: the tāʾ alone does not "
+                     "make a woman.",
                      ("Miftah", "وفي المفرد في نحو: حمزة وطلحة")),
                 ],
             },
@@ -541,7 +574,8 @@ LESSONS = [
                 "examples": [
                     ("111:1:1", "fem_verb", "Tabbat yadā, “perish the two hands”: yad, “hand”, "
                                             "is feminine, so its verb takes the -t."),
-                    ("111:1:2", "dual", "Yadā: the dual, a feminine with no sign."),
+                    ("111:1:2", "dual", "Yadā, “the two hands”: yad is feminine with no sign, "
+                                        "and its dual keeps that gender."),
                 ],
             },
             {
@@ -550,7 +584,7 @@ LESSONS = [
                 "en": "A [[muannath_haqiqi|real feminine]] is a female being; a "
                       "[[muannath_majazi|figurative feminine]] is feminine only in the language, "
                       "as al-shams, “the sun”, is. With a figurative feminine the verb may take "
-                      "the -t or leave it, and Ibn Hishām's example is a verse. A broken plural "
+                      "the -t or leave it; Ibn Hishām's example is the first āya below. A broken plural "
                       "may take it too, even a plural of men.",
                 "examples": [
                     ("10:57:4", "fem_verb", "Qad jāʾat-kum mawʿiẓatun, “an admonition has come "
@@ -575,6 +609,19 @@ LESSONS = [
                 ],
             },
         ],
+        "how": {"title": "How to decide gender",
+                "steps": [
+                    "Look at the end of the noun: a tāʾ, an added -āt, or the alif of the feminine usually marks a feminine.",
+                    "No sign? Look around it: a verb with the -t before it, or a feminine adjective after it, shows a feminine.",
+                    "Some feminines, like nār, carry no sign at all; they are learned with the word.",
+                    "A name with a tāʾ may still be a man's, like Ṭalḥa: the sign marks the word, not the person.",
+                ]},
+        "recap": [
+            "Every noun is masculine or feminine, and only the feminine usually carries a sign.",
+            "Some feminines carry no sign, and some words with a sign name men.",
+            "A verb usually takes the -t for a feminine doer, and may leave it with a figurative one.",
+            "An adjective follows its noun's gender.",
+        ],
         "practice": {"suras": [111, 103], "mode": "gender",
                      "ask": "Is each highlighted noun masculine or feminine? Some feminines have "
                             "no sign."},
@@ -588,15 +635,17 @@ LESSONS = [
         "pages": (1, 8, 9),
         "goal": "Tell a singular noun from a dual and a plural, and the three kinds of plural "
                 "from each other.",
+        "why": "Arabic has a form for exactly two, yadā, “two hands”, and three ways of making a plural. Each changes how the word shows its state, so knowing a noun's number is half of reading its ending.",
         "steps": [
             {
                 "title": "One, two, many",
                 "matn": ("Ajrumiyya", "المعربات قسمان: قسم يعرب بالحركات، وقسم يعرب بالحروف"),
                 "en": "A noun is [[mufrad|singular]], [[muthanna|dual]] or plural. Arabic "
-                      "counts two apart from many, so “two hands” is its own form. Ibn Ājurrūm "
-                      "sorts the words that change their endings into two groups: those that "
-                      "show their state by vowels, and those that show it by letters. The "
-                      "number of a noun mostly decides which group it is in.",
+                      "counts two apart from many, so “two hands” is its own form. Number matters "
+                      "for reading because it decides how a noun shows its state: Ibn Ājurrūm "
+                      "sorts words into those that show it by vowels and those that show it by "
+                      "letters, and the dual and the sound masculine plural are among the "
+                      "second.",
                 "examples": [
                     ("103:2:2", "single", "Al-insāna, “man”: one."),
                     ("111:1:2", "dual", "Yadā, “the two hands”: two."),
@@ -618,10 +667,10 @@ LESSONS = [
             {
                 "title": "The dual before an annexed noun",
                 "matn": ("QatrNada", "ولا تجامع الإضافة تنوينا ولا نونا تالية للإعراب مطلقا"),
-                "en": "Ibn Hishām says that annexation never comes together with tanwīn, or "
-                      "with a nūn that follows the sign of iʿrāb. So when a dual is annexed to "
-                      "the noun after it, its nūn goes: yadāni, “two hands”, becomes yadā "
-                      "abī lahab, “the two hands of Abū Lahab”.",
+                "en": "When a dual is annexed to the noun after it, its nūn goes: yadāni, “two "
+                      "hands”, becomes yadā abī lahab, “the two hands of Abū Lahab”. Ibn Hishām "
+                      "gives the rule: annexation never comes together with tanwīn, or with a nūn "
+                      "that follows the sign of iʿrāb.",
                 "examples": [
                     ("111:1:2", "sign_alif", "Yadā: still a dual in rafʿ by the alif, with "
                                              "its nūn gone."),
@@ -673,10 +722,26 @@ LESSONS = [
                       "learned with its word.",
                 "examples": [
                     ("105:3:3", "broken", "Ṭayran, “birds”, with tanwīn like any singular."),
-                    ("55:33:9", "broken", "Aqṭāri, “the regions”, in khafḍ by kasra."),
-                    ("88:15:1", "broken", "Namāriqu, “cushions”."),
+                    ("55:33:9", "broken", "Aqṭāri, “the regions”: its singular is quṭr, and "
+                                          "the plural rebuilds it with an a- in front and an ā "
+                                          "inside. In khafḍ by kasra."),
+                    ("88:15:1", "broken", "Namāriqu, “cushions”: its singular is numruqa. "
+                                          "Nothing is added at the end; the inside is remade."),
                 ],
             },
+        ],
+        "how": {"title": "How to tell the number",
+                "steps": [
+                    "Ends in -āni or -ayni, or in -ā or -ay when annexed? A dual.",
+                    "Ends in -ūna or -īna, with the singular whole inside? A sound masculine plural.",
+                    "Has -āt added to its singular, as ṣāliḥa becomes ṣāliḥāt? A sound feminine plural.",
+                    "Means many but has no plural ending, its inside changed? A broken plural: set it beside its singular.",
+                    "None of these? Singular.",
+                ]},
+        "recap": [
+            "A noun is singular, dual or plural, and the dual is its own form.",
+            "The dual and the sound masculine plural add endings whose letters show the state.",
+            "The sound feminine plural adds -āt; the broken plural changes the inside and is learned with each word.",
         ],
         "practice": {"suras": [109, 111],
                      "ayas": ["105:3", "55:33", "55:46", "55:48", "55:50", "88:14", "88:15", "88:16"],
@@ -691,6 +756,7 @@ LESSONS = [
         "pages": (1, 14, 14),
         "goal": "Say whether a noun is definite or indefinite, and which of the kinds of definite "
                 "it is.",
+        "why": "Ḥablun is “a rope”, any rope; al-ḥaṭabi is “the firewood”, one in particular. English shows this with “a” and “the”; Arabic shows it on the noun itself, and an adjective must match it, so you need it wherever a noun is described.",
         "steps": [
             {
                 "title": "The indefinite",
@@ -701,7 +767,8 @@ LESSONS = [
                       "al-rajul.",
                 "examples": [
                     ("111:5:3", "indef", "Ḥablun, “a rope”: some rope, no rope in particular."),
-                    ("112:1:4", "indef", "Aḥadun, “one”.",
+                    ("112:1:4", "indef", "Aḥadun, “one”: it could take al-, as al-aḥad, so by "
+                                         "the test it is indefinite.",
                      ("Ajrumiyya", "وتقريبه كل ما صلح دخول الألف واللام عليه، نحو: الرجل والفرس")),
                 ],
             },
@@ -748,11 +815,11 @@ LESSONS = [
                 ],
             },
             {
-                "title": "Ibn Hishām's sixth: the relative",
+                "title": "A sixth kind: the relative",
                 "matn": ("QatrNada", "ثم الموصول، وهو الذي والتي، واللذان واللتان"),
-                "en": "Ibn Hishām counts six kinds of definite, not five. The sixth is the "
-                      "[[mawsul|relative noun]]: alladhī, allatī, “who, which”, and their duals "
-                      "and plurals.",
+                "en": "The [[mawsul|relative noun]] is definite too: alladhī, allatī, “who, "
+                      "which”, and their duals and plurals. Ibn Ājurrūm lists five kinds of "
+                      "definite; Ibn Hishām counts this as a sixth.",
                 "examples": [
                     ("1:7:2", "rel", "Alladhīna, “those who”: definite."),
                     ("109:2:3", "rel", "Mā, “what”, in mā taʿbudūna, “what you worship”."),
@@ -761,17 +828,29 @@ LESSONS = [
             {
                 "title": "An annexation that does not make definite",
                 "matn": ("QatrNada", "وتسمى معنوية لأنها للتعريف أو التخصيص"),
-                "en": "Ibn Hishām separates two kinds of annexation. The ordinary kind gives "
-                      "definiteness or narrows the meaning. But when a describing word, such as a "
-                      "participle, is annexed to the word it governs, the annexation is only "
-                      "verbal: it lightens the phrase and makes nothing definite. The practice "
-                      "leaves such words out.",
+                "en": "Not every annexation makes definite. The ordinary kind, Ibn Hishām says, "
+                      "gives definiteness or narrows the meaning. But when a describing word, "
+                      "such as a participle, is annexed to the word it governs, the annexation is "
+                      "only verbal: it lightens the phrase and makes nothing definite. The "
+                      "practice leaves such words out.",
                 "examples": [
                     ("111:4:2", "act_pcpl", "Ḥammālata l-ḥaṭabi, “carrier of firewood”: "
                                             "ḥammāla describes, and governs al-ḥaṭab.",
                      ("QatrNada", "وتسمى لفظية لأنها لمجرد التخفيف")),
                 ],
             },
+        ],
+        "how": {"title": "How to decide",
+                "steps": [
+                    "Al- on the front? Definite.",
+                    "A pronoun, a proper name, a pointing word like hādhā, or a relative like alladhī? Definite.",
+                    "Annexed to the word after it? It takes that word's definiteness.",
+                    "Otherwise, could it take al-? Then it is indefinite, and tanwīn is usually the clue.",
+                ]},
+        "recap": [
+            "An indefinite noun fits any one of its kind; a definite noun points to one in particular.",
+            "The definite are the pronoun, the proper name, the pointing word, the noun with al-, the relative noun, and a noun annexed to any of them.",
+            "Tanwīn usually marks an indefinite noun, and al- never goes with it.",
         ],
         "practice": {"suras": [112, 109, 111], "mode": "definite",
                      "ask": "Is each highlighted noun definite or indefinite?"},

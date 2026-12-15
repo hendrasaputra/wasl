@@ -86,8 +86,6 @@ TR = {
         "Dalam keadaan apa setiap kata yang disorot? Kata yang akhirnya tidak bisa berubah tidak diikutkan.",
     "What iʿrāb is":
         "Apa itu iʿrāb",
-    "Ibn Ājurrūm defines [[irab]] as the change at the ends of words, caused by the different [[amil|governors]] that come onto them, “audibly or by assumption”. So a word's last vowel is not part of its spelling, learned once: it answers to what governs the word. By assumption means the change is there even where it cannot be heard, as on a word ending in a long -ā.":
-        "Ibn Ājurrūm mendefinisikan [[irab]] sebagai perubahan di akhir kata, yang disebabkan oleh [[amil|ʿāmil]] berbeda yang masuk kepadanya, “secara lafaz atau secara taqdir”. Jadi harakat terakhir sebuah kata bukan bagian dari ejaannya yang dihafal sekali: ia mengikuti apa yang memengaruhi kata itu. Secara taqdir berarti perubahan itu ada walaupun tidak terdengar, seperti pada kata yang berakhir dengan -ā panjang.",
     "After li-, “for”: Allāhi, ending in -i.":
         "Setelah li-, “bagi”: Allāhi, berakhir dengan -i.",
     "In al-Ikhlāṣ the same word is Allāhu, ending in -u. Nothing in it has changed but the last vowel.":
@@ -116,8 +114,6 @@ TR = {
         "Wa-lam yūlad, “dan tidak pula diperanakkan”: lam adalah yang pertama dalam daftar huruf jazm Ibn Ājurrūm, dan fiil setelahnya berakhir tanpa harakat.",
     "Words whose ending never changes":
         "Kata yang akhirnya tidak pernah berubah",
-    "Ibn Hishām divides words in two. A [[murab]] word's ending changes with what governs it. A [[mabni]] word keeps one ending wherever it stands, like hāʾulāʾi, “these”, always with -i. Pronouns and relative nouns are mabnī, and among verbs only the present verb has iʿrāb.":
-        "Ibn Hishām membagi kata menjadi dua. Akhir kata [[murab]] berubah sesuai apa yang memengaruhinya. Kata [[mabni]] tetap pada satu akhir di mana pun letaknya, seperti hāʾulāʾi, “ini”, selalu dengan -i. Kata ganti dan isim mausul adalah mabnī, dan di antara fiil hanya fiil sekarang yang memiliki iʿrāb.",
     "Huwa, “He”: a pronoun. Its -a is not naṣb; it is the word's fixed ending.":
         "Huwa, “Dia”: kata ganti. -a-nya bukan naṣb; itu akhir tetap kata tersebut.",
     "Alladhīna, “those who”: a relative noun, mabnī.":
@@ -182,8 +178,6 @@ TR = {
         "Jazm: sukūn, atau huruf yang dibuang",
     "Jazm has two signs: sukūn, on a present verb whose last letter is sound; and dropping a letter, on one whose last letter is weak, and on the five verbs, which lose their nūn.":
         "Jazm memiliki dua tanda: sukūn, pada fiil sekarang yang huruf akhirnya huruf sahih; dan membuang huruf, pada fiil yang huruf akhirnya huruf illat, serta pada fiil yang lima, yang kehilangan nūnnya.",
-    "Yalid: sukūn, as in lesson 2.":
-        "Yalid: sukūn, seperti di pelajaran 2.",
     "When the sign cannot be heard":
         "Ketika tanda tidak terdengar",
     "Lesson 2 said the change comes “audibly or by assumption”. These sūras have both kinds side by side.":
@@ -202,8 +196,6 @@ TR = {
         "Apakah setiap isim yang disorot itu mudzakkar atau muannats? Sebagian muannats tidak bertanda.",
     "Two genders, and the signs of the feminine":
         "Dua jenis, dan tanda-tanda muannats",
-    "Every noun is [[mudhakkar|masculine]] or [[muannath|feminine]]. The masculine has no sign of its own. The feminine usually has one: most often a tāʾ at the end, and al-Jurjānī lists it among the letters added to a word, in the feminine plural as in ḍāribāt, and in the singular.":
-        "Setiap isim adalah [[mudhakkar|mudzakkar]] atau [[muannath|muannats]]. Mudzakkar tidak punya tanda sendiri. Muannats biasanya bertanda: paling sering tāʾ di akhirnya, dan al-Jurjānī menyebutnya di antara huruf yang ditambahkan pada kata, dalam jamak muannats seperti ḍāribāt, dan dalam mufrad.",
     "Imraʾatu-hu, “his wife”: feminine, with the tāʾ, written open here because a pronoun follows.":
         "Imraʾatu-hu, “istrinya”: muannats, dengan tāʾ, ditulis terbuka di sini karena diikuti kata ganti.",
     "Ḥammālata, “the carrier”: the tāʾ added to a masculine pattern, ḥammāl.":
@@ -212,26 +204,18 @@ TR = {
         "Al-ṣāliḥāti: jamak muannats dengan -āt.",
     "The sign is not the gender":
         "Tanda bukan jenisnya",
-    "Ibn Hishām lists names that take no tanwīn. Fāṭima and Ṭalḥa end in tāʾ; Zaynab has no sign; Salmā and Ṣaḥrāʾ end in the [[alif_tanith|alif of the feminine]], short or long. Ṭalḥa is a man's name, and Zaynab a woman's: so the sign marks the word, and some feminines carry none. Those are learned with the word.":
-        "Ibn Hishām menyebutkan nama-nama yang tidak menerima tanwīn. Fāṭima dan Ṭalḥa berakhir dengan tāʾ; Zaynab tidak bertanda; Salmā dan Ṣaḥrāʾ berakhir dengan [[alif_tanith|alif taʾnīth]], pendek atau panjang. Ṭalḥa adalah nama laki-laki, dan Zaynab nama perempuan: jadi tanda itu menandai kata, dan ada muannats yang tidak bertanda. Yang demikian dipelajari bersama katanya.",
     "Nāran, “a fire”: feminine, with no sign at all.":
         "Nāran, “api”: muannats, tanpa tanda sama sekali.",
     "Ḥablun, “a rope”: masculine, and no sign either.":
         "Ḥablun, “seutas tali”: mudzakkar, dan juga tanpa tanda.",
-    "Al-Jurjānī too gives men's names among the words that take the tāʾ.":
-        "Al-Jurjānī juga menyebut nama laki-laki di antara kata yang menerima tāʾ.",
     "A feminine doer makes the verb feminine":
         "Pelaku muannats menjadikan fiilnya muannats",
     "When the doer is feminine, the verb before it takes a sign of the feminine: qāmat Hind, “Hind stood”, and ṭalaʿat al-shams, “the sun rose”. The sign is the -t with no vowel that lesson 1 called a sign of the verb.":
         "Jika pelakunya muannats, fiil sebelumnya menerima tanda muannats: qāmat Hind, “Hind berdiri”, dan ṭalaʿat al-shams, “matahari terbit”. Tanda itu adalah -t tanpa harakat yang disebut tanda fiil di pelajaran 1.",
     "Tabbat yadā, “perish the two hands”: yad, “hand”, is feminine, so its verb takes the -t.":
         "Tabbat yadā, “binasalah kedua tangan”: yad, “tangan”, adalah muannats, maka fiilnya menerima -t.",
-    "Yadā: the dual, a feminine with no sign.":
-        "Yadā: mutsanna, dari muannats yang tidak bertanda.",
     "Real and figurative feminine":
         "Muannats hakiki dan muannats majazi",
-    "A [[muannath_haqiqi|real feminine]] is a female being; a [[muannath_majazi|figurative feminine]] is feminine only in the language, as al-shams, “the sun”, is. With a figurative feminine the verb may take the -t or leave it, and Ibn Hishām's example is a verse. A broken plural may take it too, even a plural of men.":
-        "[[muannath_haqiqi|Muannats hakiki]] adalah makhluk betina; [[muannath_majazi|muannats majazi]] muannats hanya dalam bahasa, seperti al-shams, “matahari”. Pada muannats majazi, fiil boleh menerima -t atau meninggalkannya, dan contoh Ibn Hishām adalah sebuah ayat Al-Qurʾān. Jamak taksir juga boleh menerimanya, meskipun jamak laki-laki.",
     "Qad jāʾat-kum mawʿiẓatun, “an admonition has come to you”: the -t, for a figurative feminine. Jāʾa, without it, would be right as well.":
         "Qad jāʾat-kum mawʿiẓatun, “telah datang kepadamu pelajaran”: -t itu untuk muannats majazi. Jāʾa, tanpanya, juga benar.",
     "Qālati l-aʿrābu, “the Bedouins said”: a broken plural of men, and the verb takes the -t.":
@@ -644,8 +628,6 @@ TR = {
         "Apakah setiap isim yang disorot mufrad, mutsanna, atau jamak?",
     "One, two, many":
         "Satu, dua, banyak",
-    "A noun is [[mufrad|singular]], [[muthanna|dual]] or plural. Arabic counts two apart from many, so “two hands” is its own form. Ibn Ājurrūm sorts the words that change their endings into two groups: those that show their state by vowels, and those that show it by letters. The number of a noun mostly decides which group it is in.":
-        "Isim itu [[mufrad|mufrad]] (tunggal), [[muthanna|mutsanna]] (dua), atau jamak. Bahasa Arab menghitung dua terpisah dari banyak, sehingga “dua tangan” punya bentuknya sendiri. Ibn Ājurrūm membagi kata yang akhirnya berubah menjadi dua kelompok: yang menunjukkan keadaannya dengan harakat, dan yang menunjukkannya dengan huruf. Bilangan isim itulah yang umumnya menentukan kelompoknya.",
     "Al-insāna, “man”: one.":
         "Al-insāna, “manusia”: satu.",
     "Yadā, “the two hands”: two.":
@@ -662,8 +644,6 @@ TR = {
         "ʿAynāni, “dua mata air”: rafʿ, ditunjukkan oleh alif.",
     "The dual before an annexed noun":
         "Mutsanna yang disandarkan pada isim berikutnya",
-    "Ibn Hishām says that annexation never comes together with tanwīn, or with a nūn that follows the sign of iʿrāb. So when a dual is annexed to the noun after it, its nūn goes: yadāni, “two hands”, becomes yadā abī lahab, “the two hands of Abū Lahab”.":
-        "Ibn Hishām berkata bahwa idhafah tidak pernah berkumpul dengan tanwīn, atau dengan nūn yang datang sesudah tanda iʿrāb. Jadi ketika mutsanna disandarkan pada isim sesudahnya, nūnnya gugur: yadāni, “dua tangan”, menjadi yadā abī lahab, “kedua tangan Abū Lahab”.",
     "Yadā: still a dual in rafʿ by the alif, with its nūn gone.":
         "Yadā: tetap mutsanna dalam rafʿ dengan alif, hanya nūnnya yang gugur.",
     "The sound masculine plural":
@@ -696,10 +676,6 @@ TR = {
         "[[jam_taksir|Jamak taksir]] mengubah bagian dalam kata, bukan menambahkan akhiran: ṭāʾir, “seekor burung”, ṭayr, “burung-burung”. Ibn Ājurrūm mengelompokkannya bersama mufrad: keduanya menunjukkan rafʿ dengan ḍamma, naṣb dengan fatḥa, dan khafḍ dengan kasra. Tidak ada satu pola yang bisa dihafal, jadi setiap jamak taksir dipelajari bersama katanya.",
     "Ṭayran, “birds”, with tanwīn like any singular.":
         "Ṭayran, “burung-burung”, dengan tanwīn seperti mufrad mana pun.",
-    "Aqṭāri, “the regions”, in khafḍ by kasra.":
-        "Aqṭāri, “penjuru-penjuru”, dalam khafḍ dengan kasra.",
-    "Namāriqu, “cushions”.":
-        "Namāriqu, “bantal-bantal sandaran”.",
     "the singular":
         "mufrad",
     "One of a thing. It shows its state by vowels, as the broken plural does.":
@@ -716,8 +692,6 @@ TR = {
         "Isim [[nakira|nakirah]] itu “umum dalam jenisnya”: ia cocok untuk siapa saja dari jenisnya dan tidak mengkhususkan satu pun, seperti rajul, “seorang laki-laki”. Ibn Ājurrūm memberi sebuah ujian: isim nakirah adalah isim yang bisa menerima al-, seperti rajul menjadi al-rajul.",
     "Ḥablun, “a rope”: some rope, no rope in particular.":
         "Ḥablun, “seutas tali”: tali apa saja, bukan tali yang tertentu.",
-    "Aḥadun, “one”.":
-        "Aḥadun, “satu”.",
     "Tanwīn and al-":
         "Tanwīn dan al-",
     "Most indefinite nouns you meet carry [[tanwin]], and a noun with al- never does. Ḥablun has tanwīn; al-ḥaṭabi, in the āya before it, has al- and none. So tanwīn is usually the first thing to look for. It is not the only sign: a plural in -ūna takes no tanwīn, and is indefinite all the same.":
@@ -748,18 +722,12 @@ TR = {
         "Dīnu-kum, “agamamu”: makrifat melalui kata ganti -kum.",
     "Dhāta lahabin, “of flame”: annexed to an indefinite noun, so it stays indefinite.":
         "Dhāta lahabin, “yang bergejolak”: disandarkan kepada isim nakirah, sehingga tetap nakirah.",
-    "Ibn Hishām's sixth: the relative":
-        "Yang keenam menurut Ibn Hishām: isim maushul",
-    "Ibn Hishām counts six kinds of definite, not five. The sixth is the [[mawsul|relative noun]]: alladhī, allatī, “who, which”, and their duals and plurals.":
-        "Ibn Hishām menghitung enam jenis isim makrifat, bukan lima. Jenis keenam adalah [[mawsul|isim maushul]]: alladhī, allatī, “yang”, serta bentuk mutsanna dan jamaknya.",
     "Alladhīna, “those who”: definite.":
         "Alladhīna, “orang-orang yang”: makrifat.",
     "Mā, “what”, in mā taʿbudūna, “what you worship”.":
         "Mā, “apa”, dalam mā taʿbudūna, “apa yang kalian sembah”.",
     "An annexation that does not make definite":
         "Idhafah yang tidak menjadikannya makrifat",
-    "Ibn Hishām separates two kinds of annexation. The ordinary kind gives definiteness or narrows the meaning. But when a describing word, such as a participle, is annexed to the word it governs, the annexation is only verbal: it lightens the phrase and makes nothing definite. The practice leaves such words out.":
-        "Ibn Hishām membedakan dua jenis idhafah. Jenis yang biasa memberi makrifat atau mempersempit makna. Tetapi ketika kata sifat, seperti isim fāʿil, disandarkan kepada kata yang diamalkannya, idhafah itu hanya pada lafaz: ia meringankan ungkapan dan tidak menjadikan apa pun makrifat. Latihan ini tidak memasukkan kata-kata seperti itu.",
     "Ḥammālata l-ḥaṭabi, “carrier of firewood”: ḥammāla describes, and governs al-ḥaṭab.":
         "Ḥammālata l-ḥaṭabi, “pembawa kayu bakar”: ḥammāla menyifati, dan beramal pada al-ḥaṭab.",
     "the indefinite":
@@ -1764,6 +1732,134 @@ TR = {
         "Fa-idhā bariqa l-baṣaru, “ketika penglihatan silau”: akarnya b-r-q, dan huruf r, pada posisi ʿayn, berharakat kasra, maka bariqa berwazan faʿila.",
     "Kabura maqtan ʿinda llāhi, “it is greatly hateful to God”: the root is k-b-r, and the b, at the ʿayn, has ḍamma, so kabura is faʿula.":
         "Kabura maqtan ʿinda llāhi, “sangat dibenci oleh Allah”: akarnya k-b-r, dan huruf b, pada posisi ʿayn, berharakat ḍamma, maka kabura berwazan faʿula.",
+    "Allāh is Allāhi in al-Fātiḥa and Allāhu in al-Ikhlāṣ. The word did not change; what came before it did. Reading Arabic means reading that last vowel as news about the word's place in the sentence, and this lesson names the four things it can say.":
+        "Allāh menjadi Allāhi dalam al-Fātiḥa dan Allāhu dalam al-Ikhlāṣ. Kata itu tidak berubah; yang berubah adalah kata sebelumnya. Membaca bahasa Arab berarti membaca harakat terakhir itu sebagai keterangan tentang kedudukan kata tersebut dalam kalimat, dan pelajaran ini menyebutkan empat hal yang dapat dinyatakannya.",
+    "How to name a word's state":
+        "Cara menyebut keadaan sebuah kata",
+    "Find the end of the word itself, before any pronoun joined to it.":
+        "Temukan akhir kata itu sendiri, sebelum kata ganti yang bersambung dengannya.",
+    "Is that ending fixed, as on a pronoun, a relative noun or a command? Then there is no state to name.":
+        "Apakah akhiran itu tetap, seperti pada kata ganti, isim maushul, atau kata perintah? Kalau begitu, tidak ada keadaan yang perlu disebutkan.",
+    "Read the last vowel: -u is rafʿ, -a is naṣb, -i is khafḍ, and no vowel on a present verb is jazm.":
+        "Baca harakat terakhir: -u adalah rafʿ, -a adalah naṣb, -i adalah khafḍ, dan tanpa harakat pada fiil sekarang adalah jazm.",
+    "Tanwīn doubles the vowel and reads the same: -un rafʿ, -an naṣb, -in khafḍ.":
+        "Tanwīn menggandakan bunyi harakat dan dibaca dengan cara yang sama: -un rafʿ, -an naṣb, -in khafḍ.",
+    "Iʿrāb is the change at the end of a word, caused by what governs it.":
+        "Iʿrāb adalah perubahan pada akhir kata yang disebabkan oleh unsur yang mengaturnya.",
+    "There are four states: rafʿ, naṣb, khafḍ and jazm. A noun never takes jazm, and a verb never takes khafḍ.":
+        "Ada empat keadaan: rafʿ, naṣb, khafḍ, dan jazm. Isim tidak pernah mengalami jazm, dan fiil tidak pernah mengalami khafḍ.",
+    "A mabnī word keeps one ending wherever it stands, so it shows no state.":
+        "Kata mabnī mempertahankan satu akhiran di mana pun posisinya, sehingga tidak menunjukkan keadaan.",
+    "[[irab]] is the change at the ends of words, caused by the different [[amil|governors]] that come onto them; Ibn Ājurrūm adds “audibly or by assumption”. So a word's last vowel is not part of its spelling, learned once: it answers to what governs the word. By assumption means the change is there even where it cannot be heard, as on a word ending in a long -ā.":
+        "[[irab]] adalah perubahan di akhir kata, yang disebabkan oleh [[amil|ʿāmil]] berbeda yang masuk kepadanya; Ibn Ājurrūm menambahkan “secara lafaz atau secara taqdir”. Jadi harakat terakhir sebuah kata bukan bagian dari ejaannya yang dihafal sekali: ia mengikuti apa yang memengaruhi kata itu. Secara taqdir berarti perubahan itu ada walaupun tidak terdengar, seperti pada kata yang berakhir dengan -ā panjang.",
+    "Not every word's ending can change. Ibn Hishām divides words in two: a [[murab]] word's ending changes with what governs it. A [[mabni]] word keeps one ending wherever it stands, like hāʾulāʾi, “these”, always with -i. Pronouns and relative nouns are mabnī, and among verbs only the present verb has iʿrāb.":
+        "Tidak setiap akhir kata dapat berubah. Ibn Hishām membagi kata menjadi dua: akhir kata [[murab]] berubah sesuai apa yang memengaruhinya. Kata [[mabni]] tetap pada satu akhir di mana pun letaknya, seperti hāʾulāʾi, “ini”, selalu dengan -i. Kata ganti dan isim maushul adalah mabnī, dan di antara fiil hanya fiil sekarang yang memiliki iʿrāb.",
+    "Al-ʿālamīna ends in -a, yet it is in khafḍ; al-ṣāliḥāti ends in -i, yet it is in naṣb. Read only the last vowel and you will be wrong about words like these. This lesson gives each state its full set of signs, letters as well as vowels.":
+        "Al-ʿālamīna berakhiran -a, tetapi berada dalam khafḍ; al-ṣāliḥāti berakhiran -i, tetapi berada dalam naṣb. Jika hanya membaca harakat terakhir, Anda akan keliru memahami kata-kata seperti ini. Pelajaran ini memberikan rangkaian tanda yang lengkap untuk setiap keadaan, baik berupa huruf maupun harakat.",
+    "How to read the sign":
+        "Cara membaca tanda",
+    "Name how the word is built: singular or broken plural, dual, sound masculine plural, sound feminine plural, one of the five nouns, or one of the five verbs.":
+        "Sebutkan bentuk kata itu: mufrad atau jamak taksir, mutsanna, jamak mudzakkar salim, jamak muannats salim, salah satu isim yang lima, atau salah satu dari lima fiil.",
+    "Singular and broken plural: ḍamma, fatḥa, kasra. A sound feminine plural is the same, except that its naṣb is kasra too.":
+        "Mufrad dan jamak taksir: ḍamma, fatḥa, kasra. Jamak muannats salim sama, kecuali naṣb-nya juga kasra.",
+    "Dual: alif in rafʿ, yāʾ in naṣb and khafḍ. Sound masculine plural: wāw in rafʿ, yāʾ in naṣb and khafḍ. The five nouns: wāw in rafʿ, alif in naṣb, yāʾ in khafḍ.":
+        "Mutsanna: alif pada rafʿ, yāʾ pada naṣb dan khafḍ. Jamak mudzakkar salim: wāw pada rafʿ, yāʾ pada naṣb dan khafḍ. Isim yang lima: wāw pada rafʿ, alif pada naṣb, yāʾ pada khafḍ.",
+    "The five verbs: the nūn shows rafʿ, and losing it shows naṣb or jazm.":
+        "Lima fiil: huruf nūn menunjukkan rafʿ, dan hilangnya menunjukkan naṣb atau jazm.",
+    "If the ending cannot carry its vowel, as with a final alif or an unwritten “my”, the state is there by assumption.":
+        "Jika akhir kata tidak dapat memikul harakatnya, seperti alif di akhir atau “-ku” yang tidak tertulis, keadaannya tetap ada secara taqdir.",
+    "A state is shown by a vowel or by a letter, depending on how the word is built.":
+        "Suatu keadaan ditunjukkan oleh harakat atau huruf, bergantung pada susunan katanya.",
+    "Wāw, alif and nūn can show rafʿ; yāʾ can show naṣb and khafḍ; kasra shows naṣb on a sound feminine plural.":
+        "Wāw, alif, dan nūn dapat menunjukkan rafʿ; yāʾ dapat menunjukkan naṣb dan khafḍ; kasra menunjukkan naṣb pada jamak muannats salim.",
+    "Where the ending cannot carry its vowel, the state is still there, by assumption.":
+        "Ketika akhir kata tidak dapat memikul harakatnya, keadaannya tetap ada, secara taqdir.",
+    "Lam yalid: lam puts the verb in jazm, and its last letter, the d, is sound, so the sign is sukūn.":
+        "Lam yalid: lam menjadikan fiil itu jazm, dan huruf terakhirnya, d, adalah huruf sahih, sehingga tandanya sukūn.",
+    "Tabbat yadā: why does the verb end in -t when no woman is in the sentence? Because yad, “hand”, is feminine, and a verb and an adjective follow the gender of their noun. Seeing gender is how you see which words in an āya belong together.":
+        "Tabbat yadā: mengapa fiil berakhiran -t padahal tidak ada perempuan dalam kalimat itu? Karena yad, “tangan”, adalah muannats, dan fiil serta naʿt mengikuti gender isimnya. Dengan melihat gender, Anda melihat kata-kata mana dalam satu āya yang saling berkaitan.",
+    "How to decide gender":
+        "Cara menentukan gender",
+    "Look at the end of the noun: a tāʾ, an added -āt, or the alif of the feminine usually marks a feminine.":
+        "Perhatikan akhir isim: tāʾ, tambahan -āt, atau alif taʾnīth biasanya menandai muannats.",
+    "No sign? Look around it: a verb with the -t before it, or a feminine adjective after it, shows a feminine.":
+        "Tidak ada tanda? Perhatikan sekelilingnya: fiil sebelumnya yang berakhiran -t, atau naʿt muannats sesudahnya, menunjukkan muannats.",
+    "Some feminines, like nār, carry no sign at all; they are learned with the word.":
+        "Sebagian muannats, seperti nār, sama sekali tidak bertanda; yang demikian dipelajari bersama katanya.",
+    "A name with a tāʾ may still be a man's, like Ṭalḥa: the sign marks the word, not the person.":
+        "Nama yang berakhiran tāʾ tetap bisa merupakan nama laki-laki, seperti Ṭalḥa: tanda itu menandai kata, bukan orangnya.",
+    "Every noun is masculine or feminine, and only the feminine usually carries a sign.":
+        "Setiap isim bersifat mudzakkar atau muannats, dan biasanya hanya muannats yang memiliki tanda.",
+    "Some feminines carry no sign, and some words with a sign name men.":
+        "Sebagian muannats tidak bertanda, dan sebagian kata yang bertanda adalah nama laki-laki.",
+    "A verb usually takes the -t for a feminine doer, and may leave it with a figurative one.":
+        "Fiil biasanya menggunakan -t untuk pelaku muannats, dan boleh tidak menggunakannya untuk pelaku majazi.",
+    "An adjective follows its noun's gender.":
+        "Naʿt mengikuti gender isimnya.",
+    "Every noun is [[mudhakkar|masculine]] or [[muannath|feminine]]. The masculine has no sign of its own. The feminine usually has one, most often a tāʾ added at the end: al-Jurjānī counts it among the added letters, in the plural, as in ḍāribāt, and in the singular.":
+        "Setiap isim adalah [[mudhakkar|mudzakkar]] atau [[muannath|muannats]]. Mudzakkar tidak punya tanda sendiri. Muannats biasanya bertanda, paling sering tāʾ yang ditambahkan di akhir: al-Jurjānī menghitungnya di antara huruf tambahan, dalam jamak, seperti ḍāribāt, dan dalam mufrad.",
+    "A sign belongs to the word, not to what it names. Among the names Ibn Hishām lists, Fāṭima and Ṭalḥa end in tāʾ; Zaynab has no sign; Salmā and Ṣaḥrāʾ end in the [[alif_tanith|alif of the feminine]], short or long. Ṭalḥa is a man's name, and Zaynab a woman's: so the sign marks the word, and some feminines carry none. Those are learned with the word.":
+        "Tanda adalah milik kata, bukan milik apa yang dinamainya. Di antara nama yang disebutkan Ibn Hishām, Fāṭima dan Ṭalḥa berakhir dengan tāʾ; Zaynab tidak bertanda; Salmā dan Ṣaḥrāʾ berakhir dengan [[alif_tanith|alif taʾnīth]], pendek atau panjang. Ṭalḥa adalah nama laki-laki, dan Zaynab nama perempuan: jadi tanda itu menandai kata, dan ada muannats yang tidak bertanda. Yang demikian dipelajari bersama katanya.",
+    "Ḥammālata has the tāʾ and is feminine. But al-Jurjānī gives Ḥamza and Ṭalḥa, men's names, among the words that take it: the tāʾ alone does not make a woman.":
+        "Ḥammālata memiliki tāʾ dan bersifat muannats. Namun, al-Jurjānī menyebut Ḥamza dan Ṭalḥa, nama laki-laki, sebagai kata-kata yang menggunakannya: tāʾ saja tidak menjadikan seseorang perempuan.",
+    "Yadā, “the two hands”: yad is feminine with no sign, and its dual keeps that gender.":
+        "Yadā, “dua tangan”: yad adalah muannats tanpa tanda, dan bentuk mutsanna-nya tetap pada gender itu.",
+    "Arabic has a form for exactly two, yadā, “two hands”, and three ways of making a plural. Each changes how the word shows its state, so knowing a noun's number is half of reading its ending.":
+        "Bahasa Arab memiliki bentuk khusus untuk jumlah tepat dua, yadā, “dua tangan”, dan tiga cara membentuk jamak. Masing-masing mengubah cara kata menunjukkan keadaannya, sehingga mengetahui jumlah isim adalah separuh dari memahami akhirannya.",
+    "How to tell the number":
+        "Cara menentukan jumlah",
+    "Ends in -āni or -ayni, or in -ā or -ay when annexed? A dual.":
+        "Berakhiran -āni atau -ayni, atau -ā atau -ay ketika di-idhafah-kan? Mutsanna.",
+    "Ends in -ūna or -īna, with the singular whole inside? A sound masculine plural.":
+        "Berakhiran -ūna atau -īna, dengan bentuk tunggalnya secara utuh di dalamnya? Jamak mudzakkar salim.",
+    "Has -āt added to its singular, as ṣāliḥa becomes ṣāliḥāt? A sound feminine plural.":
+        "Apakah -āt ditambahkan pada bentuk tunggalnya, seperti ṣāliḥa menjadi ṣāliḥāt? Muannats salim.",
+    "Means many but has no plural ending, its inside changed? A broken plural: set it beside its singular.":
+        "Artinya banyak, tetapi tidak memiliki akhiran jamak; bentuk dalamnya berubah? Jamak taksir: sandingkan dengan bentuk tunggalnya.",
+    "None of these? Singular.":
+        "Tidak satu pun dari ini? Tunggal.",
+    "A noun is singular, dual or plural, and the dual is its own form.":
+        "Isim itu mufrad, mutsanna, atau jamak, dan mutsanna punya bentuk tersendiri.",
+    "The dual and the sound masculine plural add endings whose letters show the state.":
+        "Mutsanna dan jamak mudzakkar salim menambahkan akhiran yang hurufnya menunjukkan keadaan.",
+    "The sound feminine plural adds -āt; the broken plural changes the inside and is learned with each word.":
+        "Jamak muannats salim menambahkan -āt; jamak taksir mengubah bagian dalam kata dan dipelajari bersama setiap kata.",
+    "A noun is [[mufrad|singular]], [[muthanna|dual]] or plural. Arabic counts two apart from many, so “two hands” is its own form. Number matters for reading because it decides how a noun shows its state: Ibn Ājurrūm sorts words into those that show it by vowels and those that show it by letters, and the dual and the sound masculine plural are among the second.":
+        "Isim itu [[mufrad|mufrad]] (tunggal), [[muthanna|mutsanna]] (dua), atau jamak. Bahasa Arab menghitung dua terpisah dari banyak, sehingga “dua tangan” punya bentuknya sendiri. Bilangan penting untuk membaca karena ia menentukan cara isim menunjukkan keadaannya: Ibn Ājurrūm membagi kata menjadi yang menunjukkannya dengan harakat dan yang menunjukkannya dengan huruf, dan mutsanna serta jamak mudzakkar salim termasuk kelompok kedua.",
+    "When a dual is annexed to the noun after it, its nūn goes: yadāni, “two hands”, becomes yadā abī lahab, “the two hands of Abū Lahab”. Ibn Hishām gives the rule: annexation never comes together with tanwīn, or with a nūn that follows the sign of iʿrāb.":
+        "Ketika mutsanna disandarkan pada isim sesudahnya, nūn-nya gugur: yadāni, “dua tangan”, menjadi yadā abī lahab, “kedua tangan Abū Lahab”. Ibn Hishām memberi kaidahnya: idhafah tidak pernah berkumpul dengan tanwīn, atau dengan nūn yang datang sesudah tanda iʿrāb.",
+    "Aqṭāri, “the regions”: its singular is quṭr, and the plural rebuilds it with an a- in front and an ā inside. In khafḍ by kasra.":
+        "Aqṭāri, “penjuru-penjuru”: mufradnya quṭr, dan jamaknya membangunnya kembali dengan a- di depan dan ā di dalam. Dalam khafḍ dengan kasra.",
+    "Namāriqu, “cushions”: its singular is numruqa. Nothing is added at the end; the inside is remade.":
+        "Namāriqu, “bantal-bantal sandaran”: mufradnya numruqa. Tidak ada yang ditambahkan di akhir; bagian dalamnya dibentuk ulang.",
+    "Ḥablun is “a rope”, any rope; al-ḥaṭabi is “the firewood”, one in particular. English shows this with “a” and “the”; Arabic shows it on the noun itself, and an adjective must match it, so you need it wherever a noun is described.":
+        "Ḥablun berarti “sebuah tali”, tali apa saja; al-ḥaṭabi berarti “kayu bakar itu”, yang tertentu. Bahasa Indonesia tidak punya kata sandang seperti itu; bahasa Arab menunjukkannya pada isim itu sendiri, dan naʿt harus menyesuaikannya, jadi Anda memerlukannya setiap kali sebuah isim disifati.",
+    "How to decide":
+        "Cara menentukan",
+    "Al- on the front? Definite.":
+        "Al- di depan? Makrifat.",
+    "A pronoun, a proper name, a pointing word like hādhā, or a relative like alladhī? Definite.":
+        "Kata ganti, nama diri, kata tunjuk seperti hādhā, atau isim maushul seperti alladhī? Makrifat.",
+    "Annexed to the word after it? It takes that word's definiteness.":
+        "Disandarkan kepada kata setelahnya? Isim itu mengikuti ketakrifan kata tersebut.",
+    "Otherwise, could it take al-? Then it is indefinite, and tanwīn is usually the clue.":
+        "Jika tidak, bisakah ia memakai al-? Maka isim itu nakirah, dan tanwīn biasanya menjadi petunjuk.",
+    "An indefinite noun fits any one of its kind; a definite noun points to one in particular.":
+        "Isim nakirah cocok untuk mana saja dari jenisnya; isim makrifat menunjuk satu yang tertentu.",
+    "The definite are the pronoun, the proper name, the pointing word, the noun with al-, the relative noun, and a noun annexed to any of them.":
+        "Isim makrifat adalah kata ganti, nama diri, kata tunjuk, isim dengan al-, isim maushul, dan isim yang disandarkan kepada salah satunya.",
+    "Tanwīn usually marks an indefinite noun, and al- never goes with it.":
+        "Tanwīn biasanya menandai isim nakirah, dan al- tidak pernah digunakan bersamanya.",
+    "Aḥadun, “one”: it could take al-, as al-aḥad, so by the test it is indefinite.":
+        "Aḥadun, “satu”: kata ini dapat menerima al-, seperti pada al-aḥad, sehingga menurut kriteria tersebut kata ini nakirah.",
+    "A sixth kind: the relative":
+        "Jenis keenam: isim maushul",
+    "The [[mawsul|relative noun]] is definite too: alladhī, allatī, “who, which”, and their duals and plurals. Ibn Ājurrūm lists five kinds of definite; Ibn Hishām counts this as a sixth.":
+        "[[mawsul|isim maushul]] juga makrifat: alladhī, allatī, “yang”, serta bentuk mutsanna dan jamaknya. Ibn Ājurrūm menyebutkan lima jenis isim makrifat; Ibn Hishām menghitungnya sebagai jenis keenam.",
+    "Not every annexation makes definite. The ordinary kind, Ibn Hishām says, gives definiteness or narrows the meaning. But when a describing word, such as a participle, is annexed to the word it governs, the annexation is only verbal: it lightens the phrase and makes nothing definite. The practice leaves such words out.":
+        "Tidak setiap idhafah menjadikan makrifat. Jenis yang biasa, kata Ibn Hishām, memberi makrifat atau mempersempit makna. Tetapi ketika kata sifat, seperti isim fāʿil, disandarkan kepada kata yang diamalkannya, idhafah itu hanya pada lafaz: ia meringankan ungkapan dan tidak menjadikan apa pun makrifat. Latihan ini tidak memasukkan kata-kata seperti itu.",
+    "A [[muannath_haqiqi|real feminine]] is a female being; a [[muannath_majazi|figurative feminine]] is feminine only in the language, as al-shams, “the sun”, is. With a figurative feminine the verb may take the -t or leave it; Ibn Hishām's example is the first āya below. A broken plural may take it too, even a plural of men.":
+        "[[muannath_haqiqi|Muannats hakiki]] adalah makhluk betina; [[muannath_majazi|muannats majazi]] muannats hanya dalam bahasa, seperti al-shams, “matahari”. Pada muannats majazi, fiil boleh menerima -t atau meninggalkannya; contoh Ibn Hishām adalah āya pertama di bawah. Jamak taksir juga boleh menerimanya, meskipun jamak laki-laki.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -1836,8 +1932,6 @@ TR = {
         "Dalam keadaan manakah setiap perkataan yang diserlahkan? Perkataan yang hujungnya tidak boleh berubah tidak disertakan.",
     "What iʿrāb is":
         "Apakah iʿrāb itu",
-    "Ibn Ājurrūm defines [[irab]] as the change at the ends of words, caused by the different [[amil|governors]] that come onto them, “audibly or by assumption”. So a word's last vowel is not part of its spelling, learned once: it answers to what governs the word. By assumption means the change is there even where it cannot be heard, as on a word ending in a long -ā.":
-        "Ibn Ājurrūm mentakrifkan [[irab]] sebagai perubahan pada hujung perkataan, disebabkan oleh [[amil|ʿāmil]] berbeza yang masuk ke atasnya, “secara lafaz atau secara taqdir”. Jadi baris terakhir sesuatu perkataan bukan sebahagian daripada ejaannya yang dipelajari sekali: ia mengikut apa yang mempengaruhi perkataan itu. Secara taqdir bermaksud perubahan itu ada walaupun tidak dapat didengar, seperti pada perkataan yang berakhir dengan -ā panjang.",
     "After li-, “for”: Allāhi, ending in -i.":
         "Selepas li-, “bagi”: Allāhi, berakhir dengan -i.",
     "In al-Ikhlāṣ the same word is Allāhu, ending in -u. Nothing in it has changed but the last vowel.":
@@ -1866,8 +1960,6 @@ TR = {
         "Wa-lam yūlad, “dan Dia tidak diperanakkan”: lam ialah yang pertama dalam senarai huruf jazm Ibn Ājurrūm, dan fiil selepasnya berakhir tanpa baris.",
     "Words whose ending never changes":
         "Perkataan yang hujungnya tidak pernah berubah",
-    "Ibn Hishām divides words in two. A [[murab]] word's ending changes with what governs it. A [[mabni]] word keeps one ending wherever it stands, like hāʾulāʾi, “these”, always with -i. Pronouns and relative nouns are mabnī, and among verbs only the present verb has iʿrāb.":
-        "Ibn Hishām membahagikan perkataan kepada dua. Hujung perkataan [[murab]] berubah mengikut apa yang mempengaruhinya. Perkataan [[mabni]] mengekalkan satu hujung di mana pun ia berada, seperti hāʾulāʾi, “ini”, sentiasa dengan -i. Kata ganti dan isim mausul adalah mabnī, dan antara fiil hanya fiil kini yang mempunyai iʿrāb.",
     "Huwa, “He”: a pronoun. Its -a is not naṣb; it is the word's fixed ending.":
         "Huwa, “Dia”: kata ganti. -a padanya bukan naṣb; ia hujung tetap perkataan itu.",
     "Alladhīna, “those who”: a relative noun, mabnī.":
@@ -1932,8 +2024,6 @@ TR = {
         "Jazm: sukūn, atau huruf yang dibuang",
     "Jazm has two signs: sukūn, on a present verb whose last letter is sound; and dropping a letter, on one whose last letter is weak, and on the five verbs, which lose their nūn.":
         "Jazm mempunyai dua tanda: sukūn, pada fiil kini yang huruf akhirnya huruf sahih; dan membuang huruf, pada fiil yang huruf akhirnya huruf illat, serta pada fiil yang lima, yang kehilangan nūnnya.",
-    "Yalid: sukūn, as in lesson 2.":
-        "Yalid: sukūn, seperti dalam pelajaran 2.",
     "When the sign cannot be heard":
         "Apabila tanda tidak dapat didengar",
     "Lesson 2 said the change comes “audibly or by assumption”. These sūras have both kinds side by side.":
@@ -1952,8 +2042,6 @@ TR = {
         "Adakah setiap isim yang diserlahkan itu muzakkar atau muannas? Sesetengah muannas tiada tanda.",
     "Two genders, and the signs of the feminine":
         "Dua jenis, dan tanda-tanda muannas",
-    "Every noun is [[mudhakkar|masculine]] or [[muannath|feminine]]. The masculine has no sign of its own. The feminine usually has one: most often a tāʾ at the end, and al-Jurjānī lists it among the letters added to a word, in the feminine plural as in ḍāribāt, and in the singular.":
-        "Setiap isim ialah [[mudhakkar|muzakkar]] atau [[muannath|muannas]]. Muzakkar tiada tanda tersendiri. Muannas biasanya bertanda: paling kerap tāʾ di hujungnya, dan al-Jurjānī menyenaraikannya antara huruf yang ditambah pada perkataan, dalam jamak muannas seperti ḍāribāt, dan dalam mufrad.",
     "Imraʾatu-hu, “his wife”: feminine, with the tāʾ, written open here because a pronoun follows.":
         "Imraʾatu-hu, “isterinya”: muannas, dengan tāʾ, ditulis terbuka di sini kerana diikuti kata ganti.",
     "Ḥammālata, “the carrier”: the tāʾ added to a masculine pattern, ḥammāl.":
@@ -1962,26 +2050,18 @@ TR = {
         "Al-ṣāliḥāti: jamak muannas dengan -āt.",
     "The sign is not the gender":
         "Tanda bukan jenisnya",
-    "Ibn Hishām lists names that take no tanwīn. Fāṭima and Ṭalḥa end in tāʾ; Zaynab has no sign; Salmā and Ṣaḥrāʾ end in the [[alif_tanith|alif of the feminine]], short or long. Ṭalḥa is a man's name, and Zaynab a woman's: so the sign marks the word, and some feminines carry none. Those are learned with the word.":
-        "Ibn Hishām menyenaraikan nama yang tidak menerima tanwīn. Fāṭima dan Ṭalḥa berakhir dengan tāʾ; Zaynab tiada tanda; Salmā dan Ṣaḥrāʾ berakhir dengan [[alif_tanith|alif taʾnīth]], pendek atau panjang. Ṭalḥa ialah nama lelaki, dan Zaynab nama perempuan: jadi tanda itu menandai perkataan, dan ada muannas yang tidak bertanda. Yang begitu dipelajari bersama perkataannya.",
     "Nāran, “a fire”: feminine, with no sign at all.":
         "Nāran, “api”: muannas, tanpa sebarang tanda.",
     "Ḥablun, “a rope”: masculine, and no sign either.":
         "Ḥablun, “seutas tali”: muzakkar, dan juga tiada tanda.",
-    "Al-Jurjānī too gives men's names among the words that take the tāʾ.":
-        "Al-Jurjānī juga menyebut nama lelaki antara perkataan yang menerima tāʾ.",
     "A feminine doer makes the verb feminine":
         "Pelaku muannas menjadikan fiilnya muannas",
     "When the doer is feminine, the verb before it takes a sign of the feminine: qāmat Hind, “Hind stood”, and ṭalaʿat al-shams, “the sun rose”. The sign is the -t with no vowel that lesson 1 called a sign of the verb.":
         "Apabila pelakunya muannas, fiil sebelumnya menerima tanda muannas: qāmat Hind, “Hind berdiri”, dan ṭalaʿat al-shams, “matahari terbit”. Tanda itu ialah -t tanpa baris yang disebut tanda fiil dalam pelajaran 1.",
     "Tabbat yadā, “perish the two hands”: yad, “hand”, is feminine, so its verb takes the -t.":
         "Tabbat yadā, “binasalah kedua tangan”: yad, “tangan”, ialah muannas, maka fiilnya menerima -t.",
-    "Yadā: the dual, a feminine with no sign.":
-        "Yadā: muthanna, daripada muannas yang tiada tanda.",
     "Real and figurative feminine":
         "Muannas hakiki dan muannas majazi",
-    "A [[muannath_haqiqi|real feminine]] is a female being; a [[muannath_majazi|figurative feminine]] is feminine only in the language, as al-shams, “the sun”, is. With a figurative feminine the verb may take the -t or leave it, and Ibn Hishām's example is a verse. A broken plural may take it too, even a plural of men.":
-        "[[muannath_haqiqi|Muannas hakiki]] ialah makhluk betina; [[muannath_majazi|muannas majazi]] muannas hanya dalam bahasa, seperti al-shams, “matahari”. Bagi muannas majazi, fiil boleh menerima -t atau meninggalkannya, dan contoh Ibn Hishām ialah sebuah ayat al-Qurʾān. Jamak taksir juga boleh menerimanya, walaupun jamak bagi lelaki.",
     "Qad jāʾat-kum mawʿiẓatun, “an admonition has come to you”: the -t, for a figurative feminine. Jāʾa, without it, would be right as well.":
         "Qad jāʾat-kum mawʿiẓatun, “telah datang kepadamu pengajaran”: -t itu bagi muannas majazi. Jāʾa, tanpanya, juga betul.",
     "Qālati l-aʿrābu, “the Bedouins said”: a broken plural of men, and the verb takes the -t.":
@@ -2394,8 +2474,6 @@ TR = {
         "Adakah setiap isim yang ditanda mufrad, muthanna atau jamak?",
     "One, two, many":
         "Satu, dua, banyak",
-    "A noun is [[mufrad|singular]], [[muthanna|dual]] or plural. Arabic counts two apart from many, so “two hands” is its own form. Ibn Ājurrūm sorts the words that change their endings into two groups: those that show their state by vowels, and those that show it by letters. The number of a noun mostly decides which group it is in.":
-        "Isim itu [[mufrad|mufrad]] (tunggal), [[muthanna|muthanna]] (dua), atau jamak. Bahasa Arab mengira dua berasingan daripada banyak, maka “dua tangan” mempunyai bentuknya sendiri. Ibn Ājurrūm membahagikan perkataan yang berubah hujungnya kepada dua kumpulan: yang menunjukkan keadaannya dengan baris, dan yang menunjukkannya dengan huruf. Bilangan isim itulah yang biasanya menentukan kumpulannya.",
     "Al-insāna, “man”: one.":
         "Al-insāna, “manusia”: satu.",
     "Yadā, “the two hands”: two.":
@@ -2412,8 +2490,6 @@ TR = {
         "ʿAynāni, “dua mata air”: rafʿ, ditunjukkan oleh alif.",
     "The dual before an annexed noun":
         "Muthanna yang disandarkan kepada isim selepasnya",
-    "Ibn Hishām says that annexation never comes together with tanwīn, or with a nūn that follows the sign of iʿrāb. So when a dual is annexed to the noun after it, its nūn goes: yadāni, “two hands”, becomes yadā abī lahab, “the two hands of Abū Lahab”.":
-        "Ibn Hishām berkata bahawa idafah tidak pernah berhimpun dengan tanwīn, atau dengan nūn yang datang selepas tanda iʿrāb. Maka apabila muthanna disandarkan kepada isim selepasnya, nūnnya gugur: yadāni, “dua tangan”, menjadi yadā abī lahab, “kedua-dua tangan Abū Lahab”.",
     "Yadā: still a dual in rafʿ by the alif, with its nūn gone.":
         "Yadā: masih muthanna dalam rafʿ dengan alif, cuma nūnnya telah gugur.",
     "The sound masculine plural":
@@ -2446,10 +2522,6 @@ TR = {
         "[[jam_taksir|Jamak taksir]] mengubah bahagian dalam perkataan, bukan menambah akhiran: ṭāʾir, “seekor burung”, ṭayr, “burung-burung”. Ibn Ājurrūm meletakkannya bersama mufrad: kedua-duanya menunjukkan rafʿ dengan ḍamma, naṣb dengan fatḥa dan khafḍ dengan kasra. Tiada satu pola yang boleh dihafal, jadi setiap jamak taksir dipelajari bersama perkataannya.",
     "Ṭayran, “birds”, with tanwīn like any singular.":
         "Ṭayran, “burung-burung”, dengan tanwīn seperti mana-mana mufrad.",
-    "Aqṭāri, “the regions”, in khafḍ by kasra.":
-        "Aqṭāri, “penjuru-penjuru”, dalam khafḍ dengan kasra.",
-    "Namāriqu, “cushions”.":
-        "Namāriqu, “bantal-bantal sandaran”.",
     "the singular":
         "mufrad",
     "One of a thing. It shows its state by vowels, as the broken plural does.":
@@ -2466,8 +2538,6 @@ TR = {
         "Isim [[nakira|nakirah]] ialah “umum dalam jenisnya”: ia merujuk kepada mana-mana satu daripada jenisnya tanpa menentukan yang tertentu, seperti rajul, “seorang lelaki”. Ibn Ājurrūm memberikan satu ujian: isim nakirah ialah isim yang boleh menerima al-, seperti rajul menjadi al-rajul.",
     "Ḥablun, “a rope”: some rope, no rope in particular.":
         "Ḥablun, “seutas tali”: tali secara umum, bukan tali yang tertentu.",
-    "Aḥadun, “one”.":
-        "Aḥadun, “satu”.",
     "Tanwīn and al-":
         "Tanwīn dan al-",
     "Most indefinite nouns you meet carry [[tanwin]], and a noun with al- never does. Ḥablun has tanwīn; al-ḥaṭabi, in the āya before it, has al- and none. So tanwīn is usually the first thing to look for. It is not the only sign: a plural in -ūna takes no tanwīn, and is indefinite all the same.":
@@ -2498,18 +2568,12 @@ TR = {
         "Dīnu-kum, “agama kamu”: makrifah melalui kata ganti nama -kum.",
     "Dhāta lahabin, “of flame”: annexed to an indefinite noun, so it stays indefinite.":
         "Dhāta lahabin, “yang bernyala-nyala”: disandarkan kepada isim nakirah, jadi ia kekal nakirah.",
-    "Ibn Hishām's sixth: the relative":
-        "Yang keenam menurut Ibn Hishām: isim mawsul",
-    "Ibn Hishām counts six kinds of definite, not five. The sixth is the [[mawsul|relative noun]]: alladhī, allatī, “who, which”, and their duals and plurals.":
-        "Ibn Hishām mengira enam jenis isim makrifah, bukan lima. Jenis yang keenam ialah [[mawsul|isim mawsul]]: alladhī, allatī, “yang”, serta bentuk muthanna dan jamaknya.",
     "Alladhīna, “those who”: definite.":
         "Alladhīna, “mereka yang”: makrifah.",
     "Mā, “what”, in mā taʿbudūna, “what you worship”.":
         "Mā, “apa”, dalam mā taʿbudūna, “apa yang kamu sembah”.",
     "An annexation that does not make definite":
         "Idafah yang tidak menjadikannya makrifah",
-    "Ibn Hishām separates two kinds of annexation. The ordinary kind gives definiteness or narrows the meaning. But when a describing word, such as a participle, is annexed to the word it governs, the annexation is only verbal: it lightens the phrase and makes nothing definite. The practice leaves such words out.":
-        "Ibn Hishām membezakan dua jenis idafah. Jenis biasa memberikan makrifah atau menyempitkan makna. Tetapi apabila kata sifat, seperti isim fāʿil, disandarkan kepada perkataan yang diamalkannya, idafah itu hanya pada lafaz: ia meringankan ungkapan dan tidak menjadikan apa-apa makrifah. Latihan ini tidak memasukkan perkataan seperti itu.",
     "Ḥammālata l-ḥaṭabi, “carrier of firewood”: ḥammāla describes, and governs al-ḥaṭab.":
         "Ḥammālata l-ḥaṭabi, “pembawa kayu api”: ḥammāla menyifatkan, dan beramal pada al-ḥaṭab.",
     "the indefinite":
@@ -3514,5 +3578,133 @@ TR = {
         "Fa-idhā bariqa l-baṣaru, “apabila penglihatan menjadi silau”: akarnya b-r-q, dan huruf r, pada kedudukan ʿayn, berbaris kasra, maka bariqa berwazan faʿila.",
     "Kabura maqtan ʿinda llāhi, “it is greatly hateful to God”: the root is k-b-r, and the b, at the ʿayn, has ḍamma, so kabura is faʿula.":
         "Kabura maqtan ʿinda llāhi, “amat dibenci oleh Allah”: akarnya k-b-r, dan huruf b, pada kedudukan ʿayn, berbaris ḍamma, maka kabura berwazan faʿula.",
+    "Allāh is Allāhi in al-Fātiḥa and Allāhu in al-Ikhlāṣ. The word did not change; what came before it did. Reading Arabic means reading that last vowel as news about the word's place in the sentence, and this lesson names the four things it can say.":
+        "Allāh menjadi Allāhi dalam al-Fātiḥa dan Allāhu dalam al-Ikhlāṣ. Perkataan itu tidak berubah; yang berubah ialah perkataan yang mendahuluinya. Membaca bahasa Arab bermaksud membaca baris terakhir itu sebagai petunjuk tentang kedudukan perkataan dalam ayat, dan pelajaran ini menyenaraikan empat perkara yang boleh ditunjukkannya.",
+    "How to name a word's state":
+        "Cara menamakan keadaan sesuatu perkataan",
+    "Find the end of the word itself, before any pronoun joined to it.":
+        "Tentukan hujung perkataan itu sendiri, sebelum kata ganti nama yang bersambung dengannya.",
+    "Is that ending fixed, as on a pronoun, a relative noun or a command? Then there is no state to name.":
+        "Adakah akhiran itu tetap, seperti pada kata ganti nama, isim mawsul atau kata perintah? Maka tiada keadaan yang perlu dinamakan.",
+    "Read the last vowel: -u is rafʿ, -a is naṣb, -i is khafḍ, and no vowel on a present verb is jazm.":
+        "Baca baris terakhir: -u ialah rafʿ, -a ialah naṣb, -i ialah khafḍ, dan tanpa baris pada fiil kini ialah jazm.",
+    "Tanwīn doubles the vowel and reads the same: -un rafʿ, -an naṣb, -in khafḍ.":
+        "Tanwīn menggandakan baris dan dibaca dengan cara yang sama: -un rafʿ, -an naṣb, -in khafḍ.",
+    "Iʿrāb is the change at the end of a word, caused by what governs it.":
+        "Iʿrāb ialah perubahan pada hujung sesuatu perkataan yang disebabkan oleh unsur yang mengawalnya.",
+    "There are four states: rafʿ, naṣb, khafḍ and jazm. A noun never takes jazm, and a verb never takes khafḍ.":
+        "Terdapat empat keadaan: rafʿ, naṣb, khafḍ dan jazm. Isim tidak menerima jazm, dan fiil tidak menerima khafḍ.",
+    "A mabnī word keeps one ending wherever it stands, so it shows no state.":
+        "Perkataan mabnī mengekalkan satu akhiran di mana-mana pun kedudukannya, jadi ia tidak menunjukkan keadaan.",
+    "[[irab]] is the change at the ends of words, caused by the different [[amil|governors]] that come onto them; Ibn Ājurrūm adds “audibly or by assumption”. So a word's last vowel is not part of its spelling, learned once: it answers to what governs the word. By assumption means the change is there even where it cannot be heard, as on a word ending in a long -ā.":
+        "[[irab]] ialah perubahan pada hujung perkataan, disebabkan oleh [[amil|ʿāmil]] berbeza yang masuk ke atasnya; Ibn Ājurrūm menambah “secara lafaz atau secara taqdir”. Jadi baris terakhir sesuatu perkataan bukan sebahagian daripada ejaannya yang dipelajari sekali: ia mengikut apa yang mempengaruhi perkataan itu. Secara taqdir bermaksud perubahan itu ada walaupun tidak dapat didengar, seperti pada perkataan yang berakhir dengan -ā panjang.",
+    "Not every word's ending can change. Ibn Hishām divides words in two: a [[murab]] word's ending changes with what governs it. A [[mabni]] word keeps one ending wherever it stands, like hāʾulāʾi, “these”, always with -i. Pronouns and relative nouns are mabnī, and among verbs only the present verb has iʿrāb.":
+        "Bukan semua hujung perkataan boleh berubah. Ibn Hishām membahagikan perkataan kepada dua: hujung perkataan [[murab]] berubah mengikut apa yang mempengaruhinya. Perkataan [[mabni]] mengekalkan satu hujung di mana pun ia berada, seperti hāʾulāʾi, “ini”, sentiasa dengan -i. Kata ganti nama dan isim mawsul ialah mabnī, dan antara fiil hanya fiil kini yang mempunyai iʿrāb.",
+    "Al-ʿālamīna ends in -a, yet it is in khafḍ; al-ṣāliḥāti ends in -i, yet it is in naṣb. Read only the last vowel and you will be wrong about words like these. This lesson gives each state its full set of signs, letters as well as vowels.":
+        "Al-ʿālamīna berakhir dengan -a, namun ia dalam keadaan khafḍ; al-ṣāliḥāti berakhir dengan -i, namun ia dalam keadaan naṣb. Jika anda hanya membaca baris terakhir, anda akan tersilap tentang perkataan seperti ini. Pelajaran ini memberikan semua tanda bagi setiap keadaan, huruf dan juga baris.",
+    "How to read the sign":
+        "Cara membaca tanda",
+    "Name how the word is built: singular or broken plural, dual, sound masculine plural, sound feminine plural, one of the five nouns, or one of the five verbs.":
+        "Nyatakan binaan perkataan itu: mufrad atau jamak taksir, muthanna, jamak muzakkar salim, jamak muannas salim, salah satu isim yang lima, atau salah satu daripada lima fiil.",
+    "Singular and broken plural: ḍamma, fatḥa, kasra. A sound feminine plural is the same, except that its naṣb is kasra too.":
+        "Mufrad dan jamak taksir: ḍamma, fatḥa, kasra. Jamak muannas salim sama, kecuali naṣbnya juga kasra.",
+    "Dual: alif in rafʿ, yāʾ in naṣb and khafḍ. Sound masculine plural: wāw in rafʿ, yāʾ in naṣb and khafḍ. The five nouns: wāw in rafʿ, alif in naṣb, yāʾ in khafḍ.":
+        "Muthanna: alif untuk rafʿ, yāʾ untuk naṣb dan khafḍ. Jamak muzakkar salim: wāw untuk rafʿ, yāʾ untuk naṣb dan khafḍ. Isim yang lima: wāw untuk rafʿ, alif untuk naṣb, yāʾ untuk khafḍ.",
+    "The five verbs: the nūn shows rafʿ, and losing it shows naṣb or jazm.":
+        "Lima fiil: nūn menunjukkan rafʿ, dan gugurnya menunjukkan naṣb atau jazm.",
+    "If the ending cannot carry its vowel, as with a final alif or an unwritten “my”, the state is there by assumption.":
+        "Jika hujung perkataan tidak dapat memikul barisnya, seperti alif di hujung atau “-ku” yang tidak ditulis, keadaannya tetap ada secara taqdir.",
+    "A state is shown by a vowel or by a letter, depending on how the word is built.":
+        "Keadaan ditunjukkan oleh baris atau huruf, bergantung pada binaan perkataan.",
+    "Wāw, alif and nūn can show rafʿ; yāʾ can show naṣb and khafḍ; kasra shows naṣb on a sound feminine plural.":
+        "Wāw, alif dan nūn boleh menunjukkan rafʿ; yāʾ boleh menunjukkan naṣb dan khafḍ; kasra menunjukkan naṣb pada jamak muannas salim.",
+    "Where the ending cannot carry its vowel, the state is still there, by assumption.":
+        "Apabila hujung perkataan tidak dapat memikul barisnya, keadaannya tetap ada, secara taqdir.",
+    "Lam yalid: lam puts the verb in jazm, and its last letter, the d, is sound, so the sign is sukūn.":
+        "Lam yalid: lam menjadikan fiil itu jazm, dan huruf terakhirnya, iaitu d, ialah huruf sahih, maka tandanya sukūn.",
+    "Tabbat yadā: why does the verb end in -t when no woman is in the sentence? Because yad, “hand”, is feminine, and a verb and an adjective follow the gender of their noun. Seeing gender is how you see which words in an āya belong together.":
+        "Tabbat yadā: mengapakah fiil berakhir dengan -t sedangkan tiada perempuan dalam ayat itu? Kerana yad, “tangan”, ialah muannas, dan fiil serta naʿt mengikut jantina isimnya. Dengan melihat jantina, anda melihat perkataan mana dalam sesuatu āya yang saling berkaitan.",
+    "How to decide gender":
+        "Cara menentukan jantina",
+    "Look at the end of the noun: a tāʾ, an added -āt, or the alif of the feminine usually marks a feminine.":
+        "Lihat hujung isim: tāʾ, tambahan -āt atau alif taʾnīth biasanya menandakan muannas.",
+    "No sign? Look around it: a verb with the -t before it, or a feminine adjective after it, shows a feminine.":
+        "Tiada tanda? Lihat sekelilingnya: fiil sebelumnya yang berakhir dengan -t, atau naʿt muannas selepasnya, menunjukkan muannas.",
+    "Some feminines, like nār, carry no sign at all; they are learned with the word.":
+        "Sesetengah muannas, seperti nār, langsung tiada tanda; yang begitu dipelajari bersama perkataannya.",
+    "A name with a tāʾ may still be a man's, like Ṭalḥa: the sign marks the word, not the person.":
+        "Nama yang berakhir dengan tāʾ masih boleh merujuk kepada lelaki, seperti Ṭalḥa: tanda itu menandakan perkataan, bukan orangnya.",
+    "Every noun is masculine or feminine, and only the feminine usually carries a sign.":
+        "Setiap isim ialah muzakkar atau muannas, dan biasanya hanya muannas yang mempunyai tanda.",
+    "Some feminines carry no sign, and some words with a sign name men.":
+        "Sesetengah muannas tiada tanda, dan sesetengah perkataan yang bertanda ialah nama lelaki.",
+    "A verb usually takes the -t for a feminine doer, and may leave it with a figurative one.":
+        "Fiil biasanya menerima akhiran -t apabila pelakunya muannas, dan boleh menggugurkannya jika pelakunya majazi.",
+    "An adjective follows its noun's gender.":
+        "Naʿt mengikut jantina isimnya.",
+    "Every noun is [[mudhakkar|masculine]] or [[muannath|feminine]]. The masculine has no sign of its own. The feminine usually has one, most often a tāʾ added at the end: al-Jurjānī counts it among the added letters, in the plural, as in ḍāribāt, and in the singular.":
+        "Setiap isim ialah [[mudhakkar|muzakkar]] atau [[muannath|muannas]]. Muzakkar tiada tanda tersendiri. Muannas biasanya bertanda, paling kerap tāʾ yang ditambah di hujung: al-Jurjānī mengiranya antara huruf tambahan, dalam jamak, seperti ḍāribāt, dan dalam mufrad.",
+    "A sign belongs to the word, not to what it names. Among the names Ibn Hishām lists, Fāṭima and Ṭalḥa end in tāʾ; Zaynab has no sign; Salmā and Ṣaḥrāʾ end in the [[alif_tanith|alif of the feminine]], short or long. Ṭalḥa is a man's name, and Zaynab a woman's: so the sign marks the word, and some feminines carry none. Those are learned with the word.":
+        "Tanda ialah milik perkataan, bukan milik apa yang dinamainya. Antara nama yang disenaraikan Ibn Hishām, Fāṭima dan Ṭalḥa berakhir dengan tāʾ; Zaynab tiada tanda; Salmā dan Ṣaḥrāʾ berakhir dengan [[alif_tanith|alif taʾnīth]], pendek atau panjang. Ṭalḥa ialah nama lelaki, dan Zaynab nama perempuan: jadi tanda itu menandai perkataan, dan ada muannas yang tidak bertanda. Yang begitu dipelajari bersama perkataannya.",
+    "Ḥammālata has the tāʾ and is feminine. But al-Jurjānī gives Ḥamza and Ṭalḥa, men's names, among the words that take it: the tāʾ alone does not make a woman.":
+        "Ḥammālata mempunyai tāʾ dan ialah muannas. Namun al-Jurjānī menyenaraikan Ḥamza dan Ṭalḥa, nama lelaki, antara perkataan yang menerimanya: tāʾ sahaja tidak menjadikan seseorang itu perempuan.",
+    "Yadā, “the two hands”: yad is feminine with no sign, and its dual keeps that gender.":
+        "Yadā, “dua tangan”: yad ialah muannas tanpa tanda, dan muthannanya mengekalkan jantina itu.",
+    "Arabic has a form for exactly two, yadā, “two hands”, and three ways of making a plural. Each changes how the word shows its state, so knowing a noun's number is half of reading its ending.":
+        "Bahasa Arab mempunyai bentuk khusus untuk tepat dua, yadā, “dua tangan”, dan tiga cara membentuk jamak. Setiap satunya mengubah cara perkataan menunjukkan keadaannya, jadi mengetahui bilangan isim ialah separuh daripada membaca hujungnya.",
+    "How to tell the number":
+        "Cara menentukan bilangan",
+    "Ends in -āni or -ayni, or in -ā or -ay when annexed? A dual.":
+        "Berakhir dengan -āni atau -ayni, atau dengan -ā atau -ay apabila diidafahkan? Muthanna.",
+    "Ends in -ūna or -īna, with the singular whole inside? A sound masculine plural.":
+        "Berakhir dengan -ūna atau -īna, dengan bentuk tunggalnya kekal utuh? Jamak muzakkar salim.",
+    "Has -āt added to its singular, as ṣāliḥa becomes ṣāliḥāt? A sound feminine plural.":
+        "Adakah -āt ditambahkan pada bentuk tunggalnya, seperti ṣāliḥa menjadi ṣāliḥāt? Muannas salim.",
+    "Means many but has no plural ending, its inside changed? A broken plural: set it beside its singular.":
+        "Maksudnya banyak tetapi tiada akhiran jamak; bentuk dalamannya berubah? Jamak taksir: letakkan di sebelah bentuk mufradnya.",
+    "None of these? Singular.":
+        "Tiada satu pun daripada ini? Mufrad.",
+    "A noun is singular, dual or plural, and the dual is its own form.":
+        "Isim itu mufrad, muthanna atau jamak, dan muthanna mempunyai bentuk tersendiri.",
+    "The dual and the sound masculine plural add endings whose letters show the state.":
+        "Muthanna dan jamak muzakkar salim menambah akhiran yang hurufnya menunjukkan keadaan.",
+    "The sound feminine plural adds -āt; the broken plural changes the inside and is learned with each word.":
+        "Jamak muannas salim menambah -āt; jamak taksir mengubah bahagian dalam dan perlu dipelajari bersama setiap perkataan.",
+    "A noun is [[mufrad|singular]], [[muthanna|dual]] or plural. Arabic counts two apart from many, so “two hands” is its own form. Number matters for reading because it decides how a noun shows its state: Ibn Ājurrūm sorts words into those that show it by vowels and those that show it by letters, and the dual and the sound masculine plural are among the second.":
+        "Isim itu [[mufrad|mufrad]] (tunggal), [[muthanna|muthanna]] (dua), atau jamak. Bahasa Arab mengira dua berasingan daripada banyak, maka “dua tangan” mempunyai bentuknya sendiri. Bilangan penting untuk membaca kerana ia menentukan cara isim menunjukkan keadaannya: Ibn Ājurrūm membahagikan perkataan kepada yang menunjukkannya dengan baris dan yang menunjukkannya dengan huruf, dan muthanna serta jamak muzakkar salim termasuk kumpulan kedua.",
+    "When a dual is annexed to the noun after it, its nūn goes: yadāni, “two hands”, becomes yadā abī lahab, “the two hands of Abū Lahab”. Ibn Hishām gives the rule: annexation never comes together with tanwīn, or with a nūn that follows the sign of iʿrāb.":
+        "Apabila muthanna disandarkan kepada isim selepasnya, nūnnya gugur: yadāni, “dua tangan”, menjadi yadā abī lahab, “kedua-dua tangan Abū Lahab”. Ibn Hishām memberi kaedahnya: idafah tidak pernah berhimpun dengan tanwīn, atau dengan nūn yang datang selepas tanda iʿrāb.",
+    "Aqṭāri, “the regions”: its singular is quṭr, and the plural rebuilds it with an a- in front and an ā inside. In khafḍ by kasra.":
+        "Aqṭāri, “penjuru-penjuru”: mufradnya quṭr, dan jamaknya membinanya semula dengan a- di hadapan dan ā di dalam. Dalam khafḍ dengan kasra.",
+    "Namāriqu, “cushions”: its singular is numruqa. Nothing is added at the end; the inside is remade.":
+        "Namāriqu, “bantal-bantal sandaran”: mufradnya numruqa. Tiada apa-apa ditambah di hujung; bahagian dalamnya dibentuk semula.",
+    "Ḥablun is “a rope”, any rope; al-ḥaṭabi is “the firewood”, one in particular. English shows this with “a” and “the”; Arabic shows it on the noun itself, and an adjective must match it, so you need it wherever a noun is described.":
+        "Ḥablun bermaksud “seutas tali”, mana-mana tali; al-ḥaṭabi bermaksud “kayu api itu”, yang tertentu. Bahasa Melayu tidak mempunyai kata sandang seperti itu; bahasa Arab menunjukkannya pada isim itu sendiri, dan naʿt mesti sepadan dengannya, jadi anda memerlukannya setiap kali sesuatu isim disifatkan.",
+    "How to decide":
+        "Cara menentukan",
+    "Al- on the front? Definite.":
+        "Al- di hadapan? Makrifah.",
+    "A pronoun, a proper name, a pointing word like hādhā, or a relative like alladhī? Definite.":
+        "Kata ganti nama, nama khas, kata tunjuk seperti hādhā, atau isim mawsul seperti alladhī? Makrifah.",
+    "Annexed to the word after it? It takes that word's definiteness.":
+        "Disandarkan kepada perkataan selepasnya? Ia mengikut makrifah atau nakirah perkataan itu.",
+    "Otherwise, could it take al-? Then it is indefinite, and tanwīn is usually the clue.":
+        "Jika tidak, bolehkah ia menerima al-? Maka ia ialah nakirah, dan tanwīn biasanya menjadi petunjuk.",
+    "An indefinite noun fits any one of its kind; a definite noun points to one in particular.":
+        "Isim nakirah merujuk kepada mana-mana satu daripada jenisnya; isim makrifah merujuk kepada satu yang tertentu.",
+    "The definite are the pronoun, the proper name, the pointing word, the noun with al-, the relative noun, and a noun annexed to any of them.":
+        "Isim makrifah ialah kata ganti nama, nama khas, kata tunjuk, isim dengan al-, isim mawsul, dan isim yang disandarkan kepada mana-mana daripadanya.",
+    "Tanwīn usually marks an indefinite noun, and al- never goes with it.":
+        "Tanwīn biasanya menandakan isim nakirah, dan al- tidak pernah digunakan bersamanya.",
+    "Aḥadun, “one”: it could take al-, as al-aḥad, so by the test it is indefinite.":
+        "Aḥadun, “satu”: ia boleh menerima al-, seperti al-aḥad, maka berdasarkan ujian itu, ia ialah nakirah.",
+    "A sixth kind: the relative":
+        "Jenis keenam: isim mawsul",
+    "The [[mawsul|relative noun]] is definite too: alladhī, allatī, “who, which”, and their duals and plurals. Ibn Ājurrūm lists five kinds of definite; Ibn Hishām counts this as a sixth.":
+        "[[mawsul|isim mawsul]] juga makrifah: alladhī, allatī, “yang”, serta bentuk muthanna dan jamaknya. Ibn Ājurrūm menyenaraikan lima jenis makrifah; Ibn Hishām mengiranya sebagai jenis keenam.",
+    "Not every annexation makes definite. The ordinary kind, Ibn Hishām says, gives definiteness or narrows the meaning. But when a describing word, such as a participle, is annexed to the word it governs, the annexation is only verbal: it lightens the phrase and makes nothing definite. The practice leaves such words out.":
+        "Bukan setiap idafah menjadikan makrifah. Jenis biasa, kata Ibn Hishām, memberikan makrifah atau menyempitkan makna. Tetapi apabila kata sifat, seperti isim fāʿil, disandarkan kepada perkataan yang diamalkannya, idafah itu hanya pada lafaz: ia meringankan ungkapan dan tidak menjadikan apa-apa makrifah. Latihan ini tidak memasukkan perkataan seperti itu.",
+    "A [[muannath_haqiqi|real feminine]] is a female being; a [[muannath_majazi|figurative feminine]] is feminine only in the language, as al-shams, “the sun”, is. With a figurative feminine the verb may take the -t or leave it; Ibn Hishām's example is the first āya below. A broken plural may take it too, even a plural of men.":
+        "[[muannath_haqiqi|Muannas hakiki]] ialah makhluk betina; [[muannath_majazi|muannas majazi]] muannas hanya dalam bahasa, seperti al-shams, “matahari”. Bagi muannas majazi, fiil boleh menerima -t atau meninggalkannya; contoh Ibn Hishām ialah āya pertama di bawah. Jamak taksir juga boleh menerimanya, walaupun jamak bagi lelaki.",
 },
 }
