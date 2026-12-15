@@ -96,7 +96,7 @@ jobs:
           mkdir -p _site
           rsync -a --exclude='.git' --exclude='.github' --exclude='.claude' \
                 --exclude='.agents' --exclude='.codex' --exclude='corpus' --exclude='refs' \
-                --exclude='_site' --exclude='__pycache__' \
+                --exclude='_site' --exclude='__pycache__' --exclude='marketing' \
                 ./ _site/
           # belt and braces: the corpus is OpenITI's, not ours to redistribute, and a stray
           # copy in the artifact would publish it.
