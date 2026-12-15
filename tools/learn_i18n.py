@@ -820,8 +820,6 @@ TR = {
         "Al-shamsu wa-l-qamaru, “matahari dan bulan”: al-qamaru dihubungkan dengan al-shamsu oleh wa-.",
     "The joined word takes the same state":
         "Kata yang dihubungkan mengambil keadaan yang sama",
-    "Ibn Ājurrūm's rule is short: join to a word in rafʿ and you put rafʿ; to a word in naṣb, naṣb; to a word in khafḍ, khafḍ. So once you know the state of the first word, you know the state of everything joined to it.":
-        "Kaidah Ibn Ājurrūm singkat: jika disambungkan dengan kata dalam keadaan rafʿ, maka kata itu berstatus rafʿ; dengan kata dalam keadaan naṣb, berstatus naṣb; dengan kata dalam keadaan khafḍ, berstatus khafḍ. Jadi, setelah mengetahui keadaan kata pertama, kamu mengetahui keadaan semua yang disambungkan kepadanya.",
     "Fākihatun wa-nakhlun wa-rummānun, “fruit, and palms, and pomegranates”: rafʿ, all three.":
         "Fākihatun wa-nakhlun wa-rummānun, “buah, pohon kurma, dan buah delima”: rafʿ, ketiganya.",
     "Al-kitāba wa-l-ḥikmata, “the Book and the wisdom”: naṣb, after the naṣb of al-kitāba.":
@@ -838,8 +836,6 @@ TR = {
         "Wa-yalʿab, “dan bermain”: dihubungkan dengan yartaʿ, sehingga juga dalam keadaan jazm.",
     "Wa-, fa- and thumma":
         "Wa-, fa- dan thumma",
-    "Ibn Hishām gives each particle its meaning. Wa- simply puts things together, in no particular order. Fa- puts them in order, one straight after the other. Thumma puts them in order with time between.":
-        "Ibn Hishām memberikan makna pada setiap huruf. Wa- hanya menggabungkan hal-hal, tanpa urutan tertentu. Fa- mengurutkannya, satu langsung setelah yang lain. Thumma mengurutkannya dengan jeda waktu di antaranya.",
     "Thumma amātahu, “then He made him die”: after a life, so thumma.":
         "Thumma amātahu, “kemudian Dia mematikannya”: setelah kehidupan, maka thumma.",
     "Fa-aqbarahu, “and at once put him in a grave”: straight after, so fa-.":
@@ -1876,6 +1872,30 @@ TR = {
         "Mencobanya pada al-Fātiḥa",
     "Run the test on al-Fātiḥa. Al-raḥmāni l-raḥīmi: both have al-, nothing stands between them, and the second describes the first, so it is naʿt. Yawmi l-dīni: yawmi has neither al- nor tanwīn, and al-dīni after it is in khafḍ, so it is iḍāfa. Sort the rest in the practice.":
         "Terapkan pengujian pada al-Fātiḥa. Al-raḥmāni l-raḥīmi: keduanya memiliki al-, tidak ada apa pun di antara keduanya, dan yang kedua menerangkan yang pertama, jadi ini adalah naʿt. Yawmi l-dīni: yawmi tidak memiliki al- maupun tanwīn, dan al-dīni setelahnya berstatus khafḍ, jadi ini adalah iḍāfa. Kelompokkan sisanya dalam latihan.",
+    "Fākihatun wa-nakhlun wa-rummānun, “fruit, and palms, and pomegranates”: read the state of the first word and you have the state of all three. ʿAṭf is the rule that lets one reading carry down a whole list, and its particles tell you how the items stand to each other.":
+        "Fākihatun wa-nakhlun wa-rummānun, “buah-buahan, kurma, dan delima”: baca keadaan kata pertama, maka Anda tahu keadaan ketiganya. ʿAṭf adalah kaidah yang membuat satu bacaan berlaku untuk seluruh daftar, dan huruf-hurufnya memberi tahu hubungan antarbagiannya.",
+    "How to read a joined word":
+        "Cara membaca kata yang dihubungkan",
+    "Find the particle: wa-, fa-, thumma, aw, or another of the ten.":
+        "Temukan huruf: wa-, fa-, thumma, aw, atau salah satu dari sepuluh lainnya.",
+    "Find the word it is joined to: the one before it doing the same job in the sentence.":
+        "Temukan kata yang disambungkan dengannya: kata sebelumnya yang menjalankan fungsi yang sama dalam kalimat.",
+    "Give the joined word that word's state: rafʿ, naṣb or khafḍ, or jazm for a verb.":
+        "Berikan kata yang dihubungkan itu keadaan kata tersebut: rafʿ, naṣb atau khafḍ, atau jazm untuk fiil.",
+    "Read the particle for its meaning: wa- adds, fa- follows at once, thumma follows after a time, aw gives one of two.":
+        "Bacalah makna huruf: wa- menambahkan, fa- menunjukkan urutan langsung, thumma menunjukkan urutan setelah jeda, aw memberikan salah satu dari dua pilihan.",
+    "ʿAṭf joins a word to the one before it with one of ten particles.":
+        "ʿAṭf menghubungkan sebuah kata dengan kata sebelumnya menggunakan salah satu dari sepuluh huruf.",
+    "The joined word takes the same state, and a verb in jazm joins the same way.":
+        "Kata yang dihubungkan memiliki keadaan yang sama, dan fiil dalam keadaan jazm dihubungkan dengan cara yang sama.",
+    "Wa- adds, fa- follows at once, thumma follows after a time, and aw gives one of two.":
+        "Wa- menambahkan, fa- mengikuti seketika, thumma mengikuti setelah beberapa waktu, dan aw memberikan salah satu dari dua pilihan.",
+    "A joined word takes the state of the word it is joined to: rafʿ after rafʿ, naṣb after naṣb, khafḍ after khafḍ. Ibn Ājurrūm's rule is that short, and it means that once you know the state of the first word, you know the state of everything joined to it.":
+        "Kata yang dihubungkan mengikuti keadaan kata yang dihubungkannya: rafʿ setelah rafʿ, naṣb setelah naṣb, khafḍ setelah khafḍ. Kaidah Ibn Ājurrūm sesingkat itu, dan artinya, begitu Anda tahu keadaan kata pertama, Anda tahu keadaan semua yang dihubungkan kepadanya.",
+    "Each particle also adds a meaning of its own. Wa- simply puts things together, in no particular order. Fa- puts them in order, one straight after the other. Thumma puts them in order with time between. This is how Ibn Hishām tells the three apart.":
+        "Setiap huruf juga menambahkan makna tersendiri. Wa- hanya menggabungkan beberapa hal tanpa urutan tertentu. Fa- mengurutkannya secara berurutan, satu demi satu. Thumma mengurutkannya dengan jeda waktu di antaranya. Begitulah Ibn Hishām membedakan ketiganya.",
+    "Laʿallahu yatadhakkaru aw yakhshā, “that he may take heed or fear”: aw gives one of the two, and yakhshā takes the state of yatadhakkaru.":
+        "Laʿallahu yatadhakkaru aw yakhshā, “agar ia mengambil pelajaran atau merasa takut”: aw menunjukkan salah satu dari keduanya, dan yakhshā mengambil keadaan yatadhakkaru.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -2682,8 +2702,6 @@ TR = {
         "Al-shamsu wa-l-qamaru, “matahari dan bulan”: al-qamaru disambungkan kepada al-shamsu dengan wa-.",
     "The joined word takes the same state":
         "Perkataan yang disambungkan mengambil keadaan yang sama",
-    "Ibn Ājurrūm's rule is short: join to a word in rafʿ and you put rafʿ; to a word in naṣb, naṣb; to a word in khafḍ, khafḍ. So once you know the state of the first word, you know the state of everything joined to it.":
-        "Kaedah Ibn Ājurrūm ringkas: jika disambungkan kepada perkataan dalam keadaan rafʿ, letakkan rafʿ; kepada perkataan dalam keadaan naṣb, letakkan naṣb; kepada perkataan dalam keadaan khafḍ, letakkan khafḍ. Jadi, apabila anda mengetahui keadaan perkataan pertama, anda mengetahui keadaan segala yang disambungkan kepadanya.",
     "Fākihatun wa-nakhlun wa-rummānun, “fruit, and palms, and pomegranates”: rafʿ, all three.":
         "Fākihatun wa-nakhlun wa-rummānun, “buah-buahan, pokok kurma dan buah delima”: rafʿ, ketiga-tiganya.",
     "Al-kitāba wa-l-ḥikmata, “the Book and the wisdom”: naṣb, after the naṣb of al-kitāba.":
@@ -2700,8 +2718,6 @@ TR = {
         "Wa-yalʿab, “dan bermain”: disambungkan kepada yartaʿ, maka dalam jazm juga.",
     "Wa-, fa- and thumma":
         "Wa-, fa- dan thumma",
-    "Ibn Hishām gives each particle its meaning. Wa- simply puts things together, in no particular order. Fa- puts them in order, one straight after the other. Thumma puts them in order with time between.":
-        "Ibn Hishām memberikan makna bagi setiap huruf. Wa- hanya menggabungkan perkara tanpa susunan tertentu. Fa- menyusunnya berturutan, satu terus selepas yang lain. Thumma menyusunnya dengan jarak masa di antaranya.",
     "Thumma amātahu, “then He made him die”: after a life, so thumma.":
         "Thumma amātahu, “kemudian Dia mematikannya”: selepas kehidupan, sebab itu thumma.",
     "Fa-aqbarahu, “and at once put him in a grave”: straight after, so fa-.":
@@ -3738,5 +3754,29 @@ TR = {
         "Mencubanya pada al-Fātiḥa",
     "Run the test on al-Fātiḥa. Al-raḥmāni l-raḥīmi: both have al-, nothing stands between them, and the second describes the first, so it is naʿt. Yawmi l-dīni: yawmi has neither al- nor tanwīn, and al-dīni after it is in khafḍ, so it is iḍāfa. Sort the rest in the practice.":
         "Jalankan ujian pada al-Fātiḥa. Al-raḥmāni l-raḥīmi: kedua-duanya mempunyai al-, tiada apa-apa yang memisahkan kedua-duanya, dan yang kedua menerangkan yang pertama, maka ia ialah naʿt. Yawmi l-dīni: yawmi tidak mempunyai al- mahupun tanwīn, dan al-dīni selepasnya dalam keadaan khafḍ, maka ia ialah iḍāfa. Kelaskan selebihnya dalam latihan.",
+    "Fākihatun wa-nakhlun wa-rummānun, “fruit, and palms, and pomegranates”: read the state of the first word and you have the state of all three. ʿAṭf is the rule that lets one reading carry down a whole list, and its particles tell you how the items stand to each other.":
+        "Fākihatun wa-nakhlun wa-rummānun, “buah-buahan, kurma dan delima”: baca keadaan perkataan pertama, maka anda tahu keadaan ketiga-tiganya. ʿAṭf ialah kaedah yang membolehkan satu bacaan terpakai pada seluruh senarai, dan hurufnya menerangkan hubungan antara bahagiannya.",
+    "How to read a joined word":
+        "Cara membaca perkataan yang disambungkan",
+    "Find the particle: wa-, fa-, thumma, aw, or another of the ten.":
+        "Kenal pasti huruf: wa-, fa-, thumma, aw, atau salah satu daripada sepuluh huruf yang lain.",
+    "Find the word it is joined to: the one before it doing the same job in the sentence.":
+        "Cari perkataan yang disambungkan dengannya: perkataan sebelumnya yang menjalankan fungsi yang sama dalam ayat.",
+    "Give the joined word that word's state: rafʿ, naṣb or khafḍ, or jazm for a verb.":
+        "Berikan kepada perkataan yang disambungkan itu keadaan perkataan tersebut: rafʿ, naṣb atau khafḍ, atau jazm bagi fiil.",
+    "Read the particle for its meaning: wa- adds, fa- follows at once, thumma follows after a time, aw gives one of two.":
+        "Baca huruf itu berdasarkan maknanya: wa- menambah, fa- menyusul serta-merta, thumma menyusul selepas beberapa waktu, aw memberikan salah satu daripada dua pilihan.",
+    "ʿAṭf joins a word to the one before it with one of ten particles.":
+        "ʿAṭf menghubungkan sesuatu perkataan dengan perkataan sebelumnya menggunakan salah satu daripada sepuluh huruf.",
+    "The joined word takes the same state, and a verb in jazm joins the same way.":
+        "Perkataan yang disambungkan mengambil keadaan yang sama, dan fiil dalam jazm disambungkan dengan cara yang sama.",
+    "Wa- adds, fa- follows at once, thumma follows after a time, and aw gives one of two.":
+        "Wa- menambahkan, fa- menyusul serta-merta, thumma menyusul selepas suatu tempoh, dan aw memberikan salah satu daripada dua.",
+    "A joined word takes the state of the word it is joined to: rafʿ after rafʿ, naṣb after naṣb, khafḍ after khafḍ. Ibn Ājurrūm's rule is that short, and it means that once you know the state of the first word, you know the state of everything joined to it.":
+        "Perkataan yang disambungkan mengikut keadaan perkataan yang disambungkan kepadanya: rafʿ selepas rafʿ, naṣb selepas naṣb, khafḍ selepas khafḍ. Kaedah Ibn Ājurrūm seringkas itu, dan maksudnya, sebaik sahaja anda tahu keadaan perkataan pertama, anda tahu keadaan semua yang disambungkan kepadanya.",
+    "Each particle also adds a meaning of its own. Wa- simply puts things together, in no particular order. Fa- puts them in order, one straight after the other. Thumma puts them in order with time between. This is how Ibn Hishām tells the three apart.":
+        "Setiap huruf juga membawa maknanya sendiri. Wa- hanya menggabungkan perkara tanpa susunan tertentu. Fa- menyusunnya mengikut turutan, satu terus selepas yang lain. Thumma menyusunnya mengikut turutan dengan sela masa di antaranya. Beginilah Ibn Hishām membezakan ketiga-tiganya.",
+    "Laʿallahu yatadhakkaru aw yakhshā, “that he may take heed or fear”: aw gives one of the two, and yakhshā takes the state of yatadhakkaru.":
+        "Laʿallahu yatadhakkaru aw yakhshā, “supaya dia mengambil pengajaran atau berasa takut”: aw memberikan salah satu daripada dua perkara itu, dan yakhshā mengambil keadaan yatadhakkaru.",
 },
 }

@@ -975,6 +975,10 @@ LESSONS = [
         "book": "Ajrumiyya",
         "pages": (1, 15, 15),
         "goal": "Find the word a joined word follows, and give it the same state.",
+        "why": "Fākihatun wa-nakhlun wa-rummānun, “fruit, and palms, and pomegranates”: read "
+               "the state of the first word and you have the state of all three. ʿAṭf is the "
+               "rule that lets one reading carry down a whole list, and its particles tell you "
+               "how the items stand to each other.",
         "steps": [
             {
                 "title": "Ten particles that join",
@@ -991,9 +995,10 @@ LESSONS = [
             {
                 "title": "The joined word takes the same state",
                 "matn": ("Ajrumiyya", "فإن عطفت بها على مرفوع رفعت، أو على منصوب نصبت، أو على مخفوض خفضت"),
-                "en": "Ibn Ājurrūm's rule is short: join to a word in rafʿ and you put rafʿ; to a "
-                      "word in naṣb, naṣb; to a word in khafḍ, khafḍ. So once you know the state "
-                      "of the first word, you know the state of everything joined to it.",
+                "en": "A joined word takes the state of the word it is joined to: rafʿ after "
+                      "rafʿ, naṣb after naṣb, khafḍ after khafḍ. Ibn Ājurrūm's rule is that "
+                      "short, and it means that once you know the state of the first word, you "
+                      "know the state of everything joined to it.",
                 "examples": [
                     ("55:68:3", "nom", "Fākihatun wa-nakhlun wa-rummānun, “fruit, and palms, and "
                                        "pomegranates”: rafʿ, all three."),
@@ -1019,9 +1024,10 @@ LESSONS = [
             {
                 "title": "Wa-, fa- and thumma",
                 "matn": ("QatrNada", "وعطف النسق بالواو، وهي لمطلق الجمع، والفاء للترتيب والتعقيب، وثم"),
-                "en": "Ibn Hishām gives each particle its meaning. Wa- simply puts things together, "
-                      "in no particular order. Fa- puts them in order, one straight after the "
-                      "other. Thumma puts them in order with time between.",
+                "en": "Each particle also adds a meaning of its own. Wa- simply puts things "
+                      "together, in no particular order. Fa- puts them in order, one straight "
+                      "after the other. Thumma puts them in order with time between. This is "
+                      "how Ibn Hishām tells the three apart.",
                 "examples": [
                     ("80:21:1", "harf", "Thumma amātahu, “then He made him die”: after a life, "
                                         "so thumma."),
@@ -1035,8 +1041,28 @@ LESSONS = [
                 "en": "Aw, “or”, is for one of two things or more. After a request it offers a "
                       "choice; after a statement it shows doubt. The word after it still takes "
                       "the state of the word before.",
-                "examples": [],
+                "examples": [
+                    ("20:44:7", "harf", "Laʿallahu yatadhakkaru aw yakhshā, “that he may take "
+                                        "heed or fear”: aw gives one of the two, and yakhshā "
+                                        "takes the state of yatadhakkaru."),
+                ],
             },
+        ],
+        "how": {"title": "How to read a joined word",
+                "steps": [
+                    "Find the particle: wa-, fa-, thumma, aw, or another of the ten.",
+                    "Find the word it is joined to: the one before it doing the same job in the"
+                    " sentence.",
+                    "Give the joined word that word's state: rafʿ, naṣb or khafḍ, or jazm for a"
+                    " verb.",
+                    "Read the particle for its meaning: wa- adds, fa- follows at once, thumma "
+                    "follows after a time, aw gives one of two.",
+                ]},
+        "recap": [
+            "ʿAṭf joins a word to the one before it with one of ten particles.",
+            "The joined word takes the same state, and a verb in jazm joins the same way.",
+            "Wa- adds, fa- follows at once, thumma follows after a time, and aw gives one of "
+            "two.",
         ],
         "practice": {"suras": [112], "ayas": ["55:5", "55:6", "55:11", "55:22", "55:27", "55:33", "55:41",
                                               "55:58", "55:68", "55:78", "3:48"],
