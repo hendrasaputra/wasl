@@ -19,7 +19,7 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 sys.path.insert(0, ROOT)
 import lessons, quran, roots, learn_i18n, nasab          # noqa: E402
-from campaign import POSTS, URL, TOPIC                   # noqa: E402
+from campaign import POSTS, URL, TOPIC, LESSONS_DONE, ROOTS_DONE                   # noqa: E402
 
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 ID = learn_i18n.TR["id"]
@@ -125,15 +125,14 @@ def checks():
                 case = CASE.get(stem(sl["ref"]).get("case"))
                 if case and not any(case in n for n in sl["notes"]):
                     err.append(f"{P['id']}: notes never name the corpus's case, {case}")
-    # numbers stated in captions, re-counted
-    rabb = sum(1 for *_, l in quran.occurrences("rbb") if l == "رَبّ")
-    if rabb <= 900:
-        err.append(f"caption says rabb occurs over nine hundred times; corpus has {rabb}")
-    kaf = {a for s, a, w, l in quran.occurrences("Ebd") if s == 109}
-    if len(kaf) != 4 or len(quran.sura(109)) != 6:
-        err.append(f"caption says four of six ayas of al-Kafirun; corpus has {len(kaf)}")
-    if stem("1:2:4").get("root") != "Elm":
-        err.append("caption ties al-alamina to the root of ilm; the corpus does not")
+    # numbers stated in the copy, re-counted
+    if len(lessons.LESSONS) != LESSONS_DONE:
+        err.append(f"copy says {LESSONS_DONE} lessons; lessons.py has {len(lessons.LESSONS)}")
+    if len(roots.ROOTS) != ROOTS_DONE:
+        err.append(f"copy says {ROOTS_DONE} roots; roots.py has {len(roots.ROOTS)}")
+    for m in re.finditer(r"(\d+) (pelajaran|akar)\b", src):
+        if int(m[1]) != {"pelajaran": LESSONS_DONE, "akar": ROOTS_DONE}[m[2]]:
+            err.append(f"campaign.py says {m[0]!r}; set LESSONS_DONE/ROOTS_DONE and recount")
     return err
 
 
@@ -258,7 +257,8 @@ def slide_html(P, sl, i, n):
     if k == "text":
         body = t(L[sl["field"]]) if sl.get("field") else sl["body"]
         head = f'<h1>{e(sl["heading"])}</h1>' if sl.get("heading") else ""
-        return page("night" if P.get("plate") == "night" else "girih",
+        # the girih rosette sits top right, where a centred two-line heading lands
+        return page("night" if P.get("plate") == "night" else "paper",
                     kick(sl["kicker"]) + head + f"<p>{prose(body)}</p>", i, n, "mid")
     if k == "ex":
         items = "".join(f'<div class="item" style="--s:{SIZE[len(sl["items"])]}px">{A(ar(r))}'
@@ -335,7 +335,7 @@ def alt(h):
 
 def render():
     out = os.path.join(HERE, "out")
-    md = ["# Wasl Learn di Threads: empat minggu", "",
+    md = ["# Wasl Learn di Threads: kenapa dan bagaimana", "",
           f"Topik untuk setiap post: **{TOPIC}**. Gambar ada di `out/<id>/`, urut sesuai nomornya.",
           "Dibuat oleh `render.py` dari `campaign.py`; jangan edit file ini dengan tangan.", ""]
     tmp, bad = tempfile.mkdtemp(), []
@@ -359,12 +359,17 @@ def render():
             src = os.path.join(tmp, f"{P['id']}-{i}.html")
             open(src, "w", encoding="utf-8").write(h)
             png = os.path.join(d, f"{i:02d}.png")
-            subprocess.run([CHROME, "--headless=new", "--hide-scrollbars", "--disable-gpu",
-                            "--allow-file-access-from-files", "--force-device-scale-factor=1",
-                            "--window-size=1080,1350", "--virtual-time-budget=1500",
-                            f"--screenshot={png}", "file://" + src],
-                           check=True, capture_output=True)
-            im = Image.open(png).convert("RGB")
+            for _ in range(3):   # headless Chrome now and then paints short, leaving white rows
+                subprocess.run([CHROME, "--headless=new", "--hide-scrollbars", "--disable-gpu",
+                              "--allow-file-access-from-files", "--force-device-scale-factor=1",
+                              "--window-size=1080,1350", "--virtual-time-budget=1500",
+                              f"--screenshot={png}", "file://" + src],
+                             check=True, capture_output=True)
+                im = Image.open(png).convert("RGB")
+                if im.getpixel((540, 1349)) != (255, 255, 255):
+                    break
+            else:
+                bad.append(f"{P['id']} card {i} (blank strip)")
             if im.getpixel((6, 6)) == (255, 0, 0):
                 bad.append(f"{P['id']} card {i}")
             im.save(png[:-4] + ".jpg", quality=90, optimize=True)   # PNG of paper grain: 1.7 MB a card
