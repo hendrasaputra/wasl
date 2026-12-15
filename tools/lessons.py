@@ -1078,13 +1078,18 @@ LESSONS = [
         "pages": (1, 14, 14),
         "goal": "Find a noun's adjective, and read its state, its definiteness and its gender "
                 "from the noun it follows.",
+        "why": "Al-ṣirāṭa l-mustaqīma, “the straight path”: the adjective comes after its noun,"
+               " the reverse of English, and copies its ending. Once you see that, the "
+               "adjective is the easiest word in an āya to read, because its noun has already "
+               "told you everything about it.",
         "steps": [
             {
                 "title": "A follower",
                 "matn": ("Ajrumiyya", "النعت: تابع للمنعوت في رفعه، ونصبه، وخفضه، وتعريفه، وتنكيره"),
-                "en": "Ibn Ājurrūm defines the [[naat|adjective]] as a follower of the noun it "
-                      "describes, the [[manut]]: in rafʿ, naṣb and khafḍ, and in being definite "
-                      "or indefinite. Whatever the noun is, the adjective is too.",
+                "en": "An [[naat|adjective]] follows the noun it describes, the [[manut]]: in "
+                      "rafʿ, naṣb and khafḍ, and in being definite or indefinite. Whatever the "
+                      "noun is, the adjective is too. Ibn Ājurrūm defines it by exactly that: a"
+                      " follower.",
                 "examples": [
                     ("1:6:3", "naat", "Al-ṣirāṭa l-mustaqīma: al-ṣirāṭa is in naṣb, so "
                                       "al-mustaqīma is."),
@@ -1095,10 +1100,10 @@ LESSONS = [
             {
                 "title": "Three states, one rule",
                 "matn": ("Ajrumiyya", "تقول: قام زيد العاقل، ورأيت زيدا العاقل، ومررت بزيد العاقل"),
-                "en": "Ibn Ājurrūm shows the same adjective in all three states: qāma zaydun "
-                      "l-ʿāqilu, “the wise Zayd stood”; raʾaytu zaydan l-ʿāqila, “I saw the wise "
-                      "Zayd”; marartu bi-zaydin l-ʿāqili, “I passed by the wise Zayd”. Only the "
-                      "noun's state changes, and the adjective changes with it.",
+                "en": "Only the noun's state changes, and the adjective changes with it. Ibn "
+                      "Ājurrūm shows one adjective in all three: qāma zaydun l-ʿāqilu, “the "
+                      "wise Zayd stood”; raʾaytu zaydan l-ʿāqila, “I saw the wise Zayd”; "
+                      "marartu bi-zaydin l-ʿāqili, “I passed by the wise Zayd”.",
                 "examples": [
                     ("88:12:3", "naat", "ʿAynun jāriyatun, “a flowing spring”: rafʿ."),
                     ("88:4:3", "naat", "Nāran ḥāmiyatan, “a blazing fire”: naṣb."),
@@ -1121,9 +1126,10 @@ LESSONS = [
                 "title": "Gender and number",
                 "matn": ("QatrNada", "ثم إن رفع ضميرا مستترا تبع في واحد من التذكير والتأنيث"),
                 "en": "When the adjective describes its noun itself, it also follows it in "
-                      "gender, and in being singular, dual or plural. Ibn Hishām's condition, "
-                      "“if it carries a hidden pronoun”, means just that: the adjective is about "
-                      "the noun before it, not about something else.",
+                      "gender, and in being singular, dual or plural. Ibn Hishām puts this as a"
+                      " condition, that the adjective “carries a hidden pronoun”: an unseen "
+                      "pronoun pointing back to the noun before it. An adjective that is about "
+                      "its own noun follows it in everything.",
                 "examples": [
                     ("88:10:3", "fem", "ʿĀliyatin: feminine, because jannatin is."),
                     ("1:6:3", "masc", "Al-mustaqīma: masculine, because al-ṣirāṭa is."),
@@ -1139,14 +1145,28 @@ LESSONS = [
             {
                 "title": "What the adjective is for",
                 "matn": ("QatrNada", "وفائدته تخصيص أو توضيح أو مدح أو ذم أو ترحم أو توكيد"),
-                "en": "Ibn Hishām lists what an adjective does: it narrows the noun, makes it "
-                      "clear, praises, blames, asks mercy for it, or stresses it. A noun may take "
-                      "more than one.",
+                "en": "An adjective can do several jobs: narrow the noun, make it clear, "
+                      "praise, blame, ask mercy for it, or stress it. Ibn Hishām lists them, "
+                      "and a noun may take more than one adjective.",
                 "examples": [
                     ("1:1:3", "naat", "Al-raḥmāni l-raḥīmi: two adjectives of Allāh, praise."),
-                    ("1:1:4", "naat", "Al-raḥīmi: the second."),
+                    ("1:1:4", "naat", "Al-raḥīmi: a second adjective of the same noun, in khafḍ"
+                                      " like the first."),
                 ],
             },
+        ],
+        "how": {"title": "How to read an adjective",
+                "steps": [
+                    "Find the noun it describes, usually the noun just before it.",
+                    "Copy the noun's state: rafʿ, naṣb or khafḍ.",
+                    "Copy its definiteness: al- after al-, tanwīn after tanwīn.",
+                    "Copy its gender and number, but expect a plural of things to take a "
+                    "feminine singular.",
+                ]},
+        "recap": [
+            "An adjective comes after its noun and follows it.",
+            "It takes the noun's state and whether it is definite.",
+            "When it describes the noun itself, it takes the noun's gender and number too.",
         ],
         "practice": {"suras": [1], "ayas": ["88:4", "88:5", "88:10", "88:12", "88:13", "88:14", "88:15", "88:16", "105:3", "105:5"],
                      "mode": "state", "only": "naat",

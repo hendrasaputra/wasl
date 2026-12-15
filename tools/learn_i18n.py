@@ -858,16 +858,12 @@ TR = {
         "Dalam keadaan apa setiap naʿt yang disorot? Perhatikan isimnya.",
     "A follower":
         "Pengikut",
-    "Ibn Ājurrūm defines the [[naat|adjective]] as a follower of the noun it describes, the [[manut]]: in rafʿ, naṣb and khafḍ, and in being definite or indefinite. Whatever the noun is, the adjective is too.":
-        "Ibn Ājurrūm mendefinisikan [[naat|sifat]] sebagai pengikut isim yang dijelaskannya, yaitu [[manut]]: dalam rafʿ, naṣb, dan khafḍ, serta dalam keadaan makrifat atau nakirah. Apa pun keadaan isimnya, sifatnya pun demikian.",
     "Al-ṣirāṭa l-mustaqīma: al-ṣirāṭa is in naṣb, so al-mustaqīma is.":
         "Al-ṣirāṭa l-mustaqīma: al-ṣirāṭa berstatus naṣb, begitu pula al-mustaqīma.",
     "Ka-ʿaṣfin maʾkūlin, “like eaten straw”: both in khafḍ.":
         "Ka-ʿaṣfin maʾkūlin, “seperti jerami yang dimakan”: keduanya dalam keadaan khafḍ.",
     "Three states, one rule":
         "Tiga keadaan, satu kaidah",
-    "Ibn Ājurrūm shows the same adjective in all three states: qāma zaydun l-ʿāqilu, “the wise Zayd stood”; raʾaytu zaydan l-ʿāqila, “I saw the wise Zayd”; marartu bi-zaydin l-ʿāqili, “I passed by the wise Zayd”. Only the noun's state changes, and the adjective changes with it.":
-        "Ibn Ājurrūm menampilkan sifat yang sama dalam ketiga keadaan: qāma zaydun l-ʿāqilu, “Zayd yang bijaksana berdiri”; raʾaytu zaydan l-ʿāqila, “Saya melihat Zayd yang bijaksana”; marartu bi-zaydin l-ʿāqili, “Saya melewati Zayd yang bijaksana”. Hanya keadaan isim yang berubah, dan sifatnya pun berubah mengikutinya.",
     "ʿAynun jāriyatun, “a flowing spring”: rafʿ.":
         "ʿAynun jāriyatun, “mata air yang mengalir”: rafʿ.",
     "Nāran ḥāmiyatan, “a blazing fire”: naṣb.":
@@ -884,8 +880,6 @@ TR = {
         "Jāriyatun: nakirah, setelah ʿaynun yang nakirah.",
     "Gender and number":
         "Jenis kelamin dan bilangan",
-    "When the adjective describes its noun itself, it also follows it in gender, and in being singular, dual or plural. Ibn Hishām's condition, “if it carries a hidden pronoun”, means just that: the adjective is about the noun before it, not about something else.":
-        "Ketika naʿt menyifati isimnya sendiri, ia juga mengikutinya dalam mudzakkar-muannats, dan dalam mufrad, mutsanna, atau jamak. Syarat Ibn Hishām, “jika ia mengandung dhamir yang tersembunyi”, berarti persis itu: naʿt itu tentang isim sebelumnya, bukan tentang hal lain.",
     "The last pair looks like an exception, and you will meet it in the practice: a plural of things, not of people, often takes a feminine singular adjective. Neither book states that rule in these pages, so it is noted here, not taught. The state still follows the noun.":
         "Pasangan terakhir tampak seperti pengecualian, dan Anda akan menjumpainya dalam latihan: jamak untuk benda, bukan orang, sering memakai naʿt muannats mufrad. Kedua kitab tidak menyebutkan kaidah itu di halaman-halaman ini, jadi ia dicatat di sini, bukan diajarkan. Keadaannya tetap mengikuti isim.",
     "ʿĀliyatin: feminine, because jannatin is.":
@@ -898,12 +892,8 @@ TR = {
         "...dan naʿt muannats, tanpa akhiran jamak.",
     "What the adjective is for":
         "Untuk apa naʿt digunakan",
-    "Ibn Hishām lists what an adjective does: it narrows the noun, makes it clear, praises, blames, asks mercy for it, or stresses it. A noun may take more than one.":
-        "Ibn Hishām menyebutkan fungsi naʿt: membatasi isim, memperjelasnya, memujinya, mencelanya, memohonkan rahmat baginya, atau menegaskannya. Sebuah isim dapat menerima lebih dari satu fungsi.",
     "Al-raḥmāni l-raḥīmi: two adjectives of Allāh, praise.":
         "Al-raḥmāni l-raḥīmi: dua naʿt bagi Allāh, pujian.",
-    "Al-raḥīmi: the second.":
-        "Al-raḥīmi: yang kedua.",
     "the noun described":
         "isim yang disifati",
     "The noun an adjective describes and follows: al-ṣirāṭa in al-ṣirāṭa l-mustaqīma.":
@@ -1896,6 +1886,34 @@ TR = {
         "Setiap huruf juga menambahkan makna tersendiri. Wa- hanya menggabungkan beberapa hal tanpa urutan tertentu. Fa- mengurutkannya secara berurutan, satu demi satu. Thumma mengurutkannya dengan jeda waktu di antaranya. Begitulah Ibn Hishām membedakan ketiganya.",
     "Laʿallahu yatadhakkaru aw yakhshā, “that he may take heed or fear”: aw gives one of the two, and yakhshā takes the state of yatadhakkaru.":
         "Laʿallahu yatadhakkaru aw yakhshā, “agar ia mengambil pelajaran atau merasa takut”: aw menunjukkan salah satu dari keduanya, dan yakhshā mengambil keadaan yatadhakkaru.",
+    "Al-ṣirāṭa l-mustaqīma, “the straight path”: the adjective comes after its noun, the reverse of English, and copies its ending. Once you see that, the adjective is the easiest word in an āya to read, because its noun has already told you everything about it.":
+        "Al-ṣirāṭa l-mustaqīma, “jalan yang lurus”: naʿt datang sesudah isimnya, sama seperti dalam bahasa Indonesia, dan menyalin akhirannya. Begitu Anda melihat itu, naʿt menjadi kata yang paling mudah dibaca dalam sebuah āya, karena isimnya sudah memberi tahu segalanya tentang dia.",
+    "How to read an adjective":
+        "Cara membaca naʿt",
+    "Find the noun it describes, usually the noun just before it.":
+        "Temukan isim yang diterangkannya, biasanya isim yang tepat sebelumnya.",
+    "Copy the noun's state: rafʿ, naṣb or khafḍ.":
+        "Salin keadaan isim: rafʿ, naṣb atau khafḍ.",
+    "Copy its definiteness: al- after al-, tanwīn after tanwīn.":
+        "Ikuti makrifat atau nakirahnya: al- sesudah al-, tanwīn sesudah tanwīn.",
+    "Copy its gender and number, but expect a plural of things to take a feminine singular.":
+        "Salin gender dan jumlahnya, tetapi jamak benda sering memakai muannats tunggal.",
+    "An adjective comes after its noun and follows it.":
+        "Naʿt datang setelah isim-nya dan mengikuti isim tersebut.",
+    "It takes the noun's state and whether it is definite.":
+        "Ia mengikuti keadaan isim dan makrifat atau nakirahnya.",
+    "When it describes the noun itself, it takes the noun's gender and number too.":
+        "Ketika ia menjelaskan isim itu sendiri, ia juga mengikuti gender dan jumlah isim tersebut.",
+    "An [[naat|adjective]] follows the noun it describes, the [[manut]]: in rafʿ, naṣb and khafḍ, and in being definite or indefinite. Whatever the noun is, the adjective is too. Ibn Ājurrūm defines it by exactly that: a follower.":
+        "[[naat|Sifat]] mengikuti isim yang diterangkannya, yaitu [[manut]]: dalam rafʿ, naṣb, dan khafḍ, serta dalam makrifat atau nakirah. Apa pun keadaan isimnya, sifatnya pun demikian. Ibn Ājurrūm mendefinisikannya tepat dengan itu: pengikut.",
+    "Only the noun's state changes, and the adjective changes with it. Ibn Ājurrūm shows one adjective in all three: qāma zaydun l-ʿāqilu, “the wise Zayd stood”; raʾaytu zaydan l-ʿāqila, “I saw the wise Zayd”; marartu bi-zaydin l-ʿāqili, “I passed by the wise Zayd”.":
+        "Hanya keadaan isim yang berubah, dan naʿt mengikutinya. Ibn Ājurrūm menampilkan satu naʿt dalam ketiga-tiganya: qāma zaydun l-ʿāqilu, “Zayd yang bijaksana berdiri”; raʾaytu zaydan l-ʿāqila, “Saya melihat Zayd yang bijaksana”; marartu bi-zaydin l-ʿāqili, “Saya melewati Zayd yang bijaksana”.",
+    "When the adjective describes its noun itself, it also follows it in gender, and in being singular, dual or plural. Ibn Hishām puts this as a condition, that the adjective “carries a hidden pronoun”: an unseen pronoun pointing back to the noun before it. An adjective that is about its own noun follows it in everything.":
+        "Ketika naʿt menerangkan isimnya sendiri, ia juga mengikutinya dalam gender, dan dalam mufrad, mutsanna, atau jamak. Ibn Hishām menyebutnya sebagai syarat, yaitu naʿt itu “mengandung kata ganti tersembunyi”: kata ganti yang tidak tampak, yang merujuk kembali kepada isim sebelumnya. Naʿt yang menerangkan isimnya sendiri mengikutinya dalam segala hal.",
+    "An adjective can do several jobs: narrow the noun, make it clear, praise, blame, ask mercy for it, or stress it. Ibn Hishām lists them, and a noun may take more than one adjective.":
+        "Naʿt dapat memiliki beberapa fungsi: membatasi isim, memperjelasnya, memujinya, mencelanya, memohonkan rahmat baginya, atau menegaskannya. Ibn Hishām menyebutkan fungsi-fungsi tersebut, dan sebuah isim dapat memiliki lebih dari satu naʿt.",
+    "Al-raḥīmi: a second adjective of the same noun, in khafḍ like the first.":
+        "Al-raḥīmi: naʿt kedua dari isim yang sama, dalam keadaan khafḍ seperti yang pertama.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -2740,16 +2758,12 @@ TR = {
         "Apakah keadaan setiap naʿt yang ditanda? Lihat isimnya.",
     "A follower":
         "Pengikut",
-    "Ibn Ājurrūm defines the [[naat|adjective]] as a follower of the noun it describes, the [[manut]]: in rafʿ, naṣb and khafḍ, and in being definite or indefinite. Whatever the noun is, the adjective is too.":
-        "Ibn Ājurrūm mentakrifkan [[naat|sifat]] sebagai pengikut isim yang diterangkannya, iaitu [[manut]]: dalam rafʿ, naṣb dan khafḍ, serta dari segi makrifah atau nakirah. Apa-apa keadaan isim itu, sifatnya juga begitu.",
     "Al-ṣirāṭa l-mustaqīma: al-ṣirāṭa is in naṣb, so al-mustaqīma is.":
         "Al-ṣirāṭa l-mustaqīma: al-ṣirāṭa dalam keadaan naṣb, begitu juga al-mustaqīma.",
     "Ka-ʿaṣfin maʾkūlin, “like eaten straw”: both in khafḍ.":
         "Ka-ʿaṣfin maʾkūlin, “seperti jerami yang dimakan”: kedua-duanya dalam khafḍ.",
     "Three states, one rule":
         "Tiga keadaan, satu peraturan",
-    "Ibn Ājurrūm shows the same adjective in all three states: qāma zaydun l-ʿāqilu, “the wise Zayd stood”; raʾaytu zaydan l-ʿāqila, “I saw the wise Zayd”; marartu bi-zaydin l-ʿāqili, “I passed by the wise Zayd”. Only the noun's state changes, and the adjective changes with it.":
-        "Ibn Ājurrūm menunjukkan sifat yang sama dalam ketiga-tiga keadaan: qāma zaydun l-ʿāqilu, “Zayd yang bijaksana berdiri”; raʾaytu zaydan l-ʿāqila, “Saya melihat Zayd yang bijaksana”; marartu bi-zaydin l-ʿāqili, “Saya melalui Zayd yang bijaksana”. Hanya keadaan isim itu berubah, dan sifat turut berubah mengikutnya.",
     "ʿAynun jāriyatun, “a flowing spring”: rafʿ.":
         "ʿAynun jāriyatun, “mata air yang mengalir”: rafʿ.",
     "Nāran ḥāmiyatan, “a blazing fire”: naṣb.":
@@ -2766,8 +2780,6 @@ TR = {
         "Jāriyatun: nakirah, selepas ʿaynun yang nakirah.",
     "Gender and number":
         "Jantina dan bilangan",
-    "When the adjective describes its noun itself, it also follows it in gender, and in being singular, dual or plural. Ibn Hishām's condition, “if it carries a hidden pronoun”, means just that: the adjective is about the noun before it, not about something else.":
-        "Apabila naʿt menerangkan isim itu sendiri, naʿt juga mengikut isim tersebut dari segi jantina dan sama ada isim itu tunggal, muthanna atau jamak. Syarat Ibn Hishām, “jika naʿt itu membawa kata ganti nama tersembunyi”, membawa maksud bahawa naʿt itu merujuk kepada isim yang sebelumnya, bukan kepada perkara lain.",
     "The last pair looks like an exception, and you will meet it in the practice: a plural of things, not of people, often takes a feminine singular adjective. Neither book states that rule in these pages, so it is noted here, not taught. The state still follows the noun.":
         "Pasangan yang terakhir kelihatan seperti pengecualian, dan anda akan menemuinya dalam latihan: isim jamak bagi benda, bukan manusia, selalunya menggunakan sifat muannas mufrad. Kedua-dua buku tidak menyatakan kaedah itu dalam halaman ini, jadi ia hanya dicatat di sini, bukan diajarkan. Keadaan tetap mengikut isim.",
     "ʿĀliyatin: feminine, because jannatin is.":
@@ -2780,12 +2792,8 @@ TR = {
         "...dan naʿt muannas, tanpa akhiran jamak.",
     "What the adjective is for":
         "Untuk apakah naʿt digunakan",
-    "Ibn Hishām lists what an adjective does: it narrows the noun, makes it clear, praises, blames, asks mercy for it, or stresses it. A noun may take more than one.":
-        "Ibn Hishām menyenaraikan fungsi naʿt: mengkhususkan isim, menjelaskannya, memujinya, mencelanya, memohon rahmat untuknya atau menegaskannya. Sesuatu isim boleh mempunyai lebih daripada satu fungsi.",
     "Al-raḥmāni l-raḥīmi: two adjectives of Allāh, praise.":
         "Al-raḥmāni l-raḥīmi: dua naʿt bagi Allāh, pujian.",
-    "Al-raḥīmi: the second.":
-        "Al-raḥīmi: yang kedua.",
     "the noun described":
         "isim yang disifatkan",
     "The noun an adjective describes and follows: al-ṣirāṭa in al-ṣirāṭa l-mustaqīma.":
@@ -3778,5 +3786,33 @@ TR = {
         "Setiap huruf juga membawa maknanya sendiri. Wa- hanya menggabungkan perkara tanpa susunan tertentu. Fa- menyusunnya mengikut turutan, satu terus selepas yang lain. Thumma menyusunnya mengikut turutan dengan sela masa di antaranya. Beginilah Ibn Hishām membezakan ketiga-tiganya.",
     "Laʿallahu yatadhakkaru aw yakhshā, “that he may take heed or fear”: aw gives one of the two, and yakhshā takes the state of yatadhakkaru.":
         "Laʿallahu yatadhakkaru aw yakhshā, “supaya dia mengambil pengajaran atau berasa takut”: aw memberikan salah satu daripada dua perkara itu, dan yakhshā mengambil keadaan yatadhakkaru.",
+    "Al-ṣirāṭa l-mustaqīma, “the straight path”: the adjective comes after its noun, the reverse of English, and copies its ending. Once you see that, the adjective is the easiest word in an āya to read, because its noun has already told you everything about it.":
+        "Al-ṣirāṭa l-mustaqīma, “jalan yang lurus”: naʿt datang selepas isimnya, sama seperti dalam bahasa Melayu, dan menyalin akhirannya. Sebaik sahaja anda melihat hal ini, naʿt menjadi perkataan yang paling mudah dibaca dalam sesuatu āya, kerana isimnya sudah memberitahu segala-galanya tentangnya.",
+    "How to read an adjective":
+        "Cara membaca naʿt",
+    "Find the noun it describes, usually the noun just before it.":
+        "Cari isim yang diterangkannya, biasanya isim yang tepat sebelumnya.",
+    "Copy the noun's state: rafʿ, naṣb or khafḍ.":
+        "Salin keadaan isim itu: rafʿ, naṣb atau khafḍ.",
+    "Copy its definiteness: al- after al-, tanwīn after tanwīn.":
+        "Ikut makrifah atau nakirahnya: al- selepas al-, tanwīn selepas tanwīn.",
+    "Copy its gender and number, but expect a plural of things to take a feminine singular.":
+        "Ikut jantina dan bilangannya, tetapi jamak benda sering mengambil muannas tunggal.",
+    "An adjective comes after its noun and follows it.":
+        "Naʿt datang selepas isimnya dan mengikutinya.",
+    "It takes the noun's state and whether it is definite.":
+        "Ia mengikut keadaan isim dan makrifah atau nakirahnya.",
+    "When it describes the noun itself, it takes the noun's gender and number too.":
+        "Apabila ia menerangkan isim itu sendiri, ia juga mengikut jantina dan bilangan isim tersebut.",
+    "An [[naat|adjective]] follows the noun it describes, the [[manut]]: in rafʿ, naṣb and khafḍ, and in being definite or indefinite. Whatever the noun is, the adjective is too. Ibn Ājurrūm defines it by exactly that: a follower.":
+        "[[naat|Sifat]] mengikut isim yang diterangkannya, iaitu [[manut]]: dalam rafʿ, naṣb dan khafḍ, serta dari segi makrifah atau nakirah. Apa jua keadaan isim itu, sifatnya juga begitu. Ibn Ājurrūm mentakrifkannya tepat dengan itu: pengikut.",
+    "Only the noun's state changes, and the adjective changes with it. Ibn Ājurrūm shows one adjective in all three: qāma zaydun l-ʿāqilu, “the wise Zayd stood”; raʾaytu zaydan l-ʿāqila, “I saw the wise Zayd”; marartu bi-zaydin l-ʿāqili, “I passed by the wise Zayd”.":
+        "Hanya keadaan isim yang berubah, dan naʿt turut berubah bersamanya. Ibn Ājurrūm menunjukkan satu naʿt dalam ketiga-tiga keadaan: qāma zaydun l-ʿāqilu, “Zayd yang bijaksana berdiri”; raʾaytu zaydan l-ʿāqila, “Saya melihat Zayd yang bijaksana”; marartu bi-zaydin l-ʿāqili, “Saya melalui Zayd yang bijaksana”.",
+    "When the adjective describes its noun itself, it also follows it in gender, and in being singular, dual or plural. Ibn Hishām puts this as a condition, that the adjective “carries a hidden pronoun”: an unseen pronoun pointing back to the noun before it. An adjective that is about its own noun follows it in everything.":
+        "Apabila naʿt menerangkan isimnya sendiri, ia juga mengikutnya dari segi jantina, dan dari segi mufrad, muthanna atau jamak. Ibn Hishām menyatakannya sebagai syarat, iaitu naʿt itu “membawa kata ganti nama tersembunyi”: kata ganti nama yang tidak kelihatan, yang merujuk kembali kepada isim sebelumnya. Naʿt yang menerangkan isimnya sendiri mengikutnya dalam segala hal.",
+    "An adjective can do several jobs: narrow the noun, make it clear, praise, blame, ask mercy for it, or stress it. Ibn Hishām lists them, and a noun may take more than one adjective.":
+        "Naʿt boleh mempunyai beberapa fungsi: mengehadkan maksud isim, menjelaskannya, memujinya, mencelanya, memohon rahmat untuknya atau menegaskannya. Ibn Hishām menyenaraikan fungsi-fungsi ini, dan sesuatu isim boleh menerima lebih daripada satu naʿt.",
+    "Al-raḥīmi: a second adjective of the same noun, in khafḍ like the first.":
+        "Al-raḥīmi: naʿt kedua bagi isim yang sama, dalam keadaan khafḍ seperti yang pertama.",
 },
 }
