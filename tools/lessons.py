@@ -1296,14 +1296,18 @@ LESSONS = [
         "book": "Ajrumiyya",
         "pages": (1, 13, 13),
         "goal": "Name the twelve pronouns that stand on their own, and say whether each is the speaker, the one spoken to, or someone absent.",
+        "why": "Anā, antum, huwa: “I”, “you”, “He”. Al-Kāfirūn turns on exactly these, who "
+               "worships and who is spoken to. The pronouns that stand on their own are short, "
+               "common, and never change their ending, so learning them once pays off on every "
+               "page.",
         "steps": [
             {
                 "title": "Three persons",
                 "matn": ("QatrNada", "الضمير وهو ما دل على متكلم أو مخاطب أو غائب"),
-                "en": "A [[damir]], a pronoun, is in Ibn Hishām's words what points to a "
-                      "[[mutakallim]], the speaker; a [[mukhatab]], the one spoken to; or a "
-                      "[[ghaib]], someone absent: the one spoken about. Every pronoun is one of "
-                      "the three.",
+                "en": "A [[damir]], a pronoun, points to one of three: a [[mutakallim]], the "
+                      "speaker; a [[mukhatab]], the one spoken to; or a [[ghaib]], someone "
+                      "absent: the one spoken about. That is Ibn Hishām's definition, and every"
+                      " pronoun is one of the three.",
                 "examples": [
                     ("109:4:2", "speaker", "Anā, “I”: the speaker."),
                     ("109:3:2", "addressee", "Antum, “you”: those spoken to."),
@@ -1313,11 +1317,12 @@ LESSONS = [
             {
                 "title": "The twelve",
                 "matn": ("Ajrumiyya", "أنا، ونحن، وأنت، وأنت، وأنتما، وأنتم، وأنتن، وهو، وهي، وهما، وهم، وهن"),
-                "en": "Ibn Ājurrūm counts twelve. Two belong to the speaker: anā, “I”, and naḥnu, "
-                      "“we”. Five to the one spoken to: anta to a man, anti to a woman, antumā to "
-                      "two, antum to men, antunna to women. Five to the absent: huwa, “he”; hiya, "
-                      "“she”; humā, “they two”; hum and hunna, “they”, men and women. His list "
-                      "writes anta and anti alike: only the vowel, unwritten, tells them apart.",
+                "en": "Twelve pronouns stand on their own. Two belong to the speaker: anā, “I”,"
+                      " and naḥnu, “we”. Five to the one spoken to: anta to a man, anti to a "
+                      "woman, antumā to two, antum to men, antunna to women. Five to the "
+                      "absent: huwa, “he”; hiya, “she”; humā, “they two”; hum and hunna, "
+                      "“they”, men and women. Ibn Ājurrūm's list writes anta and anti alike: "
+                      "only the vowel, unwritten, tells them apart.",
                 "examples": [
                     ("23:96:6", "speaker", "Naḥnu aʿlamu, “We know best”: naḥnu, the speaker, "
                                            "more than one."),
@@ -1369,6 +1374,21 @@ LESSONS = [
                                         "the verb."),
                 ],
             },
+        ],
+        "how": {"title": "How to name a pronoun's person",
+                "steps": [
+                    "Anā or naḥnu? The speaker.",
+                    "Does it begin with ant-, as anta, anti, antumā, antum, antunna? The one "
+                    "spoken to.",
+                    "Huwa, hiya, humā, hum or hunna? Someone absent.",
+                    "Joined to a word, like -kum, or hidden in a verb? It is still a pronoun, "
+                    "but not one of these twelve.",
+                ]},
+        "recap": [
+            "A pronoun points to the speaker, the one spoken to, or someone absent.",
+            "Twelve stand on their own: two for the speaker, five for the one spoken to, five "
+            "for the absent.",
+            "They are mabnī; as a mubtadaʾ, they leave the rafʿ to be seen on the khabar.",
         ],
         "practice": {"suras": [], "ayas": ["109:3", "109:4", "109:5", "112:1", "88:21", "80:6", "80:9",
                                               "80:10", "7:68", "7:107", "23:52", "23:96", "12:14", "23:118"],
