@@ -1168,8 +1168,6 @@ TR = {
         "Setiap isim yang disorot berada dalam keadaan khafḍ. Apa yang menyebabkannya demikian: huruf, iḍāfa, atau kata yang diikutinya?",
     "Three ways into khafḍ":
         "Tiga sebab khafḍ",
-    "Ibn Ājurrūm names three: a noun is in khafḍ after a particle, as the ism of bismi; by iḍāfa, as llāhi in bismi llāhi; or by following a word in khafḍ, as al-raḥmāni follows llāhi. Lessons 8, 9 and 12 taught the last two. This lesson is the first, and its practice asks all three.":
-        "Ibn Ājurrūm menyebutkan tiga keadaan: isim berada dalam khafḍ setelah huruf, seperti isim pada bismi; karena iḍāfa, seperti llāhi dalam bismi llāhi; atau karena mengikuti kata yang berada dalam khafḍ, seperti al-raḥmāni yang mengikuti llāhi. Pelajaran 8, 9, dan 12 membahas dua keadaan terakhir. Pelajaran ini membahas yang pertama, dan latihannya mencakup ketiganya.",
     "Bismi: in khafḍ after bi-.":
         "Bismi: dalam keadaan khafḍ setelah bi-.",
     "Llāhi: in khafḍ, ismi annexed to it.":
@@ -1178,8 +1176,6 @@ TR = {
         "Al-raḥmāni: dalam keadaan khafḍ, naʿt yang mengikuti llāhi.",
     "The particles":
         "Huruf",
-    "Ibn Ājurrūm lists them as lesson 1 did: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- and li-; the particles of oath wa-, bi- and ta-; the wāw that stands for rubba; and mudh and mundhu, “since”. The particle with its noun is called al-jārr wa-l-majrūr, “what puts in khafḍ and what is put in it”.":
-        "Ibn Ājurrūm menyebutkannya seperti pada pelajaran 1: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- dan li-; huruf sumpah wa-, bi- dan ta-; wāw yang berfungsi sebagai pengganti rubba; serta mudh dan mundhu, “sejak”. Huruf beserta isimnya disebut al-jārr wa-l-majrūr, “yang menyebabkan khafḍ dan yang dikenai khafḍ”.",
     "Fī laylati l-qadri, “in the Night of Decree”: laylati after fī, and al-qadri annexed to.":
         "Fī laylati l-qadri, “pada Malam Ketetapan”: laylati setelah fī, dan al-qadri, tempat laylati disandarkan.",
     "Laylati: in khafḍ after fī.":
@@ -1188,8 +1184,6 @@ TR = {
         "Ilā l-ibili, “kepada unta-unta”: setelah ilā.",
     "Shared particles, and particles for nouns only":
         "Huruf musytarak, dan huruf khusus untuk isim",
-    "Ibn Hishām sorts the particles in two. Most are shared: they take a noun or a pronoun, so min gives minhu and ʿalā gives ʿalayhim. Others take only a noun that is seen, never a pronoun: rubba, mudh, mundhu, ka-, ḥattā, and the wāw and tāʾ of oath.":
-        "Ibn Hishām membagi huruf menjadi dua. Sebagian besar musytarak: masuk pada isim atau kata ganti, sehingga min menjadi minhu dan ʿalā menjadi ʿalayhim. Yang lain hanya masuk pada isim yang tampak, tidak pernah pada kata ganti: rubba, mudh, mundhu, ka-, ḥattā, serta wāw dan tāʾ sumpah.",
     "ʿAlayhim, “upon them”: ʿalā is shared, so it takes a pronoun.":
         "ʿAlayhim, “atas mereka”: ʿalā musytarak, jadi ia menerima kata ganti.",
     "Wa-l-ʿaṣri, “By the time”: the wāw of oath, with a noun.":
@@ -2004,6 +1998,28 @@ TR = {
         "Apa pun yang diseru keluar dalam salah satu dari dua bentuk: mabnī atas ḍamma, atau dalam keadaan naṣb. Yang mana bergantung pada jenisnya, dan Ibn Ājurrūm membagi munādā menjadi lima: nama diri yang berdiri sendiri, yā zaydu; isim nakirah yang ditujukan kepada satu yang tertentu, yā rajulu yang diucapkan kepada seorang laki-laki di hadapan Anda; isim nakirah yang tidak ditujukan kepada siapa pun; isim yang disandarkan, yā ʿabda llāhi; dan isim yang serupa dengan yang disandarkan, yang dilengkapi oleh kata sesudahnya, yā ṭāliʿan jabalan, “Wahai orang yang mendaki gunung”.",
     "Yā abati, “O my father”: annexed to “my”, so in naṣb, said here with kasra.":
         "Yā abati, “Wahai ayahku”: diidhafahkan kepada “-ku”, sehingga dalam keadaan naṣb, diucapkan di sini dengan kasra.",
+    "Bismi llāhi l-raḥmāni l-raḥīmi: three nouns in khafḍ in a row, each for a different reason. Khafḍ endings are everywhere in the Qurʾān, and knowing what caused each one tells you how that word hangs on the word before it.":
+        "Bismi llāhi l-raḥmāni l-raḥīmi: tiga isim berstatus khafḍ berurutan, masing-masing karena alasan yang berbeda. Akhiran khafḍ terdapat di seluruh Al-Qurʾān, dan mengetahui penyebab masing-masing akhiran memberi tahu bagaimana kata itu bergantung pada kata sebelumnya.",
+    "How to say what put a noun in khafḍ":
+        "Cara menentukan apa yang menjadikan isim khafḍ",
+    "Is there a particle of khafḍ right before it, or joined to its front? Then the particle.":
+        "Apakah ada huruf khafḍ tepat sebelumnya, atau menyatu di depannya? Maka hurufnya.",
+    "Is the word before it a bare noun, with no al- and no tanwīn, that it completes? Then iḍāfa.":
+        "Apakah kata sebelumnya adalah isim tanpa al- dan tanpa tanwīn yang dilengkapinya? Maka itu iḍāfa.",
+    "Does it describe a word in khafḍ before it, or is it joined to one by wa-? Then it follows that word.":
+        "Apakah ia menjelaskan kata dalam keadaan khafḍ yang mendahuluinya, ataukah ia dihubungkan dengan salah satunya menggunakan wa-? Maka, ia mengikuti kata tersebut.",
+    "A noun is in khafḍ after a particle, by iḍāfa, or by following a word in khafḍ.":
+        "Isim berkedudukan khafḍ setelah huruf, melalui iḍāfa, atau dengan mengikuti kata yang berkedudukan khafḍ.",
+    "Most particles of khafḍ take a pronoun too; a few take only a noun.":
+        "Sebagian besar huruf khafḍ juga dapat diikuti kata ganti; beberapa hanya dapat diikuti isim.",
+    "A particle with its noun works as one unit, and can be the khabar.":
+        "Sebuah huruf bersama isimnya berfungsi sebagai satu kesatuan dan dapat menjadi khabar.",
+    "A noun is in khafḍ for one of three reasons: after a particle, as the ism of bismi; by iḍāfa, as llāhi in bismi llāhi; or by following a word in khafḍ, as al-raḥmāni follows llāhi. Ibn Ājurrūm names these three. Lessons 8, 9 and 12 taught the last two. This lesson is the first, and its practice asks all three.":
+        "Isim berada dalam keadaan khafḍ karena salah satu dari tiga sebab: setelah huruf, seperti isim pada bismi; karena iḍāfa, seperti llāhi dalam bismi llāhi; atau karena mengikuti kata yang berkeadaan khafḍ, seperti al-raḥmāni yang mengikuti llāhi. Ibn Ājurrūm menyebutkan ketiganya. Pelajaran 8, 9, dan 12 membahas dua sebab terakhir. Pelajaran ini membahas sebab pertama, dan latihannya mencakup ketiganya.",
+    "The particles of khafḍ are the ones lesson 1 met, with a few more: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- and li-; the particles of oath wa-, bi- and ta-; the wāw that stands for rubba; and mudh and mundhu, “since”. Ibn Ājurrūm lists them all here. The particle with its noun is called al-jārr wa-l-majrūr, “what puts in khafḍ and what is put in it”.":
+        "Huruf khafḍ adalah huruf yang ditemui pada pelajaran 1, ditambah beberapa lagi: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- dan li-; huruf sumpah wa-, bi- dan ta-; wāw yang mewakili rubba; serta mudh dan mundhu, “sejak”. Ibn Ājurrūm menyebutkan semuanya di sini. Huruf beserta isimnya disebut al-jārr wa-l-majrūr, “yang menyebabkan khafḍ dan yang dikenai khafḍ”.",
+    "Most particles of khafḍ take a noun or a pronoun alike, so min gives minhu and ʿalā gives ʿalayhim. A few take only a noun that is seen, never a pronoun: rubba, mudh, mundhu, ka-, ḥattā, and the wāw and tāʾ of oath. That is how Ibn Hishām sorts them.":
+        "Sebagian besar huruf khafḍ masuk pada isim maupun kata ganti, sehingga min menjadi minhu dan ʿalā menjadi ʿalayhim. Beberapa hanya masuk pada isim yang tampak, tidak pernah pada kata ganti: rubba, mudh, mundhu, ka-, ḥattā, serta wāw dan tāʾ sumpah. Begitulah Ibn Hishām mengelompokkannya.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -3158,8 +3174,6 @@ TR = {
         "Setiap isim yang diserlahkan berada dalam keadaan khafḍ. Apakah yang menyebabkannya: huruf, iḍāfa atau perkataan yang diikutinya?",
     "Three ways into khafḍ":
         "Tiga sebab khafḍ",
-    "Ibn Ājurrūm names three: a noun is in khafḍ after a particle, as the ism of bismi; by iḍāfa, as llāhi in bismi llāhi; or by following a word in khafḍ, as al-raḥmāni follows llāhi. Lessons 8, 9 and 12 taught the last two. This lesson is the first, and its practice asks all three.":
-        "Ibn Ājurrūm menyebut tiga keadaan: isim berada dalam khafḍ selepas huruf, seperti isim dalam bismi; melalui iḍāfa, seperti llāhi dalam bismi llāhi; atau dengan mengikuti perkataan dalam khafḍ, seperti al-raḥmāni yang mengikuti llāhi. Pelajaran 8, 9 dan 12 mengajar dua keadaan yang terakhir. Pelajaran ini membincangkan yang pertama, dan latihannya merangkumi ketiga-tiganya.",
     "Bismi: in khafḍ after bi-.":
         "Bismi: dalam keadaan khafḍ selepas bi-.",
     "Llāhi: in khafḍ, ismi annexed to it.":
@@ -3168,8 +3182,6 @@ TR = {
         "Al-raḥmāni: dalam keadaan khafḍ, naʿt yang mengikuti llāhi.",
     "The particles":
         "Huruf",
-    "Ibn Ājurrūm lists them as lesson 1 did: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- and li-; the particles of oath wa-, bi- and ta-; the wāw that stands for rubba; and mudh and mundhu, “since”. The particle with its noun is called al-jārr wa-l-majrūr, “what puts in khafḍ and what is put in it”.":
-        "Ibn Ājurrūm menyenaraikannya seperti dalam pelajaran 1: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- dan li-; huruf sumpah wa-, bi- dan ta-; wāw yang menggantikan rubba; serta mudh dan mundhu, “sejak”. Huruf bersama isimnya disebut al-jārr wa-l-majrūr, “yang menyebabkan khafḍ dan yang dikenakan khafḍ”.",
     "Fī laylati l-qadri, “in the Night of Decree”: laylati after fī, and al-qadri annexed to.":
         "Fī laylati l-qadri, “pada Malam Ketetapan”: laylati selepas fī, dan al-qadri, tempat laylati disandarkan.",
     "Laylati: in khafḍ after fī.":
@@ -3178,8 +3190,6 @@ TR = {
         "Ilā l-ibili, “pada unta-unta”: selepas ilā.",
     "Shared particles, and particles for nouns only":
         "Huruf yang dikongsi, dan huruf untuk isim sahaja",
-    "Ibn Hishām sorts the particles in two. Most are shared: they take a noun or a pronoun, so min gives minhu and ʿalā gives ʿalayhim. Others take only a noun that is seen, never a pronoun: rubba, mudh, mundhu, ka-, ḥattā, and the wāw and tāʾ of oath.":
-        "Ibn Hishām membahagikan huruf kepada dua jenis. Kebanyakannya dikongsi: masuk pada isim atau kata ganti nama, maka min menjadi minhu dan ʿalā menjadi ʿalayhim. Yang lain hanya masuk pada isim yang jelas, tidak pernah pada kata ganti nama: rubba, mudh, mundhu, ka-, ḥattā, serta wāw dan tāʾ sumpah.",
     "ʿAlayhim, “upon them”: ʿalā is shared, so it takes a pronoun.":
         "ʿAlayhim, “ke atas mereka”: ʿalā dikongsi, jadi ia menerima kata ganti nama.",
     "Wa-l-ʿaṣri, “By the time”: the wāw of oath, with a noun.":
@@ -3994,5 +4004,27 @@ TR = {
         "Apa-apa yang diseru keluar dalam salah satu daripada dua bentuk: mabnī atas ḍamma, atau dalam keadaan naṣb. Yang mana bergantung pada jenisnya, dan Ibn Ājurrūm membahagikan munādā kepada lima: nama khas yang berdiri sendiri, yā zaydu; isim nakirah yang ditujukan kepada satu yang tertentu, yā rajulu yang ditujukan kepada lelaki di hadapan anda; isim nakirah yang tidak ditujukan kepada sesiapa; isim yang disandarkan, yā ʿabda llāhi; dan isim yang seumpama isim yang disandarkan, yang dilengkapkan oleh perkataan selepasnya, yā ṭāliʿan jabalan, “Wahai orang yang mendaki gunung”.",
     "Yā abati, “O my father”: annexed to “my”, so in naṣb, said here with kasra.":
         "Yā abati, “Wahai ayahku”: disandarkan kepada “-ku”, maka dalam keadaan naṣb, disebut di sini dengan kasrah.",
+    "Bismi llāhi l-raḥmāni l-raḥīmi: three nouns in khafḍ in a row, each for a different reason. Khafḍ endings are everywhere in the Qurʾān, and knowing what caused each one tells you how that word hangs on the word before it.":
+        "Bismi llāhi l-raḥmāni l-raḥīmi: tiga isim dalam khafḍ berturut-turut, setiap satunya kerana sebab yang berbeza. Hujung khafḍ terdapat di seluruh al-Qurʾān, dan mengetahui sebab setiap satunya memberitahu anda bagaimana perkataan itu bergantung pada perkataan sebelumnya.",
+    "How to say what put a noun in khafḍ":
+        "Cara menentukan apa yang menjadikan isim khafḍ",
+    "Is there a particle of khafḍ right before it, or joined to its front? Then the particle.":
+        "Adakah terdapat huruf khafḍ betul-betul sebelumnya, atau bersambung pada awalnya? Maka itulah hurufnya.",
+    "Is the word before it a bare noun, with no al- and no tanwīn, that it completes? Then iḍāfa.":
+        "Adakah perkataan sebelumnya isim tanpa al- dan tanpa tanwīn yang dilengkapkannya? Maka itu iḍāfa.",
+    "Does it describe a word in khafḍ before it, or is it joined to one by wa-? Then it follows that word.":
+        "Adakah ia menerangkan perkataan dalam khafḍ yang sebelumnya, atau disambungkan kepadanya dengan wa-? Maka, ia mengikut perkataan itu.",
+    "A noun is in khafḍ after a particle, by iḍāfa, or by following a word in khafḍ.":
+        "Isim berada dalam keadaan khafḍ selepas huruf, melalui iḍāfa atau dengan mengikuti perkataan yang berada dalam keadaan khafḍ.",
+    "Most particles of khafḍ take a pronoun too; a few take only a noun.":
+        "Kebanyakan huruf khafḍ juga boleh diikuti kata ganti nama; beberapa hanya boleh diikuti isim.",
+    "A particle with its noun works as one unit, and can be the khabar.":
+        "Huruf bersama isimnya berfungsi sebagai satu unit dan boleh menjadi khabar.",
+    "A noun is in khafḍ for one of three reasons: after a particle, as the ism of bismi; by iḍāfa, as llāhi in bismi llāhi; or by following a word in khafḍ, as al-raḥmāni follows llāhi. Ibn Ājurrūm names these three. Lessons 8, 9 and 12 taught the last two. This lesson is the first, and its practice asks all three.":
+        "Isim berada dalam keadaan khafḍ atas salah satu daripada tiga sebab: selepas huruf, seperti isim bagi bismi; melalui iḍāfa, seperti llāhi dalam bismi llāhi; atau kerana mengikuti perkataan yang berkeadaan khafḍ, seperti al-raḥmāni yang mengikuti llāhi. Ibn Ājurrūm menamakan ketiga-tiganya. Pelajaran 8, 9 dan 12 mengajarkan dua sebab yang terakhir. Pelajaran ini membincangkan sebab yang pertama, dan latihannya merangkumi ketiga-tiganya.",
+    "The particles of khafḍ are the ones lesson 1 met, with a few more: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- and li-; the particles of oath wa-, bi- and ta-; the wāw that stands for rubba; and mudh and mundhu, “since”. Ibn Ājurrūm lists them all here. The particle with its noun is called al-jārr wa-l-majrūr, “what puts in khafḍ and what is put in it”.":
+        "Huruf khafḍ ialah huruf yang ditemui dalam pelajaran 1, dengan beberapa lagi: min, ilā, ʿan, ʿalā, fī, rubba, bi-, ka- dan li-; huruf sumpah wa-, bi- dan ta-; wāw yang menggantikan rubba; serta mudh dan mundhu, “sejak”. Ibn Ājurrūm menyenaraikan semuanya di sini. Huruf bersama isimnya disebut al-jārr wa-l-majrūr, “yang menyebabkan khafḍ dan yang dikenakan khafḍ”.",
+    "Most particles of khafḍ take a noun or a pronoun alike, so min gives minhu and ʿalā gives ʿalayhim. A few take only a noun that is seen, never a pronoun: rubba, mudh, mundhu, ka-, ḥattā, and the wāw and tāʾ of oath. That is how Ibn Hishām sorts them.":
+        "Kebanyakan huruf khafḍ masuk pada isim atau kata ganti nama, maka min menjadi minhu dan ʿalā menjadi ʿalayhim. Beberapa hanya masuk pada isim yang jelas, tidak pernah pada kata ganti nama: rubba, mudh, mundhu, ka-, ḥattā, serta wāw dan tāʾ sumpah. Begitulah Ibn Hishām mengelaskannya.",
 },
 }

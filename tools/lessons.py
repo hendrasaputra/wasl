@@ -1728,14 +1728,18 @@ LESSONS = [
         "book": "Ajrumiyya",
         "pages": (1, 22, 23),
         "goal": "Find a noun in khafḍ and say which of the three things put it there: a particle, iḍāfa, or the word it follows.",
+        "why": "Bismi llāhi l-raḥmāni l-raḥīmi: three nouns in khafḍ in a row, each for a "
+               "different reason. Khafḍ endings are everywhere in the Qurʾān, and knowing what "
+               "caused each one tells you how that word hangs on the word before it.",
         "steps": [
             {
                 "title": "Three ways into khafḍ",
                 "matn": ("Ajrumiyya", "مخفوض بالحرف، ومخفوض بالإضافة، وتابع للمخفوض"),
-                "en": "Ibn Ājurrūm names three: a noun is in khafḍ after a particle, as the ism of "
-                      "bismi; by iḍāfa, as llāhi in bismi llāhi; or by following a word in khafḍ, "
-                      "as al-raḥmāni follows llāhi. Lessons 8, 9 and 12 taught the last two. This "
-                      "lesson is the first, and its practice asks all three.",
+                "en": "A noun is in khafḍ for one of three reasons: after a particle, as the "
+                      "ism of bismi; by iḍāfa, as llāhi in bismi llāhi; or by following a word "
+                      "in khafḍ, as al-raḥmāni follows llāhi. Ibn Ājurrūm names these three. "
+                      "Lessons 8, 9 and 12 taught the last two. This lesson is the first, and "
+                      "its practice asks all three.",
                 "examples": [
                     ("1:1:1", "kh_harf", "Bismi: in khafḍ after bi-."),
                     ("1:1:2", "kh_idafa", "Llāhi: in khafḍ, ismi annexed to it."),
@@ -1745,9 +1749,10 @@ LESSONS = [
             {
                 "title": "The particles",
                 "matn": ("Ajrumiyya", "فأما المخفوض بالحرف فهو: ما يخفض بمن، وإلى، وعن، وعلى"),
-                "en": "Ibn Ājurrūm lists them as lesson 1 did: min, ilā, ʿan, ʿalā, fī, rubba, bi-, "
-                      "ka- and li-; the particles of oath wa-, bi- and ta-; the wāw that stands "
-                      "for rubba; and mudh and mundhu, “since”. The particle with its noun is "
+                "en": "The particles of khafḍ are the ones lesson 1 met, with a few more: min, "
+                      "ilā, ʿan, ʿalā, fī, rubba, bi-, ka- and li-; the particles of oath wa-, "
+                      "bi- and ta-; the wāw that stands for rubba; and mudh and mundhu, "
+                      "“since”. Ibn Ājurrūm lists them all here. The particle with its noun is "
                       "called al-jārr wa-l-majrūr, “what puts in khafḍ and what is put in it”.",
                 "examples": [
                     ("97:1:5", "kh_idafa", "Fī laylati l-qadri, “in the Night of Decree”: laylati "
@@ -1759,10 +1764,10 @@ LESSONS = [
             {
                 "title": "Shared particles, and particles for nouns only",
                 "matn": ("QatrNada", "يخفض الاسم إما بحرف مشترك"),
-                "en": "Ibn Hishām sorts the particles in two. Most are shared: they take a noun or "
-                      "a pronoun, so min gives minhu and ʿalā gives ʿalayhim. Others take only a "
-                      "noun that is seen, never a pronoun: rubba, mudh, mundhu, ka-, ḥattā, and "
-                      "the wāw and tāʾ of oath.",
+                "en": "Most particles of khafḍ take a noun or a pronoun alike, so min gives "
+                      "minhu and ʿalā gives ʿalayhim. A few take only a noun that is seen, "
+                      "never a pronoun: rubba, mudh, mundhu, ka-, ḥattā, and the wāw and tāʾ of"
+                      " oath. That is how Ibn Hishām sorts them.",
                 "examples": [
                     ("1:7:4:2", "pron_after_p", "ʿAlayhim, “upon them”: ʿalā is shared, so it "
                                                 "takes a pronoun."),
@@ -1783,6 +1788,20 @@ LESSONS = [
                                            "al-ḥamdu."),
                 ],
             },
+        ],
+        "how": {"title": "How to say what put a noun in khafḍ",
+                "steps": [
+                    "Is there a particle of khafḍ right before it, or joined to its front? Then"
+                    " the particle.",
+                    "Is the word before it a bare noun, with no al- and no tanwīn, that it "
+                    "completes? Then iḍāfa.",
+                    "Does it describe a word in khafḍ before it, or is it joined to one by wa-?"
+                    " Then it follows that word.",
+                ]},
+        "recap": [
+            "A noun is in khafḍ after a particle, by iḍāfa, or by following a word in khafḍ.",
+            "Most particles of khafḍ take a pronoun too; a few take only a noun.",
+            "A particle with its noun works as one unit, and can be the khabar.",
         ],
         "practice": {"suras": [], "ayas": ["1:1", "1:2", "1:3", "113:1", "113:2", "97:1", "97:3", "105:1", "85:1",
                                               "85:2", "89:1", "89:2", "95:1", "95:3", "88:17", "103:1"],
