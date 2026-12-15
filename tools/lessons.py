@@ -1179,6 +1179,10 @@ LESSONS = [
         "book": "Ajrumiyya",
         "pages": (1, 12, 13),
         "goal": "Find the two parts of a nominal sentence, and say why both are in rafʿ.",
+        "why": "Allāhu l-ṣamadu has no verb and no word for “is”, yet it is a full sentence: "
+               "“God is the Eternal”. Many of the Qurʾān's statements are built this way, and "
+               "reading them means finding the two halves: what is spoken of, and what is said "
+               "about it.",
         "steps": [
             {
                 "title": "The subject: the mubtadaʾ",
@@ -1200,7 +1204,8 @@ LESSONS = [
                 "examples": [
                     ("112:2", "nominal", "Allāhu l-ṣamadu, “God is the Eternal”: two nouns, "
                                          "both in rafʿ."),
-                    ("112:2:2", "nom", "Al-ṣamadu: the khabar."),
+                    ("112:2:2", "nom", "Al-ṣamadu: the khabar, what is said about Allāh, in "
+                                       "rafʿ."),
                 ],
             },
             {
@@ -1240,7 +1245,8 @@ LESSONS = [
                       "aḥad. Huwa is the mubtadaʾ, the sentence Allāhu aḥad is its khabar, and "
                       "the khabar needs no pronoun, because it is itself what huwa stands for.",
                 "examples": [
-                    ("112:1:2", "pron_free", "Huwa: the mubtadaʾ.",
+                    ("112:1:2", "pron_free", "Huwa: the mubtadaʾ. It is mabnī, so its rafʿ "
+                                             "cannot be seen.",
                      ("QatrNada", "إلا في نحو: {قل هو الله أحد}")),
                     ("112:1:4", "nom", "Aḥadun: in rafʿ, in the sentence that is the khabar."),
                 ],
@@ -1259,6 +1265,22 @@ LESSONS = [
                                          "mubtadaʾ after its khabar."),
                 ],
             },
+        ],
+        "how": {"title": "How to find the two parts",
+                "steps": [
+                    "Does the sentence open with a noun or a pronoun, not a verb? Then it is "
+                    "nominal, and that word is usually the mubtadaʾ.",
+                    "Find what is said about it, the khabar: one word, a particle with its "
+                    "noun, a verb with its doer, or a whole sentence.",
+                    "If a particle with its noun comes first, as lakum does, look for the "
+                    "mubtadaʾ after it.",
+                    "Both parts are in rafʿ. Where one is a pronoun, which is mabnī, look for "
+                    "the rafʿ on the other.",
+                ]},
+        "recap": [
+            "A nominal sentence is a mubtadaʾ and a khabar, with no word for “is”.",
+            "Both are in rafʿ.",
+            "The khabar may be a phrase or a sentence, and it may come first.",
         ],
         "practice": {"suras": [], "ayas": ["112:1", "112:2", "109:4", "109:6", "55:5", "55:6", "55:11", "55:58", "55:68",
                                               "88:12", "88:13", "88:14"],
