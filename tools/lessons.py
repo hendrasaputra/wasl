@@ -1404,15 +1404,19 @@ LESSONS = [
         "book": "Ajrumiyya",
         "pages": (1, 22, 23),
         "goal": "Find the two terms of an iḍāfa, and say why the second is in khafḍ and the first has neither al- nor tanwīn.",
+        "why": "Bismi llāhi, rabbi l-ʿālamīna, māliki yawmi l-dīni: al-Fātiḥa is built of "
+               "iḍāfas. It is how Arabic says “of”, and once you can see the bare first noun "
+               "and the khafḍ after it, whole chains of “the … of the … of …” fall into place.",
         "steps": [
             {
                 "title": "The second way into khafḍ",
                 "matn": ("Ajrumiyya", "مخفوض بالحرف، ومخفوض بالإضافة، وتابع للمخفوض"),
-                "en": "Ibn Ājurrūm names three things that put a noun in khafḍ: a particle, "
-                      "[[idafa]], and following a word that is in khafḍ. Lesson 7 met iḍāfa as a "
-                      "compound; this is its rule. In ghulāmu zaydin, “Zayd's boy”, the first "
-                      "noun, the [[mudaf]], is annexed to the second, the [[mudaf_ilayh]], and the "
-                      "second is in khafḍ.",
+                "en": "In [[idafa]], a noun is annexed to the noun after it, and that second "
+                      "noun goes into khafḍ. In ghulāmu zaydin, “Zayd's boy”, the first noun, "
+                      "the [[mudaf]], is annexed to the second, the [[mudaf_ilayh]]. Ibn "
+                      "Ājurrūm names it as one of three things that put a noun in khafḍ, with a"
+                      " particle and with following a word in khafḍ. Lesson 7 met iḍāfa as a "
+                      "compound; this is its rule.",
                 "examples": [
                     ("114:2:2", "idafa", "Maliki l-nāsi, “King of mankind”: al-nāsi, in khafḍ, "
                                          "is what maliki is annexed to."),
@@ -1421,14 +1425,17 @@ LESSONS = [
             {
                 "title": "“Of”, “made of”, “in”",
                 "matn": ("Ajrumiyya", "وهو على قسمين: ما يقدر باللام، وما يقدر بمن"),
-                "en": "Ibn Ājurrūm sorts iḍāfa by the particle it stands for. Ghulāmu zaydin is a "
-                      "boy belonging to Zayd, the sense of li-; thawbu khazzin is a garment made of "
-                      "silk, the sense of min. Ibn Hishām adds a third, the sense of fī, “in”: "
-                      "makru l-layli, “scheming in the night”.",
+                "en": "An iḍāfa stands for an unspoken particle, and that particle gives it its"
+                      " meaning. Ghulāmu zaydin is a boy belonging to Zayd, the sense of li-; "
+                      "thawbu khazzin is a garment made of silk, the sense of min. Ibn Ājurrūm "
+                      "gives these two; Ibn Hishām adds a third, the sense of fī, “in”: makru "
+                      "l-layli, “scheming in the night”.",
                 "examples": [
-                    ("105:1:7", "idafa", "Aṣḥābi l-fīli, “the companions of the elephant”.",
+                    ("105:1:7", "idafa", "Aṣḥābi l-fīli, “the companions of the elephant”: "
+                                         "aṣḥābi is bare, and al-fīli is in khafḍ.",
                      ("QatrNada", "معنى اللام ك \"غلام زيد\" أو من ك\"خاتم حديد\" أو في ك \"مكر الليل\"")),
-                    ("99:7:4", "idafa", "Mithqāla dharratin, “the weight of an atom”."),
+                    ("99:7:4", "idafa", "Mithqāla dharratin, “the weight of an atom”: mithqāla "
+                                        "has no tanwīn, and dharratin, in khafḍ, completes it."),
                 ],
             },
             {
@@ -1473,17 +1480,32 @@ LESSONS = [
             {
                 "title": "Of meaning, and of form",
                 "matn": ("QatrNada", "وتسمى معنوية لأنها للتعريف أو التخصيص"),
-                "en": "Ibn Hishām calls all of this iḍāfa maʿnawiyya, “of meaning”, because it "
-                      "makes the first term definite or specific. When an adjective is annexed to "
-                      "what it governs, as bālighu l-kaʿbati, “reaching the Kaʿba”, the iḍāfa is "
-                      "lafẓiyya, “of form”: it is only for lightness, and does not make the "
-                      "adjective definite, as lesson 6 said.",
+                "en": "Everything above is iḍāfa “of meaning”, maʿnawiyya, because it makes the"
+                      " first term definite or specific. When an adjective is annexed to what "
+                      "it governs, as bālighu l-kaʿbati, “reaching the Kaʿba”, Ibn Hishām calls"
+                      " the iḍāfa lafẓiyya, “of form”: it is only for lightness, and does not "
+                      "make the adjective definite, as lesson 6 said.",
                 "examples": [
                     ("111:4:3", "idafa", "Ḥammālata l-ḥaṭabi, “carrier of the firewood”: the "
                                          "second term in khafḍ all the same.",
                      ("QatrNada", "\"حسن الوجه\" وتسمى لفظية لأنها لمجرد التخفيف")),
                 ],
             },
+        ],
+        "how": {"title": "How to read an iḍāfa",
+                "steps": [
+                    "Find a noun with no al- and no tanwīn, or a dual or plural that has lost "
+                    "its nūn.",
+                    "The noun right after it is what it is annexed to: it is in khafḍ.",
+                    "If that noun is bare too, the chain goes on; every term after the first is"
+                    " in khafḍ.",
+                    "Give the first term the state of its own place in the sentence.",
+                ]},
+        "recap": [
+            "In iḍāfa a noun is annexed to the noun after it, and that noun is in khafḍ.",
+            "The first term gives up al-, tanwīn, and the nūn of a dual or plural.",
+            "The first term keeps the state its place gives it; the iḍāfa decides only the "
+            "second.",
         ],
         "practice": {"suras": [], "ayas": ["1:4", "97:3", "110:1", "85:4", "104:6", "99:7", "102:5", "91:13",
                                               "105:1", "114:2", "114:3", "111:1"],
