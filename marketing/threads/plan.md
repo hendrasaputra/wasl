@@ -1,6 +1,6 @@
 # Wasl Learn on Threads: the four-week plan
 
-Indonesian first, in your own voice: someone sharing notes while learning, not a teacher.
+Indonesian first, in your own voice ("saya", plain Threads talk): someone sharing notes while learning, not a teacher.
 Every post invites corrections. Captions, polls, replies and alt text are in
 [posts.md](posts.md); images are in `out/<post-id>/`, numbered in carousel order.
 
@@ -56,6 +56,7 @@ python3 marketing/threads/render.py --check   # checks only
 
 The checks cover:
 - captions and replies are at most 500 characters, and poll options at most 25;
+- the copy says "saya", never "aku" or "-ku", and none of the stiff lesson phrasing ("keempat");
 - every reference resolves;
 - each word under "one root" really has that root;
 - each word card names the case the corpus gives;

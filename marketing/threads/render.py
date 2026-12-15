@@ -98,6 +98,11 @@ def step(n, title):
 def checks():
     err = []
     src = open(os.path.join(HERE, "campaign.py"), encoding="utf-8").read()
+    # the author writes as "saya"; and the stiff lesson phrasing reads as generated on Threads
+    for pat in (r"\baku\b", r"\b\w+ku\b", r"keempat"):
+        for m in re.finditer(pat, src, re.I):
+            if m[0].lower() not in ("baku", "buku", "laku", "kuku", "pelaku", "berlaku"):
+                err.append(f"campaign.py: {m[0]!r} - write 'saya', in plain Threads Indonesian")
     if ARABIC.search(src):
         err.append("campaign.py contains Arabic letters; fetch them by reference instead")
     for P in POSTS:
@@ -266,7 +271,7 @@ def slide_html(P, sl, i, n):
              + f'<p class="tr">{prose(sl["note"])}</p>')
         return page("paper", b, i, n, "mid")
     if k == "recap":
-        lis = "".join(f"<li>{prose(t(r))}</li>" for r in L["recap"])
+        lis = "".join(f"<li>{prose(x)}</li>" for x in sl.get("lines") or [t(r) for r in L["recap"]])
         return page("night", kick(f"Pelajaran {L['n']}") + f"<h1>Ringkasnya</h1><ul>{lis}</ul>", i, n, "mid")
     if k == "cta":
         b = f'<h1>{e(sl["heading"])}</h1><p>{prose(sl["body"])}</p><div class="url">{e(URL)}</div>'
@@ -306,7 +311,7 @@ def slide_html(P, sl, i, n):
         b = (kick("Kata kamusnya") + f'<h1>Akar <span class="ar">{e(quran.root_ar(r))}</span></h1>'
              + f'<div class="quote">{A(ent.q)}</div>'
              + f'<div class="src">{e(BOOK[w])}, jilid {ent.vol}, halaman {ent.page}</div>'
-             + f'<p class="tr">{prose(sl["tr"])}</p><div class="src">Terjemahan bebas, oleh aku.</div>')
+             + f'<p class="tr">{prose(sl["tr"])}</p><div class="src">Terjemahan bebas dari saya.</div>')
         return page("paper", b, i, n, "mid")
     if k == "answer":
         notes = "".join(f"<li>{prose(x)}</li>" for x in sl["body"])

@@ -7,72 +7,72 @@ Dibuat oleh `render.py` dari `campaign.py`; jangan edit file ini dengan tangan.
 
 `w1-1-launch`
 
-**Caption** (482/500)
+**Caption** (496/500)
 
 ```text
-Aku lagi belajar bahasa Arab Al-Qur'an, pelan-pelan, dari kitab nahwu dasar: al-Ājurrūmiyya dan Qaṭr al-Nadā.
+Saya sedang belajar bahasa Arab Al-Qur'an pakai kitab nahwu dasar: al-Ājurrūmiyya dan Qaṭr al-Nadā.
 
-Catatan belajarku aku rapikan jadi website. Gratis, tanpa daftar, bisa dibuka di HP.
+Catatan belajarnya saya rapikan jadi website. Gratis, tidak perlu daftar, enak dibuka di HP.
 
-Yang aku jaga: tiap kaidah dikutip langsung dari kitabnya, dan tiap contoh adalah kata asli dari Al-Qur'an, dicek ke Quranic Arabic Corpus. Mulainya dari al-Fātiḥa, yang sudah kita hafal.
+Kaidahnya saya kutip langsung dari kitab, lengkap dengan halamannya. Contohnya kata-kata dari Al-Qur'an, dan analisisnya dicocokkan dengan Quranic Arabic Corpus. Mulainya dari al-Fātiḥa, karena sudah hafal.
 
-Aku juga masih belajar, jadi kalau ada yang keliru, tolong koreksi ya.
+Saya juga masih belajar. Kalau ada yang salah, tolong dikoreksi ya.
 wasl.hensap.id/learn.html
 ```
 
 **Gambar dan alt text**
 
-1. `out/w1-1-launch/01.jpg`: Catatan belajar ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ Belajar bahasa Arab Al-Qur'an, mulai dari al-Fātiḥa Sambil aku sendiri belajar
-2. `out/w1-1-launch/02.jpg`: Mulai dari yang sudah hafal Tiap kata punya jenis ٱلْحَمْدُ Al-ḥamdu, “pujian”: isim, karena menerima al-. نَعْبُدُ Naʿbudu, “kami menyembah”: fiil. لِ Li-, “bagi”: huruf.
-3. `out/w1-1-launch/03.jpg`: Dikutip dari kitabnya Kaidahnya tidak aku karang وأقسامه ثلاثة: اسم، وفعل، وحرف جاء لمعنى Ibn Ājurrūm, al-Ājurrūmiyya, jilid 1, halaman 5 Tiap pelajaran menampilkan kalimat aslinya dari kitab, dengan halamannya.
-4. `out/w1-1-launch/04.jpg`: Dicek, bukan diingat Contohnya kata asli Al-Qur'an Setiap contoh ditulis sebagai rujukan surah:ayat:kata. Sebuah script mencocokkan klaimnya (isim atau fiil, rafʿ atau khafḍ) dengan analisis Quranic Arabic Corpus. Yang tidak cocok tidak ikut tampil.
-5. `out/w1-1-launch/05.jpg`: Isinya Sembilan belas pelajaran, satu kamus akar kata Dari jenis kata sampai akar dan wazan. Tiap pelajaran ada latihannya, dan semuanya bisa dibaca dalam bahasa Indonesia, Melayu, atau Inggris.
-6. `out/w1-1-launch/06.jpg`: Belajar bareng, yuk Gratis, tanpa daftar. Kalau ada yang keliru, kasih tahu aku. wasl.hensap.id/learn.html
+1. `out/w1-1-launch/01.jpg`: Catatan belajar ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ Belajar bahasa Arab Al-Qur'an, mulai dari al-Fātiḥa Catatan saya selama belajar nahwu
+2. `out/w1-1-launch/02.jpg`: Mulai dari yang sudah hafal Setiap kata punya jenis ٱلْحَمْدُ Al-ḥamdu, “pujian”: isim, karena menerima al-. نَعْبُدُ Naʿbudu, “kami menyembah”: fiil. لِ Li-, “bagi”: huruf.
+3. `out/w1-1-launch/03.jpg`: Dari kitabnya langsung Kaidahnya dikutip dari kitab وأقسامه ثلاثة: اسم، وفعل، وحرف جاء لمعنى Ibn Ājurrūm, al-Ājurrūmiyya, jilid 1, halaman 5 Teks aslinya ditampilkan di setiap pelajaran, lengkap dengan nomor halamannya.
+4. `out/w1-1-launch/04.jpg`: Contoh dari Al-Qur'an Setiap contoh dicocokkan dengan korpus Contohnya ditulis sebagai surah:ayat:kata. Script kecil mengecek apakah klaimnya (isim atau fiil, rafʿ atau khafḍ) sama dengan analisis Quranic Arabic Corpus. Kalau tidak sama, contohnya tidak ditampilkan.
+5. `out/w1-1-launch/05.jpg`: Isinya 19 pelajaran dan kamus akar kata Mulai dari jenis kata sampai akar dan wazan. Setiap pelajaran ada latihannya. Bisa dibaca dalam bahasa Indonesia, Melayu, dan Inggris.
+6. `out/w1-1-launch/06.jpg`: Silakan dicoba Gratis, tidak perlu daftar. Kalau ada yang salah, kabari saya ya. wasl.hensap.id/learn.html
 
 ## Minggu 1, Rabu: Kata dari al-Fātiḥa
 
 `w1-2-kata-bismi`
 
-**Caption** (295/500)
+**Caption** (297/500)
 
 ```text
-Kata pertama di al-Fātiḥa ternyata bukan satu kata.
+Kata pertama al-Fātiḥa, bismi, sebenarnya terdiri dari dua kata.
 
-Bismi = bi- (“dengan”), sebuah huruf, + ism (“nama”), sebuah isim. Ahli nahwu menghitungnya dua kata, walaupun ditulis tanpa spasi.
+Bi- artinya “dengan”, termasuk huruf. Ism artinya “nama”, termasuk isim. Ditulis menyambung, tapi ahli nahwu menghitungnya dua.
 
-Ism inilah asal istilah “isim” yang kita pakai.
+Istilah “isim” yang kita pakai juga berasal dari kata ism ini.
 
-Catatan lengkapnya di pelajaran 1: wasl.hensap.id/learn.html
+Pelajaran 1: wasl.hensap.id/learn.html
 ```
 
 **Gambar dan alt text**
 
-1. `out/w1-2-kata-bismi/01.jpg`: Kata dari al-Fātiḥa بِسْمِ QS 1:1, kata ke-1 بِ huruf سْمِ isim Akar س م و Keadaan khafḍ Muncul 381 kata dari akar ini di Al-Qur'an Bi-, “dengan”: huruf, ditulis menyambung. Ism, “nama”: isim, dalam keadaan khafḍ karena bi- di depannya.
+1. `out/w1-2-kata-bismi/01.jpg`: Kata dari al-Fātiḥa بِسْمِ QS 1:1, kata ke-1 بِ huruf سْمِ isim Akar س م و Keadaan khafḍ Muncul 381 kata dari akar ini di Al-Qur'an Bi-, “dengan”: huruf, ditulis menyambung. Ism, “nama”: isim, dalam keadaan khafḍ karena ada bi- di depannya.
 
 ## Minggu 1, Jumat: Coba tebak
 
 `w1-3-tebak-ihdina`
 
-**Caption** (150/500)
+**Caption** (154/500)
 
 ```text
-Coba tebak dulu, jangan buka catatan 😄
+Tebak dulu sebelum buka catatan 😄
 
-Ihdinā, “tunjukilah kami”, di al-Fātiḥa ayat 6. Kata ini isim, fiil, atau huruf?
+Ihdinā (“tunjukilah kami”), al-Fātiḥa ayat 6. Termasuk isim, fiil, atau huruf?
 
-Jawabannya besok di balasan.
+Jawabannya saya tulis besok di balasan.
 ```
 
 **Poll** (pakai fitur poll Threads): Isim / Fiil / Huruf / Fiil + isim
 
-**Balasan besok** (314/500), lampirkan gambar jawaban:
+**Balasan besok** (299/500), lampirkan gambar jawaban:
 
 ```text
-Jawabannya: fiil + isim.
+Jawabannya fiil + isim.
 
-Ihdi, “tunjukilah”, adalah fiil perintah. -nā, “kami”, adalah kata ganti, dan kata ganti termasuk isim. Satu tulisan, dua kata.
+Ihdi (“tunjukilah”) itu fiil perintah. -nā (“kami”) itu kata ganti, dan kata ganti termasuk isim. Jadi satu tulisan isinya dua kata.
 
-Yang bikin aku kaget: perintah tidak menerima satu pun tanda fiil yang biasa (qad, sa-, sawfa). Makanya gampang ketipu.
+Yang sering bikin keliru: fiil perintah tidak bisa diberi qad, sa-, atau sawfa seperti fiil lainnya.
 
 Pelajaran 1: wasl.hensap.id/learn.html
 ```
@@ -85,92 +85,92 @@ Pelajaran 1: wasl.hensap.id/learn.html
 
 `w1-4-akar-elm`
 
-**Caption** (375/500)
+**Caption** (341/500)
 
 ```text
-Ilmu, alim, ulama, maklumat. Bahkan “alam”.
+Ilmu, alim, ulama, maklumat, dan alam berasal dari akar yang sama: ʿain, lām, mīm.
 
-Semuanya dari satu akar Arab: ʿain, lām, mīm. Bahasa Arab membangun kata dengan cara ini: tiga huruf akar, dituangkan ke dalam pola (wazan).
+Bahasa Arab membentuk kata dari tiga huruf akar yang dimasukkan ke sebuah pola (wazan). Di al-Fātiḥa, akar ini ada di al-ʿālamīna, “seluruh alam”.
 
-Di al-Fātiḥa akar ini muncul di al-ʿālamīna, “seluruh alam”.
+Lumayan banyak kosakata bahasa Indonesia yang berasal dari akar ini.
 
-Aku baru sadar betapa banyak bahasa Indonesia yang sebenarnya sudah “kenal” akar Arab. Pelajaran 19: wasl.hensap.id/learn.html
+Pelajaran 19: wasl.hensap.id/learn.html
 ```
 
 **Gambar dan alt text**
 
 1. `out/w1-4-akar-elm/01.jpg`: Satu akar, banyak kata ع ل م ilmu, alim, ulama, maklumat, alam QS 1:2 ٱلْعَٰلَمِينَ QS 96:4 عَلَّمَ QS 96:5 يَعْلَمْ 854 kata di Al-Qur'an dibangun dari akar ini, menurut Quranic Arabic Corpus.
-2. `out/w1-4-akar-elm/02.jpg`: Kata kamusnya Akar ع ل م العين واللام والميم أصل صحيح واحد، يدل على أثر بالشيء يتميز به عن غيره Ibn Fāris, Maqāyīs al-Lugha, jilid 4, halaman 109 ʿAin, lām, dan mīm adalah satu akar yang sahih: menunjukkan suatu tanda pada sesuatu, yang membedakannya dari yang lain. Terjemahan bebas, oleh aku.
+2. `out/w1-4-akar-elm/02.jpg`: Kata kamusnya Akar ع ل م العين واللام والميم أصل صحيح واحد، يدل على أثر بالشيء يتميز به عن غيره Ibn Fāris, Maqāyīs al-Lugha, jilid 4, halaman 109 ʿAin, lām, dan mīm adalah satu akar yang sahih. Maknanya: tanda pada sesuatu yang membedakannya dari yang lain. Terjemahan bebas dari saya.
 
 ## Minggu 2, Senin: Catatan pelajaran
 
 `w2-1-pelajaran-1`
 
-**Caption** (344/500)
+**Caption** (315/500)
 
 ```text
-Catatan pelajaran 1: kalam dan tiga jenisnya.
+Catatan pelajaran 1: kalam dan jenis-jenis kata.
 
-Setiap kata dalam bahasa Arab cuma punya tiga kemungkinan: isim, fiil, atau huruf. Tidak ada jenis keempat.
+Menurut al-Ājurrūmiyya, kata dalam bahasa Arab hanya ada tiga jenis: isim, fiil, dan huruf.
 
-Yang paling membuka mataku: satu tulisan bisa berisi dua atau tiga kata. Bismi itu dua. Wa-iyyāka juga dua.
+Yang perlu dibiasakan: satu kata yang ditulis bisa berisi dua atau tiga kata. Bismi itu dua kata, wa-iyyāka juga dua.
 
-Geser untuk ringkasannya. Latihannya pakai al-Fātiḥa: wasl.hensap.id/learn.html
+Latihannya pakai al-Fātiḥa: wasl.hensap.id/learn.html
 ```
 
 **Gambar dan alt text**
 
 1. `out/w2-1-pelajaran-1/01.jpg`: Catatan pelajaran 1 أَنْوَاعُ الكَلَامِ Kalam dan tiga jenisnya dari Ibn Ājurrūm, al-Ājurrūmiyya
-2. `out/w2-1-pelajaran-1/02.jpg`: Kenapa ini penting Al-ḥamdu, naʿbudu, ihdinā: manakah yang isim, dan manakah yang fiil? Setiap pertanyaan nahwu berikutnya, mengapa akhiran berubah, bagaimana kalimat dibangun, berawal dari memilah setiap kata ke dalam salah satu dari tiga jenis, dan al-Fātiḥa, yang sudah Anda hafal, cukup untuk mempelajarinya.
-3. `out/w2-1-pelajaran-1/03.jpg`: Dari al-Ājurrūmiyya Tiga jenis, dan tidak ada yang keempat وأقسامه ثلاثة: اسم، وفعل، وحرف جاء لمعنى Ibn Ājurrūm, al-Ājurrūmiyya, jilid 1, halaman 5 “Bagiannya ada tiga: isim, fiil, dan huruf yang datang untuk suatu makna.”
-4. `out/w2-1-pelajaran-1/04.jpg`: Contohnya Tiga jenis di al-Fātiḥa ٱلصِّرَٰطَ Al-ṣirāṭa, “jalan”: isim. نَسْتَعِينُ Nastaʿīnu, “kami memohon pertolongan”: fiil. لَا Lā, “tidak”: huruf.
-5. `out/w2-1-pelajaran-1/05.jpg`: Pelajaran 1 Ringkasnya Ucapan menyampaikan makna yang utuh; satu kata saja biasanya tidak. Setiap kata adalah isim, fiil, atau huruf, dan tidak ada jenis keempat. Isim dan fiil masing-masing memiliki tanda; huruf adalah yang tidak memiliki keduanya. Hitunglah seperti para ahli nahwu: satu kata tertulis dapat memuat dua atau tiga kata.
-6. `out/w2-1-pelajaran-1/06.jpg`: Coba latihannya Tebak jenis tiap kata al-Fātiḥa, langsung di HP. wasl.hensap.id/learn.html
+2. `out/w2-1-pelajaran-1/02.jpg`: Kenapa mulai dari sini Hampir semua pembahasan nahwu dimulai dari menentukan apakah sebuah kata itu isim, fiil, atau huruf. Untuk latihannya cukup pakai al-Fātiḥa yang sudah kita hafal.
+3. `out/w2-1-pelajaran-1/03.jpg`: Dari al-Ājurrūmiyya Jenis kata ada tiga وأقسامه ثلاثة: اسم، وفعل، وحرف جاء لمعنى Ibn Ājurrūm, al-Ājurrūmiyya, jilid 1, halaman 5 “Bagiannya ada tiga: isim, fiil, dan huruf yang datang untuk suatu makna.”
+4. `out/w2-1-pelajaran-1/04.jpg`: Contohnya Ketiganya ada di al-Fātiḥa ٱلصِّرَٰطَ Al-ṣirāṭa, “jalan”: isim. نَسْتَعِينُ Nastaʿīnu, “kami memohon pertolongan”: fiil. لَا Lā, “tidak”: huruf.
+5. `out/w2-1-pelajaran-1/05.jpg`: Pelajaran 1 Ringkasnya Kalam adalah ucapan yang maknanya sudah lengkap. Jenis kata ada tiga: isim, fiil, dan huruf. Isim dan fiil punya tanda masing-masing. Huruf tidak bisa menerima tanda isim maupun tanda fiil. Satu kata yang ditulis bisa berisi dua atau tiga kata.
+6. `out/w2-1-pelajaran-1/06.jpg`: Coba latihannya Tebak jenis setiap kata di al-Fātiḥa. wasl.hensap.id/learn.html
 
 ## Minggu 2, Rabu: Kata dari al-Fātiḥa
 
 `w2-2-kata-rabbi`
 
-**Caption** (318/500)
+**Caption** (303/500)
 
 ```text
 Rabbi l-ʿālamīna, “Tuhan seluruh alam”.
 
-Rabbi berakhiran -i: keadaan khafḍ. Kenapa? Karena kata sebelumnya, li-llāhi, dan rabbi mengikutinya.
+Rabbi berakhiran -i, artinya dalam keadaan khafḍ, karena mengikuti kata sebelumnya, li-llāhi.
 
-Rabbi juga tidak memakai al-, tapi tetap makrifat (tertentu), karena disandarkan ke al-ʿālamīna. Ini namanya iḍāfa, nanti ada pelajarannya sendiri.
+Rabbi juga tidak pakai al-, tapi tetap makrifat (tertentu) karena disandarkan ke al-ʿālamīna. Namanya iḍāfa, nanti ada pelajarannya sendiri.
 
 wasl.hensap.id/learn.html
 ```
 
 **Gambar dan alt text**
 
-1. `out/w2-2-kata-rabbi/01.jpg`: Kata dari al-Fātiḥa رَبِّ QS 1:2, kata ke-3 Akar ر ب ب Keadaan khafḍ Muncul 980 kata dari akar ini di Al-Qur'an Isim, dalam keadaan khafḍ: berakhiran kasra بِ . Tanpa al- dan tanpa tanwīn بٌ , karena disandarkan ke al-ʿālamīna.
+1. `out/w2-2-kata-rabbi/01.jpg`: Kata dari al-Fātiḥa رَبِّ QS 1:2, kata ke-3 Akar ر ب ب Keadaan khafḍ Muncul 980 kata dari akar ini di Al-Qur'an Isim, dalam keadaan khafḍ: berakhiran kasra بِ . Tidak pakai al- dan tanwīn بٌ karena disandarkan ke al-ʿālamīna.
 
 ## Minggu 2, Jumat: Coba tebak
 
 `w2-3-tebak-allahi`
 
-**Caption** (120/500)
+**Caption** (136/500)
 
 ```text
-Di al-Fātiḥa: li-llāhi. Di al-Ikhlāṣ: Allāhu aḥad.
+Di al-Fātiḥa tertulis li-llāhi. Di al-Ikhlāṣ, Allāhu aḥad.
 
-Kata yang sama, akhirnya beda: -i dan -u. Kenapa?
+Katanya sama, tapi akhirannya beda: -i dan -u. Kenapa ya?
 
 Jawabannya besok.
 ```
 
 **Poll** (pakai fitur poll Threads): Artinya beda / Beda qiraat / Posisinya di kalimat / Biar enak dibaca
 
-**Balasan besok** (359/500), lampirkan gambar jawaban:
+**Balasan besok** (310/500), lampirkan gambar jawaban:
 
 ```text
-Jawabannya: posisinya di kalimat.
+Jawabannya: karena posisinya di kalimat berbeda.
 
-Kata Allāh-nya tidak berubah. Yang berubah adalah apa yang ada sebelumnya dan perannya di kalimat. Setelah li-, “bagi”, ia jadi Allāhi (khafḍ). Di al-Ikhlāṣ ia Allāhu (rafʿ).
+Kata Allāh sendiri tidak berubah. Setelah li- (“bagi”), akhirannya jadi -i (khafḍ). Di al-Ikhlāṣ akhirannya -u (rafʿ).
 
-Perubahan akhir kata ini namanya iʿrāb, dan ini yang membuat harakat terakhir jadi “keterangan” posisi kata.
+Perubahan akhiran seperti ini namanya iʿrāb. Harakat terakhir menunjukkan posisi kata dalam kalimat.
 
 Pelajaran 2: wasl.hensap.id/learn.html
 ```
@@ -183,92 +183,90 @@ Pelajaran 2: wasl.hensap.id/learn.html
 
 `w2-4-akar-rhm`
 
-**Caption** (349/500)
+**Caption** (346/500)
 
 ```text
-Rahmat, rahim, Rahman, silaturahmi.
+Rahmat, rahim, Rahman, silaturahmi. Semuanya dari akar rāʾ, ḥāʾ, mīm.
 
-Satu akar: rāʾ, ḥāʾ, mīm. Ibn Fāris di kamus Maqāyīs al-Lugha menulis bahwa akar ini satu, maknanya kelembutan, kasih, dan belas kasihan.
+Dalam kamus Maqāyīs al-Lugha, Ibn Fāris menjelaskan makna akar ini: kelembutan, kasih, dan belas kasihan.
 
-Dan “rahim” (kandungan) juga dari akar yang sama. Kasih sayang dan rahim ibu, satu akar.
+“Rahim” dalam arti kandungan juga dari akar yang sama.
 
-Setiap bismillah kita mengucapkan dua kata dari akar ini. wasl.hensap.id/learn.html
+Setiap membaca basmalah, kita menyebut dua kata dari akar ini: al-raḥmān dan al-raḥīm. wasl.hensap.id/learn.html
 ```
 
 **Gambar dan alt text**
 
 1. `out/w2-4-akar-rhm/01.jpg`: Satu akar, banyak kata ر ح م rahmat, rahim, Rahman, silaturahmi QS 1:1 ٱلرَّحْمَٰنِ QS 1:1 ٱلرَّحِيمِ 339 kata di Al-Qur'an dibangun dari akar ini, menurut Quranic Arabic Corpus.
-2. `out/w2-4-akar-rhm/02.jpg`: Kata kamusnya Akar ر ح م الراء والحاء والميم أصل واحد يدل على الرقة والعطف والرأفة Ibn Fāris, Maqāyīs al-Lugha, jilid 2, halaman 498 Rāʾ, ḥāʾ, dan mīm adalah satu akar yang menunjukkan kelembutan, kasih, dan belas kasihan. Terjemahan bebas, oleh aku.
+2. `out/w2-4-akar-rhm/02.jpg`: Kata kamusnya Akar ر ح م الراء والحاء والميم أصل واحد يدل على الرقة والعطف والرأفة Ibn Fāris, Maqāyīs al-Lugha, jilid 2, halaman 498 Rāʾ, ḥāʾ, dan mīm adalah satu akar yang maknanya kelembutan, kasih, dan belas kasihan. Terjemahan bebas dari saya.
 
 ## Minggu 3, Senin: Catatan pelajaran
 
 `w3-1-pelajaran-2`
 
-**Caption** (364/500)
+**Caption** (311/500)
 
 ```text
-Catatan pelajaran 2: iʿrāb, kenapa akhir kata berubah.
+Catatan pelajaran 2: iʿrāb, atau kenapa akhiran kata bisa berubah.
 
-Dulu aku kira harakat terakhir cuma soal bacaan. Ternyata itu informasi: -u, -a, -i, atau mati memberi tahu posisi kata di kalimat.
+Harakat terakhir sebuah kata menunjukkan posisinya dalam kalimat. Keadaannya ada empat: rafʿ, naṣb, khafḍ, dan jazm. Isim tidak bisa jazm, fiil tidak bisa khafḍ.
 
-Ada empat keadaan: rafʿ, naṣb, khafḍ, dan jazm. Isim tidak pernah jazm, fiil tidak pernah khafḍ.
-
-Geser untuk contohnya dari al-Fātiḥa dan al-Ikhlāṣ. wasl.hensap.id/learn.html
+Contoh-contohnya diambil dari al-Fātiḥa dan al-Ikhlāṣ. wasl.hensap.id/learn.html
 ```
 
 **Gambar dan alt text**
 
 1. `out/w3-1-pelajaran-2/01.jpg`: Catatan pelajaran 2 بَابُ الإِعْرَابِ Iʿrāb: mengapa akhir kata berubah dari Ibn Ājurrūm, al-Ājurrūmiyya
-2. `out/w3-1-pelajaran-2/02.jpg`: Kenapa ini penting Allāh menjadi Allāhi dalam al-Fātiḥa dan Allāhu dalam al-Ikhlāṣ. Kata itu tidak berubah; yang berubah adalah kata sebelumnya. Membaca bahasa Arab berarti membaca harakat terakhir itu sebagai keterangan tentang kedudukan kata tersebut dalam kalimat, dan pelajaran ini menyebutkan empat hal yang dapat dinyatakannya.
-3. `out/w3-1-pelajaran-2/03.jpg`: Empat keadaan Dengar harakat terakhirnya ٱلْحَمْدُ Al-ḥamdu: -u, jadi rafʿ. ٱلصِّرَٰطَ Al-ṣirāṭa: -a, jadi naṣb. رَبِّ Rabbi: -i, jadi khafḍ. يَلِدْ Yalid: tidak ada harakat pada huruf terakhirnya, jadi jazm.
+2. `out/w3-1-pelajaran-2/02.jpg`: Kenapa perlu dipelajari Kata Allāh dibaca Allāhi di al-Fātiḥa dan Allāhu di al-Ikhlāṣ. Katanya tetap sama. Yang berbeda adalah kata sebelumnya dan posisinya dalam kalimat.
+3. `out/w3-1-pelajaran-2/03.jpg`: Empat keadaan Lihat harakat akhirnya ٱلْحَمْدُ Al-ḥamdu: -u, jadi rafʿ. ٱلصِّرَٰطَ Al-ṣirāṭa: -a, jadi naṣb. رَبِّ Rabbi: -i, jadi khafḍ. يَلِدْ Yalid: tidak ada harakat pada huruf terakhirnya, jadi jazm.
 4. `out/w3-1-pelajaran-2/04.jpg`: Dari al-Ājurrūmiyya Apa itu iʿrāb الإعراب هو تغيير أواخر الكلم، لاختلاف العوامل الداخلة عليها لفظا أو تقديرا Ibn Ājurrūm, al-Ājurrūmiyya, jilid 1, halaman 6 “Iʿrāb adalah berubahnya akhir kata karena berbedanya unsur yang masuk mengaturnya, terlihat atau secara taqdir.”
-5. `out/w3-1-pelajaran-2/05.jpg`: Pelajaran 2 Ringkasnya Iʿrāb adalah perubahan pada akhir kata yang disebabkan oleh unsur yang mengaturnya. Ada empat keadaan: rafʿ, naṣb, khafḍ, dan jazm. Isim tidak pernah mengalami jazm, dan fiil tidak pernah mengalami khafḍ. Kata mabnī mempertahankan satu akhiran di mana pun posisinya, sehingga tidak menunjukkan keadaan.
-6. `out/w3-1-pelajaran-2/06.jpg`: Coba latihannya Tentukan keadaan tiap kata, dengan petunjuk langkah demi langkah. wasl.hensap.id/learn.html
+5. `out/w3-1-pelajaran-2/05.jpg`: Pelajaran 2 Ringkasnya Iʿrāb: akhir kata berubah karena ada yang mengaturnya. Keadaannya empat: rafʿ, naṣb, khafḍ, jazm. Isim tidak bisa jazm. Fiil tidak bisa khafḍ. Kata mabnī akhirannya tetap, di posisi mana pun.
+6. `out/w3-1-pelajaran-2/06.jpg`: Coba latihannya Tentukan keadaan setiap kata, dibantu petunjuk langkah demi langkah. wasl.hensap.id/learn.html
 
 ## Minggu 3, Rabu: Kata dari al-Fātiḥa
 
 `w3-2-kata-sirat`
 
-**Caption** (317/500)
+**Caption** (316/500)
 
 ```text
 Ihdinā l-ṣirāṭa l-mustaqīma.
 
-Al-ṣirāṭa berakhiran -a: naṣb. Ia objek dari ihdi, “tunjukilah”.
+Al-ṣirāṭa berakhiran -a, keadaannya naṣb, karena ia objek dari ihdi (“tunjukilah”).
 
-Dan lihat al-mustaqīma setelahnya: ikut berakhiran -a, ikut memakai al-. Itu naʿt (sifat). Sifat dalam bahasa Arab datang setelah isimnya, sama seperti bahasa Indonesia, dan menyalin akhirannya.
+Al-mustaqīma juga berakhiran -a dan juga pakai al-, karena ia naʿt (sifat) yang mengikuti al-ṣirāṭa. Letaknya setelah kata yang disifati, sama seperti dalam bahasa Indonesia.
 
 wasl.hensap.id/learn.html
 ```
 
 **Gambar dan alt text**
 
-1. `out/w3-2-kata-sirat/01.jpg`: Kata dari al-Fātiḥa ٱلصِّرَٰطَ QS 1:6, kata ke-2 Akar ص ر ط Keadaan naṣb Muncul 45 kata dari akar ini di Al-Qur'an Isim dengan al-, dalam keadaan naṣb: berakhiran fatḥa بَ . Al-mustaqīma setelahnya ikut naṣb: naʿt yang mengikuti isimnya.
+1. `out/w3-2-kata-sirat/01.jpg`: Kata dari al-Fātiḥa ٱلصِّرَٰطَ QS 1:6, kata ke-2 Akar ص ر ط Keadaan naṣb Muncul 45 kata dari akar ini di Al-Qur'an Isim dengan al-, dalam keadaan naṣb: berakhiran fatḥa بَ . Al-mustaqīma setelahnya juga naṣb, karena naʿt mengikuti isimnya.
 
 ## Minggu 3, Jumat: Coba tebak
 
 `w3-3-tebak-tabbat`
 
-**Caption** (163/500)
+**Caption** (165/500)
 
 ```text
 Tabbat yadā abī lahab, “binasalah kedua tangan Abū Lahab”.
 
--t di tabbat adalah tanda muannats (perempuan). Padahal Abū Lahab laki-laki. Kenapa?
+-t pada tabbat itu tanda muannats (perempuan), padahal Abū Lahab laki-laki. Kenapa ya?
 
 Jawabannya besok.
 ```
 
 **Poll** (pakai fitur poll Threads): Fiil lampau / Yad itu muannats / Ada istrinya / Variasi bacaan
 
-**Balasan besok** (321/500), lampirkan gambar jawaban:
+**Balasan besok** (314/500), lampirkan gambar jawaban:
 
 ```text
-Jawabannya: karena yad, “tangan”, itu muannats.
+Jawabannya: karena yad (“tangan”) itu muannats.
 
-Pelaku tabbat adalah yadā, “kedua tangan”, bukan Abū Lahab. Yad muannats walaupun tanpa tanda, jadi fiilnya menerima -t.
+Pelaku tabbat adalah yadā, “kedua tangan”, bukan Abū Lahab. Yad termasuk muannats meskipun tidak ada tandanya, makanya fiilnya pakai -t.
 
-Ini yang aku suka dari gender dalam bahasa Arab: ia menunjukkan kata mana yang saling terkait dalam satu ayat.
+Dengan memperhatikan gender, kita bisa tahu kata mana yang berhubungan dalam satu ayat.
 
 Pelajaran 4: wasl.hensap.id/learn.html
 ```
@@ -281,14 +279,14 @@ Pelajaran 4: wasl.hensap.id/learn.html
 
 `w3-4-akar-ebd`
 
-**Caption** (382/500)
+**Caption** (411/500)
 
 ```text
-Ibadah, abdi, Abdullah.
+Ibadah, abdi, Abdullah. Akarnya sama: ʿain, bāʾ, dāl.
 
-Satu akar: ʿain, bāʾ, dāl. Yang menarik, Ibn Fāris menulis bahwa akar ini punya dua asal yang seolah berlawanan: satu tentang kelembutan dan kerendahan diri, satu lagi tentang kekerasan dan kekasaran.
+Ibn Fāris dalam Maqāyīs al-Lugha menyebut akar ini punya dua asal makna yang kelihatannya berlawanan. Yang pertama tentang kelembutan dan merendahkan diri, yang kedua tentang kekerasan dan kekasaran.
 
-Di al-Fātiḥa: iyyāka naʿbudu, “hanya kepada-Mu kami menyembah”. Di surah al-Kāfirūn, akar ini muncul di empat dari enam ayatnya.
+Di al-Fātiḥa ada iyyāka naʿbudu, “hanya kepada-Mu kami menyembah”. Di surah al-Kāfirūn, akar ini muncul di empat dari enam ayat.
 
 wasl.hensap.id/learn.html
 ```
@@ -296,20 +294,20 @@ wasl.hensap.id/learn.html
 **Gambar dan alt text**
 
 1. `out/w3-4-akar-ebd/01.jpg`: Satu akar, banyak kata ع ب د ibadah, abdi, Abdullah QS 1:5 نَعْبُدُ QS 109:2 أَعْبُدُ QS 109:3 عَٰبِدُونَ 275 kata di Al-Qur'an dibangun dari akar ini, menurut Quranic Arabic Corpus.
-2. `out/w3-4-akar-ebd/02.jpg`: Kata kamusnya Akar ع ب د العين والباء والدال أصلان صحيحان، كأنهما متضادان، و [الأول] من ذينك الأصلين يدل على لين وذل، والآخر على شدة وغلظ Ibn Fāris, Maqāyīs al-Lugha, jilid 4, halaman 205 ʿAin, bāʾ, dan dāl adalah dua akar yang sahih, seolah berlawanan: yang pertama menunjukkan kelembutan dan kerendahan, yang lain kekerasan dan kekasaran. Terjemahan bebas, oleh aku.
+2. `out/w3-4-akar-ebd/02.jpg`: Kata kamusnya Akar ع ب د العين والباء والدال أصلان صحيحان، كأنهما متضادان، و [الأول] من ذينك الأصلين يدل على لين وذل، والآخر على شدة وغلظ Ibn Fāris, Maqāyīs al-Lugha, jilid 4, halaman 205 ʿAin, bāʾ, dan dāl adalah dua akar yang sahih dan kelihatannya berlawanan. Yang pertama bermakna lembut dan merendah, yang kedua keras dan kasar. Terjemahan bebas dari saya.
 
 ## Minggu 4, Senin: Catatan pelajaran
 
 `w4-1-pelajaran-4`
 
-**Caption** (393/500)
+**Caption** (369/500)
 
 ```text
 Catatan pelajaran 4: mudzakkar dan muannats.
 
-Setiap isim dalam bahasa Arab punya gender, termasuk benda. Nār, “api”, muannats tanpa tanda apa pun. Ḥabl, “tali”, mudzakkar.
+Dalam bahasa Arab, setiap isim punya gender, termasuk benda. Nār (“api”) muannats walaupun tanpa tanda. Ḥabl (“tali”) mudzakkar.
 
-Yang bikin aku senang: gender ini seperti benang. Fiil dan sifat mengikuti gender isimnya, jadi kita bisa melihat kata mana yang “satu keluarga” dalam satu ayat.
+Fiil dan sifat menyesuaikan gender isimnya. Jadi dari gender, kita bisa melihat kata mana saja yang saling berhubungan dalam satu ayat.
 
 Contohnya dari surah al-Masad. wasl.hensap.id/learn.html
 ```
@@ -317,24 +315,24 @@ Contohnya dari surah al-Masad. wasl.hensap.id/learn.html
 **Gambar dan alt text**
 
 1. `out/w4-1-pelajaran-4/01.jpg`: Catatan pelajaran 4 المُذَكَّرُ وَالمُؤَنَّثُ Mudzakkar dan muannats dari Ibn Hishām, Qaṭr al-Nadā
-2. `out/w4-1-pelajaran-4/02.jpg`: Kenapa ini penting Tabbat yadā: mengapa fiil berakhiran -t padahal tidak ada perempuan dalam kalimat itu? Karena yad, “tangan”, adalah muannats, dan fiil serta naʿt mengikuti gender isimnya. Dengan melihat gender, Anda melihat kata-kata mana dalam satu āya yang saling berkaitan.
-3. `out/w4-1-pelajaran-4/03.jpg`: Tanda bukan jenisnya Gender tidak selalu kelihatan نَارًا Nāran, “api”: muannats, tanpa tanda sama sekali. حَبْلٌ Ḥablun, “seutas tali”: mudzakkar, dan juga tanpa tanda. وَٱمْرَأَتُهُۥ Imraʾatu-hu, “istrinya”: muannats, dengan tāʾ, ditulis terbuka di sini karena diikuti kata ganti.
-4. `out/w4-1-pelajaran-4/04.jpg`: Sifat mengikuti isimnya Satu ayat, satu benang ذَاتَ Nāran dhāta lahabin, “api yang bergejolak”: dhāta adalah bentuk muannats dari dhū, karena nār muannats. ٱلْمُسْتَقِيمَ Al-ṣirāṭa l-mustaqīma, “jalan yang lurus”: mudzakkar setelah isim mudzakkar.
-5. `out/w4-1-pelajaran-4/05.jpg`: Pelajaran 4 Ringkasnya Setiap isim bersifat mudzakkar atau muannats, dan biasanya hanya muannats yang memiliki tanda. Sebagian muannats tidak bertanda, dan sebagian kata yang bertanda adalah nama laki-laki. Fiil biasanya menggunakan -t untuk pelaku muannats, dan boleh tidak menggunakannya untuk pelaku majazi. Naʿt mengikuti gender isimnya.
-6. `out/w4-1-pelajaran-4/06.jpg`: Coba latihannya Tentukan gender tiap isim di surah al-Masad. wasl.hensap.id/learn.html
+2. `out/w4-1-pelajaran-4/02.jpg`: Kenapa perlu dipelajari Kenapa tabbat yadā pakai -t, padahal tidak ada perempuan di kalimat itu? Karena yad (“tangan”) muannats, dan fiil mengikuti gender pelakunya.
+3. `out/w4-1-pelajaran-4/03.jpg`: Contoh dari al-Masad Gendernya tidak selalu kelihatan نَارًا Nāran, “api”: muannats, tanpa tanda sama sekali. حَبْلٌ Ḥablun, “seutas tali”: mudzakkar, dan juga tanpa tanda. وَٱمْرَأَتُهُۥ Imraʾatu-hu, “istrinya”: muannats, dengan tāʾ, ditulis terbuka di sini karena diikuti kata ganti.
+4. `out/w4-1-pelajaran-4/04.jpg`: Sifat ikut isimnya Sifat menyesuaikan isimnya ذَاتَ Nāran dhāta lahabin, “api yang bergejolak”: dhāta adalah bentuk muannats dari dhū, karena nār muannats. ٱلْمُسْتَقِيمَ Al-ṣirāṭa l-mustaqīma, “jalan yang lurus”: mudzakkar setelah isim mudzakkar.
+5. `out/w4-1-pelajaran-4/05.jpg`: Pelajaran 4 Ringkasnya Setiap isim itu mudzakkar atau muannats. Biasanya hanya muannats yang punya tanda. Ada muannats tanpa tanda, dan ada nama laki-laki yang pakai tanda muannats. Fiil biasanya pakai -t kalau pelakunya muannats. Naʿt mengikuti gender isimnya.
+6. `out/w4-1-pelajaran-4/06.jpg`: Coba latihannya Tentukan gender setiap isim di surah al-Masad. wasl.hensap.id/learn.html
 
 ## Minggu 4, Rabu: Kata dari al-Fātiḥa
 
 `w4-2-kata-maghdubi`
 
-**Caption** (353/500)
+**Caption** (407/500)
 
 ```text
-Ghayri l-maghḍūbi ʿalayhim, “bukan jalan mereka yang dimurkai”.
+Ghayri l-maghḍūbi ʿalayhim, “bukan (jalan) mereka yang dimurkai”.
 
-Al-maghḍūbi mengikuti wazan mafʿūl: pola untuk “yang di-…”. Huruf akarnya gh-ḍ-b, “marah”, dan polanya menambahkan ma- dan -ū-.
+Al-maghḍūbi memakai wazan mafʿūl, pola untuk makna “yang di-…”. Akarnya gh-ḍ-b (marah), lalu polanya menambahkan ma- di depan dan -ū- di tengah.
 
-Begitu kenal pola mafʿūl, banyak kata langsung terbaca: maktūb, “yang ditulis”, maʿlūm, “yang diketahui” (dari situ kata “maklum”!).
+Kalau sudah kenal pola ini, kata lain jadi mudah ditebak: maktūb (“yang ditulis”), maʿlūm (“yang diketahui”). Kata “maklum” dalam bahasa Indonesia berasal dari maʿlūm.
 
 wasl.hensap.id/learn.html
 ```
@@ -347,26 +345,26 @@ wasl.hensap.id/learn.html
 
 `w4-3-tebak-rabbi`
 
-**Caption** (103/500)
+**Caption** (98/500)
 
 ```text
 Rabbi l-ʿālamīna.
 
-Rabbi di sini tidak memakai al- dan tidak memakai tanwīn. Kenapa?
+Kenapa rabbi di sini tidak pakai al- dan tidak pakai tanwīn?
 
 Jawabannya besok.
 ```
 
 **Poll** (pakai fitur poll Threads): Karena iḍāfa / Karena nama Allah / Karena jamak / Karena tanda waqaf
 
-**Balasan besok** (343/500), lampirkan gambar jawaban:
+**Balasan besok** (306/500), lampirkan gambar jawaban:
 
 ```text
 Jawabannya: karena iḍāfa.
 
-Rabbi disandarkan ke al-ʿālamīna: “Tuhan (dari) seluruh alam”. Dalam iḍāfa, isim pertama melepas al- dan tanwīn, dan isim kedua masuk keadaan khafḍ.
+Rabbi disandarkan ke al-ʿālamīna, “Tuhan (dari) seluruh alam”. Dalam iḍāfa, isim pertama tidak pakai al- dan tanwīn, dan isim kedua dalam keadaan khafḍ.
 
-Al-Fātiḥa penuh iḍāfa: bismi llāhi, rabbi l-ʿālamīna, māliki yawmi l-dīni. Sekali kelihatan, rangkaian “… dari …” jadi jelas.
+Di al-Fātiḥa ada beberapa iḍāfa: bismi llāhi, rabbi l-ʿālamīna, māliki yawmi l-dīni.
 
 Pelajaran 12: wasl.hensap.id/learn.html
 ```
@@ -379,20 +377,20 @@ Pelajaran 12: wasl.hensap.id/learn.html
 
 `w4-4-akar-rbb`
 
-**Caption** (461/500)
+**Caption** (389/500)
 
 ```text
-Rabb, rabbani, Rabbul ʿālamīn.
+Rabb, rabbani, Rabbul ʿālamīn. Akarnya rāʾ, bāʾ, bāʾ.
 
-Akar rāʾ, bāʾ, bāʾ. Kata rabb sendiri muncul lebih dari sembilan ratus kali di Al-Qur'an.
+Kata rabb muncul lebih dari 900 kali di Al-Qur'an.
 
-Al-Rāghib al-Iṣfahānī di al-Mufradāt menulis bahwa rabb pada asalnya bermakna tarbiyah: menumbuhkan sesuatu tahap demi tahap sampai sempurna. Jadi menurut beliau, Rabb dan tarbiyah berangkat dari makna yang sama.
+Dalam al-Mufradāt, al-Rāghib al-Iṣfahānī menulis bahwa makna asal rabb adalah tarbiyah: menumbuhkan sesuatu sedikit demi sedikit sampai sempurna.
 
-Penutup bulan pertama. Terima kasih sudah belajar bareng. Pelajaran berikutnya sedang aku siapkan. wasl.hensap.id/learn.html
+Ini post terakhir untuk bulan ini. Terima kasih sudah ikut belajar. Pelajaran berikutnya sedang saya siapkan. wasl.hensap.id/learn.html
 ```
 
 **Gambar dan alt text**
 
 1. `out/w4-4-akar-rbb/01.jpg`: Satu akar, banyak kata ر ب ب Rabb, rabbani QS 1:2 رَبِّ QS 114:1 بِرَبِّ 980 kata di Al-Qur'an dibangun dari akar ini, menurut Quranic Arabic Corpus.
-2. `out/w4-4-akar-rbb/02.jpg`: Kata kamusnya Akar ر ب ب الرب في الأصل: التربية، وهو إنشاء الشيء حالا فحالا إلى حد التمام، يقال ربه، ورباه ورببه al-Rāghib al-Iṣfahānī, al-Mufradāt, jilid 1, halaman 336 Al-rabb pada asalnya adalah tarbiyah: menumbuhkan sesuatu tahap demi tahap sampai sempurna. Dikatakan rabbahu, rabbāhu, dan rabbabahu. Terjemahan bebas, oleh aku.
+2. `out/w4-4-akar-rbb/02.jpg`: Kata kamusnya Akar ر ب ب الرب في الأصل: التربية، وهو إنشاء الشيء حالا فحالا إلى حد التمام، يقال ربه، ورباه ورببه al-Rāghib al-Iṣfahānī, al-Mufradāt, jilid 1, halaman 336 Makna asal al-rabb adalah tarbiyah: menumbuhkan sesuatu sedikit demi sedikit sampai sempurna. Orang berkata rabbahu, rabbāhu, dan rabbabahu. Terjemahan bebas dari saya.
 

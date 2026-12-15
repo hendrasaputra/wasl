@@ -27,67 +27,67 @@ POSTS = [
 # ------------------------------------------------------------------------------ week 1
 {"id": "w1-1-launch", "week": 1, "day": "Senin", "series": "Pembuka", "plate": "pen",
  "caption":
-"""Aku lagi belajar bahasa Arab Al-Qur'an, pelan-pelan, dari kitab nahwu dasar: al-Ājurrūmiyya dan Qaṭr al-Nadā.
+"""Saya sedang belajar bahasa Arab Al-Qur'an pakai kitab nahwu dasar: al-Ājurrūmiyya dan Qaṭr al-Nadā.
 
-Catatan belajarku aku rapikan jadi website. Gratis, tanpa daftar, bisa dibuka di HP.
+Catatan belajarnya saya rapikan jadi website. Gratis, tidak perlu daftar, enak dibuka di HP.
 
-Yang aku jaga: tiap kaidah dikutip langsung dari kitabnya, dan tiap contoh adalah kata asli dari Al-Qur'an, dicek ke Quranic Arabic Corpus. Mulainya dari al-Fātiḥa, yang sudah kita hafal.
+Kaidahnya saya kutip langsung dari kitab, lengkap dengan halamannya. Contohnya kata-kata dari Al-Qur'an, dan analisisnya dicocokkan dengan Quranic Arabic Corpus. Mulainya dari al-Fātiḥa, karena sudah hafal.
 
-Aku juga masih belajar, jadi kalau ada yang keliru, tolong koreksi ya.
+Saya juga masih belajar. Kalau ada yang salah, tolong dikoreksi ya.
 """ + URL,
  "slides": [
   {"kind": "cover", "plate": "pen", "ar": "1:2", "kicker": "Catatan belajar",
    "title": "Belajar bahasa Arab Al-Qur'an, mulai dari al-Fātiḥa",
-   "sub": "Sambil aku sendiri belajar"},
+   "sub": "Catatan saya selama belajar nahwu"},
   {"kind": "ex", "kicker": "Mulai dari yang sudah hafal",
-   "heading": "Tiap kata punya jenis",
+   "heading": "Setiap kata punya jenis",
    "items": [("1:2:1", "Al-ḥamdu, “pujian”: isim, karena menerima al-."),
              ("1:5:2", "Naʿbudu, “kami menyembah”: fiil."),
              ("1:2:2:1", "Li-, “bagi”: huruf.")]},
   {"kind": "quote", "lesson": 1, "step": "Three kinds, and no fourth",
-   "kicker": "Dikutip dari kitabnya",
-   "heading": "Kaidahnya tidak aku karang",
-   "note": "Tiap pelajaran menampilkan kalimat aslinya dari kitab, dengan halamannya."},
-  {"kind": "text", "kicker": "Dicek, bukan diingat",
-   "heading": "Contohnya kata asli Al-Qur'an",
-   "body": "Setiap contoh ditulis sebagai rujukan surah:ayat:kata. Sebuah script mencocokkan klaimnya (isim atau fiil, rafʿ atau khafḍ) dengan analisis Quranic Arabic Corpus. Yang tidak cocok tidak ikut tampil."},
+   "kicker": "Dari kitabnya langsung",
+   "heading": "Kaidahnya dikutip dari kitab",
+   "note": "Teks aslinya ditampilkan di setiap pelajaran, lengkap dengan nomor halamannya."},
+  {"kind": "text", "kicker": "Contoh dari Al-Qur'an",
+   "heading": "Setiap contoh dicocokkan dengan korpus",
+   "body": "Contohnya ditulis sebagai surah:ayat:kata. Script kecil mengecek apakah klaimnya (isim atau fiil, rafʿ atau khafḍ) sama dengan analisis Quranic Arabic Corpus. Kalau tidak sama, contohnya tidak ditampilkan."},
   {"kind": "text", "kicker": "Isinya",
-   "heading": "Sembilan belas pelajaran, satu kamus akar kata",
-   "body": "Dari jenis kata sampai akar dan wazan. Tiap pelajaran ada latihannya, dan semuanya bisa dibaca dalam bahasa Indonesia, Melayu, atau Inggris."},
-  {"kind": "cta", "heading": "Belajar bareng, yuk",
-   "body": "Gratis, tanpa daftar. Kalau ada yang keliru, kasih tahu aku."},
+   "heading": "19 pelajaran dan kamus akar kata",
+   "body": "Mulai dari jenis kata sampai akar dan wazan. Setiap pelajaran ada latihannya. Bisa dibaca dalam bahasa Indonesia, Melayu, dan Inggris."},
+  {"kind": "cta", "heading": "Silakan dicoba",
+   "body": "Gratis, tidak perlu daftar. Kalau ada yang salah, kabari saya ya."},
  ]},
 
 {"id": "w1-2-kata-bismi", "week": 1, "day": "Rabu", "series": "Kata dari al-Fātiḥa",
  "plate": "paper",
  "caption":
-"""Kata pertama di al-Fātiḥa ternyata bukan satu kata.
+"""Kata pertama al-Fātiḥa, bismi, sebenarnya terdiri dari dua kata.
 
-Bismi = bi- (“dengan”), sebuah huruf, + ism (“nama”), sebuah isim. Ahli nahwu menghitungnya dua kata, walaupun ditulis tanpa spasi.
+Bi- artinya “dengan”, termasuk huruf. Ism artinya “nama”, termasuk isim. Ditulis menyambung, tapi ahli nahwu menghitungnya dua.
 
-Ism inilah asal istilah “isim” yang kita pakai.
+Istilah “isim” yang kita pakai juga berasal dari kata ism ini.
 
-Catatan lengkapnya di pelajaran 1: """ + URL,
+Pelajaran 1: """ + URL,
  "slides": [
   {"kind": "word", "ref": "1:1:1",
    "notes": ["Bi-, “dengan”: huruf, ditulis menyambung.",
-             "Ism, “nama”: isim, dalam keadaan khafḍ karena bi- di depannya."]},
+             "Ism, “nama”: isim, dalam keadaan khafḍ karena ada bi- di depannya."]},
  ]},
 
 {"id": "w1-3-tebak-ihdina", "week": 1, "day": "Jumat", "series": "Coba tebak",
  "poll": ["Isim", "Fiil", "Huruf", "Fiil + isim"],
  "caption":
-"""Coba tebak dulu, jangan buka catatan 😄
+"""Tebak dulu sebelum buka catatan 😄
 
-Ihdinā, “tunjukilah kami”, di al-Fātiḥa ayat 6. Kata ini isim, fiil, atau huruf?
+Ihdinā (“tunjukilah kami”), al-Fātiḥa ayat 6. Termasuk isim, fiil, atau huruf?
 
-Jawabannya besok di balasan.""",
+Jawabannya saya tulis besok di balasan.""",
  "reply":
-"""Jawabannya: fiil + isim.
+"""Jawabannya fiil + isim.
 
-Ihdi, “tunjukilah”, adalah fiil perintah. -nā, “kami”, adalah kata ganti, dan kata ganti termasuk isim. Satu tulisan, dua kata.
+Ihdi (“tunjukilah”) itu fiil perintah. -nā (“kami”) itu kata ganti, dan kata ganti termasuk isim. Jadi satu tulisan isinya dua kata.
 
-Yang bikin aku kaget: perintah tidak menerima satu pun tanda fiil yang biasa (qad, sa-, sawfa). Makanya gampang ketipu.
+Yang sering bikin keliru: fiil perintah tidak bisa diberi qad, sa-, atau sawfa seperti fiil lainnya.
 
 Pelajaran 1: """ + URL,
  "slides": [
@@ -99,41 +99,46 @@ Pelajaran 1: """ + URL,
 {"id": "w1-4-akar-elm", "week": 1, "day": "Minggu", "series": "Satu akar, banyak kata",
  "plate": "paper",
  "caption":
-"""Ilmu, alim, ulama, maklumat. Bahkan “alam”.
+"""Ilmu, alim, ulama, maklumat, dan alam berasal dari akar yang sama: ʿain, lām, mīm.
 
-Semuanya dari satu akar Arab: ʿain, lām, mīm. Bahasa Arab membangun kata dengan cara ini: tiga huruf akar, dituangkan ke dalam pola (wazan).
+Bahasa Arab membentuk kata dari tiga huruf akar yang dimasukkan ke sebuah pola (wazan). Di al-Fātiḥa, akar ini ada di al-ʿālamīna, “seluruh alam”.
 
-Di al-Fātiḥa akar ini muncul di al-ʿālamīna, “seluruh alam”.
+Lumayan banyak kosakata bahasa Indonesia yang berasal dari akar ini.
 
-Aku baru sadar betapa banyak bahasa Indonesia yang sebenarnya sudah “kenal” akar Arab. Pelajaran 19: """ + URL,
+Pelajaran 19: """ + URL,
  "slides": [
   {"kind": "root", "root": "Elm", "kin": ["ilmu", "alim", "ulama", "maklumat", "alam"],
    "refs": ["1:2:4", "96:4:2", "96:5:5"]},
   {"kind": "dict", "root": "Elm", "work": "Maqayis",
-   "tr": "ʿAin, lām, dan mīm adalah satu akar yang sahih: menunjukkan suatu tanda pada sesuatu, yang membedakannya dari yang lain."},
+   "tr": "ʿAin, lām, dan mīm adalah satu akar yang sahih. Maknanya: tanda pada sesuatu yang membedakannya dari yang lain."},
  ]},
 
 # ------------------------------------------------------------------------------ week 2
 {"id": "w2-1-pelajaran-1", "week": 2, "day": "Senin", "series": "Catatan pelajaran",
  "lesson": 1, "plate": "night",
  "caption":
-"""Catatan pelajaran 1: kalam dan tiga jenisnya.
+"""Catatan pelajaran 1: kalam dan jenis-jenis kata.
 
-Setiap kata dalam bahasa Arab cuma punya tiga kemungkinan: isim, fiil, atau huruf. Tidak ada jenis keempat.
+Menurut al-Ājurrūmiyya, kata dalam bahasa Arab hanya ada tiga jenis: isim, fiil, dan huruf.
 
-Yang paling membuka mataku: satu tulisan bisa berisi dua atau tiga kata. Bismi itu dua. Wa-iyyāka juga dua.
+Yang perlu dibiasakan: satu kata yang ditulis bisa berisi dua atau tiga kata. Bismi itu dua kata, wa-iyyāka juga dua.
 
-Geser untuk ringkasannya. Latihannya pakai al-Fātiḥa: """ + URL,
+Latihannya pakai al-Fātiḥa: """ + URL,
  "slides": [
   {"kind": "cover", "plate": "night", "lesson": 1},
-  {"kind": "text", "lesson": 1, "kicker": "Kenapa ini penting", "field": "why"},
+  {"kind": "text", "lesson": 1, "kicker": "Kenapa mulai dari sini",
+   "body": "Hampir semua pembahasan nahwu dimulai dari menentukan apakah sebuah kata itu isim, fiil, atau huruf. Untuk latihannya cukup pakai al-Fātiḥa yang sudah kita hafal."},
   {"kind": "quote", "lesson": 1, "step": "Three kinds, and no fourth",
-   "kicker": "Dari al-Ājurrūmiyya", "heading": "Tiga jenis, dan tidak ada yang keempat",
+   "kicker": "Dari al-Ājurrūmiyya", "heading": "Jenis kata ada tiga",
    "note": "“Bagiannya ada tiga: isim, fiil, dan huruf yang datang untuk suatu makna.”"},
-  {"kind": "ex", "lesson": 1, "kicker": "Contohnya", "heading": "Tiga jenis di al-Fātiḥa",
+  {"kind": "ex", "lesson": 1, "kicker": "Contohnya", "heading": "Ketiganya ada di al-Fātiḥa",
    "items": [("1:6:2", None), ("1:5:4", None), ("1:7:8:2", None)]},
-  {"kind": "recap", "lesson": 1},
-  {"kind": "cta", "heading": "Coba latihannya", "body": "Tebak jenis tiap kata al-Fātiḥa, langsung di HP."},
+  {"kind": "recap", "lesson": 1, "lines": [
+   "Kalam adalah ucapan yang maknanya sudah lengkap.",
+   "Jenis kata ada tiga: isim, fiil, dan huruf.",
+   "Isim dan fiil punya tanda masing-masing. Huruf tidak bisa menerima tanda isim maupun tanda fiil.",
+   "Satu kata yang ditulis bisa berisi dua atau tiga kata."]},
+  {"kind": "cta", "heading": "Coba latihannya", "body": "Tebak jenis setiap kata di al-Fātiḥa."},
  ]},
 
 {"id": "w2-2-kata-rabbi", "week": 2, "day": "Rabu", "series": "Kata dari al-Fātiḥa",
@@ -141,31 +146,31 @@ Geser untuk ringkasannya. Latihannya pakai al-Fātiḥa: """ + URL,
  "caption":
 """Rabbi l-ʿālamīna, “Tuhan seluruh alam”.
 
-Rabbi berakhiran -i: keadaan khafḍ. Kenapa? Karena kata sebelumnya, li-llāhi, dan rabbi mengikutinya.
+Rabbi berakhiran -i, artinya dalam keadaan khafḍ, karena mengikuti kata sebelumnya, li-llāhi.
 
-Rabbi juga tidak memakai al-, tapi tetap makrifat (tertentu), karena disandarkan ke al-ʿālamīna. Ini namanya iḍāfa, nanti ada pelajarannya sendiri.
+Rabbi juga tidak pakai al-, tapi tetap makrifat (tertentu) karena disandarkan ke al-ʿālamīna. Namanya iḍāfa, nanti ada pelajarannya sendiri.
 
 """ + URL,
  "slides": [
   {"kind": "word", "ref": "1:2:3",
    "notes": ["Isim, dalam keadaan khafḍ: berakhiran kasra.",
-             "Tanpa al- dan tanpa tanwīn, karena disandarkan ke al-ʿālamīna."]},
+             "Tidak pakai al- dan tanwīn karena disandarkan ke al-ʿālamīna."]},
  ]},
 
 {"id": "w2-3-tebak-allahi", "week": 2, "day": "Jumat", "series": "Coba tebak",
  "poll": ["Artinya beda", "Beda qiraat", "Posisinya di kalimat", "Biar enak dibaca"],
  "caption":
-"""Di al-Fātiḥa: li-llāhi. Di al-Ikhlāṣ: Allāhu aḥad.
+"""Di al-Fātiḥa tertulis li-llāhi. Di al-Ikhlāṣ, Allāhu aḥad.
 
-Kata yang sama, akhirnya beda: -i dan -u. Kenapa?
+Katanya sama, tapi akhirannya beda: -i dan -u. Kenapa ya?
 
 Jawabannya besok.""",
  "reply":
-"""Jawabannya: posisinya di kalimat.
+"""Jawabannya: karena posisinya di kalimat berbeda.
 
-Kata Allāh-nya tidak berubah. Yang berubah adalah apa yang ada sebelumnya dan perannya di kalimat. Setelah li-, “bagi”, ia jadi Allāhi (khafḍ). Di al-Ikhlāṣ ia Allāhu (rafʿ).
+Kata Allāh sendiri tidak berubah. Setelah li- (“bagi”), akhirannya jadi -i (khafḍ). Di al-Ikhlāṣ akhirannya -u (rafʿ).
 
-Perubahan akhir kata ini namanya iʿrāb, dan ini yang membuat harakat terakhir jadi “keterangan” posisi kata.
+Perubahan akhiran seperti ini namanya iʿrāb. Harakat terakhir menunjukkan posisi kata dalam kalimat.
 
 Pelajaran 2: """ + URL,
  "slides": [
@@ -177,41 +182,44 @@ Pelajaran 2: """ + URL,
 {"id": "w2-4-akar-rhm", "week": 2, "day": "Minggu", "series": "Satu akar, banyak kata",
  "plate": "paper",
  "caption":
-"""Rahmat, rahim, Rahman, silaturahmi.
+"""Rahmat, rahim, Rahman, silaturahmi. Semuanya dari akar rāʾ, ḥāʾ, mīm.
 
-Satu akar: rāʾ, ḥāʾ, mīm. Ibn Fāris di kamus Maqāyīs al-Lugha menulis bahwa akar ini satu, maknanya kelembutan, kasih, dan belas kasihan.
+Dalam kamus Maqāyīs al-Lugha, Ibn Fāris menjelaskan makna akar ini: kelembutan, kasih, dan belas kasihan.
 
-Dan “rahim” (kandungan) juga dari akar yang sama. Kasih sayang dan rahim ibu, satu akar.
+“Rahim” dalam arti kandungan juga dari akar yang sama.
 
-Setiap bismillah kita mengucapkan dua kata dari akar ini. """ + URL,
+Setiap membaca basmalah, kita menyebut dua kata dari akar ini: al-raḥmān dan al-raḥīm. """ + URL,
  "slides": [
   {"kind": "root", "root": "rHm", "kin": ["rahmat", "rahim", "Rahman", "silaturahmi"],
    "refs": ["1:1:3", "1:1:4"]},
   {"kind": "dict", "root": "rHm", "work": "Maqayis",
-   "tr": "Rāʾ, ḥāʾ, dan mīm adalah satu akar yang menunjukkan kelembutan, kasih, dan belas kasihan."},
+   "tr": "Rāʾ, ḥāʾ, dan mīm adalah satu akar yang maknanya kelembutan, kasih, dan belas kasihan."},
  ]},
 
 # ------------------------------------------------------------------------------ week 3
 {"id": "w3-1-pelajaran-2", "week": 3, "day": "Senin", "series": "Catatan pelajaran",
  "lesson": 2, "plate": "night",
  "caption":
-"""Catatan pelajaran 2: iʿrāb, kenapa akhir kata berubah.
+"""Catatan pelajaran 2: iʿrāb, atau kenapa akhiran kata bisa berubah.
 
-Dulu aku kira harakat terakhir cuma soal bacaan. Ternyata itu informasi: -u, -a, -i, atau mati memberi tahu posisi kata di kalimat.
+Harakat terakhir sebuah kata menunjukkan posisinya dalam kalimat. Keadaannya ada empat: rafʿ, naṣb, khafḍ, dan jazm. Isim tidak bisa jazm, fiil tidak bisa khafḍ.
 
-Ada empat keadaan: rafʿ, naṣb, khafḍ, dan jazm. Isim tidak pernah jazm, fiil tidak pernah khafḍ.
-
-Geser untuk contohnya dari al-Fātiḥa dan al-Ikhlāṣ. """ + URL,
+Contoh-contohnya diambil dari al-Fātiḥa dan al-Ikhlāṣ. """ + URL,
  "slides": [
   {"kind": "cover", "plate": "night", "lesson": 2},
-  {"kind": "text", "lesson": 2, "kicker": "Kenapa ini penting", "field": "why"},
-  {"kind": "ex", "lesson": 2, "kicker": "Empat keadaan", "heading": "Dengar harakat terakhirnya",
+  {"kind": "text", "lesson": 2, "kicker": "Kenapa perlu dipelajari",
+   "body": "Kata Allāh dibaca Allāhi di al-Fātiḥa dan Allāhu di al-Ikhlāṣ. Katanya tetap sama. Yang berbeda adalah kata sebelumnya dan posisinya dalam kalimat."},
+  {"kind": "ex", "lesson": 2, "kicker": "Empat keadaan", "heading": "Lihat harakat akhirnya",
    "items": [("1:2:1", None), ("1:6:2", None), ("1:2:3", None), ("112:3:2", None)]},
   {"kind": "quote", "lesson": 2, "step": "What iʿrāb is",
    "kicker": "Dari al-Ājurrūmiyya", "heading": "Apa itu iʿrāb",
    "note": "“Iʿrāb adalah berubahnya akhir kata karena berbedanya unsur yang masuk mengaturnya, terlihat atau secara taqdir.”"},
-  {"kind": "recap", "lesson": 2},
-  {"kind": "cta", "heading": "Coba latihannya", "body": "Tentukan keadaan tiap kata, dengan petunjuk langkah demi langkah."},
+  {"kind": "recap", "lesson": 2, "lines": [
+   "Iʿrāb: akhir kata berubah karena ada yang mengaturnya.",
+   "Keadaannya empat: rafʿ, naṣb, khafḍ, jazm.",
+   "Isim tidak bisa jazm. Fiil tidak bisa khafḍ.",
+   "Kata mabnī akhirannya tetap, di posisi mana pun."]},
+  {"kind": "cta", "heading": "Coba latihannya", "body": "Tentukan keadaan setiap kata, dibantu petunjuk langkah demi langkah."},
  ]},
 
 {"id": "w3-2-kata-sirat", "week": 3, "day": "Rabu", "series": "Kata dari al-Fātiḥa",
@@ -219,15 +227,15 @@ Geser untuk contohnya dari al-Fātiḥa dan al-Ikhlāṣ. """ + URL,
  "caption":
 """Ihdinā l-ṣirāṭa l-mustaqīma.
 
-Al-ṣirāṭa berakhiran -a: naṣb. Ia objek dari ihdi, “tunjukilah”.
+Al-ṣirāṭa berakhiran -a, keadaannya naṣb, karena ia objek dari ihdi (“tunjukilah”).
 
-Dan lihat al-mustaqīma setelahnya: ikut berakhiran -a, ikut memakai al-. Itu naʿt (sifat). Sifat dalam bahasa Arab datang setelah isimnya, sama seperti bahasa Indonesia, dan menyalin akhirannya.
+Al-mustaqīma juga berakhiran -a dan juga pakai al-, karena ia naʿt (sifat) yang mengikuti al-ṣirāṭa. Letaknya setelah kata yang disifati, sama seperti dalam bahasa Indonesia.
 
 """ + URL,
  "slides": [
   {"kind": "word", "ref": "1:6:2",
    "notes": ["Isim dengan al-, dalam keadaan naṣb: berakhiran fatḥa.",
-             "Al-mustaqīma setelahnya ikut naṣb: naʿt yang mengikuti isimnya."]},
+             "Al-mustaqīma setelahnya juga naṣb, karena naʿt mengikuti isimnya."]},
  ]},
 
 {"id": "w3-3-tebak-tabbat", "week": 3, "day": "Jumat", "series": "Coba tebak",
@@ -235,15 +243,15 @@ Dan lihat al-mustaqīma setelahnya: ikut berakhiran -a, ikut memakai al-. Itu na
  "caption":
 """Tabbat yadā abī lahab, “binasalah kedua tangan Abū Lahab”.
 
--t di tabbat adalah tanda muannats (perempuan). Padahal Abū Lahab laki-laki. Kenapa?
+-t pada tabbat itu tanda muannats (perempuan), padahal Abū Lahab laki-laki. Kenapa ya?
 
 Jawabannya besok.""",
  "reply":
-"""Jawabannya: karena yad, “tangan”, itu muannats.
+"""Jawabannya: karena yad (“tangan”) itu muannats.
 
-Pelaku tabbat adalah yadā, “kedua tangan”, bukan Abū Lahab. Yad muannats walaupun tanpa tanda, jadi fiilnya menerima -t.
+Pelaku tabbat adalah yadā, “kedua tangan”, bukan Abū Lahab. Yad termasuk muannats meskipun tidak ada tandanya, makanya fiilnya pakai -t.
 
-Ini yang aku suka dari gender dalam bahasa Arab: ia menunjukkan kata mana yang saling terkait dalam satu ayat.
+Dengan memperhatikan gender, kita bisa tahu kata mana yang berhubungan dalam satu ayat.
 
 Pelajaran 4: """ + URL,
  "slides": [
@@ -254,18 +262,18 @@ Pelajaran 4: """ + URL,
 {"id": "w3-4-akar-ebd", "week": 3, "day": "Minggu", "series": "Satu akar, banyak kata",
  "plate": "paper",
  "caption":
-"""Ibadah, abdi, Abdullah.
+"""Ibadah, abdi, Abdullah. Akarnya sama: ʿain, bāʾ, dāl.
 
-Satu akar: ʿain, bāʾ, dāl. Yang menarik, Ibn Fāris menulis bahwa akar ini punya dua asal yang seolah berlawanan: satu tentang kelembutan dan kerendahan diri, satu lagi tentang kekerasan dan kekasaran.
+Ibn Fāris dalam Maqāyīs al-Lugha menyebut akar ini punya dua asal makna yang kelihatannya berlawanan. Yang pertama tentang kelembutan dan merendahkan diri, yang kedua tentang kekerasan dan kekasaran.
 
-Di al-Fātiḥa: iyyāka naʿbudu, “hanya kepada-Mu kami menyembah”. Di surah al-Kāfirūn, akar ini muncul di empat dari enam ayatnya.
+Di al-Fātiḥa ada iyyāka naʿbudu, “hanya kepada-Mu kami menyembah”. Di surah al-Kāfirūn, akar ini muncul di empat dari enam ayat.
 
 """ + URL,
  "slides": [
   {"kind": "root", "root": "Ebd", "kin": ["ibadah", "abdi", "Abdullah"],
    "refs": ["1:5:2", "109:2:2", "109:3:3"]},
   {"kind": "dict", "root": "Ebd", "work": "Maqayis",
-   "tr": "ʿAin, bāʾ, dan dāl adalah dua akar yang sahih, seolah berlawanan: yang pertama menunjukkan kelembutan dan kerendahan, yang lain kekerasan dan kekasaran."},
+   "tr": "ʿAin, bāʾ, dan dāl adalah dua akar yang sahih dan kelihatannya berlawanan. Yang pertama bermakna lembut dan merendah, yang kedua keras dan kasar."},
  ]},
 
 # ------------------------------------------------------------------------------ week 4
@@ -274,30 +282,35 @@ Di al-Fātiḥa: iyyāka naʿbudu, “hanya kepada-Mu kami menyembah”. Di sura
  "caption":
 """Catatan pelajaran 4: mudzakkar dan muannats.
 
-Setiap isim dalam bahasa Arab punya gender, termasuk benda. Nār, “api”, muannats tanpa tanda apa pun. Ḥabl, “tali”, mudzakkar.
+Dalam bahasa Arab, setiap isim punya gender, termasuk benda. Nār (“api”) muannats walaupun tanpa tanda. Ḥabl (“tali”) mudzakkar.
 
-Yang bikin aku senang: gender ini seperti benang. Fiil dan sifat mengikuti gender isimnya, jadi kita bisa melihat kata mana yang “satu keluarga” dalam satu ayat.
+Fiil dan sifat menyesuaikan gender isimnya. Jadi dari gender, kita bisa melihat kata mana saja yang saling berhubungan dalam satu ayat.
 
 Contohnya dari surah al-Masad. """ + URL,
  "slides": [
   {"kind": "cover", "plate": "night", "lesson": 4},
-  {"kind": "text", "lesson": 4, "kicker": "Kenapa ini penting", "field": "why"},
-  {"kind": "ex", "lesson": 4, "kicker": "Tanda bukan jenisnya", "heading": "Gender tidak selalu kelihatan",
+  {"kind": "text", "lesson": 4, "kicker": "Kenapa perlu dipelajari",
+   "body": "Kenapa tabbat yadā pakai -t, padahal tidak ada perempuan di kalimat itu? Karena yad (“tangan”) muannats, dan fiil mengikuti gender pelakunya."},
+  {"kind": "ex", "lesson": 4, "kicker": "Contoh dari al-Masad", "heading": "Gendernya tidak selalu kelihatan",
    "items": [("111:3:2", None), ("111:5:3", None), ("111:4:1", None)]},
-  {"kind": "ex", "lesson": 4, "kicker": "Sifat mengikuti isimnya", "heading": "Satu ayat, satu benang",
+  {"kind": "ex", "lesson": 4, "kicker": "Sifat ikut isimnya", "heading": "Sifat menyesuaikan isimnya",
    "items": [("111:3:3", None), ("1:6:3", None)]},
-  {"kind": "recap", "lesson": 4},
-  {"kind": "cta", "heading": "Coba latihannya", "body": "Tentukan gender tiap isim di surah al-Masad."},
+  {"kind": "recap", "lesson": 4, "lines": [
+   "Setiap isim itu mudzakkar atau muannats. Biasanya hanya muannats yang punya tanda.",
+   "Ada muannats tanpa tanda, dan ada nama laki-laki yang pakai tanda muannats.",
+   "Fiil biasanya pakai -t kalau pelakunya muannats.",
+   "Naʿt mengikuti gender isimnya."]},
+  {"kind": "cta", "heading": "Coba latihannya", "body": "Tentukan gender setiap isim di surah al-Masad."},
  ]},
 
 {"id": "w4-2-kata-maghdubi", "week": 4, "day": "Rabu", "series": "Kata dari al-Fātiḥa",
  "plate": "paper",
  "caption":
-"""Ghayri l-maghḍūbi ʿalayhim, “bukan jalan mereka yang dimurkai”.
+"""Ghayri l-maghḍūbi ʿalayhim, “bukan (jalan) mereka yang dimurkai”.
 
-Al-maghḍūbi mengikuti wazan mafʿūl: pola untuk “yang di-…”. Huruf akarnya gh-ḍ-b, “marah”, dan polanya menambahkan ma- dan -ū-.
+Al-maghḍūbi memakai wazan mafʿūl, pola untuk makna “yang di-…”. Akarnya gh-ḍ-b (marah), lalu polanya menambahkan ma- di depan dan -ū- di tengah.
 
-Begitu kenal pola mafʿūl, banyak kata langsung terbaca: maktūb, “yang ditulis”, maʿlūm, “yang diketahui” (dari situ kata “maklum”!).
+Kalau sudah kenal pola ini, kata lain jadi mudah ditebak: maktūb (“yang ditulis”), maʿlūm (“yang diketahui”). Kata “maklum” dalam bahasa Indonesia berasal dari maʿlūm.
 
 """ + URL,
  "slides": [
@@ -311,15 +324,15 @@ Begitu kenal pola mafʿūl, banyak kata langsung terbaca: maktūb, “yang ditul
  "caption":
 """Rabbi l-ʿālamīna.
 
-Rabbi di sini tidak memakai al- dan tidak memakai tanwīn. Kenapa?
+Kenapa rabbi di sini tidak pakai al- dan tidak pakai tanwīn?
 
 Jawabannya besok.""",
  "reply":
 """Jawabannya: karena iḍāfa.
 
-Rabbi disandarkan ke al-ʿālamīna: “Tuhan (dari) seluruh alam”. Dalam iḍāfa, isim pertama melepas al- dan tanwīn, dan isim kedua masuk keadaan khafḍ.
+Rabbi disandarkan ke al-ʿālamīna, “Tuhan (dari) seluruh alam”. Dalam iḍāfa, isim pertama tidak pakai al- dan tanwīn, dan isim kedua dalam keadaan khafḍ.
 
-Al-Fātiḥa penuh iḍāfa: bismi llāhi, rabbi l-ʿālamīna, māliki yawmi l-dīni. Sekali kelihatan, rangkaian “… dari …” jadi jelas.
+Di al-Fātiḥa ada beberapa iḍāfa: bismi llāhi, rabbi l-ʿālamīna, māliki yawmi l-dīni.
 
 Pelajaran 12: """ + URL,
  "slides": [
@@ -330,17 +343,17 @@ Pelajaran 12: """ + URL,
 {"id": "w4-4-akar-rbb", "week": 4, "day": "Minggu", "series": "Satu akar, banyak kata",
  "plate": "paper",
  "caption":
-"""Rabb, rabbani, Rabbul ʿālamīn.
+"""Rabb, rabbani, Rabbul ʿālamīn. Akarnya rāʾ, bāʾ, bāʾ.
 
-Akar rāʾ, bāʾ, bāʾ. Kata rabb sendiri muncul lebih dari sembilan ratus kali di Al-Qur'an.
+Kata rabb muncul lebih dari 900 kali di Al-Qur'an.
 
-Al-Rāghib al-Iṣfahānī di al-Mufradāt menulis bahwa rabb pada asalnya bermakna tarbiyah: menumbuhkan sesuatu tahap demi tahap sampai sempurna. Jadi menurut beliau, Rabb dan tarbiyah berangkat dari makna yang sama.
+Dalam al-Mufradāt, al-Rāghib al-Iṣfahānī menulis bahwa makna asal rabb adalah tarbiyah: menumbuhkan sesuatu sedikit demi sedikit sampai sempurna.
 
-Penutup bulan pertama. Terima kasih sudah belajar bareng. Pelajaran berikutnya sedang aku siapkan. """ + URL,
+Ini post terakhir untuk bulan ini. Terima kasih sudah ikut belajar. Pelajaran berikutnya sedang saya siapkan. """ + URL,
  "slides": [
   {"kind": "root", "root": "rbb", "kin": ["Rabb", "rabbani"],
    "refs": ["1:2:3", "114:1:3"]},
   {"kind": "dict", "root": "rbb", "work": "Mufradat",
-   "tr": "Al-rabb pada asalnya adalah tarbiyah: menumbuhkan sesuatu tahap demi tahap sampai sempurna. Dikatakan rabbahu, rabbāhu, dan rabbabahu."},
+   "tr": "Makna asal al-rabb adalah tarbiyah: menumbuhkan sesuatu sedikit demi sedikit sampai sempurna. Orang berkata rabbahu, rabbāhu, dan rabbabahu."},
  ]},
 ]
