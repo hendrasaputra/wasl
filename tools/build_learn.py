@@ -125,9 +125,9 @@ UI = {
  "faala_c":    {"en": "faʿala", "id": "faʿala", "ms": "faʿala"},
  "faila_c":    {"en": "faʿila", "id": "faʿila", "ms": "faʿila"},
  "faula_c":    {"en": "faʿula", "id": "faʿula", "ms": "faʿula"},
- "fath_c":     {"en": "Fatḥa", "id": "Fathah", "ms": "Fathah"},
- "damm_c":     {"en": "Ḍamma", "id": "Dammah", "ms": "Dammah"},
- "sukun_c":    {"en": "Sukūn", "id": "Sukun", "ms": "Sukun"},
+ "md_fath_c":  {"en": "Fatḥa", "id": "Fatḥa", "ms": "Fatḥa"},
+ "md_damm_c":  {"en": "Ḍamma", "id": "Ḍamma", "ms": "Ḍamma"},
+ "md_sukun_c": {"en": "Sukūn", "id": "Sukūn", "ms": "Sukūn"},
  "p1_c":       {"en": "Speaker", "id": "Mutakallim", "ms": "Mutakallim"},
  "p2_c":       {"en": "Spoken to", "id": "Mukhāṭab", "ms": "Mukhāṭab"},
  "p3_c":       {"en": "Absent", "id": "Ghāʾib", "ms": "Ghāʾib"},
@@ -316,6 +316,8 @@ def seg_data(seg, word, df=None, cp=None):
         d["bb"] = bab(seg)             # a bare past verb's pattern by its middle vowel (lesson 19)
     if madi(seg):
         d["md"] = madi(seg)            # what a past verb is built on: a, u or o (lesson 20)
+    if madi_doer(seg):
+        d["dp"] = madi_doer(seg)       # whose is a past verb's doer: 1, 2 or 3 (lesson 21)
     if attached(seg, word):
         d["pa"] = attached(seg, word)  # a joined pronoun in khafḍ, whose, and why (lesson 13)
     if state(seg, word):
@@ -492,6 +494,18 @@ def madi(seg):
     return None if p is None else "u" if p == "3MP" else "a" if p[0] == "3" and p != "3FP" else "o"
 
 
+def madi_doer(seg):
+    """Whose is an active past verb's doer (lesson 21): '1' the speaker (-tu, -nā), '2' the one
+    spoken to (-ta, -ti, -tumā, -tum, -tunna), '3' someone absent - al-Ājurrūmiyya's twelve
+    (p. 11), from the corpus's person tag. Weak roots are kept: -tu and -nā show on ramaytu as
+    on khalaqtu."""
+    f = seg["feat"]
+    if seg["tag"] != "V" or "PERF" not in f or "PASS" in f:
+        return None
+    p = next((x for x in f if x[:1] in "123"), None)
+    return p[0] if p else None
+
+
 def weak_class(root):
     """The class of a triliteral root by its letters (al-Miftah pp. 35-42): hamzated, doubled,
     mithal (weak first), ajwaf (weak middle), naqis (weak last), lafif (two weak), or sound."""
@@ -599,6 +613,8 @@ def shows(kind, word, segs, prev, ref):
         "neg": stem["tag"] == "NEG", "fut": any(s["tag"] == "FUT" for s in word),
         "perf": stem["kind"] == "fil" and "PERF" in f,
         "active": stem["kind"] == "fil" and "PERF" in f and "PASS" not in f,
+        "by_speaker": madi_doer(stem) == "1", "by_addressee": madi_doer(stem) == "2",
+        "by_absent": madi_doer(stem) == "3",
         "madi_fatha": madi(stem) == "a", "madi_damma": madi(stem) == "u", "madi_sukun": madi(stem) == "o",
         "impf": stem["kind"] == "fil" and "IMPF" in f,
         "passive": stem["kind"] == "fil" and "PASS" in f,
@@ -1022,7 +1038,7 @@ PRACTICE = {"kind": lambda d: d["k"], "state": lambda d: d.get("st"), "gender": 
             "khafd": lambda d: d.get("kh"), "pointing": lambda d: d.get("dm"),
             "asking": lambda d: (d.get("qa") or ":").split(":")[0] or None,
             "relative": lambda d: d.get("rl"), "bab": lambda d: d.get("bb"),
-            "madi": lambda d: d.get("md")}
+            "madi": lambda d: d.get("md"), "doer": lambda d: d.get("dp")}
 
 
 def practice_items(L):
@@ -1145,10 +1161,24 @@ def check_i18n():
     return err
 
 
+def check_unique_keys():
+    """No dict literal in this file or lessons.py names a key twice. Python keeps the last one
+    silently: lesson 20's `damm_c` once replaced the vocative's label this way."""
+    import ast
+    err = []
+    for path in (__file__, lessons.__file__, os.path.join(HERE, "learn_i18n.py")):
+        for node in ast.walk(ast.parse(open(path, encoding="utf-8").read())):
+            if isinstance(node, ast.Dict):
+                keys = [k.value for k in node.keys if isinstance(k, ast.Constant)]
+                err += [f"{os.path.basename(path)} line {node.lineno}: key {k!r} given twice"
+                        for k in sorted({k for k in keys if keys.count(k) > 1}, key=str)]
+    return err
+
+
 def check():
     """Every failure, as a list of strings. Empty means the section may be published."""
     return (check_conversion() + check_lessons() + check_practice() + check_terms() + check_roots()
-            + check_curriculum() + check_i18n())
+            + check_curriculum() + check_i18n() + check_unique_keys())
 
 
 # ----------------------------------------------------------------------------------- write

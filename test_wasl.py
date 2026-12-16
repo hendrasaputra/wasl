@@ -810,6 +810,43 @@ MDKEY = {"96:2:1": "a", "111:1:1": "a", "106:4:2": "a", "103:3:3": "u", "1:7:3":
          "97:1:2": "o", "2:183:4": None, "111:2:2": None}
 bad_md = [f"{r} {_md(r)}" for r, k in MDKEY.items() if _md(r) != [k]]
 check(f"fatḥa, ḍamma or sukūn is right on all {len(MDKEY)} verbs of the key", not bad_md, "; ".join(bad_md))
+# lesson 21: whose is a past verb's doer, re-read from the WRITTEN letters after the verb, not
+# the person tag the builder reads. Only a silent last letter takes a doer's -tu, -ta or -nā
+# (lesson 20); after a long ā (ātānā, "He gave us") or a vowel, what follows is not the doer.
+def _whose(stem_ar, after_ar, fem):
+    lt = _letters(stem_ar)
+    if not lt or lt[-1] in "اي" and stem_ar.rstrip("\u0670\u0653\u0654")[-1:] in "اى" \
+            or _end_mark(stem_ar, after_ar, fem) != "o":
+        return "3"
+    a = _letters(after_ar.replace("\u0670", "ا"))      # -nā is often written with a dagger alif
+    if a[:1] == "ن":
+        return "1" if a[1:2] == "ا" else "3"
+    if a[:1] == "ت":
+        vowel = after_ar[after_ar.index("ت") + 1:][:2]
+        return "1" if "\u064f" in vowel and a[1:2] != "م" else "2"
+    return "3"
+dp_bad, dp_n, dp_missing = [], 0, []
+for sura, ayas in list(L["suras"].items()) + list(L["extra"].items()):
+    for a_, ws in ayas:
+        for w_, segs in enumerate(ws):
+            for i, g in enumerate(segs):
+                fs = set(g.get("f") or [])
+                active = g.get("t") == "V" and "PERF" in fs and "PASS" not in fs
+                after = "".join(x["ar"] for x in segs[i + 1:])
+                if g.get("dp"):
+                    dp_n += 1
+                    if not active or _whose(g["ar"], after, bool(fs & {"3FS", "3FD"})) != g["dp"]:
+                        dp_bad.append(f"{sura}:{a_}:{w_ + 1} {g['ar']}+{after} {g['dp']}")
+                elif active:
+                    dp_missing.append(f"{sura}:{a_}:{w_ + 1} {g['ar']}")
+check(f"every active past verb's doer ({dp_n}) is whose its written ending says",
+      dp_n >= 17 and not dp_bad, "; ".join(dp_bad[:4]))
+check("no active past verb on the page is left without its doer", not dp_missing, "; ".join(dp_missing[:4]))
+_dp = lambda ref: [g.get("dp") for g in _any(ref) if g.get("dp")] or [None]
+DPKEY = {"89:24:3": "1", "108:1:2": "1", "1:7:3": "2", "109:4:5": "2", "111:2:2": "3", "103:3:3": "3",
+         "111:1:1": "3", "2:183:4": None}
+bad_dp = [f"{r} {_dp(r)}" for r, k in DPKEY.items() if _dp(r) != [k]]
+check(f"speaker, spoken to or absent is right on all {len(DPKEY)} verbs of the key", not bad_dp, "; ".join(bad_dp))
 # the curriculum follows IQL's fifty topics in order, and every written lesson sits in one
 check("the curriculum has 50 topics, each with its book's words or a written lesson",
       len(L["curriculum"]) == 50 and all(t["matn"] or t["lessons"] for t in L["curriculum"]))

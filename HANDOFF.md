@@ -324,6 +324,14 @@ last letter is wāw or yāʾ (hadā, aʿṭā) and the passive get none. Ibn Āj
 the end' is shown beside the two exceptions, each cited. test_wasl re-reads `md` from the mark
 WRITTEN on the verb's last letter, setting aside a woman's -t; a doubled letter after it
 (ʿabadtum, kunnā) means the verb's last letter was swallowed and is silent.
+Lesson 21, the doer of the past verb and its negation, from al-Ājurrūmiyya p. 11 (the fāʿil
+and its twelve joined pronouns), Qaṭr pp. 8 and 13 (mustatir; the verb stays single before a
+named doer) and Mughnī pp. 365 and 399 (lam turns the present to the past; mā before a verb
+does not govern it). It adds `madi_doer()`: `dp` (1, 2, 3), whose is an active past verb's
+doer, from the person tag. test_wasl re-reads `dp` from the WRITTEN letters after the verb:
+only a silent last letter takes a doer's -tu, -ta or -nā, and -nā is often written with a
+dagger alif. `check_unique_keys()` now fails on a dict key given twice: lesson 20's `damm_c`
+had silently replaced the vocative's label.
 Lessons 1 and 19 pilot the teaching frame (DECISIONS.md 8-9): `why`, `how`, `recap` per lesson,
 held by `build_learn.frame_errors()`; the matn now renders under its step's English. All nineteen lessons now have it,
 and `frame_errors()` now requires it: no lesson ships without why, how and recap.

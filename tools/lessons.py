@@ -91,6 +91,10 @@ SHOWS = {
     "root:Elm": "has the root ʿ-l-m",
     # what a past verb is built on (lesson 20), by build_learn.madi()
     "active": "is a past verb built for its doer, not passive",
+    # whose is a past verb's doer (lesson 21), by build_learn.madi_doer()
+    "by_speaker": "is a past verb whose doer is the speaker",
+    "by_addressee": "is a past verb whose doer is the one spoken to",
+    "by_absent": "is a past verb whose doer is someone absent",
     "madi_fatha": "is a past verb built on fatḥa",
     "madi_damma": "is a past verb built on ḍamma, before the -ū of a group of men",
     "madi_sukun": "is a past verb built on sukūn, before a doer's pronoun with a vowel",
@@ -2359,6 +2363,137 @@ LESSONS = [
                      "mode": "madi",
                      "ask": "What is each highlighted past verb built on: fatḥa, ḍamma or sukūn?"},
     },
+    {
+        "n": 21,
+        "slug": "fail",
+        "title_ar": "الفَاعِلُ مَعَ المَاضِي وَالنَّفْيُ",
+        "title_en": "The doer of the past verb, and its negation",
+        "book": "Ajrumiyya",
+        "pages": (1, 11, 11),
+        "goal": "Find the doer of a past verb, whether it is named after the verb, joined to its end "
+                "or hidden in it; say whose it is; and read a past made negative by mā or by lam.",
+        "why": "Anʿamta in al-Fātiḥa, ʿabadtum in al-Kāfirūn, aʿṭaynāka in al-Kawthar: in each, "
+               "who did it is in the last letters of the verb itself. Read them and you know "
+               "whether God, the Prophet or the listener is meant, before any other word of the "
+               "āya. And mā aghnā ʿanhu māluhu in al-Masad shows how the same verb is denied.",
+        "steps": [
+            {
+                "title": "The doer",
+                "matn": ("Ajrumiyya", "الفاعل هو: الاسم المرفوع المذكور قبله فعله"),
+                "en": "Ibn Ājurrūm defines the [[faail|doer]], the fāʿil: a noun in rafʿ whose "
+                      "verb is mentioned before it. Idhā jāʾa naṣru llāhi, “when the help of God "
+                      "comes”: jāʾa is the verb, naṣru the doer, in rafʿ with ḍamma. The verb "
+                      "comes first; the doer follows.",
+                "examples": [
+                    ("110:1:3", "doer", "Naṣru llāhi, “the help of God”: the doer of jāʾa, "
+                                        "in rafʿ."),
+                    ("105:1:5", "doer", "Kayfa faʿala rabbuka, “how your Lord dealt”: rabbu, "
+                                        "the doer of faʿala."),
+                ],
+            },
+            {
+                "title": "Twelve doers joined to the verb",
+                "matn": ("Ajrumiyya", "والمضمر اثنا عشر، نحو قولك: \"ضربت، وضربنا، وضربت، وضربت، "
+                                      "وضربتما، وضربتم، وضربتن، وضرب، وضربت، وضربا، وضربوا، "
+                                      "وضربن\""),
+                "en": "The doer can also be a pronoun, and then it is part of the verb. Ibn "
+                      "Ājurrūm lists twelve, all on ḍaraba, “he struck”. For the speaker: ḍarabtu, "
+                      "“I”, and ḍarabnā, “we”. For the one spoken to: ḍarabta to a man, ḍarabti to "
+                      "a woman, ḍarabtumā to two, ḍarabtum to men, ḍarabtunna to women. For "
+                      "someone absent: ḍaraba, “he”, ḍarabat, “she”, ḍarabā, “they two”, ḍarabū, "
+                      "“they”, men, and ḍarabna, “they”, women. Unvowelled, the first and third "
+                      "to fifth all look alike, ضربت; only the vowel tells them apart.",
+                "examples": [
+                    ("89:24:3", "by_speaker", "Yā laytanī qaddamtu, “if only I had sent ahead”: "
+                                              "-tu, “I”."),
+                    ("95:4:2", "by_speaker", "Laqad khalaqnā l-insāna, “We created man”: -nā, "
+                                             "“We”."),
+                    ("1:7:3", "by_addressee", "Anʿamta ʿalayhim, “You have blessed”: -ta, “You”."),
+                    ("109:4:5", "by_addressee", "Mā ʿabadtum, “what you worshipped”: -tum, “you”, "
+                                                "men."),
+                    ("103:3:3", "by_absent", "Alladhīna āmanū, “those who believed”: -ū, "
+                                             "“they”."),
+                ],
+            },
+            {
+                "title": "The doer you cannot see",
+                "matn": ("QatrNada", "وهو إما مستتر كالمقدر وجوبا في نحو \"أقوم\" و \"تقوم\""),
+                "en": "In ḍaraba and ḍarabat nothing is written for the doer, yet Ibn Ājurrūm "
+                      "counts them among the twelve: the doer is there, unseen. Ibn Hishām calls "
+                      "such a pronoun [[mustatir]], hidden; his examples are present verbs, aqūmu "
+                      "and taqūmu. In Alladhī khalaqa, “who created”, the doer of khalaqa is "
+                      "hidden in it, “He”. A -t on the verb, as in tabbat, is only the sign of a "
+                      "feminine doer, not the doer.",
+                "examples": [
+                    ("96:2:1", "by_absent", "Khalaqa l-insāna, “He created man”: the doer is "
+                                            "hidden, “He”."),
+                    ("111:2:6", "by_absent", "Wa-mā kasaba, “and what he earned”: hidden, "
+                                             "“he”, Abū Lahab."),
+                ],
+            },
+            {
+                "title": "The verb stays single before its doer",
+                "matn": ("QatrNada", "ولا تلحقه علامة تثنية ولا جمع، بل يقال \"قام رجلان، ورجال، "
+                                     "ونساء\" كما يقال \"قام رجل\""),
+                "en": "When the doer is named after the verb, the verb takes no sign of two or of "
+                      "many. Ibn Hishām: you say qāma rajulāni, “two men stood”, and qāma rijālun, "
+                      "“men stood”, as you say qāma rajulun. So qad aflaḥa l-muʾminūna, “the "
+                      "believers have succeeded”: many believers, one aflaḥa. The verb still "
+                      "takes the silent -t of lesson 20 for a feminine doer, and with a plural "
+                      "doer Ibn Hishām allows it or not.",
+                "examples": [
+                    ("23:1:3", "doer", "Qad aflaḥa l-muʾminūna: al-muʾminūna, plural, is the doer "
+                                       "of a singular aflaḥa."),
+                    ("49:14:1", "fem_verb", "Qālati l-aʿrābu, “the Bedouin said”: a plural doer, "
+                                            "and qālat takes the -t. This is Ibn Hishām's own "
+                                            "example.",
+                     ("QatrNada", "وفي الجمع نحو {قالت الأعراب}")),
+                ],
+            },
+            {
+                "title": "Denying the past: mā and lam",
+                "matn": ("Mughni", "لم حرف جزم لنفي المضارع وقلبه ماضيا نحو"),
+                "en": "There are two ways to say something was not done. Mā before the past verb: "
+                      "mā aghnā ʿanhu māluhu, “his wealth did not avail him”. Ibn Hishām says that "
+                      "mā, before a verb, does not govern it, so the past verb is unchanged. Or "
+                      "[[lam]] before the present verb: it puts the verb in jazm and turns its "
+                      "time to the past. His example is from al-Ikhlāṣ: lam yalid wa-lam yūlad, "
+                      "“He did not beget, nor was He begotten”.",
+                "examples": [
+                    ("111:2:1", "neg", "Mā aghnā ʿanhu māluhu: mā denies, and aghnā keeps its "
+                                       "form.",
+                     ("Mughni", "وإن دخلت على الفعلية لم تعمل نحو")),
+                    ("111:2:4", "nom", "Māluhu, “his wealth”: in rafʿ, the doer of aghnā, with "
+                                       "ʿanhu, “him”, between them."),
+                    ("112:3:2", "jus", "Lam yalid, “He did not beget”: a present verb in jazm "
+                                       "after lam, telling of the past."),
+                ],
+            },
+        ],
+        "how": {"title": "How to find a past verb's doer",
+                "steps": [
+                    "Find the past verb, and set aside a fa-, wa- or mā in front of it.",
+                    "Look at its end. -tu or -nā after a silent letter: the speaker. -ta, -ti, "
+                    "-tumā, -tum or -tunna: the one spoken to.",
+                    "-ū, -ā or -na: someone absent, joined to the verb.",
+                    "Nothing joined? Look after the verb for a noun in rafʿ: that is the doer. If "
+                    "there is none, the doer is hidden in the verb, “he” or “she”.",
+                ]},
+        "recap": [
+            "The doer is a noun in rafʿ whose verb comes before it, or a pronoun joined to the "
+            "verb, or a pronoun hidden in it.",
+            "The joined doers say whose: -tu and -nā the speaker, -ta and its kin the one spoken "
+            "to, -ū, -ā and -na someone absent.",
+            "Before a named doer the verb stays single. Mā denies the past verb and leaves it as "
+            "it is; lam puts the present verb in jazm and makes it past.",
+        ],
+        "practice": {"suras": [], "ayas": ["95:4", "97:1", "108:1", "89:24", "94:4", "1:7", "102:2",
+                                          "109:4", "110:2", "107:1", "94:7", "111:1", "111:2",
+                                          "110:1", "105:1"],
+                     "mode": "doer",
+                     "ask": "Whose is the doer of each highlighted past verb: the speaker, the one "
+                            "spoken to, or someone absent?"},
+    },
 ]
 
 # ----------------------------------------------------------------------------- curriculum
@@ -2391,7 +2526,7 @@ CURRICULUM = [
     Topic("Relative Pronouns", "الأسماء الموصولة", ("QatrNada", "ثم الموصول، وهو الذي والتي، واللذان واللتان"), [("1:7:2", "rel")], (18,)),
     Topic("Root Words and Patterns", "المادة والوزن", ("Miftah", "فالثلاثي ثلاثة أبنية: فعل، وفعل، وفعل"), [("1:4:1", "wazn:fāʿil"), ("105:1:4", "wazn:faʿala")], (19,)),
     Topic("Past Tense, Active Voice", "الفعل الماضي المعروف", ("Miftah", "فالماضي:ما دل على زمان قبل زمان إخبارك"), [("105:1:4", "perf")], (20,)),
-    Topic("The Subject with the Past Tense, and Negation", "الفاعل مع الماضي والنفي", ("Ajrumiyya", "الفاعل هو: الاسم المرفوع المذكور قبله فعله"), [("111:2:1", "neg"), ("111:2:4", "nom")], ()),
+    Topic("The Subject with the Past Tense, and Negation", "الفاعل مع الماضي والنفي", ("Ajrumiyya", "الفاعل هو: الاسم المرفوع المذكور قبله فعله"), [("111:2:1", "neg"), ("111:2:4", "nom")], (21,)),
     Topic("Verbal Sentence", "الجملة الفعلية", ("Ajrumiyya", "وهو على قسمين: ظاهر , ومضمر. فالظاهر نحو قولك: قام زيد"), [("111:1", "verbal"), ("105:1:5", "doer")], ()),
     Topic("Intransitive and Transitive Verbs", "الفعل اللازم والمتعدي", ("Miftah", "ما جاوز الفاعل، كنصرته، وضربته، ويسمى واقعا ومجاوزا"), [("1:6:2", "acc")], ()),
     Topic("Phrases in the Verbal Sentence", "المركبات في الجملة الفعلية", ("Ajrumiyya", "وهو الاسم المنصوب الذي يقع به الفعل, نحو: ضربت زيدا"), [("105:2:5", "after_p")], ()),
@@ -2698,6 +2833,14 @@ TERMS = {
                 "worship”.", None),
     "amr":     Term("Roots and patterns", "فِعْل الأَمْر", "fiʿl al-amr", "the command",
                 "A verb that orders: ihdi, “guide”.", None),
+    "faail":   Term("The doer and negation", "الفَاعِل", "al-fāʿil", "the doer",
+                "The noun in rafʿ whose verb comes before it: naṣru in jāʾa naṣru llāhi. It may "
+                "be a pronoun joined to the verb, -tu, -nā, -ū, or hidden in it.",
+                ("Ajrumiyya", "الفاعل هو: الاسم المرفوع المذكور قبله فعله")),
+    "lam":     Term("The doer and negation", "لَمْ", "lam", "not (of the past)",
+                "A particle that puts the present verb in jazm and turns its time to the past: "
+                "lam yalid, “He did not beget”.",
+                ("Mughni", "لم حرف جزم لنفي المضارع وقلبه ماضيا نحو")),
     "fail":    Term("Roots and patterns", "اسْم الفَاعِل", "ism al-fāʿil", "active participle",
                 "A noun for the one who does the action, on the pattern fāʿil: mālik, “owner”.",
                 None),

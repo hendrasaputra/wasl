@@ -602,6 +602,12 @@ function reasonMadi(u){
     u: () => R("Ḍamma: the -ū of a group of men is joined to it."),
     o: () => R("Sukūn: a doer's pronoun with a vowel, like -tu, -ta or -nā, is joined to it.")}[u.seg.md]();
 }
+/* Whose is a past verb's doer (lesson 21): the builder's `dp`, read from what is joined to it. */
+function reasonDoer(u){
+  return {1: () => R("Speaker: -tu, “I”, or -nā, “we”, is joined to it."),
+    2: () => R("Spoken to: -ta, -ti, -tum, -tumā or -tunna, “you”, is joined to it."),
+    3: () => R("Absent: the doer is -ū, -ā or -na, or a noun named after it, or hidden in the verb.")}[u.seg.dp]();
+}
 function reasonCompound(u){
   return {idafa: () => R("Iḍāfa: a noun in khafḍ after a noun with neither al- nor tanwīn, “the … of …”."),
     naat: () => R("Naʿt: an adjective after its noun, in the same state."),
@@ -852,8 +858,10 @@ const MODES = {
            answer: s => s.rl, wrong: 'wrong_p', why: u => reasonRelative(u)},
   bab: {keys: ['a', 'i', 'u'], ar: {a: 'فَعَلَ', i: 'فَعِلَ', u: 'فَعُلَ'}, label: {a: 'faala_c', i: 'faila_c', u: 'faula_c'},
            answer: s => s.bb, wrong: 'wrong_p', why: u => reasonBab(u)},
-  madi: {keys: ['a', 'u', 'o'], ar: {a: 'فَتْح', u: 'ضَمّ', o: 'سُكُون'}, label: {a: 'fath_c', u: 'damm_c', o: 'sukun_c'},
-           answer: s => s.md, wrong: 'wrong_p', why: u => reasonMadi(u)}};
+  madi: {keys: ['a', 'u', 'o'], ar: {a: 'فَتْح', u: 'ضَمّ', o: 'سُكُون'}, label: {a: 'md_fath_c', u: 'md_damm_c', o: 'md_sukun_c'},
+           answer: s => s.md, wrong: 'wrong_p', why: u => reasonMadi(u)},
+  doer: {keys: ['1', '2', '3'], ar: {1: 'متكلم', 2: 'مخاطب', 3: 'غائب'}, label: {1: 'p1_c', 2: 'p2_c', 3: 'p3_c'},
+           answer: s => s.dp, wrong: 'wrong_p', why: u => reasonDoer(u)}};
 MODES.kind.why = u => reason(u);
 MODES.state.why = u => reasonState(u) + (!P.L.practice.only ? '' : FOLLOWS[u.seg.cp] ? ' ' + FOLLOWS[u.seg.cp]()
   : u.seg.c1 ? ' ' + FIRST() : '');

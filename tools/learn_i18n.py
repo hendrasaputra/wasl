@@ -2097,13 +2097,13 @@ TR = {
     "A verb for a time before now":
         "Fiil untuk waktu sebelum sekarang",
     "A [[fil|verb]] tells of an event and a time. Al-Jurjānī defines the [[madi|past verb]] by its time: it points to a time before the time you tell of it. Khalaqa, “He created”, and faʿala, “He did”, are past. Naʿbudu, “we worship”, is not: it is the present verb, for now and what is to come, and it has its own lesson.":
-        "[[fil|Fiil]] menceritakan suatu peristiwa beserta waktunya. Al-Jurjānī mendefinisikan [[madi|fiil lampau]] dari waktunya: ia menunjuk waktu sebelum saat Anda menceritakannya. Khalaqa, “Dia telah menciptakan”, dan faʿala, “Dia telah berbuat”, adalah fiil lampau. Naʿbudu, “kami menyembah”, bukan: itu fiil kini, untuk sekarang dan yang akan datang, dan punya pelajaran sendiri.",
+        "[[fil|Fiil]] menceritakan suatu peristiwa beserta waktunya. Al-Jurjānī mendefinisikan [[madi|fiil lampau]] dari waktunya: ia menunjuk waktu sebelum saat Anda menceritakannya. Khalaqa, “Dia telah menciptakan”, dan faʿala, “Dia telah berbuat”, adalah fiil lampau. Naʿbudu, “kami menyembah”, bukan: itu fiil sekarang, untuk sekarang dan yang akan datang, dan punya pelajaran sendiri.",
     "Khalaqa l-insāna min ʿalaqin, “He created man from a clinging clot”: khalaqa, past.":
         "Khalaqa l-insāna min ʿalaqin, “Dia telah menciptakan manusia dari segumpal darah yang melekat”: khalaqa, fiil lampau.",
     "A-lam tara kayfa faʿala rabbuka, “have you not seen how your Lord dealt”: faʿala, past.":
         "A-lam tara kayfa faʿala rabbuka, “tidakkah engkau melihat bagaimana Tuhanmu telah bertindak”: faʿala, fiil lampau.",
     "Iyyāka naʿbudu, “You alone we worship”: naʿbudu, present, not past.":
-        "Iyyāka naʿbudu, “hanya kepada-Mu kami menyembah”: naʿbudu, fiil kini, bukan fiil lampau.",
+        "Iyyāka naʿbudu, “hanya kepada-Mu kami menyembah”: naʿbudu, fiil sekarang, bukan fiil lampau.",
     "Its sign: a silent -t":
         "Tandanya: -t tanpa harakat",
     "Ibn Hishām gives the past verb a sign you met in lesson 1: it takes the -t of the feminine, with no vowel on it, when its doer is female. Tabbat yadā abī lahabin, “perish the hands of Abū Lahab”: yad, “hand”, is feminine, so the verb takes -t. This -t is a sign, not a pronoun; the doer still comes after it.":
@@ -2150,6 +2150,92 @@ TR = {
         "Ḍamma: -ū sekelompok laki-laki tersambung padanya.",
     "Sukūn: a doer's pronoun with a vowel, like -tu, -ta or -nā, is joined to it.":
         "Sukūn: kata ganti pelaku yang berharakat, seperti -tu, -ta, atau -nā, tersambung padanya.",
+    "The doer of the past verb, and its negation":
+        "Pelaku fiil lampau, dan penafiannya",
+    "Find the doer of a past verb, whether it is named after the verb, joined to its end or hidden in it; say whose it is; and read a past made negative by mā or by lam.":
+        "Temukan pelaku fiil lampau, baik disebut sesudah fiil, tersambung di ujungnya, maupun tersembunyi di dalamnya; sebutkan siapa dia; dan baca fiil lampau yang dinafikan dengan mā atau lam.",
+    "Whose is the doer of each highlighted past verb: the speaker, the one spoken to, or someone absent?":
+        "Siapa pelaku setiap fiil lampau yang disorot: pembicara, yang diajak bicara, atau yang tidak hadir?",
+    "Anʿamta in al-Fātiḥa, ʿabadtum in al-Kāfirūn, aʿṭaynāka in al-Kawthar: in each, who did it is in the last letters of the verb itself. Read them and you know whether God, the Prophet or the listener is meant, before any other word of the āya. And mā aghnā ʿanhu māluhu in al-Masad shows how the same verb is denied.":
+        "Anʿamta dalam al-Fātiḥa, ʿabadtum dalam al-Kāfirūn, aʿṭaynāka dalam al-Kawthar: pada masing-masing, siapa yang melakukannya ada di huruf-huruf terakhir fiil itu sendiri. Baca huruf-huruf itu dan Anda tahu apakah yang dimaksud Allah, Nabi, atau pendengar, sebelum kata lain dalam āya itu. Dan mā aghnā ʿanhu māluhu dalam al-Masad menunjukkan bagaimana fiil yang sama dinafikan.",
+    "How to find a past verb's doer":
+        "Cara menemukan pelaku fiil lampau",
+    "Find the past verb, and set aside a fa-, wa- or mā in front of it.":
+        "Temukan fiil lampau, dan sisihkan fa-, wa-, atau mā di depannya.",
+    "Look at its end. -tu or -nā after a silent letter: the speaker. -ta, -ti, -tumā, -tum or -tunna: the one spoken to.":
+        "Lihat ujungnya. -tu atau -nā sesudah huruf yang mati: pembicara. -ta, -ti, -tumā, -tum, atau -tunna: yang diajak bicara.",
+    "-ū, -ā or -na: someone absent, joined to the verb.":
+        "-ū, -ā, atau -na: yang tidak hadir, tersambung pada fiil.",
+    "Nothing joined? Look after the verb for a noun in rafʿ: that is the doer. If there is none, the doer is hidden in the verb, “he” or “she”.":
+        "Tidak ada yang tersambung? Cari isim dalam keadaan rafʿ sesudah fiil: itulah pelakunya. Bila tidak ada, pelakunya tersembunyi di dalam fiil, “dia” laki-laki atau perempuan.",
+    "The doer is a noun in rafʿ whose verb comes before it, or a pronoun joined to the verb, or a pronoun hidden in it.":
+        "Pelaku adalah isim dalam keadaan rafʿ yang fiilnya datang sebelumnya, atau kata ganti yang tersambung pada fiil, atau kata ganti yang tersembunyi di dalamnya.",
+    "The joined doers say whose: -tu and -nā the speaker, -ta and its kin the one spoken to, -ū, -ā and -na someone absent.":
+        "Pelaku yang tersambung menunjukkan siapa: -tu dan -nā pembicara, -ta dan saudara-saudaranya yang diajak bicara, -ū, -ā, dan -na yang tidak hadir.",
+    "Before a named doer the verb stays single. Mā denies the past verb and leaves it as it is; lam puts the present verb in jazm and makes it past.":
+        "Sebelum pelaku yang disebut, fiil tetap tunggal. Mā menafikan fiil lampau dan membiarkannya apa adanya; lam menjadikan fiil sekarang jazm dan membuatnya lampau.",
+    "The doer":
+        "Pelaku",
+    "Ibn Ājurrūm defines the [[faail|doer]], the fāʿil: a noun in rafʿ whose verb is mentioned before it. Idhā jāʾa naṣru llāhi, “when the help of God comes”: jāʾa is the verb, naṣru the doer, in rafʿ with ḍamma. The verb comes first; the doer follows.":
+        "Ibn Ājurrūm mendefinisikan [[faail|pelaku]], fāʿil: isim dalam keadaan rafʿ yang fiilnya disebut sebelumnya. Idhā jāʾa naṣru llāhi, “apabila telah datang pertolongan Allah”: jāʾa fiilnya, naṣru pelakunya, dalam keadaan rafʿ dengan ḍamma. Fiil datang dulu; pelaku mengikutinya.",
+    "Naṣru llāhi, “the help of God”: the doer of jāʾa, in rafʿ.":
+        "Naṣru llāhi, “pertolongan Allah”: pelaku jāʾa, dalam keadaan rafʿ.",
+    "Kayfa faʿala rabbuka, “how your Lord dealt”: rabbu, the doer of faʿala.":
+        "Kayfa faʿala rabbuka, “bagaimana Tuhanmu telah bertindak”: rabbu, pelaku faʿala.",
+    "Twelve doers joined to the verb":
+        "Dua belas pelaku yang tersambung pada fiil",
+    "The doer can also be a pronoun, and then it is part of the verb. Ibn Ājurrūm lists twelve, all on ḍaraba, “he struck”. For the speaker: ḍarabtu, “I”, and ḍarabnā, “we”. For the one spoken to: ḍarabta to a man, ḍarabti to a woman, ḍarabtumā to two, ḍarabtum to men, ḍarabtunna to women. For someone absent: ḍaraba, “he”, ḍarabat, “she”, ḍarabā, “they two”, ḍarabū, “they”, men, and ḍarabna, “they”, women. Unvowelled, the first and third to fifth all look alike, ضربت; only the vowel tells them apart.":
+        "Pelaku bisa juga berupa kata ganti, dan ketika itu ia menjadi bagian dari fiil. Ibn Ājurrūm mendaftar dua belas, semuanya pada ḍaraba, “dia telah memukul”. Untuk pembicara: ḍarabtu, “saya”, dan ḍarabnā, “kami”. Untuk yang diajak bicara: ḍarabta kepada seorang laki-laki, ḍarabti kepada seorang perempuan, ḍarabtumā kepada dua orang, ḍarabtum kepada laki-laki, ḍarabtunna kepada perempuan. Untuk yang tidak hadir: ḍaraba, “dia” laki-laki, ḍarabat, “dia” perempuan, ḍarabā, “mereka berdua”, ḍarabū, “mereka”, laki-laki, dan ḍarabna, “mereka”, perempuan. Tanpa harakat, yang pertama dan yang ketiga sampai kelima tampak sama, ضربت; hanya harakatnya yang membedakan.",
+    "Yā laytanī qaddamtu, “if only I had sent ahead”: -tu, “I”.":
+        "Yā laytanī qaddamtu, “alangkah baiknya sekiranya dahulu saya telah mengirim”: -tu, “saya”.",
+    "Laqad khalaqnā l-insāna, “We created man”: -nā, “We”.":
+        "Laqad khalaqnā l-insāna, “Kami telah menciptakan manusia”: -nā, “Kami”.",
+    "Anʿamta ʿalayhim, “You have blessed”: -ta, “You”.":
+        "Anʿamta ʿalayhim, “Engkau telah beri nikmat”: -ta, “Engkau”.",
+    "Mā ʿabadtum, “what you worshipped”: -tum, “you”, men.":
+        "Mā ʿabadtum, “apa yang kalian sembah”: -tum, “kalian”, laki-laki.",
+    "Alladhīna āmanū, “those who believed”: -ū, “they”.":
+        "Alladhīna āmanū, “orang-orang yang beriman”: -ū, “mereka”.",
+    "The doer you cannot see":
+        "Pelaku yang tidak terlihat",
+    "In ḍaraba and ḍarabat nothing is written for the doer, yet Ibn Ājurrūm counts them among the twelve: the doer is there, unseen. Ibn Hishām calls such a pronoun [[mustatir]], hidden; his examples are present verbs, aqūmu and taqūmu. In Alladhī khalaqa, “who created”, the doer of khalaqa is hidden in it, “He”. A -t on the verb, as in tabbat, is only the sign of a feminine doer, not the doer.":
+        "Pada ḍaraba dan ḍarabat tidak ada yang tertulis untuk pelaku, tetapi Ibn Ājurrūm memasukkannya ke dalam dua belas itu: pelakunya ada, hanya tidak terlihat. Ibn Hishām menyebut kata ganti seperti itu [[mustatir]], tersembunyi; contoh-contohnya fiil sekarang, aqūmu dan taqūmu. Pada Alladhī khalaqa, “yang telah menciptakan”, pelaku khalaqa tersembunyi di dalamnya, “Dia”. -t pada fiil, seperti pada tabbat, hanya tanda pelaku muannats, bukan pelakunya.",
+    "Khalaqa l-insāna, “He created man”: the doer is hidden, “He”.":
+        "Khalaqa l-insāna, “Dia telah menciptakan manusia”: pelakunya tersembunyi, “Dia”.",
+    "Wa-mā kasaba, “and what he earned”: hidden, “he”, Abū Lahab.":
+        "Wa-mā kasaba, “dan apa yang dia usahakan”: tersembunyi, “dia”, Abū Lahab.",
+    "The verb stays single before its doer":
+        "Fiil tetap tunggal sebelum pelakunya",
+    "When the doer is named after the verb, the verb takes no sign of two or of many. Ibn Hishām: you say qāma rajulāni, “two men stood”, and qāma rijālun, “men stood”, as you say qāma rajulun. So qad aflaḥa l-muʾminūna, “the believers have succeeded”: many believers, one aflaḥa. The verb still takes the silent -t of lesson 20 for a feminine doer, and with a plural doer Ibn Hishām allows it or not.":
+        "Bila pelaku disebut sesudah fiil, fiil tidak menerima tanda dua atau banyak. Kata Ibn Hishām: Anda mengatakan qāma rajulāni, “dua laki-laki berdiri”, dan qāma rijālun, “para laki-laki berdiri”, sebagaimana Anda mengatakan qāma rajulun. Maka qad aflaḥa l-muʾminūna, “sungguh beruntung orang-orang yang beriman”: orang berimannya banyak, aflaḥa-nya satu. Fiil tetap menerima -t tanpa harakat dari pelajaran 20 untuk pelaku muannats, dan untuk pelaku jamak Ibn Hishām membolehkan dipakai atau tidak.",
+    "Qad aflaḥa l-muʾminūna: al-muʾminūna, plural, is the doer of a singular aflaḥa.":
+        "Qad aflaḥa l-muʾminūna: al-muʾminūna, jamak, adalah pelaku dari aflaḥa yang tunggal.",
+    "Qālati l-aʿrābu, “the Bedouin said”: a plural doer, and qālat takes the -t. This is Ibn Hishām's own example.":
+        "Qālati l-aʿrābu, “orang-orang Arab Badui berkata”: pelakunya jamak, dan qālat menerima -t. Ini contoh Ibn Hishām sendiri.",
+    "Denying the past: mā and lam":
+        "Menafikan masa lampau: mā dan lam",
+    "There are two ways to say something was not done. Mā before the past verb: mā aghnā ʿanhu māluhu, “his wealth did not avail him”. Ibn Hishām says that mā, before a verb, does not govern it, so the past verb is unchanged. Or [[lam]] before the present verb: it puts the verb in jazm and turns its time to the past. His example is from al-Ikhlāṣ: lam yalid wa-lam yūlad, “He did not beget, nor was He begotten”.":
+        "Ada dua cara mengatakan sesuatu tidak dilakukan. Mā sebelum fiil lampau: mā aghnā ʿanhu māluhu, “tidaklah berguna baginya hartanya”. Ibn Hishām berkata mā, bila sebelum fiil, tidak mengubahnya, maka fiil lampau tetap seperti semula. Atau [[lam]] sebelum fiil sekarang: ia menjadikan fiil itu jazm dan mengubah waktunya ke masa lampau. Contohnya dari al-Ikhlāṣ: lam yalid wa-lam yūlad, “Dia tidak beranak dan tidak pula diperanakkan”.",
+    "Mā aghnā ʿanhu māluhu: mā denies, and aghnā keeps its form.":
+        "Mā aghnā ʿanhu māluhu: mā menafikan, dan aghnā tetap pada bentuknya.",
+    "Māluhu, “his wealth”: in rafʿ, the doer of aghnā, with ʿanhu, “him”, between them.":
+        "Māluhu, “hartanya”: dalam keadaan rafʿ, pelaku aghnā, dengan ʿanhu, “baginya”, di antara keduanya.",
+    "Lam yalid, “He did not beget”: a present verb in jazm after lam, telling of the past.":
+        "Lam yalid, “Dia tidak beranak”: fiil sekarang dalam keadaan jazm sesudah lam, menceritakan masa lampau.",
+    "the doer":
+        "pelaku",
+    "The noun in rafʿ whose verb comes before it: naṣru in jāʾa naṣru llāhi. It may be a pronoun joined to the verb, -tu, -nā, -ū, or hidden in it.":
+        "Isim dalam keadaan rafʿ yang fiilnya datang sebelumnya: naṣru pada jāʾa naṣru llāhi. Ia bisa berupa kata ganti yang tersambung pada fiil, -tu, -nā, -ū, atau tersembunyi di dalamnya.",
+    "not (of the past)":
+        "tidak (untuk masa lampau)",
+    "A particle that puts the present verb in jazm and turns its time to the past: lam yalid, “He did not beget”.":
+        "Huruf yang menjadikan fiil sekarang jazm dan mengubah waktunya ke masa lampau: lam yalid, “Dia tidak beranak”.",
+    "Speaker: -tu, “I”, or -nā, “we”, is joined to it.":
+        "Pembicara: -tu, “saya”, atau -nā, “kami”, tersambung padanya.",
+    "Spoken to: -ta, -ti, -tum, -tumā or -tunna, “you”, is joined to it.":
+        "Yang diajak bicara: -ta, -ti, -tum, -tumā, atau -tunna, “engkau” atau “kalian”, tersambung padanya.",
+    "Absent: the doer is -ū, -ā or -na, or a noun named after it, or hidden in the verb.":
+        "Tidak hadir: pelakunya -ū, -ā, atau -na, atau isim yang disebut sesudahnya, atau tersembunyi di dalam fiil.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -4286,5 +4372,91 @@ TR = {
         "Ḍamma: -ū sekumpulan lelaki bersambung dengannya.",
     "Sukūn: a doer's pronoun with a vowel, like -tu, -ta or -nā, is joined to it.":
         "Sukūn: kata ganti nama pelaku yang berbaris, seperti -tu, -ta atau -nā, bersambung dengannya.",
+    "The doer of the past verb, and its negation":
+        "Pelaku fiil lampau, dan penafiannya",
+    "Find the doer of a past verb, whether it is named after the verb, joined to its end or hidden in it; say whose it is; and read a past made negative by mā or by lam.":
+        "Cari pelaku fiil lampau, sama ada disebut selepas fiil, bersambung di hujungnya atau tersembunyi di dalamnya; nyatakan siapa dia; dan baca fiil lampau yang dinafikan dengan mā atau lam.",
+    "Whose is the doer of each highlighted past verb: the speaker, the one spoken to, or someone absent?":
+        "Siapa pelaku setiap fiil lampau yang diserlahkan: orang yang bercakap, yang diajak bercakap, atau yang tidak hadir?",
+    "Anʿamta in al-Fātiḥa, ʿabadtum in al-Kāfirūn, aʿṭaynāka in al-Kawthar: in each, who did it is in the last letters of the verb itself. Read them and you know whether God, the Prophet or the listener is meant, before any other word of the āya. And mā aghnā ʿanhu māluhu in al-Masad shows how the same verb is denied.":
+        "Anʿamta dalam al-Fātiḥa, ʿabadtum dalam al-Kāfirūn, aʿṭaynāka dalam al-Kawthar: pada setiap satu, siapa yang melakukannya ada pada huruf-huruf terakhir fiil itu sendiri. Baca huruf-huruf itu dan anda tahu sama ada yang dimaksudkan Allah, Nabi atau pendengar, sebelum perkataan lain dalam āya itu. Dan mā aghnā ʿanhu māluhu dalam al-Masad menunjukkan bagaimana fiil yang sama dinafikan.",
+    "How to find a past verb's doer":
+        "Cara mencari pelaku fiil lampau",
+    "Find the past verb, and set aside a fa-, wa- or mā in front of it.":
+        "Cari fiil lampau, dan ketepikan fa-, wa- atau mā di hadapannya.",
+    "Look at its end. -tu or -nā after a silent letter: the speaker. -ta, -ti, -tumā, -tum or -tunna: the one spoken to.":
+        "Lihat hujungnya. -tu atau -nā selepas huruf yang mati: orang yang bercakap. -ta, -ti, -tumā, -tum atau -tunna: yang diajak bercakap.",
+    "-ū, -ā or -na: someone absent, joined to the verb.":
+        "-ū, -ā atau -na: yang tidak hadir, bersambung dengan fiil.",
+    "Nothing joined? Look after the verb for a noun in rafʿ: that is the doer. If there is none, the doer is hidden in the verb, “he” or “she”.":
+        "Tiada yang bersambung? Cari isim dalam keadaan rafʿ selepas fiil: itulah pelakunya. Jika tiada, pelakunya tersembunyi dalam fiil, “dia” lelaki atau perempuan.",
+    "The doer is a noun in rafʿ whose verb comes before it, or a pronoun joined to the verb, or a pronoun hidden in it.":
+        "Pelaku ialah isim dalam keadaan rafʿ yang fiilnya datang sebelumnya, atau kata ganti nama yang bersambung dengan fiil, atau kata ganti nama yang tersembunyi di dalamnya.",
+    "The joined doers say whose: -tu and -nā the speaker, -ta and its kin the one spoken to, -ū, -ā and -na someone absent.":
+        "Pelaku yang bersambung menunjukkan siapa: -tu dan -nā orang yang bercakap, -ta dan yang sejenisnya yang diajak bercakap, -ū, -ā dan -na yang tidak hadir.",
+    "Before a named doer the verb stays single. Mā denies the past verb and leaves it as it is; lam puts the present verb in jazm and makes it past.":
+        "Sebelum pelaku yang disebut, fiil kekal tunggal. Mā menafikan fiil lampau dan membiarkannya seperti asal; lam menjadikan fiil kini jazm dan menjadikannya lampau.",
+    "The doer":
+        "Pelaku",
+    "Ibn Ājurrūm defines the [[faail|doer]], the fāʿil: a noun in rafʿ whose verb is mentioned before it. Idhā jāʾa naṣru llāhi, “when the help of God comes”: jāʾa is the verb, naṣru the doer, in rafʿ with ḍamma. The verb comes first; the doer follows.":
+        "Ibn Ājurrūm mentakrifkan [[faail|pelaku]], fāʿil: isim dalam keadaan rafʿ yang fiilnya disebut sebelumnya. Idhā jāʾa naṣru llāhi, “apabila datang pertolongan Allah”: jāʾa fiilnya, naṣru pelakunya, dalam keadaan rafʿ dengan ḍamma. Fiil datang dahulu; pelaku mengikutinya.",
+    "Naṣru llāhi, “the help of God”: the doer of jāʾa, in rafʿ.":
+        "Naṣru llāhi, “pertolongan Allah”: pelaku jāʾa, dalam keadaan rafʿ.",
+    "Kayfa faʿala rabbuka, “how your Lord dealt”: rabbu, the doer of faʿala.":
+        "Kayfa faʿala rabbuka, “bagaimana Tuhanmu telah bertindak”: rabbu, pelaku faʿala.",
+    "Twelve doers joined to the verb":
+        "Dua belas pelaku yang bersambung dengan fiil",
+    "The doer can also be a pronoun, and then it is part of the verb. Ibn Ājurrūm lists twelve, all on ḍaraba, “he struck”. For the speaker: ḍarabtu, “I”, and ḍarabnā, “we”. For the one spoken to: ḍarabta to a man, ḍarabti to a woman, ḍarabtumā to two, ḍarabtum to men, ḍarabtunna to women. For someone absent: ḍaraba, “he”, ḍarabat, “she”, ḍarabā, “they two”, ḍarabū, “they”, men, and ḍarabna, “they”, women. Unvowelled, the first and third to fifth all look alike, ضربت; only the vowel tells them apart.":
+        "Pelaku boleh juga berupa kata ganti nama, dan ketika itu ia sebahagian daripada fiil. Ibn Ājurrūm menyenaraikan dua belas, semuanya pada ḍaraba, “dia telah memukul”. Untuk orang yang bercakap: ḍarabtu, “saya”, dan ḍarabnā, “kami”. Untuk yang diajak bercakap: ḍarabta kepada seorang lelaki, ḍarabti kepada seorang perempuan, ḍarabtumā kepada dua orang, ḍarabtum kepada lelaki, ḍarabtunna kepada perempuan. Untuk yang tidak hadir: ḍaraba, “dia” lelaki, ḍarabat, “dia” perempuan, ḍarabā, “mereka berdua”, ḍarabū, “mereka”, lelaki, dan ḍarabna, “mereka”, perempuan. Tanpa baris, yang pertama dan yang ketiga hingga kelima kelihatan sama, ضربت; hanya barisnya yang membezakan.",
+    "Yā laytanī qaddamtu, “if only I had sent ahead”: -tu, “I”.":
+        "Yā laytanī qaddamtu, “alangkah baiknya jika dahulu saya telah mendahulukan”: -tu, “saya”.",
+    "Laqad khalaqnā l-insāna, “We created man”: -nā, “We”.":
+        "Laqad khalaqnā l-insāna, “Kami telah mencipta manusia”: -nā, “Kami”.",
+    "Anʿamta ʿalayhim, “You have blessed”: -ta, “You”.":
+        "Anʿamta ʿalayhim, “Engkau telah beri nikmat”: -ta, “Engkau”.",
+    "Mā ʿabadtum, “what you worshipped”: -tum, “you”, men.":
+        "Mā ʿabadtum, “apa yang kamu sembah”: -tum, “kamu”, lelaki.",
+    "Alladhīna āmanū, “those who believed”: -ū, “they”.":
+        "Alladhīna āmanū, “orang yang beriman”: -ū, “mereka”.",
+    "The doer you cannot see":
+        "Pelaku yang tidak kelihatan",
+    "In ḍaraba and ḍarabat nothing is written for the doer, yet Ibn Ājurrūm counts them among the twelve: the doer is there, unseen. Ibn Hishām calls such a pronoun [[mustatir]], hidden; his examples are present verbs, aqūmu and taqūmu. In Alladhī khalaqa, “who created”, the doer of khalaqa is hidden in it, “He”. A -t on the verb, as in tabbat, is only the sign of a feminine doer, not the doer.":
+        "Pada ḍaraba dan ḍarabat tiada apa yang ditulis untuk pelaku, namun Ibn Ājurrūm memasukkannya dalam dua belas itu: pelakunya ada, cuma tidak kelihatan. Ibn Hishām menamakan kata ganti nama seperti itu [[mustatir]], tersembunyi; contoh-contohnya fiil kini, aqūmu dan taqūmu. Pada Alladhī khalaqa, “yang telah mencipta”, pelaku khalaqa tersembunyi di dalamnya, “Dia”. -t pada fiil, seperti pada tabbat, hanya tanda pelaku muannas, bukan pelakunya.",
+    "Khalaqa l-insāna, “He created man”: the doer is hidden, “He”.":
+        "Khalaqa l-insāna, “Dia telah mencipta manusia”: pelakunya tersembunyi, “Dia”.",
+    "Wa-mā kasaba, “and what he earned”: hidden, “he”, Abū Lahab.":
+        "Wa-mā kasaba, “dan apa yang dia usahakan”: tersembunyi, “dia”, Abū Lahab.",
+    "The verb stays single before its doer":
+        "Fiil kekal tunggal sebelum pelakunya",
+    "When the doer is named after the verb, the verb takes no sign of two or of many. Ibn Hishām: you say qāma rajulāni, “two men stood”, and qāma rijālun, “men stood”, as you say qāma rajulun. So qad aflaḥa l-muʾminūna, “the believers have succeeded”: many believers, one aflaḥa. The verb still takes the silent -t of lesson 20 for a feminine doer, and with a plural doer Ibn Hishām allows it or not.":
+        "Apabila pelaku disebut selepas fiil, fiil tidak menerima tanda dua atau ramai. Kata Ibn Hishām: anda menyebut qāma rajulāni, “dua lelaki berdiri”, dan qāma rijālun, “lelaki-lelaki berdiri”, sebagaimana anda menyebut qāma rajulun. Maka qad aflaḥa l-muʾminūna, “sungguh berjaya orang yang beriman”: orang berimannya ramai, aflaḥa-nya satu. Fiil masih menerima -t yang tidak berbaris dari pelajaran 20 untuk pelaku muannas, dan untuk pelaku jamak Ibn Hishām membenarkan ia dipakai atau tidak.",
+    "Qad aflaḥa l-muʾminūna: al-muʾminūna, plural, is the doer of a singular aflaḥa.":
+        "Qad aflaḥa l-muʾminūna: al-muʾminūna, jamak, ialah pelaku bagi aflaḥa yang tunggal.",
+    "Qālati l-aʿrābu, “the Bedouin said”: a plural doer, and qālat takes the -t. This is Ibn Hishām's own example.":
+        "Qālati l-aʿrābu, “orang-orang Arab Badwi berkata”: pelakunya jamak, dan qālat menerima -t. Ini contoh Ibn Hishām sendiri.",
+    "Denying the past: mā and lam":
+        "Menafikan masa lampau: mā dan lam",
+    "There are two ways to say something was not done. Mā before the past verb: mā aghnā ʿanhu māluhu, “his wealth did not avail him”. Ibn Hishām says that mā, before a verb, does not govern it, so the past verb is unchanged. Or [[lam]] before the present verb: it puts the verb in jazm and turns its time to the past. His example is from al-Ikhlāṣ: lam yalid wa-lam yūlad, “He did not beget, nor was He begotten”.":
+        "Ada dua cara menyatakan sesuatu tidak dilakukan. Mā sebelum fiil lampau: mā aghnā ʿanhu māluhu, “tidaklah berguna kepadanya hartanya”. Ibn Hishām berkata mā, apabila sebelum fiil, tidak mengubahnya, maka fiil lampau kekal seperti asal. Atau [[lam]] sebelum fiil kini: ia menjadikan fiil itu jazm dan mengubah masanya kepada lampau. Contohnya dari al-Ikhlāṣ: lam yalid wa-lam yūlad, “Dia tidak beranak dan tidak pula diperanakkan”.",
+    "Mā aghnā ʿanhu māluhu: mā denies, and aghnā keeps its form.":
+        "Mā aghnā ʿanhu māluhu: mā menafikan, dan aghnā kekal pada bentuknya.",
+    "Māluhu, “his wealth”: in rafʿ, the doer of aghnā, with ʿanhu, “him”, between them.":
+        "Māluhu, “hartanya”: dalam keadaan rafʿ, pelaku aghnā, dengan ʿanhu, “kepadanya”, di antara kedua-duanya.",
+    "Lam yalid, “He did not beget”: a present verb in jazm after lam, telling of the past.":
+        "Lam yalid, “Dia tidak beranak”: fiil kini dalam keadaan jazm selepas lam, menceritakan masa lampau.",
+    "the doer":
+        "pelaku",
+    "The noun in rafʿ whose verb comes before it: naṣru in jāʾa naṣru llāhi. It may be a pronoun joined to the verb, -tu, -nā, -ū, or hidden in it.":
+        "Isim dalam keadaan rafʿ yang fiilnya datang sebelumnya: naṣru pada jāʾa naṣru llāhi. Ia boleh berupa kata ganti nama yang bersambung dengan fiil, -tu, -nā, -ū, atau tersembunyi di dalamnya.",
+    "not (of the past)":
+        "tidak (untuk masa lampau)",
+    "A particle that puts the present verb in jazm and turns its time to the past: lam yalid, “He did not beget”.":
+        "Huruf yang menjadikan fiil kini jazm dan mengubah masanya kepada lampau: lam yalid, “Dia tidak beranak”.",
+    "Speaker: -tu, “I”, or -nā, “we”, is joined to it.":
+        "Orang yang bercakap: -tu, “saya”, atau -nā, “kami”, bersambung dengannya.",
+    "Spoken to: -ta, -ti, -tum, -tumā or -tunna, “you”, is joined to it.":
+        "Yang diajak bercakap: -ta, -ti, -tum, -tumā atau -tunna, “engkau” atau “kamu”, bersambung dengannya.",
+    "Absent: the doer is -ū, -ā or -na, or a noun named after it, or hidden in the verb.":
+        "Tidak hadir: pelakunya -ū, -ā atau -na, atau isim yang disebut selepasnya, atau tersembunyi dalam fiil.",
 },
 }
