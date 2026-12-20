@@ -608,6 +608,11 @@ function reasonDoer(u){
     2: () => R("Spoken to: -ta, -ti, -tum, -tumā or -tunna, “you”, is joined to it."),
     3: () => R("Absent: the doer is -ū, -ā or -na, or a noun named after it, or hidden in the verb.")}[u.seg.dp]();
 }
+/* Why a noun is in rafʿ (lesson 22): the builder's `rf`, from the word before it. */
+function reasonRafi(u){
+  return {fail: () => R("Doer: it comes straight after its verb, and the verb has no doer written on it."),
+    mubtada: () => R("Mubtadaʾ: it opens the sentence. A doer never comes before its verb.")}[u.seg.rf]();
+}
 function reasonCompound(u){
   return {idafa: () => R("Iḍāfa: a noun in khafḍ after a noun with neither al- nor tanwīn, “the … of …”."),
     naat: () => R("Naʿt: an adjective after its noun, in the same state."),
@@ -861,7 +866,9 @@ const MODES = {
   madi: {keys: ['a', 'u', 'o'], ar: {a: 'فَتْح', u: 'ضَمّ', o: 'سُكُون'}, label: {a: 'md_fath_c', u: 'md_damm_c', o: 'md_sukun_c'},
            answer: s => s.md, wrong: 'wrong_p', why: u => reasonMadi(u)},
   doer: {keys: ['1', '2', '3'], ar: {1: 'متكلم', 2: 'مخاطب', 3: 'غائب'}, label: {1: 'p1_c', 2: 'p2_c', 3: 'p3_c'},
-           answer: s => s.dp, wrong: 'wrong_p', why: u => reasonDoer(u)}};
+           answer: s => s.dp, wrong: 'wrong_p', why: u => reasonDoer(u)},
+  rafi: {keys: ['fail', 'mubtada'], ar: {fail: 'فاعل', mubtada: 'مبتدأ'}, label: {fail: 'rf_fail_c', mubtada: 'rf_mubt_c'},
+           answer: s => s.rf, wrong: 'wrong_p', why: u => reasonRafi(u)}};
 MODES.kind.why = u => reason(u);
 MODES.state.why = u => reasonState(u) + (!P.L.practice.only ? '' : FOLLOWS[u.seg.cp] ? ' ' + FOLLOWS[u.seg.cp]()
   : u.seg.c1 ? ' ' + FIRST() : '');
