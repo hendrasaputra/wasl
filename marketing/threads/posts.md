@@ -40,14 +40,14 @@ Alasan pertama: saya mau belajar sesuai kecepatan sendiri. Tanpa jadwal kelas, t
 
 Jadi setiap pelajaran saya buat pendek dan berdiri sendiri: kenapa topiknya penting, penjelasan langkah demi langkah, kutipan kitabnya, contoh dari ayat, ringkasan, lalu latihan.
 
-Sekarang sudah ada 21 pelajaran. Saya tambah satu per satu, sambil saya sendiri mempelajarinya.
+Sekarang sudah ada 22 pelajaran. Saya tambah satu per satu, sambil saya sendiri mempelajarinya.
 wasl.hensap.id/learn.html
 ```
 
 **Gambar dan alt text**
 
 1. `out/w1-2-pelan/01.jpg`: Satu pelajaran, satu topik Isi setiap pelajaran Kenapa topik ini penting. Penjelasan langkah demi langkah. Kutipan dari kitabnya. Contoh dari ayat. Ringkasan. Latihan.
-2. `out/w1-2-pelan/02.jpg`: Urutannya 21 pelajaran, satu per satu Mulai dari jenis kata dan iʿrāb, lalu gender, jumlah, iḍāfa, kata ganti, akar dan wazan, fiil lampau, dan seterusnya. Pelajaran baru saya tambahkan setelah saya sendiri selesai mempelajarinya.
+2. `out/w1-2-pelan/02.jpg`: Urutannya 22 pelajaran, satu per satu Mulai dari jenis kata dan iʿrāb, lalu gender, jumlah, iḍāfa, kata ganti, akar dan wazan, fiil lampau, dan seterusnya. Pelajaran baru saya tambahkan setelah saya sendiri selesai mempelajarinya.
 
 ## Minggu 1, Jumat: Alasan 2: langsung kelihatan di ayat
 
@@ -155,7 +155,7 @@ wasl.hensap.id/learn.html
 
 `w2-4-terjemahan`
 
-**Caption** (431/500)
+**Caption** (439/500)
 
 ```text
 Terakhir, soal terjemahan dan siapa saya.
@@ -164,13 +164,13 @@ Website ini bisa dibaca dalam bahasa Indonesia, Melayu, dan Inggris. Draf terjem
 
 Saya bukan ustaz. Saya membuat ini karena saya sendiri sedang belajar. Kalau ada yang keliru, tolong dikoreksi.
 
-Pelajaran berikutnya yang sedang saya siapkan: jumlah fi'liyyah.
+Pelajaran berikutnya yang sedang saya siapkan: fiil lazim dan muta'addi.
 wasl.hensap.id/learn.html
 ```
 
 **Gambar dan alt text**
 
 1. `out/w2-4-terjemahan/01.jpg`: Tiga bahasa Indonesia, Melayu, dan Inggris Draf terjemahannya dibantu AI. Script mengecek istilah nahwunya, lalu saya baca ulang satu per satu. Kutipan kitabnya tetap ditampilkan dalam bahasa Arab aslinya.
-2. `out/w2-4-terjemahan/02.jpg`: Masih belajar Koreksi sangat membantu Saya bukan ustaz, saya juga sedang belajar. Kalau ada penjelasan yang keliru, tolong kabari. Pelajaran berikutnya: jumlah fi'liyyah.
+2. `out/w2-4-terjemahan/02.jpg`: Masih belajar Koreksi sangat membantu Saya bukan ustaz, saya juga sedang belajar. Kalau ada penjelasan yang keliru, tolong kabari. Pelajaran berikutnya: fiil lazim dan muta'addi.
 3. `out/w2-4-terjemahan/03.jpg`: Silakan dicoba Gratis, tanpa daftar, enak dibuka di HP. wasl.hensap.id/learn.html
 
