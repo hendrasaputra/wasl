@@ -24,9 +24,16 @@ Slide kinds (render.py draws them):
 URL = "wasl.hensap.id/learn.html"
 TOPIC = "Belajar Bahasa Arab"      # Threads allows one topic per post
 
-# Numbers stated in the copy; render.py re-counts each one.
-LESSONS_DONE = 19
-ROOTS_DONE = 49
+# Counts and the next topic are read from the site's own data at render time, never typed:
+# a lesson count typed into the copy went stale two days after it was written. Re-render
+# before posting.
+import os, sys                                                          # noqa: E402
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "tools"))
+import lessons, roots, learn_i18n                                      # noqa: E402
+LESSONS_DONE = len(lessons.LESSONS)
+ROOTS_DONE = len(roots.ROOTS)
+NEXT_TOPIC = next(learn_i18n.TR["id"][t.en] for t in lessons.CURRICULUM if not t.lessons)
+NEXT_TOPIC = NEXT_TOPIC[0].lower() + NEXT_TOPIC[1:]
 
 POSTS = [
 # ------------------------------------------------------------------------------ week 1: why
@@ -64,13 +71,13 @@ Saya sendiri masih belajar. Dua minggu ini saya cerita kenapa dan bagaimana webs
 
 Jadi setiap pelajaran saya buat pendek dan berdiri sendiri: kenapa topiknya penting, penjelasan langkah demi langkah, kutipan kitabnya, contoh dari ayat, ringkasan, lalu latihan.
 
-Sekarang sudah ada 19 pelajaran. Saya tambah satu per satu, sambil saya sendiri mempelajarinya.
-""" + URL,
+Sekarang sudah ada {LESSONS_DONE} pelajaran. Saya tambah satu per satu, sambil saya sendiri mempelajarinya.
+""".format(LESSONS_DONE=LESSONS_DONE) + URL,
  "slides": [
   {"kind": "text", "kicker": "Satu pelajaran, satu topik", "heading": "Isi setiap pelajaran",
    "body": "Kenapa topik ini penting. Penjelasan langkah demi langkah. Kutipan dari kitabnya. Contoh dari ayat. Ringkasan. Latihan."},
-  {"kind": "text", "kicker": "Urutannya", "heading": "19 pelajaran, satu per satu",
-   "body": "Mulai dari jenis kata dan iʿrāb, lalu gender, jumlah, iḍāfa, kata ganti, sampai akar dan wazan. Pelajaran baru saya tambahkan setelah saya sendiri selesai mempelajarinya."},
+  {"kind": "text", "kicker": "Urutannya", "heading": f"{LESSONS_DONE} pelajaran, satu per satu",
+   "body": "Mulai dari jenis kata dan iʿrāb, lalu gender, jumlah, iḍāfa, kata ganti, akar dan wazan, fiil lampau, dan seterusnya. Pelajaran baru saya tambahkan setelah saya sendiri selesai mempelajarinya."},
  ]},
 
 {"id": "w1-3-ayat", "week": 1, "day": "Jumat", "series": "Alasan 2: langsung kelihatan di ayat",
@@ -148,8 +155,8 @@ Kalau saya bilang sebuah kata itu isim dalam keadaan rafʿ, script mengecek apak
 
 Kata Arab dibangun dari akar, biasanya tiga huruf. Ilmu, alim, dan ulama semuanya dari ʿain, lām, mīm.
 
-Sekarang ada 49 akar. Setiap akar mengutip kamus klasik: Maqāyīs al-Lugha karya Ibn Fāris, al-Mufradāt karya al-Rāghib, dan Lisān al-ʿArab karya Ibn Manẓūr. Kutipannya dipotong langsung dari teks kamusnya, tidak diketik.
-""" + URL,
+Sekarang ada {ROOTS_DONE} akar. Setiap akar mengutip kamus klasik: Maqāyīs al-Lugha karya Ibn Fāris, al-Mufradāt karya al-Rāghib, dan Lisān al-ʿArab karya Ibn Manẓūr. Kutipannya dipotong langsung dari teks kamusnya, tidak diketik.
+""".format(ROOTS_DONE=ROOTS_DONE) + URL,
  "slides": [
   {"kind": "root", "root": "Elm", "kin": ["ilmu", "alim", "ulama", "maklumat"],
    "refs": ["1:2:4", "96:4:2", "96:5:5"]},
@@ -165,13 +172,13 @@ Website ini bisa dibaca dalam bahasa Indonesia, Melayu, dan Inggris. Draf terjem
 
 Saya bukan ustaz. Saya membuat ini karena saya sendiri sedang belajar. Kalau ada yang keliru, tolong dikoreksi.
 
-Pelajaran berikutnya yang sedang saya siapkan: fiil māḍī.
-""" + URL,
+Pelajaran berikutnya yang sedang saya siapkan: {NEXT_TOPIC}.
+""".format(NEXT_TOPIC=NEXT_TOPIC) + URL,
  "slides": [
   {"kind": "text", "kicker": "Tiga bahasa", "heading": "Indonesia, Melayu, dan Inggris",
    "body": "Draf terjemahannya dibantu AI. Script mengecek istilah nahwunya, lalu saya baca ulang satu per satu. Kutipan kitabnya tetap ditampilkan dalam bahasa Arab aslinya."},
   {"kind": "text", "kicker": "Masih belajar", "heading": "Koreksi sangat membantu",
-   "body": "Saya bukan ustaz, saya juga sedang belajar. Kalau ada penjelasan yang keliru, tolong kabari. Pelajaran berikutnya: fiil māḍī, kata kerja lampau."},
+   "body": "Saya bukan ustaz, saya juga sedang belajar. Kalau ada penjelasan yang keliru, tolong kabari. Pelajaran berikutnya: " + NEXT_TOPIC + "."},
   {"kind": "cta", "heading": "Silakan dicoba",
    "body": "Gratis, tanpa daftar, enak dibuka di HP."},
  ]},

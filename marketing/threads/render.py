@@ -126,13 +126,9 @@ def checks():
                 if case and not any(case in n for n in sl["notes"]):
                     err.append(f"{P['id']}: notes never name the corpus's case, {case}")
     # numbers stated in the copy, re-counted
-    if len(lessons.LESSONS) != LESSONS_DONE:
-        err.append(f"copy says {LESSONS_DONE} lessons; lessons.py has {len(lessons.LESSONS)}")
-    if len(roots.ROOTS) != ROOTS_DONE:
-        err.append(f"copy says {ROOTS_DONE} roots; roots.py has {len(roots.ROOTS)}")
     for m in re.finditer(r"(\d+) (pelajaran|akar)\b", src):
         if int(m[1]) != {"pelajaran": LESSONS_DONE, "akar": ROOTS_DONE}[m[2]]:
-            err.append(f"campaign.py says {m[0]!r}; set LESSONS_DONE/ROOTS_DONE and recount")
+            err.append(f"campaign.py says {m[0]!r}; fill it from LESSONS_DONE or ROOTS_DONE, never type it")
     return err
 
 
@@ -366,10 +362,12 @@ def render():
                               f"--screenshot={png}", "file://" + src],
                              check=True, capture_output=True)
                 im = Image.open(png).convert("RGB")
-                if im.getpixel((540, 1349)) != (255, 255, 255):
+                # a short paint leaves white at an edge: a full-width strip, or a block in a corner
+                edges = [(0, 1349), (540, 1349), (1079, 1349), (1079, 0), (1079, 675), (0, 675)]
+                if not any(all(c > 245 for c in im.getpixel(p)) for p in edges):
                     break
             else:
-                bad.append(f"{P['id']} card {i} (blank strip)")
+                bad.append(f"{P['id']} card {i} (white at an edge)")
             if im.getpixel((6, 6)) == (255, 0, 0):
                 bad.append(f"{P['id']} card {i}")
             im.save(png[:-4] + ".jpg", quality=90, optimize=True)   # PNG of paper grain: 1.7 MB a card
