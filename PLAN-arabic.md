@@ -132,7 +132,7 @@ al-Ājurrūmiyya's chapter on the munādā; an interjection is something else.
 | 18 | Root Words and Patterns | المادة والوزن | lesson 19 | Miftah p. 36: فالثلاثي ثلاثة أبنية: فعل، وفعل، وفعل | 1:4:1 is on the pattern fāʿil; 105:1:4 is on the pattern faʿala |
 | 19 | Past Tense, Active Voice | الفعل الماضي المعروف | lesson 20 | Miftah p. 53: فالماضي:ما دل على زمان قبل زمان إخبارك | 105:1:4 is a past verb |
 | 20 | The Subject with the Past Tense, and Negation | الفاعل مع الماضي والنفي | lesson 21 | Ajrumiyya p. 11: الفاعل هو: الاسم المرفوع المذكور قبله فعله | 111:2:1 is a particle of negation; 111:2:4 is in rafʿ (the nominative) |
-| 21 | Verbal Sentence | الجملة الفعلية | being written | Ajrumiyya p. 11: وهو على قسمين: ظاهر , ومضمر. فالظاهر نحو قولك: قام زيد | 111:1 is a verbal sentence: it opens with its verb; 105:1:5 is the doer, in rafʿ after its verb |
+| 21 | Verbal Sentence | الجملة الفعلية | lesson 22 | Ajrumiyya p. 11: وهو على قسمين: ظاهر , ومضمر. فالظاهر نحو قولك: قام زيد | 111:1 is a verbal sentence: it opens with its verb; 105:1:5 is the doer, in rafʿ after its verb |
 | 22 | Intransitive and Transitive Verbs | الفعل اللازم والمتعدي | being written | Miftah p. 56: ما جاوز الفاعل، كنصرته، وضربته، ويسمى واقعا ومجاوزا | 1:6:2 is in naṣb (the accusative) |
 | 23 | Phrases in the Verbal Sentence | المركبات في الجملة الفعلية | being written | Ajrumiyya p. 17: وهو الاسم المنصوب الذي يقع به الفعل, نحو: ضربت زيدا | 105:2:5 follows a particle of khafḍ |
 | 24 | Past Tense, Passive Voice | الفعل الماضي المجهول | being written | Ajrumiyya p. 12: فإن كان الفعل ماضيا: ضم أوله وكسر ما قبل آخره | 2:183:4 is a passive verb |

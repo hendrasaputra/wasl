@@ -95,6 +95,8 @@ SHOWS = {
     "by_speaker": "is a past verb whose doer is the speaker",
     "by_addressee": "is a past verb whose doer is the one spoken to",
     "by_absent": "is a past verb whose doer is someone absent",
+    # why a noun is in rafʿ (lesson 22), by build_learn.rafi()
+    "mubtada": "is the mubtadaʾ: a noun in rafʿ at the head of its sentence",
     "madi_fatha": "is a past verb built on fatḥa",
     "madi_damma": "is a past verb built on ḍamma, before the -ū of a group of men",
     "madi_sukun": "is a past verb built on sukūn, before a doer's pronoun with a vowel",
@@ -2494,6 +2496,134 @@ LESSONS = [
                      "ask": "Whose is the doer of each highlighted past verb: the speaker, the one "
                             "spoken to, or someone absent?"},
     },
+    {
+        "n": 22,
+        "slug": "jumla-filiyya",
+        "title_ar": "الجُمْلَةُ الفِعْلِيَّةُ",
+        "title_en": "The verbal sentence",
+        "book": "Ajrumiyya",
+        "pages": (1, 11, 11),
+        "goal": "Tell a verbal sentence from a nominal one by its first word, and say whether a noun "
+                "in rafʿ is the doer of a verb or the mubtadaʾ of its sentence.",
+        "why": "Idhā jāʾa naṣru llāhi in al-Naṣr opens with its verb; al-raḥmānu, then ʿallama "
+               "l-qurʾāna, in al-Raḥmān opens with a noun. Both hold a verb and a noun in rafʿ, yet "
+               "they are two kinds of sentence, and the noun does a different job in each. Seeing "
+               "which is the first step in reading any āya that has a verb in it.",
+        "steps": [
+            {
+                "title": "Named by its first word",
+                "matn": ("Mughni", "والفعلية هي التي صدرها فعل كقام زيد"),
+                "en": "Ibn Hishām names a sentence by the word at its head. If it is a verb, the "
+                      "sentence is [[jumla_filiyya|verbal]]: qāma zaydun, “Zayd stood”. If it is "
+                      "a noun, it is [[jumla_ismiyya|nominal]], like zaydun qāʾimun, “Zayd is "
+                      "standing”, the sentence of lesson 10.",
+                "examples": [
+                    ("111:1", "verbal", "Tabbat yadā abī lahabin wa-tabba: its head is the verb "
+                                        "tabbat. A verbal sentence."),
+                    ("112:2", "nominal", "Allāhu l-ṣamadu, “God, the Eternal”: two nouns, no "
+                                         "verb. A nominal sentence.",
+                     ("Mughni", "فالاسمية هي التي صدرها اسم كزيد قائم")),
+                ],
+            },
+            {
+                "title": "The verb, then its doer",
+                "matn": ("Ajrumiyya", "وهو على قسمين: ظاهر , ومضمر. فالظاهر نحو قولك: قام زيد"),
+                "en": "In a verbal sentence the verb comes first and its doer after it. Ibn "
+                      "Ājurrūm's first example of a named doer is the same qāma zaydun: the verb, "
+                      "then zaydun in rafʿ. When the doer is a pronoun, joined or hidden as in "
+                      "lesson 21, the verb carries its own doer: khalaqa, “He created”.",
+                "examples": [
+                    ("110:1:3", "doer", "Idhā jāʾa naṣru llāhi, “when the help of God comes”: "
+                                        "jāʾa, then its doer naṣru."),
+                    ("99:2:2", "doer", "Wa-akhrajati l-arḍu athqālahā, “and the earth brings "
+                                       "out its burdens”: al-arḍu, the doer of akhrajat."),
+                    ("89:22:2", "doer", "Wa-jāʾa rabbuka, “and your Lord comes”: rabbu, the "
+                                        "doer of jāʾa."),
+                ],
+            },
+            {
+                "title": "A particle in front does not count",
+                "matn": ("Mughni", "مرادنا بصدر الجملة المسند أو المسند إليه فلا عبرة بما تقدم "
+                                   "عليهما من الحروف"),
+                "en": "Ibn Hishām adds that a particle before the head does not count: qad qāma "
+                      "zaydun, “Zayd has stood”, is still a verbal sentence. Look past qad, lam, "
+                      "fa- or wa- to the first verb or noun.",
+                "examples": [
+                    ("23:1:3", "doer", "Qad aflaḥa l-muʾminūna: qad is a particle, so the head is "
+                                       "aflaḥa, and al-muʾminūna is its doer."),
+                    ("99:3:2", "doer", "Wa-qāla l-insānu, “and man says”: past the wa-, the head "
+                                       "is qāla; al-insānu is its doer."),
+                ],
+            },
+            {
+                "title": "A noun first: the sentence is nominal",
+                "matn": ("QatrNada", "ك\"قام زيد\" و \"مات عمرو\". ولا يتأخر عامله عنه"),
+                "en": "Ibn Hishām says the doer's verb never comes after it. So when a noun in "
+                      "rafʿ opens the sentence and a verb follows, the noun is not that verb's "
+                      "doer. In al-raḥmānu ʿallama l-qurʾāna, “the Most Merciful taught the "
+                      "Qurʾān”, al-raḥmānu is the [[mubtada]], as in lesson 10. ʿAllama has its "
+                      "own doer hidden in it, “He”, and the verb with its doer is the khabar.",
+                "examples": [
+                    ("55:1:1", "mubtada", "Al-raḥmānu: it opens the sentence, so it is the "
+                                          "mubtadaʾ."),
+                    ("55:2:1", "by_absent", "ʿAllama l-qurʾāna: its doer is hidden, “He”. Ibn "
+                                            "Ājurrūm counts a verb with its doer among the kinds "
+                                            "of khabar.",
+                     ("Ajrumiyya", "وغير المفرد أربعة أشياء: الجار والمجرور، والظرف، والفعل مع "
+                                   "فاعله")),
+                    ("20:5:1", "mubtada", "Al-raḥmānu ʿalā l-ʿarshi stawā, “the Most Merciful "
+                                          "rose over the Throne”: again a noun first, then the "
+                                          "verb."),
+                ],
+            },
+            {
+                "title": "The doer can come later",
+                "matn": ("QatrNada", "والأصل أن يلي عامله. وقد يتأخر جوازا نحو {ولقد جاء آل فرعون "
+                                     "النذر}"),
+                "en": "The doer usually comes straight after its verb, but Ibn Hishām allows it to "
+                      "come after the one the verb acts on: wa-laqad jāʾa āla firʿawna l-nudhuru, "
+                      "“and the warnings came to the people of Pharaoh”. Āla is in naṣb, the one "
+                      "reached; al-nudhuru is in rafʿ, the doer. In wa-idhi btalā ibrāhīma "
+                      "rabbuhu, “and when his Lord tested Ibrāhīm”, he says the doer must come "
+                      "later. Read the endings, not only the order.",
+                "examples": [
+                    ("54:41:5", "nom", "Al-nudhuru, “the warnings”: in rafʿ, the doer, after "
+                                       "āla."),
+                    ("2:124:3", "acc", "Ibrāhīma: in naṣb, the one tested."),
+                    ("2:124:4", "nom", "Rabbuhu, “his Lord”: in rafʿ, the doer, after ibrāhīma.",
+                     ("QatrNada", "ووجوبا نحو {وإذ ابتلى إبراهيم ربه}")),
+                ],
+                "note": "The practice asks only about a noun right after its verb or at the head of "
+                        "its sentence. A doer that comes later, like these two, is left out, and so "
+                        "is a noun after kāna or after a passive verb: both have their own lessons.",
+            },
+        ],
+        "how": {"title": "How to tell the doer from the mubtadaʾ",
+                "steps": [
+                    "Find the head of the sentence: look past a particle such as qad, lam, fa- or "
+                    "wa- to the first verb or noun.",
+                    "A verb at the head: the sentence is verbal. Its doer is the noun in rafʿ after "
+                    "it, or a pronoun joined to it or hidden in it.",
+                    "A noun in rafʿ at the head: the sentence is nominal, and that noun is the "
+                    "mubtadaʾ, even if a verb comes after it.",
+                    "A noun in rafʿ further on: read the endings, since a doer can follow the one "
+                    "the verb acts on.",
+                ]},
+        "recap": [
+            "A sentence is named by its head: verbal if a verb, nominal if a noun. A particle in "
+            "front does not count.",
+            "In a verbal sentence the doer comes after its verb, usually straight after, or is "
+            "joined to it or hidden in it.",
+            "A noun in rafʿ at the head is the mubtadaʾ, even when a verb follows: the doer never "
+            "comes before its verb.",
+        ],
+        "practice": {"suras": [], "ayas": ["110:1", "105:1", "23:1", "99:2", "75:7", "89:22", "99:3",
+                                          "2:255", "112:2", "1:2", "97:3", "55:1", "20:5", "13:2",
+                                          "2:2"],
+                     "mode": "rafi",
+                     "ask": "Is each highlighted noun in rafʿ the doer of a verb, or the mubtadaʾ "
+                            "of its sentence?"},
+    },
 ]
 
 # ----------------------------------------------------------------------------- curriculum
@@ -2527,7 +2657,7 @@ CURRICULUM = [
     Topic("Root Words and Patterns", "المادة والوزن", ("Miftah", "فالثلاثي ثلاثة أبنية: فعل، وفعل، وفعل"), [("1:4:1", "wazn:fāʿil"), ("105:1:4", "wazn:faʿala")], (19,)),
     Topic("Past Tense, Active Voice", "الفعل الماضي المعروف", ("Miftah", "فالماضي:ما دل على زمان قبل زمان إخبارك"), [("105:1:4", "perf")], (20,)),
     Topic("The Subject with the Past Tense, and Negation", "الفاعل مع الماضي والنفي", ("Ajrumiyya", "الفاعل هو: الاسم المرفوع المذكور قبله فعله"), [("111:2:1", "neg"), ("111:2:4", "nom")], (21,)),
-    Topic("Verbal Sentence", "الجملة الفعلية", ("Ajrumiyya", "وهو على قسمين: ظاهر , ومضمر. فالظاهر نحو قولك: قام زيد"), [("111:1", "verbal"), ("105:1:5", "doer")], ()),
+    Topic("Verbal Sentence", "الجملة الفعلية", ("Ajrumiyya", "وهو على قسمين: ظاهر , ومضمر. فالظاهر نحو قولك: قام زيد"), [("111:1", "verbal"), ("105:1:5", "doer")], (22,)),
     Topic("Intransitive and Transitive Verbs", "الفعل اللازم والمتعدي", ("Miftah", "ما جاوز الفاعل، كنصرته، وضربته، ويسمى واقعا ومجاوزا"), [("1:6:2", "acc")], ()),
     Topic("Phrases in the Verbal Sentence", "المركبات في الجملة الفعلية", ("Ajrumiyya", "وهو الاسم المنصوب الذي يقع به الفعل, نحو: ضربت زيدا"), [("105:2:5", "after_p")], ()),
     Topic("Past Tense, Passive Voice", "الفعل الماضي المجهول", ("Ajrumiyya", "فإن كان الفعل ماضيا: ضم أوله وكسر ما قبل آخره"), [("2:183:4", "passive")], ()),
@@ -2833,6 +2963,13 @@ TERMS = {
                 "worship”.", None),
     "amr":     Term("Roots and patterns", "فِعْل الأَمْر", "fiʿl al-amr", "the command",
                 "A verb that orders: ihdi, “guide”.", None),
+    "jumla_filiyya": Term("The doer and negation", "الجُمْلَة الفِعْلِيَّة", "al-jumla al-fiʿliyya",
+                "the verbal sentence", "A sentence whose head is a verb: qāma zaydun, “Zayd "
+                "stood”. A particle in front of it does not count.",
+                ("Mughni", "والفعلية هي التي صدرها فعل كقام زيد")),
+    "jumla_ismiyya": Term("The doer and negation", "الجُمْلَة الاسْمِيَّة", "al-jumla al-ismiyya",
+                "the nominal sentence", "A sentence whose head is a noun: zaydun qāʾimun, “Zayd is "
+                "standing”.", ("Mughni", "فالاسمية هي التي صدرها اسم كزيد قائم")),
     "faail":   Term("The doer and negation", "الفَاعِل", "al-fāʿil", "the doer",
                 "The noun in rafʿ whose verb comes before it: naṣru in jāʾa naṣru llāhi. It may "
                 "be a pronoun joined to the verb, -tu, -nā, -ū, or hidden in it.",

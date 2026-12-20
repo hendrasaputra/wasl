@@ -128,6 +128,8 @@ UI = {
  "md_fath_c":  {"en": "Fatḥa", "id": "Fatḥa", "ms": "Fatḥa"},
  "md_damm_c":  {"en": "Ḍamma", "id": "Ḍamma", "ms": "Ḍamma"},
  "md_sukun_c": {"en": "Sukūn", "id": "Sukūn", "ms": "Sukūn"},
+ "rf_fail_c":  {"en": "Doer", "id": "Pelaku", "ms": "Pelaku"},
+ "rf_mubt_c":  {"en": "Mubtadaʾ", "id": "Mubtadaʾ", "ms": "Mubtadaʾ"},
  "p1_c":       {"en": "Speaker", "id": "Mutakallim", "ms": "Mutakallim"},
  "p2_c":       {"en": "Spoken to", "id": "Mukhāṭab", "ms": "Mukhāṭab"},
  "p3_c":       {"en": "Absent", "id": "Ghāʾib", "ms": "Ghāʾib"},
@@ -230,7 +232,7 @@ UI = {
 
 # The name each sūra is shown by. The corpus carries numbers only; a lesson that draws on a
 # new sūra must name it here, and check() fails until it does.
-SURA_NAMES = {1: "al-Fātiḥa", 2: "al-Baqara", 25: "al-Furqān", 26: "al-Shuʿarāʾ", 37: "al-Ṣāffāt", 61: "al-Ṣaff", 92: "al-Layl", 75: "al-Qiyāma", 81: "al-Takwīr", 7: "al-Aʿrāf", 10: "Yūnus", 17: "al-Isrāʾ",
+SURA_NAMES = {13: "al-Raʿd", 54: "al-Qamar", 1: "al-Fātiḥa", 2: "al-Baqara", 25: "al-Furqān", 26: "al-Shuʿarāʾ", 37: "al-Ṣāffāt", 61: "al-Ṣaff", 92: "al-Layl", 75: "al-Qiyāma", 81: "al-Takwīr", 7: "al-Aʿrāf", 10: "Yūnus", 17: "al-Isrāʾ",
               23: "al-Muʾminūn", 49: "al-Ḥujurāt", 88: "al-Ghāshiya", 3: "Āl ʿImrān",
               12: "Yūsuf", 80: "ʿAbasa", 85: "al-Burūj", 91: "al-Shams", 97: "al-Qadr",
               99: "al-Zalzala", 102: "al-Takāthur", 104: "al-Humaza", 110: "al-Naṣr", 114: "al-Nās",
@@ -283,6 +285,8 @@ def aya_data(n, a, ws):
             next(d for d, s in zip(out[-1], w) if s is stem)["kh"] = kh
         if wi in vcs:
             next(d for d, s in zip(out[-1], w) if s["part"] == "stem" and s["tag"] != "VOC")["vc"] = vcs[wi]
+        if rafi(ws, wi):   # a noun in rafʿ: the doer after its verb, or the mubtadaʾ (lesson 22)
+            next(d for d, s in zip(out[-1], w) if s is stem)["rf"] = rafi(ws, wi)
         if wi + 1 < len(ws) and cps[wi + 1] == "idafa":
             # the first term of an iḍāfa (lesson 12): the word the next one is annexed to
             next(d for d, s in zip(out[-1], w) if s is stem)["c1"] = "idafa"
@@ -547,6 +551,35 @@ def aya_of(ref):
     return dict(quran.sura(r.sura))[r.aya], (r.word or 1) - 1
 
 
+KANA = ("SP:kaAn", "SP:kaAd")     # kāna, laysa, aṣbaḥa... and kāda: their noun is an ism, not a doer
+
+
+def rafi(ws, wi):
+    """Why a noun is in rafʿ, by word order alone (lesson 22): 'fail' straight after an active
+    verb whose doer is not written on it (he or she: 3MS, 3FS) - Ibn Ājurrūm's 'noun in rafʿ
+    whose verb is mentioned before it'; 'mubtada' when it opens the āya, since Ibn Hishām says
+    the doer's verb never comes after it (Qaṭr p. 13). None otherwise, and for a word with any
+    prefix but al-: after wa- it may be joined to what came before.
+    ponytail: word order, not syntax - the corpus has no treebank. An āya that opens with the
+    khabar of an unwritten mubtadaʾ is labelled mubtada: on the page, nāru llāhi (104:6) and
+    dhawātā (55:48), read by hand; all 47 doers were right. So the practice uses hand-read
+    āyāt and test_wasl holds a key; a doer after its object (2:124) is missed."""
+    w = ws[wi]
+    st = stem_of(w)
+    if st["kind"] != "ism" or any(s["part"] == "prefix" and s["tag"] != "DET" for s in w):
+        return None
+    if wi == 0:
+        # a pronoun only if it is one of the twelve of rafʿ: iyyāka (1:5) is naṣb, placed first
+        return "mubtada" if (st.get("case") == "NOM" or st["tag"] == "DEM" or person(st, w)) \
+            and st["tag"] not in ("REL", "INTG") else None
+    pv = stem_of(ws[wi - 1])
+    pf = pv["feat"]
+    if st.get("case") == "NOM" and pv["tag"] == "V" and "PASS" not in pf and "IMPV" not in pf \
+            and ("3MS" in pf or "3FS" in pf) and not any(x in pf for x in KANA):
+        return "fail"
+    return None
+
+
 def stem_of(word):
     return next((s for s in word if s["part"] == "stem"), word[0])
 
@@ -615,6 +648,7 @@ def shows(kind, word, segs, prev, ref):
         "active": stem["kind"] == "fil" and "PERF" in f and "PASS" not in f,
         "by_speaker": madi_doer(stem) == "1", "by_addressee": madi_doer(stem) == "2",
         "by_absent": madi_doer(stem) == "3",
+        "mubtada": rafi(*aya_of(ref)) == "mubtada",
         "madi_fatha": madi(stem) == "a", "madi_damma": madi(stem) == "u", "madi_sukun": madi(stem) == "o",
         "impf": stem["kind"] == "fil" and "IMPF" in f,
         "passive": stem["kind"] == "fil" and "PASS" in f,
@@ -1038,7 +1072,7 @@ PRACTICE = {"kind": lambda d: d["k"], "state": lambda d: d.get("st"), "gender": 
             "khafd": lambda d: d.get("kh"), "pointing": lambda d: d.get("dm"),
             "asking": lambda d: (d.get("qa") or ":").split(":")[0] or None,
             "relative": lambda d: d.get("rl"), "bab": lambda d: d.get("bb"),
-            "madi": lambda d: d.get("md"), "doer": lambda d: d.get("dp")}
+            "madi": lambda d: d.get("md"), "doer": lambda d: d.get("dp"), "rafi": lambda d: d.get("rf")}
 
 
 def practice_items(L):

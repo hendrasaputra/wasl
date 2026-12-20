@@ -332,6 +332,14 @@ doer, from the person tag. test_wasl re-reads `dp` from the WRITTEN letters afte
 only a silent last letter takes a doer's -tu, -ta or -nā, and -nā is often written with a
 dagger alif. `check_unique_keys()` now fails on a dict key given twice: lesson 20's `damm_c`
 had silently replaced the vocative's label.
+Lesson 22, the verbal sentence, from al-Ājurrūmiyya p. 11 with Mughnī p. 492 (a sentence is
+named by its head; a particle in front does not count) and Qaṭr p. 13 (the doer's verb never
+comes after it; the doer may come later). It adds `rafi()`: `rf` (fail, mubtada) on a noun in
+rafʿ, by WORD ORDER - the corpus has no treebank. A doer must follow an active 3MS/3FS verb
+directly (a verb with -ū already has its doer: 2:6's sawāʾun is not kafarū's); a mubtadaʾ
+heads its āya, and a head pronoun must be one of the twelve of rafʿ (iyyāka, 1:5, is naṣb).
+Read by hand: all 47 doers on the page right, 2 of 14 mubtada wrong (104:6, 55:48 open with
+the khabar of an unwritten mubtadaʾ), so the practice uses hand-read āyāt.
 Lessons 1 and 19 pilot the teaching frame (DECISIONS.md 8-9): `why`, `how`, `recap` per lesson,
 held by `build_learn.frame_errors()`; the matn now renders under its step's English. All nineteen lessons now have it,
 and `frame_errors()` now requires it: no lesson ships without why, how and recap.

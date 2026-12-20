@@ -2236,6 +2236,90 @@ TR = {
         "Yang diajak bicara: -ta, -ti, -tum, -tumā, atau -tunna, “engkau” atau “kalian”, tersambung padanya.",
     "Absent: the doer is -ū, -ā or -na, or a noun named after it, or hidden in the verb.":
         "Tidak hadir: pelakunya -ū, -ā, atau -na, atau isim yang disebut sesudahnya, atau tersembunyi di dalam fiil.",
+    "The verbal sentence":
+        "Jumlah fi'liyyah",
+    "Tell a verbal sentence from a nominal one by its first word, and say whether a noun in rafʿ is the doer of a verb or the mubtadaʾ of its sentence.":
+        "Bedakan jumlah fi'liyyah dari jumlah ismiyyah lewat kata pertamanya, dan tentukan apakah isim dalam keadaan rafʿ adalah pelaku sebuah fiil atau mubtadaʾ kalimatnya.",
+    "Is each highlighted noun in rafʿ the doer of a verb, or the mubtadaʾ of its sentence?":
+        "Apakah setiap isim dalam keadaan rafʿ yang disorot itu pelaku sebuah fiil, atau mubtadaʾ kalimatnya?",
+    "Idhā jāʾa naṣru llāhi in al-Naṣr opens with its verb; al-raḥmānu, then ʿallama l-qurʾāna, in al-Raḥmān opens with a noun. Both hold a verb and a noun in rafʿ, yet they are two kinds of sentence, and the noun does a different job in each. Seeing which is the first step in reading any āya that has a verb in it.":
+        "Idhā jāʾa naṣru llāhi dalam al-Naṣr dimulai dengan fiilnya; al-raḥmānu, lalu ʿallama l-qurʾāna, dalam al-Raḥmān dimulai dengan isim. Keduanya memuat fiil dan isim dalam keadaan rafʿ, tetapi keduanya dua jenis kalimat, dan isimnya punya tugas yang berbeda di masing-masing. Mengenali jenisnya adalah langkah pertama membaca āya apa pun yang ada fiilnya.",
+    "How to tell the doer from the mubtadaʾ":
+        "Cara membedakan pelaku dari mubtadaʾ",
+    "Find the head of the sentence: look past a particle such as qad, lam, fa- or wa- to the first verb or noun.":
+        "Temukan awal kalimat: lewati huruf seperti qad, lam, fa-, atau wa- sampai fiil atau isim yang pertama.",
+    "A verb at the head: the sentence is verbal. Its doer is the noun in rafʿ after it, or a pronoun joined to it or hidden in it.":
+        "Fiil di awal: kalimatnya jumlah fi'liyyah. Pelakunya isim dalam keadaan rafʿ sesudahnya, atau kata ganti yang tersambung padanya atau tersembunyi di dalamnya.",
+    "A noun in rafʿ at the head: the sentence is nominal, and that noun is the mubtadaʾ, even if a verb comes after it.":
+        "Isim dalam keadaan rafʿ di awal: kalimatnya jumlah ismiyyah, dan isim itu mubtadaʾ, walaupun sesudahnya ada fiil.",
+    "A noun in rafʿ further on: read the endings, since a doer can follow the one the verb acts on.":
+        "Isim dalam keadaan rafʿ lebih ke belakang: baca harakat akhirnya, karena pelaku bisa datang sesudah yang dikenai fiil.",
+    "A sentence is named by its head: verbal if a verb, nominal if a noun. A particle in front does not count.":
+        "Kalimat dinamai menurut awalnya: jumlah fi'liyyah bila fiil, jumlah ismiyyah bila isim. Huruf di depannya tidak dihitung.",
+    "In a verbal sentence the doer comes after its verb, usually straight after, or is joined to it or hidden in it.":
+        "Dalam jumlah fi'liyyah, pelaku datang sesudah fiilnya, biasanya langsung sesudahnya, atau tersambung padanya atau tersembunyi di dalamnya.",
+    "A noun in rafʿ at the head is the mubtadaʾ, even when a verb follows: the doer never comes before its verb.":
+        "Isim dalam keadaan rafʿ di awal adalah mubtadaʾ, walaupun ada fiil sesudahnya: pelaku tidak pernah datang sebelum fiilnya.",
+    "Named by its first word":
+        "Dinamai menurut kata pertamanya",
+    "Ibn Hishām names a sentence by the word at its head. If it is a verb, the sentence is [[jumla_filiyya|verbal]]: qāma zaydun, “Zayd stood”. If it is a noun, it is [[jumla_ismiyya|nominal]], like zaydun qāʾimun, “Zayd is standing”, the sentence of lesson 10.":
+        "Ibn Hishām menamai kalimat menurut kata di awalnya. Bila kata itu fiil, kalimatnya [[jumla_filiyya|jumlah fi'liyyah]]: qāma zaydun, “Zayd telah berdiri”. Bila isim, kalimatnya [[jumla_ismiyya|jumlah ismiyyah]], seperti zaydun qāʾimun, “Zayd sedang berdiri”, kalimat dari pelajaran 10.",
+    "Tabbat yadā abī lahabin wa-tabba: its head is the verb tabbat. A verbal sentence.":
+        "Tabbat yadā abī lahabin wa-tabba: awalnya fiil tabbat. Jumlah fi'liyyah.",
+    "Allāhu l-ṣamadu, “God, the Eternal”: two nouns, no verb. A nominal sentence.":
+        "Allāhu l-ṣamadu, “Allah Yang Maha Kekal”: dua isim, tanpa fiil. Jumlah ismiyyah.",
+    "The verb, then its doer":
+        "Fiil, lalu pelakunya",
+    "In a verbal sentence the verb comes first and its doer after it. Ibn Ājurrūm's first example of a named doer is the same qāma zaydun: the verb, then zaydun in rafʿ. When the doer is a pronoun, joined or hidden as in lesson 21, the verb carries its own doer: khalaqa, “He created”.":
+        "Dalam jumlah fi'liyyah, fiil datang lebih dulu dan pelakunya sesudahnya. Contoh pertama Ibn Ājurrūm untuk pelaku yang disebut adalah qāma zaydun yang sama: fiil, lalu zaydun dalam keadaan rafʿ. Bila pelakunya kata ganti, tersambung atau tersembunyi seperti di pelajaran 21, fiil itu membawa pelakunya sendiri: khalaqa, “Dia telah menciptakan”.",
+    "Idhā jāʾa naṣru llāhi, “when the help of God comes”: jāʾa, then its doer naṣru.":
+        "Idhā jāʾa naṣru llāhi, “apabila telah datang pertolongan Allah”: jāʾa, lalu pelakunya naṣru.",
+    "Wa-akhrajati l-arḍu athqālahā, “and the earth brings out its burdens”: al-arḍu, the doer of akhrajat.":
+        "Wa-akhrajati l-arḍu athqālahā, “dan bumi mengeluarkan beban-beban beratnya”: al-arḍu, pelaku akhrajat.",
+    "Wa-jāʾa rabbuka, “and your Lord comes”: rabbu, the doer of jāʾa.":
+        "Wa-jāʾa rabbuka, “dan datanglah Tuhanmu”: rabbu, pelaku jāʾa.",
+    "A particle in front does not count":
+        "Huruf di depan tidak dihitung",
+    "Ibn Hishām adds that a particle before the head does not count: qad qāma zaydun, “Zayd has stood”, is still a verbal sentence. Look past qad, lam, fa- or wa- to the first verb or noun.":
+        "Ibn Hishām menambahkan bahwa huruf sebelum awal kalimat tidak dihitung: qad qāma zaydun, “Zayd sungguh telah berdiri”, tetap jumlah fi'liyyah. Lewati qad, lam, fa-, atau wa- sampai fiil atau isim yang pertama.",
+    "Qad aflaḥa l-muʾminūna: qad is a particle, so the head is aflaḥa, and al-muʾminūna is its doer.":
+        "Qad aflaḥa l-muʾminūna: qad adalah huruf, jadi awalnya aflaḥa, dan al-muʾminūna pelakunya.",
+    "Wa-qāla l-insānu, “and man says”: past the wa-, the head is qāla; al-insānu is its doer.":
+        "Wa-qāla l-insānu, “dan manusia berkata”: sesudah wa-, awalnya qāla; al-insānu pelakunya.",
+    "A noun first: the sentence is nominal":
+        "Isim lebih dulu: kalimatnya jumlah ismiyyah",
+    "Ibn Hishām says the doer's verb never comes after it. So when a noun in rafʿ opens the sentence and a verb follows, the noun is not that verb's doer. In al-raḥmānu ʿallama l-qurʾāna, “the Most Merciful taught the Qurʾān”, al-raḥmānu is the [[mubtada]], as in lesson 10. ʿAllama has its own doer hidden in it, “He”, and the verb with its doer is the khabar.":
+        "Ibn Hishām berkata fiil tidak pernah datang sesudah pelakunya. Jadi bila isim dalam keadaan rafʿ membuka kalimat lalu diikuti fiil, isim itu bukan pelaku fiil tersebut. Dalam al-raḥmānu ʿallama l-qurʾāna, “Yang Maha Pengasih telah mengajarkan Al-Qur'an”, al-raḥmānu adalah [[mubtada]], seperti di pelajaran 10. ʿAllama punya pelakunya sendiri yang tersembunyi di dalamnya, “Dia”, dan fiil bersama pelakunya itulah khabarnya.",
+    "Al-raḥmānu: it opens the sentence, so it is the mubtadaʾ.":
+        "Al-raḥmānu: ia membuka kalimat, jadi ia mubtadaʾ.",
+    "ʿAllama l-qurʾāna: its doer is hidden, “He”. Ibn Ājurrūm counts a verb with its doer among the kinds of khabar.":
+        "ʿAllama l-qurʾāna: pelakunya tersembunyi, “Dia”. Ibn Ājurrūm memasukkan fiil bersama pelakunya ke dalam jenis-jenis khabar.",
+    "Al-raḥmānu ʿalā l-ʿarshi stawā, “the Most Merciful rose over the Throne”: again a noun first, then the verb.":
+        "Al-raḥmānu ʿalā l-ʿarshi stawā, “Yang Maha Pengasih bersemayam di atas ʿArsy”: lagi-lagi isim lebih dulu, lalu fiil.",
+    "The doer can come later":
+        "Pelaku bisa datang belakangan",
+    "The doer usually comes straight after its verb, but Ibn Hishām allows it to come after the one the verb acts on: wa-laqad jāʾa āla firʿawna l-nudhuru, “and the warnings came to the people of Pharaoh”. Āla is in naṣb, the one reached; al-nudhuru is in rafʿ, the doer. In wa-idhi btalā ibrāhīma rabbuhu, “and when his Lord tested Ibrāhīm”, he says the doer must come later. Read the endings, not only the order.":
+        "Pelaku biasanya datang langsung sesudah fiilnya, tetapi Ibn Hishām membolehkannya datang sesudah yang dikenai fiil: wa-laqad jāʾa āla firʿawna l-nudhuru, “dan sungguh telah datang peringatan-peringatan kepada kaum Firʿaun”. Āla dalam keadaan naṣb, yang didatangi; al-nudhuru dalam keadaan rafʿ, pelakunya. Pada wa-idhi btalā ibrāhīma rabbuhu, “dan ketika Tuhannya menguji Ibrāhīm”, ia berkata pelakunya wajib datang belakangan. Baca harakat akhirnya, bukan urutannya saja.",
+    "The practice asks only about a noun right after its verb or at the head of its sentence. A doer that comes later, like these two, is left out, and so is a noun after kāna or after a passive verb: both have their own lessons.":
+        "Latihan ini hanya menanyakan isim yang tepat sesudah fiilnya atau di awal kalimatnya. Pelaku yang datang belakangan, seperti dua ini, tidak dimasukkan, begitu juga isim sesudah kāna atau sesudah fiil pasif: keduanya punya pelajaran sendiri.",
+    "Al-nudhuru, “the warnings”: in rafʿ, the doer, after āla.":
+        "Al-nudhuru, “peringatan-peringatan”: dalam keadaan rafʿ, pelakunya, sesudah āla.",
+    "Ibrāhīma: in naṣb, the one tested.":
+        "Ibrāhīma: dalam keadaan naṣb, yang diuji.",
+    "Rabbuhu, “his Lord”: in rafʿ, the doer, after ibrāhīma.":
+        "Rabbuhu, “Tuhannya”: dalam keadaan rafʿ, pelakunya, sesudah ibrāhīma.",
+    "the verbal sentence":
+        "jumlah fi'liyyah",
+    "A sentence whose head is a verb: qāma zaydun, “Zayd stood”. A particle in front of it does not count.":
+        "Kalimat yang awalnya fiil: qāma zaydun, “Zayd telah berdiri”. Huruf di depannya tidak dihitung.",
+    "the nominal sentence":
+        "jumlah ismiyyah",
+    "A sentence whose head is a noun: zaydun qāʾimun, “Zayd is standing”.":
+        "Kalimat yang awalnya isim: zaydun qāʾimun, “Zayd sedang berdiri”.",
+    "Doer: it comes straight after its verb, and the verb has no doer written on it.":
+        "Pelaku: ia datang tepat sesudah fiilnya, dan pada fiil itu tidak tertulis pelaku.",
+    "Mubtadaʾ: it opens the sentence. A doer never comes before its verb.":
+        "Mubtadaʾ: ia membuka kalimat. Pelaku tidak pernah datang sebelum fiilnya.",
 },
 "ms": {
     "Speech and its three kinds":
@@ -4458,5 +4542,89 @@ TR = {
         "Yang diajak bercakap: -ta, -ti, -tum, -tumā atau -tunna, “engkau” atau “kamu”, bersambung dengannya.",
     "Absent: the doer is -ū, -ā or -na, or a noun named after it, or hidden in the verb.":
         "Tidak hadir: pelakunya -ū, -ā atau -na, atau isim yang disebut selepasnya, atau tersembunyi dalam fiil.",
+    "The verbal sentence":
+        "Jumlah fi'liyyah",
+    "Tell a verbal sentence from a nominal one by its first word, and say whether a noun in rafʿ is the doer of a verb or the mubtadaʾ of its sentence.":
+        "Bezakan jumlah fi'liyyah daripada jumlah ismiyyah melalui perkataan pertamanya, dan tentukan sama ada isim dalam keadaan rafʿ ialah pelaku sesuatu fiil atau mubtadaʾ jumlahnya.",
+    "Is each highlighted noun in rafʿ the doer of a verb, or the mubtadaʾ of its sentence?":
+        "Adakah setiap isim dalam keadaan rafʿ yang diserlahkan itu pelaku sesuatu fiil, atau mubtadaʾ jumlahnya?",
+    "Idhā jāʾa naṣru llāhi in al-Naṣr opens with its verb; al-raḥmānu, then ʿallama l-qurʾāna, in al-Raḥmān opens with a noun. Both hold a verb and a noun in rafʿ, yet they are two kinds of sentence, and the noun does a different job in each. Seeing which is the first step in reading any āya that has a verb in it.":
+        "Idhā jāʾa naṣru llāhi dalam al-Naṣr bermula dengan fiilnya; al-raḥmānu, kemudian ʿallama l-qurʾāna, dalam al-Raḥmān bermula dengan isim. Kedua-duanya mengandungi fiil dan isim dalam keadaan rafʿ, namun kedua-duanya dua jenis jumlah, dan isimnya memainkan peranan yang berbeza dalam setiap satu. Mengenal jenisnya ialah langkah pertama membaca mana-mana āya yang ada fiil di dalamnya.",
+    "How to tell the doer from the mubtadaʾ":
+        "Cara membezakan pelaku daripada mubtadaʾ",
+    "Find the head of the sentence: look past a particle such as qad, lam, fa- or wa- to the first verb or noun.":
+        "Cari pangkal jumlah: langkau huruf seperti qad, lam, fa- atau wa- hingga fiil atau isim yang pertama.",
+    "A verb at the head: the sentence is verbal. Its doer is the noun in rafʿ after it, or a pronoun joined to it or hidden in it.":
+        "Fiil di pangkal: jumlah itu jumlah fi'liyyah. Pelakunya isim dalam keadaan rafʿ selepasnya, atau kata ganti nama yang bersambung dengannya atau tersembunyi di dalamnya.",
+    "A noun in rafʿ at the head: the sentence is nominal, and that noun is the mubtadaʾ, even if a verb comes after it.":
+        "Isim dalam keadaan rafʿ di pangkal: jumlah itu jumlah ismiyyah, dan isim itu mubtadaʾ, walaupun selepasnya ada fiil.",
+    "A noun in rafʿ further on: read the endings, since a doer can follow the one the verb acts on.":
+        "Isim dalam keadaan rafʿ lebih ke belakang: baca baris akhirnya, kerana pelaku boleh datang selepas yang dikenai fiil.",
+    "A sentence is named by its head: verbal if a verb, nominal if a noun. A particle in front does not count.":
+        "Jumlah dinamakan menurut pangkalnya: jumlah fi'liyyah jika fiil, jumlah ismiyyah jika isim. Huruf di hadapannya tidak dikira.",
+    "In a verbal sentence the doer comes after its verb, usually straight after, or is joined to it or hidden in it.":
+        "Dalam jumlah fi'liyyah, pelaku datang selepas fiilnya, biasanya terus selepasnya, atau bersambung dengannya atau tersembunyi di dalamnya.",
+    "A noun in rafʿ at the head is the mubtadaʾ, even when a verb follows: the doer never comes before its verb.":
+        "Isim dalam keadaan rafʿ di pangkal ialah mubtadaʾ, walaupun ada fiil selepasnya: pelaku tidak pernah datang sebelum fiilnya.",
+    "Named by its first word":
+        "Dinamakan menurut perkataan pertamanya",
+    "Ibn Hishām names a sentence by the word at its head. If it is a verb, the sentence is [[jumla_filiyya|verbal]]: qāma zaydun, “Zayd stood”. If it is a noun, it is [[jumla_ismiyya|nominal]], like zaydun qāʾimun, “Zayd is standing”, the sentence of lesson 10.":
+        "Ibn Hishām menamakan jumlah menurut perkataan di pangkalnya. Jika perkataan itu fiil, jumlah itu [[jumla_filiyya|jumlah fi'liyyah]]: qāma zaydun, “Zayd telah berdiri”. Jika isim, ia [[jumla_ismiyya|jumlah ismiyyah]], seperti zaydun qāʾimun, “Zayd sedang berdiri”, jumlah dari pelajaran 10.",
+    "Tabbat yadā abī lahabin wa-tabba: its head is the verb tabbat. A verbal sentence.":
+        "Tabbat yadā abī lahabin wa-tabba: pangkalnya fiil tabbat. Jumlah fi'liyyah.",
+    "Allāhu l-ṣamadu, “God, the Eternal”: two nouns, no verb. A nominal sentence.":
+        "Allāhu l-ṣamadu, “Allah Yang Maha Kekal”: dua isim, tanpa fiil. Jumlah ismiyyah.",
+    "The verb, then its doer":
+        "Fiil, kemudian pelakunya",
+    "In a verbal sentence the verb comes first and its doer after it. Ibn Ājurrūm's first example of a named doer is the same qāma zaydun: the verb, then zaydun in rafʿ. When the doer is a pronoun, joined or hidden as in lesson 21, the verb carries its own doer: khalaqa, “He created”.":
+        "Dalam jumlah fi'liyyah, fiil datang dahulu dan pelakunya selepasnya. Contoh pertama Ibn Ājurrūm bagi pelaku yang disebut ialah qāma zaydun yang sama: fiil, kemudian zaydun dalam keadaan rafʿ. Jika pelakunya kata ganti nama, bersambung atau tersembunyi seperti dalam pelajaran 21, fiil itu membawa pelakunya sendiri: khalaqa, “Dia telah mencipta”.",
+    "Idhā jāʾa naṣru llāhi, “when the help of God comes”: jāʾa, then its doer naṣru.":
+        "Idhā jāʾa naṣru llāhi, “apabila datang pertolongan Allah”: jāʾa, kemudian pelakunya naṣru.",
+    "Wa-akhrajati l-arḍu athqālahā, “and the earth brings out its burdens”: al-arḍu, the doer of akhrajat.":
+        "Wa-akhrajati l-arḍu athqālahā, “dan bumi mengeluarkan beban-beban beratnya”: al-arḍu, pelaku akhrajat.",
+    "Wa-jāʾa rabbuka, “and your Lord comes”: rabbu, the doer of jāʾa.":
+        "Wa-jāʾa rabbuka, “dan datanglah Tuhanmu”: rabbu, pelaku jāʾa.",
+    "A particle in front does not count":
+        "Huruf di hadapan tidak dikira",
+    "Ibn Hishām adds that a particle before the head does not count: qad qāma zaydun, “Zayd has stood”, is still a verbal sentence. Look past qad, lam, fa- or wa- to the first verb or noun.":
+        "Ibn Hishām menambah bahawa huruf sebelum pangkal jumlah tidak dikira: qad qāma zaydun, “Zayd sungguh telah berdiri”, tetap jumlah fi'liyyah. Langkau qad, lam, fa- atau wa- hingga fiil atau isim yang pertama.",
+    "Qad aflaḥa l-muʾminūna: qad is a particle, so the head is aflaḥa, and al-muʾminūna is its doer.":
+        "Qad aflaḥa l-muʾminūna: qad ialah huruf, jadi pangkalnya aflaḥa, dan al-muʾminūna pelakunya.",
+    "Wa-qāla l-insānu, “and man says”: past the wa-, the head is qāla; al-insānu is its doer.":
+        "Wa-qāla l-insānu, “dan manusia berkata”: selepas wa-, pangkalnya qāla; al-insānu pelakunya.",
+    "A noun first: the sentence is nominal":
+        "Isim dahulu: jumlah itu jumlah ismiyyah",
+    "Ibn Hishām says the doer's verb never comes after it. So when a noun in rafʿ opens the sentence and a verb follows, the noun is not that verb's doer. In al-raḥmānu ʿallama l-qurʾāna, “the Most Merciful taught the Qurʾān”, al-raḥmānu is the [[mubtada]], as in lesson 10. ʿAllama has its own doer hidden in it, “He”, and the verb with its doer is the khabar.":
+        "Ibn Hishām berkata fiil tidak pernah datang selepas pelakunya. Maka apabila isim dalam keadaan rafʿ membuka jumlah dan diikuti fiil, isim itu bukan pelaku fiil tersebut. Dalam al-raḥmānu ʿallama l-qurʾāna, “Yang Maha Pemurah telah mengajarkan al-Qur'an”, al-raḥmānu ialah [[mubtada]], seperti dalam pelajaran 10. ʿAllama mempunyai pelakunya sendiri yang tersembunyi di dalamnya, “Dia”, dan fiil bersama pelakunya itulah khabarnya.",
+    "Al-raḥmānu: it opens the sentence, so it is the mubtadaʾ.":
+        "Al-raḥmānu: ia membuka jumlah, jadi ia mubtadaʾ.",
+    "ʿAllama l-qurʾāna: its doer is hidden, “He”. Ibn Ājurrūm counts a verb with its doer among the kinds of khabar.":
+        "ʿAllama l-qurʾāna: pelakunya tersembunyi, “Dia”. Ibn Ājurrūm memasukkan fiil bersama pelakunya dalam jenis-jenis khabar.",
+    "Al-raḥmānu ʿalā l-ʿarshi stawā, “the Most Merciful rose over the Throne”: again a noun first, then the verb.":
+        "Al-raḥmānu ʿalā l-ʿarshi stawā, “Yang Maha Pemurah bersemayam di atas ʿArasy”: sekali lagi isim dahulu, kemudian fiil.",
+    "The doer can come later":
+        "Pelaku boleh datang kemudian",
+    "The doer usually comes straight after its verb, but Ibn Hishām allows it to come after the one the verb acts on: wa-laqad jāʾa āla firʿawna l-nudhuru, “and the warnings came to the people of Pharaoh”. Āla is in naṣb, the one reached; al-nudhuru is in rafʿ, the doer. In wa-idhi btalā ibrāhīma rabbuhu, “and when his Lord tested Ibrāhīm”, he says the doer must come later. Read the endings, not only the order.":
+        "Pelaku biasanya datang terus selepas fiilnya, tetapi Ibn Hishām membenarkannya datang selepas yang dikenai fiil: wa-laqad jāʾa āla firʿawna l-nudhuru, “dan sungguh telah datang amaran-amaran kepada kaum Firʿaun”. Āla dalam keadaan naṣb, yang didatangi; al-nudhuru dalam keadaan rafʿ, pelakunya. Pada wa-idhi btalā ibrāhīma rabbuhu, “dan ketika Tuhannya menguji Ibrāhīm”, beliau berkata pelakunya wajib datang kemudian. Baca baris akhirnya, bukan susunannya sahaja.",
+    "The practice asks only about a noun right after its verb or at the head of its sentence. A doer that comes later, like these two, is left out, and so is a noun after kāna or after a passive verb: both have their own lessons.":
+        "Latihan ini hanya bertanya tentang isim yang terus selepas fiilnya atau di pangkal jumlahnya. Pelaku yang datang kemudian, seperti dua ini, tidak dimasukkan, begitu juga isim selepas kāna atau selepas fiil pasif: kedua-duanya ada pelajarannya sendiri.",
+    "Al-nudhuru, “the warnings”: in rafʿ, the doer, after āla.":
+        "Al-nudhuru, “amaran-amaran”: dalam keadaan rafʿ, pelakunya, selepas āla.",
+    "Ibrāhīma: in naṣb, the one tested.":
+        "Ibrāhīma: dalam keadaan naṣb, yang diuji.",
+    "Rabbuhu, “his Lord”: in rafʿ, the doer, after ibrāhīma.":
+        "Rabbuhu, “Tuhannya”: dalam keadaan rafʿ, pelakunya, selepas ibrāhīma.",
+    "the verbal sentence":
+        "jumlah fi'liyyah",
+    "A sentence whose head is a verb: qāma zaydun, “Zayd stood”. A particle in front of it does not count.":
+        "Jumlah yang pangkalnya fiil: qāma zaydun, “Zayd telah berdiri”. Huruf di hadapannya tidak dikira.",
+    "the nominal sentence":
+        "jumlah ismiyyah",
+    "A sentence whose head is a noun: zaydun qāʾimun, “Zayd is standing”.":
+        "Jumlah yang pangkalnya isim: zaydun qāʾimun, “Zayd sedang berdiri”.",
+    "Doer: it comes straight after its verb, and the verb has no doer written on it.":
+        "Pelaku: ia datang terus selepas fiilnya, dan pada fiil itu tiada pelaku yang tertulis.",
+    "Mubtadaʾ: it opens the sentence. A doer never comes before its verb.":
+        "Mubtadaʾ: ia membuka jumlah. Pelaku tidak pernah datang sebelum fiilnya.",
 },
 }

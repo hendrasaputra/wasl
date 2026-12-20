@@ -597,7 +597,7 @@ check("every kalima with a state has a sign",
 # (p. 13), not from the corpus's person tag the builder uses. Hiyah (101:10) carries the hāʾ of
 # pause. A pronoun after a particle (la-kum) and iyyā- are not among the twelve.
 TWELVE = {"انا": "1S", "نحن": "1P", "انت": "2MS 2FS", "انتما": "2D", "انتم": "2MP", "انتن": "2FP",
-          "هو": "3MS", "هي": "3FS", "هيه": "3FS", "هما": "3D", "هم": "3MP", "هن": "3FP"}
+          "هو": "3MS", "هي": "3FS", "هيه": "3FS", "هما": "3D 3MD 3FD", "هم": "3MP", "هن": "3FP"}
 _letters = lambda ar: "".join(c for c in ar.replace("أ", "ا").replace("ى", "ي") if "\u0621" <= c <= "\u064a")
 pp_bad, pp_n = [], 0
 for sura, ayas in list(L["suras"].items()) + list(L["extra"].items()):
@@ -618,7 +618,7 @@ check(f"the person is right on all {len(PPKEY)} words of the key", not bad_pp, "
 # before it in the same word (why: a noun annexed to it, or a particle) - not from the tags the
 # builder reads
 JOINED = {"ي": "1S", "نا": "1P", "ك": "2MS 2FS", "كما": "2D", "كم": "2MP", "كن": "2FP",
-          "ه": "3MS", "ها": "3FS", "هما": "3D", "هم": "3MP", "هن": "3FP"}
+          "ه": "3MS", "ها": "3FS", "هما": "3D 3MD 3FD", "هم": "3MP", "هن": "3FP"}
 pa_bad, pa_n = [], 0
 for sura, ayas in list(L["suras"].items()) + list(L["extra"].items()):
     for a_, ws in ayas:
@@ -847,6 +847,40 @@ DPKEY = {"89:24:3": "1", "108:1:2": "1", "1:7:3": "2", "109:4:5": "2", "111:2:2"
          "111:1:1": "3", "2:183:4": None}
 bad_dp = [f"{r} {_dp(r)}" for r, k in DPKEY.items() if _dp(r) != [k]]
 check(f"speaker, spoken to or absent is right on all {len(DPKEY)} verbs of the key", not bad_dp, "; ".join(bad_dp))
+# lesson 22: a noun in rafʿ, the doer or the mubtadaʾ. Re-read from the WRITTEN ending - ḍamma
+# or ḍammatān on the last letter, or a plural's -ūna or a dual's -āni - not the case tag; a
+# pronoun or demonstrative at the head has no ending to show. Then the position: a mubtadaʾ
+# heads its āya; a doer stands straight after a word that holds a verb.
+def _rafʿ_written(ar, after=""):
+    lt = [i for i, c in enumerate(ar) if "\u0621" <= c <= "\u064a"]
+    marks = ar[lt[-1] + 1:] if lt else ""
+    tail = _letters(ar)
+    return ("\u064f" in marks or "\u064c" in marks or tail[-2:] in ("ون", "ان")
+            or tail[-1:] == "ا" and "\u064b" not in ar   # a dual that lost its nūn: yadā
+            or ar.rstrip("\u0670")[-1:] == "ى"            # a sign that cannot show: mūsā
+            or _letters(after)[:1] == "ي")                 # nor before "my": ʿahdī
+rf_bad, rf_n = [], 0
+for sura, ayas in list(L["suras"].items()) + list(L["extra"].items()):
+    for a_, ws in ayas:
+        for w_, segs in enumerate(ws):
+            for g in segs:
+                if not g.get("rf"):
+                    continue
+                rf_n += 1
+                gi = segs.index(g)
+                shown = _rafʿ_written(g["ar"], "".join(x["ar"] for x in segs[gi + 1:])) \
+                    or g.get("t") == "DEM" or g.get("t") == "PRON" and _letters(g["ar"]) in TWELVE
+                place = w_ == 0 if g["rf"] == "mubtada" else \
+                    w_ > 0 and any(x.get("t") == "V" for x in ws[w_ - 1])
+                if not (shown and place):
+                    rf_bad.append(f"{sura}:{a_}:{w_ + 1} {g['ar']} {g['rf']}")
+check(f"every doer or mubtadaʾ ({rf_n}) shows rafʿ in its letters and stands where it should",
+      rf_n >= 18 and not rf_bad, "; ".join(rf_bad[:4]))
+_rf = lambda ref: [g.get("rf") for g in _any(ref) if g.get("rf")] or [None]
+RFKEY = {"110:1:3": "fail", "2:255:10": "fail", "23:1:3": "fail", "55:1:1": "mubtada", "2:2:1": "mubtada",
+         "2:255:1": "mubtada", "111:2:4": None, "89:22:3": None, "2:124:4": None, "2:2:2": None, "1:5:1": None}
+bad_rf = [f"{r} {_rf(r)}" for r, k in RFKEY.items() if _rf(r) != [k]]
+check(f"doer or mubtadaʾ is right on all {len(RFKEY)} nouns of the key", not bad_rf, "; ".join(bad_rf))
 # the curriculum follows IQL's fifty topics in order, and every written lesson sits in one
 check("the curriculum has 50 topics, each with its book's words or a written lesson",
       len(L["curriculum"]) == 50 and all(t["matn"] or t["lessons"] for t in L["curriculum"]))
